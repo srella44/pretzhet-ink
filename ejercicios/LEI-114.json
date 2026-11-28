@@ -1,0 +1,214 @@
+{
+ "id": "LEI-114",
+ "bloque": "Técnica y duelos",
+ "titulo": "Diagonales por carriles",
+ "formato": "11v11 (en carriles)",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "22 jug.",
+ "espacio": "Campo completo (6 carriles)",
+ "duracion": "20 min",
+ "series": "2 partes de 10 min con 2 min de pausa; el equipo rojo juega 4-4-2 (fuente).",
+ "objetivo": "Recibir con movimientos diagonales cortos, crear triángulos y no pasar dentro del mismo carril. Cómo explicarlo: «no pasas al compañero de tu carril: el pase va en diagonal». Errores típicos: pasar en línea recta por el carril, que los jugadores se coloquen en el mismo carril. Qué observar: el cambio de carril de los delanteros y la ayuda de los laterales.",
+ "montaje": "Campo completo en 6 carriles a lo largo (conos). 11 contra 11: 4-3-3 contra 4-4-2. Portería y portero en cada extremo.",
+ "juego": "Partido normal, pero no se puede pasar a un compañero del mismo carril (falta). Delanteros en cruce diagonal y medios en triángulos de carriles distintos.",
+ "punto": "Gol: 1 punto; gol tras 3 pases en diagonal: 2 (propuesta).",
+ "consigna": "Pasa en diagonal y cambia de carril.",
+ "variantes": {
+  "facil": "El pase vertical dentro del carril se permite 1 vez por ataque (propuesta).",
+  "dificil": "Máximo 2 toques y el defensor del balón debe presionar en el carril central."
+ },
+ "adaptacion": "Solo cadete y juvenil (14–18); en infantil (12–13) hacerlo 8 contra 8 y 4 carriles.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "Diagonal Movement 433 v 442",
+  "ref": "LeicesterCity.pdf · p. 130"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 130): campo dividido en 6 secciones a lo largo; reglas normales salvo que no se puede pasar dentro del mismo carril (falta si se hace); retos por puestos (delanteros 7, 9 y 11 cambian de sitio en diagonal; medios en triángulos; laterales; centrales); 433 contra 442, campo completo, 22 jugadores, 20 min. (propuesta): puntos, series, edad, variantes. Dibujo propio y simplificado.",
+ "diagrama": {
+  "field": [
+   66,
+   36
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 69,
+   "ymin": -2,
+   "ymax": 38
+  },
+  "tag": "6 carriles",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 18,
+    "lado": "L",
+    "ancho": 7.32,
+    "portero": true
+   },
+   {
+    "x": 66,
+    "y": 18,
+    "lado": "R",
+    "ancho": 7.32,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     6
+    ],
+    [
+     66,
+     6
+    ]
+   ],
+   [
+    [
+     0,
+     12
+    ],
+    [
+     66,
+     12
+    ]
+   ],
+   [
+    [
+     0,
+     18
+    ],
+    [
+     66,
+     18
+    ]
+   ],
+   [
+    [
+     0,
+     24
+    ],
+    [
+     66,
+     24
+    ]
+   ],
+   [
+    [
+     0,
+     30
+    ],
+    [
+     66,
+     30
+    ]
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 42,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 42,
+    "y": 33,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 30,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 36,
+    "y": 27,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 48,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14.8,
+     9.6
+    ],
+    "b": [
+     27.3,
+     20.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     28.8,
+     20.4
+    ],
+    "b": [
+     41.4,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     42,
+     5
+    ],
+    "b": [
+     52,
+     12
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    33,
+    38.6,
+    "SIN PASE EN EL MISMO CARRIL",
+    "middle"
+   ]
+  ]
+ }
+}

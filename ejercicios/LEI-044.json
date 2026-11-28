@@ -1,0 +1,165 @@
+{
+ "id": "LEI-044",
+ "bloque": "Técnica y duelos",
+ "titulo": "1v1 con dos comodines",
+ "formato": "1v1 + 2 comodines",
+ "edad": "10–13 años",
+ "nivel": "Fácil",
+ "jugadores": "6–8 jug. + 2 porteros",
+ "espacio": "20 × 30 m",
+ "duracion": "20 min",
+ "series": "4 turnos de 4 min; el delantero pasa a defensor y el defensor a comodín (propuesta).",
+ "objetivo": "Decidir entre regatear o descargar a un comodín de banda y volver a moverse para recibir. Cómo explicarlo: «si no puedes, descarga y vuelve a ofrecerte». Errores típicos: pasar y quedarse parado, devolver el balón al portero. Qué observar: el primer control, la carrera tras el pase y si usa el pie exterior para conducir.",
+ "montaje": "Campo de 20 × 30 m con portería y portero en cada fondo. Un delantero contra un defensor y dos comodines neutrales en las bandas.",
+ "juego": "El portero saca al delantero (no a los comodines), que regatea o descarga a un comodín y se mueve a recibir. Se juega hasta gol o balón fuera.",
+ "punto": "Gol: 1 punto. Gol tras pase a un comodín y devolución: 2. Robo del defensor y gol: 2. 4 min por turno.",
+ "consigna": "Regatea o descarga y ofrécete.",
+ "variantes": {
+  "facil": "Comodines que pueden recibir en cualquier lugar de su banda y defensor solo hasta la mitad (propuesta).",
+  "dificil": "Los comodines solo juegan a un toque y el defensor puede salir hasta el área."
+ },
+ "adaptacion": "Alevín (10–11): campo de 18 × 26 m. Infantil (12–13): medidas de la ficha y comodines a un toque.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "1v1 With Wingers",
+  "ref": "LeicesterCity.pdf · p. 48"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 48): un portero siempre empieza con el balón y debe jugarlo al delantero, no a los extremos neutrales; el atacante puede pasar a un extremo o regatear y tirar; se juega hasta gol o balón fuera; 20 × 30 m, 20 min, hasta 8 jugadores. (propuesta): puntos, turnos, rotación, edad y variantes. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   20,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 23,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "20 × 30 m",
+  "porterias": [
+   {
+    "x": 10,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7.32,
+    "portero": true
+   },
+   {
+    "x": 10,
+    "y": 30,
+    "lado": "B",
+    "ancho": 7.32,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 21,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 17,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": -1.2,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 21.2,
+    "y": 14,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10,
+     27.8
+    ],
+    "b": [
+     9.2,
+     22.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     9.7,
+     20
+    ],
+    "b": [
+     19.8,
+     14.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     8.5,
+     19.6
+    ],
+    "b": [
+     6,
+     9
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     19.8,
+     13.6
+    ],
+    "b": [
+     7,
+     9.4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    -1.2,
+    16.8,
+    "COMODÍN",
+    "middle"
+   ],
+   [
+    21.2,
+    16.8,
+    "COMODÍN",
+    "middle"
+   ]
+  ]
+ }
+}

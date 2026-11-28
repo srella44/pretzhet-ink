@@ -1,0 +1,201 @@
+{
+ "id": "PIK-AV-003",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Control orientado y 2v2",
+ "formato": "2v2 + 2 apoyos",
+ "edad": "9–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–10 jug. + entrenador",
+ "espacio": "30 × 20 m",
+ "duracion": "15 min",
+ "series": "4 turnos de 3 min; cada pareja hace 4 acciones y pasan los defensores a atacar (propuesta).",
+ "objetivo": "Encadenar un primer control orientado, una combinación rápida con los apoyos y un 2 contra 2 hacia dos miniporterías. Cómo explicarlo: «controla mirando a la portería, pasa y entra al duelo». Errores típicos: control de espaldas, pase flojo al apoyo, esperar quieto a los defensores. Qué observar: el primer toque y la rapidez al pasar de la combinación al duelo.",
+ "montaje": "Campo de 30 × 20 m con 2 miniporterías de 3 m en un fondo. Entrenador con balones en el otro, 2 apoyos a los lados y una pareja atacante en el centro.",
+ "juego": "El entrenador pasa al atacante, que controla orientado, combina con un apoyo y recibe de vuelta. Entonces entran 2 defensores y juegan 2 contra 2 a las miniporterías.",
+ "punto": "Gol: 1 punto; gol de primera tras la combinación: 2.",
+ "consigna": "Controla orientado, combina y entra al duelo.",
+ "variantes": {
+  "facil": "Defensores que entran 2 segundos más tarde (propuesta).",
+  "dificil": "Un solo apoyo, control de primera y defensores que entran antes."
+ },
+ "adaptacion": "Benjamín (8–9): 25 × 18 m y sin límite de toques. Alevín (10–11): como está. Infantil (12–13): control a un toque y entrada rápida.",
+ "fuente": {
+  "autor": "Reel de Instagram @techniektraining.van.snick",
+  "titulo_original": "Duelo 2v2 tras control orientado",
+  "ref": "https://www.instagram.com/reel/Dcv1E1es5JS/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: reel de Instagram (descripción: dos atacantes conectan con reboteadores y entrenador, entran dos defensores y se juega un 2v2 direccional con miniporterías; objetivo: primer control, oposición, 2v2 y finalización). No hay fotogramas guardados: medidas, reparto de los apoyos, momento de entrada, puntos, series, edad, variantes y rotación son (propuesta). Dibujo propio.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 33,
+   "ymin": -4.5,
+   "ymax": 26.5
+  },
+  "tag": "30 × 20 m",
+  "goals": [
+   [
+    30,
+    6.5,
+    "R"
+   ],
+   [
+    30,
+    13.5,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": -2,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 12,
+    "y": -1.6,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 12,
+    "y": 21.6,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 1,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 19,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     -1.2,
+     10.2
+    ],
+    "b": [
+     7.2,
+     11.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     8.4,
+     11
+    ],
+    "b": [
+     11.6,
+     0.2
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     12.4,
+     0.2
+    ],
+    "b": [
+     13.8,
+     6.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     24,
+     2.4
+    ],
+    "b": [
+     18,
+     7
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     14.6,
+     8.8
+    ],
+    "b": [
+     21,
+     12
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    -2,
+    7.4,
+    "ENTRENADOR",
+    "start"
+   ],
+   [
+    12,
+    -3.2,
+    "APOYO",
+    "middle"
+   ],
+   [
+    12,
+    24.4,
+    "APOYO",
+    "middle"
+   ]
+  ]
+ }
+}

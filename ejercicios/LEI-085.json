@@ -1,0 +1,195 @@
+{
+ "id": "LEI-085",
+ "bloque": "Técnica y duelos",
+ "titulo": "Ataque permanente",
+ "formato": "5v5 + 5",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "15 jug. + 2 porteros",
+ "espacio": "60 × 45 m",
+ "duracion": "20 min",
+ "series": "Ataca cada equipo 3–5 min; luego entra el siguiente (fuente). 3 rotaciones.",
+ "objetivo": "Seguir atacando sin pausa, buscar el tiro y concentrarse al instante para empezar un nuevo ataque. Cómo explicarlo: «cada ataque que acaba es el principio del siguiente». Errores típicos: relajarse tras el tiro, atacar sin amplitud. Qué observar: la intensidad al iniciar y cuántos tiros se hacen.",
+ "montaje": "Medio campo de 60 × 45 m con portería y portero en cada fondo. Tres equipos de 5: uno ataca, otro defiende y el tercero espera en el lado contrario.",
+ "juego": "Blanco ataca 3–5 min contra gris y luego contra rojo. Tras cada ataque o pérdida recibe un balón nuevo y ataca la portería contraria. Se cambian las posiciones.",
+ "punto": "Gol: 1 punto; gol en menos de 10 s: 2 (propuesta).",
+ "consigna": "Cada ataque acaba y empieza otro: tira y vuelve.",
+ "variantes": {
+  "facil": "Sin portero y con un tiempo de 15 segundos para tirar (propuesta).",
+  "dificil": "Se limita el tiempo para tirar a 10 segundos y se juega a 2 toques en el área."
+ },
+ "adaptacion": "Infantil (12–13): campo de 50 × 40 m y 4 contra 4. Cadete (14–15): medidas de la ficha.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "Permanent Attack",
+  "ref": "LeicesterCity.pdf · p. 96"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 96): tres equipos de 5, medio campo; el blanco ataca de forma sucesiva de 3 a 5 min contra el gris y luego contra el rojo; el blanco recibe balón tras cada ataque o pérdida para empezar uno nuevo en el lado contrario; cambian las posiciones de inicio; objetivo: tiro y concentración inmediata; variante: tiempo máximo para el tiro (p. ej. 10 s); 60 × 45 m, 20 min. (propuesta): puntos, series, edad. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   60,
+   45
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 63,
+   "ymin": -2,
+   "ymax": 47
+  },
+  "tag": "60 × 45 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 22.5,
+    "lado": "L",
+    "ancho": 7.32,
+    "portero": true
+   },
+   {
+    "x": 60,
+    "y": 22.5,
+    "lado": "R",
+    "ancho": 7.32,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 26,
+    "y": 22,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 36,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 44,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 30,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 44,
+    "y": 30,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 48,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 40,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 52,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": 12,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": 33,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "C",
+    "x": 12,
+    "y": 22,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     26.8,
+     21.5
+    ],
+    "b": [
+     33,
+     10.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     34.6,
+     8.6
+    ],
+    "b": [
+     43.4,
+     15.4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     44.8,
+     17
+    ],
+    "b": [
+     58,
+     21
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    9,
+    6.4,
+    "ESPERA",
+    "middle"
+   ]
+  ]
+ }
+}

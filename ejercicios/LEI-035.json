@@ -1,0 +1,200 @@
+{
+ "id": "LEI-035",
+ "bloque": "Técnica y duelos",
+ "titulo": "1v1 en banda y remate",
+ "formato": "1v1 + centro",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug. + portero",
+ "espacio": "40 × 34 m",
+ "duracion": "20 min",
+ "series": "4 turnos de 4 min (2 por banda); los puestos rotan tras cada acción (propuesta).",
+ "objetivo": "Superar al defensor en banda con velocidad y control, levantar la cabeza y centrar con precisión para dos rematadores que llegan. Cómo explicarlo: «gana el duelo, mira y centra al hueco». Errores típicos: centrar sin mirar, rematadores que se quedan parados. Qué observar: el cambio de ritmo tras la finta y el timing de llegada de los rematadores.",
+ "montaje": "Campo de 40 × 34 m con portería y portero. Carril de 8 m por banda con línea de conos. Atacante y defensor por banda; dos rematadores.",
+ "juego": "El atacante regatea al defensor, que solo defiende antes de los conos. Al pasarlos centra y tiran los 2 rematadores. Se alternan las bandas.",
+ "punto": "Gol: 2 puntos. Pasar los conos: 1. Robo: 1 para el defensor. Rotan los tres roles.",
+ "consigna": "Gana el duelo y centra al hueco.",
+ "variantes": {
+  "facil": "Defensor semiactivo: solo se mueve cuando el atacante toca el balón (variante de la fuente).",
+  "dificil": "El centro debe ir raso y el gol de primera vale 3 puntos (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): carril de 10 m y portería de 5 m. Infantil (12–13): medidas de la ficha. Cadete: defensor puede seguir hasta el fondo.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "1 on 1 on the Wings",
+  "ref": "LeicesterCity.pdf · p. 39"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 39): el atacante A intenta regatear a B, que solo defiende delante de los conos; tras superarlo centra al medio, donde 2 jugadores esperan para tirar; se alterna izquierda y derecha; variante: defensores semiactivos; medio campo, 8 jugadores, 20 min. (propuesta): medidas, puntos, rotación, series, edad y variantes. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   40,
+   34
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 41.5,
+   "ymin": -3,
+   "ymax": 37.5
+  },
+  "tag": "40 × 34 m",
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7.32,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     14
+    ],
+    [
+     8,
+     14
+    ]
+   ],
+   [
+    [
+     32,
+     14
+    ],
+    [
+     40,
+     14
+    ]
+   ]
+  ],
+  "cones": [
+   [
+    0,
+    14
+   ],
+   [
+    8,
+    14
+   ],
+   [
+    32,
+    14
+   ],
+   [
+    40,
+    14
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     14,
+     8,
+     34
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 31,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 23,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 9,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 11,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 20,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 30,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4.3,
+     30
+    ],
+    "b": [
+     7.2,
+     18.5
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     7.2,
+     13
+    ],
+    "b": [
+     14.3,
+     9.4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     15.4,
+     8
+    ],
+    "b": [
+     18.5,
+     1.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    4,
+    36.3,
+    "BANDA IZQUIERDA",
+    "middle"
+   ]
+  ]
+ }
+}

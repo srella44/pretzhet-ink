@@ -1,0 +1,150 @@
+{
+ "id": "LEI-060",
+ "bloque": "Técnica y duelos",
+ "titulo": "Cambio de portería",
+ "formato": "3 equipos de 3",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "9 jug. + 2 porteros",
+ "espacio": "35 × 25 m",
+ "duracion": "15–20 min",
+ "series": "3 series de 5 min; los equipos rotan la posición tras cada serie (propuesta).",
+ "objetivo": "Reconocer el momento de la transición: atacar la portería elegida, reaccionar al gol o a la pérdida y cambiar de dirección con rapidez. Cómo explicarlo: «ataca, marca y cambia al otro lado antes de que te dé tiempo a descansar». Errores típicos: celebrar y no mirar, atacar siempre la misma portería. Qué observar: el pase rápido y el tiro de primera.",
+ "montaje": "Campo de 35 × 25 m con portería y portero en cada fondo. Tres equipos de 3: el amarillo, en el centro, ataca; rojo y blanco defienden una portería cada uno.",
+ "juego": "El equipo del centro elige portería y ataca. Si marca, el entrenador le da otro balón para atacar la contraria. Si se lo impiden, defensores y atacantes cambian de rol.",
+ "punto": "Gol: 1 punto; gol y gol en la otra portería: 3.",
+ "consigna": "Marca, cambia de portería y no descanses.",
+ "variantes": {
+  "facil": "Dos equipos de 3 y una sola portería con comodín (propuesta).",
+  "dificil": "El equipo atacante solo tiene 20 segundos y el segundo balón ha de jugarse de primera."
+ },
+ "adaptacion": "Alevín (10–11): 30 × 22 m. Infantil (12–13): medidas de la ficha. Cadete (14–15): atacantes a 2 toques.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "Attack switcher",
+  "ref": "LeicesterCity.pdf · p. 66"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 66): tres equipos iguales; el equipo del medio ataca una portería a su elección; si marca recibe un segundo balón del entrenador y ataca la portería contraria; si los defensores lo impiden, estos salen a atacar y se invierten los roles; 25 × 35 m, 9 jugadores, 15–20 min. (propuesta): puntos, series, rotación, edad, variantes. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   35,
+   25
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 38,
+   "ymin": -1.5,
+   "ymax": 27.5
+  },
+  "tag": "35 × 25 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 12.5,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 35,
+    "y": 12.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 16,
+    "y": 12.5,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 5.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 19.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 5,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 6,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 9,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 30,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 30,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 25,
+    "y": 12.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15.4,
+     11.8
+    ],
+    "b": [
+     13.5,
+     6.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12.5,
+     5.6
+    ],
+    "b": [
+     1.4,
+     11.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "id": "LEI-051",
+ "bloque": "Técnica y duelos",
+ "titulo": "Cinco segundos para marcar",
+ "formato": "8v8 + 2 PT",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "16 jug. + 2 porteros",
+ "espacio": "45 × 35 m",
+ "duracion": "15–20 min",
+ "series": "3 series de 6 min con 1 min de pausa; se cambian las camisetas entre series (propuesta).",
+ "objetivo": "Enseñar a atacar rápido al cruzar la línea central: recibir mirando adelante, mover el balón y rematar en pocos segundos. Cómo explicarlo: «en tu campo manda la calma; pasada la línea, tienes 5 segundos». Errores típicos: cruzar sin tener ya la jugada pensada y dar pases atrás al perder tiempo. Qué observar: el primer toque hacia delante y las desmarques en el momento justo.",
+ "montaje": "Campo de 45 × 35 m con línea central y portería con portero en cada fondo. Dos equipos de 8. El entrenador cronometra.",
+ "juego": "Cada equipo juega sin prisa en su mitad. Al cruzar la línea central con balón, empieza la cuenta de 5 segundos para tirar a puerta. Si pasan, saca el rival.",
+ "punto": "Gol: 1 punto. Tiro parado dentro de los 5 segundos: 1 extra (propuesta).",
+ "consigna": "En tu campo, calma; pasada la línea, cinco segundos.",
+ "variantes": {
+  "facil": "Diez segundos para tirar o solo 6 contra 6 en el mismo campo (propuesta).",
+  "dificil": "Tres segundos y el tiro debe ser de primera o tras un pase al espacio."
+ },
+ "adaptacion": "Alevín (10–11): 10 segundos y campo de 40 × 30 m. Infantil (12–13): 7 segundos. Cadete (14–15): 5 segundos y medidas de la ficha.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "5 seconds to Score",
+  "ref": "LeicesterCity.pdf · p. 56"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 56): los equipos pueden tardar lo que quieran en su campo, pero al cruzar la línea central tienen 5 segundos para marcar; si se agota el tiempo el balón pasa al rival; 45 × 35 m con línea central, 16 jugadores, 15–20 min; recibir mirando hacia delante. (propuesta): puntos, series, edad, variantes. Dibujo propio y simplificado (5 contra 5).",
+ "diagrama": {
+  "field": [
+   45,
+   35
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 48,
+   "ymin": -3.5,
+   "ymax": 37
+  },
+  "tag": "45 × 35 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 17.5,
+    "lado": "L",
+    "ancho": 7.32,
+    "portero": true
+   },
+   {
+    "x": 45,
+    "y": 17.5,
+    "lado": "R",
+    "ancho": 7.32,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     22.5,
+     0
+    ],
+    [
+     22.5,
+     35
+    ]
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 13,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 20,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 34,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 38,
+    "y": 28,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 19,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 36,
+    "y": 7,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     26.7,
+     19.2
+    ],
+    "b": [
+     31.2,
+     9.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     31,
+     7
+    ],
+    "b": [
+     38,
+     14
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 10,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     38.8,
+     14.4
+    ],
+    "b": [
+     43.2,
+     13.4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 4,
+    "s1": 8,
+    "nt": 0.25,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    22.5,
+    -1.6,
+    "LÍNEA CENTRAL: 5 SEGUNDOS",
+    "middle"
+   ]
+  ]
+ }
+}

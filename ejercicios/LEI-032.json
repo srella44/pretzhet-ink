@@ -1,0 +1,144 @@
+{
+ "id": "LEI-032",
+ "bloque": "Técnica y duelos",
+ "titulo": "1v1 en el centro y 4 apoyos",
+ "formato": "1v1 + 4 apoyos",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug.",
+ "espacio": "12 × 12 m",
+ "duracion": "15 min",
+ "series": "Turnos de 2 min; al acabar, los dos del centro cambian con dos apoyos. 3 grupos a la vez (propuesta).",
+ "objetivo": "Proteger el balón en un espacio pequeño, hacer movimientos sin balón para recibir y encontrar el apoyo libre. Cómo explicarlo: «pide el balón, gira y busca al que no tiene». Errores típicos: pasar al apoyo que ya tiene balón, recibir de espaldas al defensor. Qué observar: los movimientos falsos del atacante y su cuerpo entre balón y defensor.",
+ "montaje": "Cuadrado de 12 × 12 m con un apoyo en cada esquina (a ≤ 2 m del cono): tres con balón y uno sin él. Dentro, atacante y defensor.",
+ "juego": "El atacante pide un balón, lo recibe, gira y lo pasa al único apoyo sin balón, mientras el defensor intenta robar. Tras cada pase, cambia el apoyo libre.",
+ "punto": "Pase al apoyo libre: 1 punto. Robo del defensor: 1 para él. Cada 2 min, cambio.",
+ "consigna": "Pide, gira y busca al apoyo libre.",
+ "variantes": {
+  "facil": "El defensor empieza a un paso de distancia del atacante y no puede robar hasta el primer control (propuesta).",
+  "dificil": "Los apoyos se mueven despacio por su lado y el atacante solo tiene 2 toques para pasar."
+ },
+ "adaptacion": "Alevín (10–11): 14 × 14 m y defensor pasivo la primera vez. Infantil (12–13): 10 × 10 m y atacante a 2 toques.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "1v1 in the centre",
+  "ref": "LeicesterCity.pdf · p. 36"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 36): grupos de 6, un jugador en cada esquina, 3 balones y un receptor sin balón, nadie se mueve más de 2 m, atacante y defensor en el centro, el atacante pide balón y busca al apoyo libre, 2 min y se cambian; progresión: los exteriores se mueven despacio; 12 × 12 m, 15 min. (propuesta): puntos, rotación completa, edad y variantes. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   12,
+   12
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 14.5,
+   "ymin": -2,
+   "ymax": 15
+  },
+  "tag": "12 × 12 m",
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    0,
+    12
+   ]
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 1,
+    "y": 1,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 11,
+    "y": 1,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 1,
+    "y": 11,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 11,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 4.5,
+    "y": 6.5,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 4.5,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.8,
+     1.8
+    ],
+    "b": [
+     4.6,
+     5.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     5.8,
+     6.6
+    ],
+    "b": [
+     10.2,
+     10.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    11,
+    13.7,
+    "APOYO LIBRE",
+    "middle"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "id": "LEI-026",
+ "bloque": "Técnica y duelos",
+ "titulo": "Duelo 1v1 con portero",
+ "formato": "1v1 + PT",
+ "edad": "10–13 años",
+ "nivel": "Fácil",
+ "jugadores": "6–12 jug. + portero",
+ "espacio": "20 × 30 m",
+ "duracion": "10 min",
+ "series": "4 turnos de 2 min; cada pareja hace 6 duelos y cambia de rol (propuesta).",
+ "objetivo": "Que el atacante se atreva a regatear al defensor, levante la cabeza y tire con calma desde la zona de tiro. Cómo explicarlo: «primero engaña al defensor, luego elige el lado del tiro». Errores típicos: tirar sin haber ganado ventaja, regatear de espaldas a la portería. Qué observar: la finta y el cambio de ritmo tras superar al rival, y dónde coloca el tiro.",
+ "montaje": "Campo de 20 × 30 m con portería y portero. Zona de tiro de 16 × 11 m (conos). Parejas atacante–defensor en fila a 18 m de la portería.",
+ "juego": "El portero saca de mano al atacante y el defensor sale con él. 1 contra 1: solo vale tirar desde la zona. Sin hueco, devuelve al portero y reinicia.",
+ "punto": "Gol: 1 punto; robo y despeje: 1 para el defensor. 6 duelos.",
+ "consigna": "Atrévete a regatear y tira dentro de la zona.",
+ "variantes": {
+  "facil": "Defensor pasivo (solo acompaña) en los 3 primeros duelos (propuesta).",
+  "dificil": "Los tiros solo valen desde fuera de la zona de tiro (progresión de la fuente) y con la pierna menos hábil."
+ },
+ "adaptacion": "Alevín (10–11): zona de 12 × 8 m y portería de 5 m. Infantil (12–13): campo como está y defensor activo desde el primer toque.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "1v1 Duel",
+  "ref": "LeicesterCity.pdf · p. 30"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 30): el portero saca al atacante, que intenta marcar y puede usar al portero (que no sale de la zona de tiro); todos los tiros desde la zona; progresión: tiros solo desde fuera; 20 × 30 m, 12 jugadores, 10 min. (propuesta): medidas de la zona, puntos, series, rotación, edad y variantes. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   20,
+   30
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 21.5,
+   "ymin": -3,
+   "ymax": 31.5
+  },
+  "tag": "20 × 30 m",
+  "porterias": [
+   {
+    "x": 10,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7.32,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     2,
+     1.5,
+     18,
+     12.5
+    ]
+   }
+  ],
+  "cones": [
+   [
+    2,
+    12.5
+   ],
+   [
+    18,
+    12.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 22,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 24,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10,
+     3
+    ],
+    "b": [
+     7.6,
+     20.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 14,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     7,
+     20.6
+    ],
+    "b": [
+     8,
+     12
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     8.2,
+     11.2
+    ],
+    "b": [
+     12,
+     1.4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    19.4,
+    15.4,
+    "ZONA DE TIRO",
+    "end"
+   ]
+  ]
+ }
+}

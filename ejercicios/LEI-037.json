@@ -1,0 +1,164 @@
+{
+ "id": "LEI-037",
+ "bloque": "Técnica y duelos",
+ "titulo": "1v1 al pase en profundidad",
+ "formato": "1v1 + portero",
+ "edad": "10–13 años",
+ "nivel": "Fácil",
+ "jugadores": "4–8 jug. + portero",
+ "espacio": "25 × 40 m",
+ "duracion": "20 min",
+ "series": "4 series de 4 min; cada atacante repite 5 veces y cambia con su defensor (propuesta).",
+ "objetivo": "Salir rápido a un balón en profundidad, llevarlo con el pie exterior para cruzarse con el defensor, pasar una puerta y tirar. Cómo explicarlo: «primer toque hacia la puerta y acelera». Errores típicos: primer toque lento, tirar sin pasar la puerta. Qué observar: la dirección del primer toque y cómo el defensor corrige la carrera.",
+ "montaje": "Campo de 25 × 40 m con portería y portero. Dos puertas de 3 m a 22 m. Atacante en la mitad y defensor a su lado, 3 m atrás.",
+ "juego": "El entrenador pasa delante del atacante. Este controla con el pie exterior, pasa conduciendo por una puerta y tira. El defensor sale a la vez e intenta robar y despejar.",
+ "punto": "Gol: 2. Puerta sin tirar: 1. Despeje: 1 para el defensor. 5 intentos.",
+ "consigna": "Primer toque hacia la puerta y acelera.",
+ "variantes": {
+  "facil": "El defensor sale 1 segundo después que el atacante (propuesta).",
+  "dificil": "El defensor sale a la vez y el pase del entrenador es raso y fuerte; el atacante solo tiene una puerta."
+ },
+ "adaptacion": "Alevín (10–11): puertas de 4 m y portería de 5 m. Infantil (12–13): medidas de la ficha y balón fuerte.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "1v1 Running onto the through ball.",
+  "ref": "LeicesterCity.pdf · p. 41"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 41): grupos de 4, atacantes en los conos interiores y defensores en los exteriores, el entrenador juega el balón delante del atacante, que debe conducir por una de las puertas y tirar; el defensor corre atrás e intenta robar y despejar; 40 × 25 m, 20 min. (propuesta): distancias, puntos, series, edad, variantes. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   25,
+   40
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 26.5,
+   "ymin": -3,
+   "ymax": 43
+  },
+  "tag": "25 × 40 m",
+  "porterias": [
+   {
+    "x": 12.5,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7.32,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    4,
+    18
+   ],
+   [
+    8,
+    18
+   ],
+   [
+    17,
+    18
+   ],
+   [
+    21,
+    18
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 10,
+    "y": 31,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 4,
+    "y": 33,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": 12.5,
+    "y": 37.4,
+    "f": -90,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12.2,
+     36.4
+    ],
+    "b": [
+     10.6,
+     27.6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     10.2,
+     30
+    ],
+    "b": [
+     19,
+     19
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     19,
+     17
+    ],
+    "b": [
+     13.5,
+     1.8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     4.6,
+     32
+    ],
+    "b": [
+     13,
+     21
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    12.5,
+    41.4,
+    "ENTRENADOR",
+    "middle"
+   ]
+  ]
+ }
+}

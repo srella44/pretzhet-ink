@@ -1,0 +1,172 @@
+{
+ "id": "LEI-030",
+ "bloque": "Técnica y duelos",
+ "titulo": "1v1 en cuatro carriles",
+ "formato": "1v1 por carriles",
+ "edad": "10–13 años",
+ "nivel": "Fácil",
+ "jugadores": "8 jug.",
+ "espacio": "35 × 25 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; tras cada serie los equipos se cambian de portería (propuesta).",
+ "objetivo": "Crear espacio con movimientos cortos y rápidos, proteger el balón con el cuerpo y decidir entre regatear o pasar a un compañero de otro carril. Cómo explicarlo: «tu carril es tu duelo; si no puedes con él, juega con otro carril». Errores típicos: salirse del carril, regatear de espaldas. Qué observar: la actitud en el 1 contra 1 y el ritmo.",
+ "montaje": "Campo de 35 × 25 m en 4 carriles de 6 m con conos y una miniportería de 4 m en cada fondo. 8 jugadores: en cada carril, un amarillo contra un rojo.",
+ "juego": "Cada jugador se queda en su carril. Puede pasar a un compañero de otro carril y tirar a gol desde cualquiera. Si el balón sale, saca el entrenador.",
+ "punto": "Gol: 1 punto; gol tras pase a otro carril: 2. Series de 3 min.",
+ "consigna": "Tu carril es tu duelo: regatea o pasa.",
+ "variantes": {
+  "facil": "Un defensor menos (3 contra 4) para que siempre haya un 1 contra 0 (propuesta).",
+  "dificil": "Máximo 2 toques para pasar al otro carril y los carriles se estrechan a 5 m."
+ },
+ "adaptacion": "Alevín (10–11): carriles de 7 m y sin límite de toques. Infantil (12–13): carriles de 5 m y máximo 2 toques.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "1v1 in four rows",
+  "ref": "LeicesterCity.pdf · p. 34"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 34): campo dividido en cuatro líneas, 1 contra 1 en cada una sin cruzar las líneas, se puede pasar a compañeros, el objetivo es marcar; 35 × 25 m, 8 jugadores, 15 min. (propuesta): medidas de carriles y porterías, duración de series, puntos, edad, variantes. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   35,
+   25
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 38,
+   "ymin": -1.5,
+   "ymax": 26.5
+  },
+  "tag": "35 × 25 m",
+  "goals": [
+   [
+    0,
+    12.5,
+    "L"
+   ],
+   [
+    35,
+    12.5,
+    "R"
+   ]
+  ],
+  "lines": [
+   [
+    [
+     0,
+     6.25
+    ],
+    [
+     35,
+     6.25
+    ]
+   ],
+   [
+    [
+     0,
+     12.5
+    ],
+    [
+     35,
+     12.5
+    ]
+   ],
+   [
+    [
+     0,
+     18.75
+    ],
+    [
+     35,
+     18.75
+    ]
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 3.1,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 3.1,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 10.4,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 7.6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 15.6,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 15.6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 21.9,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 28,
+    "y": 21.9,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7.7,
+     3.5
+    ],
+    "b": [
+     15.4,
+     9.7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     16.8,
+     10.6
+    ],
+    "b": [
+     33.6,
+     12.3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

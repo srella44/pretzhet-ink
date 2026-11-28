@@ -1,0 +1,166 @@
+{
+ "id": "LEI-054",
+ "bloque": "Técnica y duelos",
+ "titulo": "Contraataque de dos",
+ "formato": "2v0 + portero",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–12 jug. + portero",
+ "espacio": "Medio campo (40 × 45 m)",
+ "duracion": "15–20 min",
+ "series": "3 series de 6 sprints con vuelta andando como pausa; cada pareja cambia de lado (propuesta).",
+ "objetivo": "Aprender a atacar por el camino más corto, con pases dirigidos al espacio y poco tiempo para preparar el tiro. Cómo explicarlo: «dos pases como mínimo, siempre hacia delante». Errores típicos: pase atrás, pase al pie en lugar de al espacio, tiro sin cargar. Qué observar: la distancia de 10 m entre los dos y la velocidad al conducir.",
+ "montaje": "Medio campo de 40 × 45 m con portería y portero y área de 16,5 m en conos. Dos atacantes a 10 m salen de la línea central.",
+ "juego": "La pareja sale hacia la portería con un mínimo de 2 pases. El tiro solo vale desde el área. Con una segunda portería juegan dos parejas: gana la que marca antes.",
+ "punto": "Gol: 1 punto; gol en menos de 10 s: 2 (propuesta). 6 salidas por pareja.",
+ "consigna": "Dos pases, siempre hacia delante y tira rápido.",
+ "variantes": {
+  "facil": "Sin portero y con un solo pase obligatorio (propuesta).",
+  "dificil": "Salida desde otro punto (desde una banda) y tiro de primera."
+ },
+ "adaptacion": "Alevín (10–11): 35 × 40 m y un pase obligatorio. Infantil (12–13): 2 pases. Cadete (14–15): medidas de la ficha y pase de primera.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "Fast attack by two players",
+  "ref": "LeicesterCity.pdf · p. 60"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 60): dos atacantes a 10 m salen de cualquier punto de la línea central hacia la portería con portero; mínimo dos pases antes de tirar desde dentro del área; con la portería contraria se puede organizar una competición entre parejas (gana la que marca antes); mitad de campo, 12 jugadores, 15–20 min. (propuesta): puntos, series, edad, variantes y cronometrado. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   40,
+   45
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 41.5,
+   "ymin": -3,
+   "ymax": 47
+  },
+  "tag": "40 × 45 m",
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7.32,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     11.5,
+     0,
+     28.5,
+     16.5
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 43,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 43,
+    "f": -90,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     21.4,
+     42
+    ],
+    "b": [
+     13,
+     30.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12.6,
+     42
+    ],
+    "b": [
+     14,
+     30
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     13,
+     29.5
+    ],
+    "b": [
+     23,
+     20
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     42
+    ],
+    "b": [
+     24,
+     21
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     24,
+     18
+    ],
+    "b": [
+     21,
+     1.6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    36,
+    8.5,
+    "ÁREA",
+    "middle"
+   ]
+  ]
+ }
+}

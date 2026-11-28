@@ -1,0 +1,183 @@
+{
+ "id": "LEI-041",
+ "bloque": "Técnica y duelos",
+ "titulo": "1v1 en banda y contra",
+ "formato": "1v1 + 2v2 + contra",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug. + portero",
+ "espacio": "Medio campo (35 × 36 m)",
+ "duracion": "20 min",
+ "series": "3 series de 6 min con 1 min de pausa; los extremos y los medios cambian de rol tras cada repetición (fuente).",
+ "objetivo": "Que el medio centro controle, mire y elija al extremo que está en ventaja para un 1 contra 1, y que el equipo reaccione al perder o ganar el balón. Cómo explicarlo: «control, cabeza arriba, pase al extremo y apoyo». Errores típicos: el medio no mira antes de recibir, el extremo se queda pegado a la banda sin decidir. Qué observar: la decisión entre regatear o centrar y la reacción en la contra.",
+ "montaje": "Portería con portero y, 35 m enfrente, 2 contraporterías de 2 m separadas 15 m. Dos extremos con defensor y 2 medios contra 2 en el centro.",
+ "juego": "El portero pasa al medio, que controla y juega a un extremo para su 1 contra 1; el otro medio apoya. Si roban, contraatacan a una contraportería. Cambian roles.",
+ "punto": "Gol: 2 puntos. Gol de contra: 1. Gana quien sume más.",
+ "consigna": "Controla, mira y elige al extremo en ventaja.",
+ "variantes": {
+  "facil": "Un solo extremo atacando y sin contra (propuesta).",
+  "dificil": "El medio solo tiene 2 toques y los defensores de banda salen a presionar en cuanto el medio toca el balón."
+ },
+ "adaptacion": "Infantil (12–13): campo reducido a 30 × 32 m. Cadete (14–15): medidas de la ficha.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "Game situation 1v1 + 1 on wing",
+  "ref": "LeicesterCity.pdf · p. 45"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 45): portería grande con portero y 2 contraporterías a 35 m (2 m de ancho, 15 m de separación), 10 jugadores (1 contra 1 en cada banda y 2 medios contra 2 en el centro), defensores entre las contraporterías, pase del portero al medio y de este al extremo, cambio de roles, contraataque tras robo, el medio puede apoyar; medio campo, 20 min. (propuesta): puntos, series, edad, variantes y colocación de los defensores. Dibujo propio y simplificado.",
+ "diagrama": {
+  "field": [
+   30,
+   36
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 31.5,
+   "ymin": -3,
+   "ymax": 38.5
+  },
+  "tag": "35 m entre porterías",
+  "porterias": [
+   {
+    "x": 15,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7.32,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    6.5,
+    36
+   ],
+   [
+    8.5,
+    36
+   ],
+   [
+    21.5,
+    36
+   ],
+   [
+    23.5,
+    36
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 25,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 19,
+    "y": 22,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 12,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 17,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 12,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 17,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15,
+     3
+    ],
+    "b": [
+     12.5,
+     23.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 14,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     11.3,
+     24
+    ],
+    "b": [
+     4.8,
+     13.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     4,
+     11
+    ],
+    "b": [
+     6,
+     4
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     6.8,
+     3.2
+    ],
+    "b": [
+     13,
+     2
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 14,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    15,
+    38.2,
+    "CONTRAPORTERÍAS",
+    "middle"
+   ]
+  ]
+ }
+}

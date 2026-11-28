@@ -1,0 +1,188 @@
+{
+ "id": "LEI-120",
+ "bloque": "Técnica y duelos",
+ "titulo": "Roles del 4-2-3-1",
+ "formato": "10v10 + 2 PT",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "18–20 jug.",
+ "espacio": "Medio campo (45 × 50 m)",
+ "duracion": "20 min",
+ "series": "3 series de 6 min con 2 min de pausa; cambio de equipos entre series (propuesta).",
+ "objetivo": "Jugar el 4-2-3-1 con roles claros: salida desde los centrales, extremos abiertos, pase al delantero y cambio de posiciones. Cómo explicarlo: «amplitud con los extremos, circula con los centrales y encuentra al 9». Errores típicos: extremos que se meten dentro, falta de profundidad. Qué observar: el cambio de lado y la presión del 4-4-2 rival.",
+ "montaje": "Medio campo de 45 × 50 m con portería y portero. Un equipo en 4-2-3-1 contra otro en 4-4-2. Carriles de banda de 8 m para los extremos.",
+ "juego": "El portero rueda a los centrales (primer toque libre). Buscan al delantero y rematan; los extremos juegan a 2 toques. Si el 4-4-2 roba, tiene 5 segundos para tirar.",
+ "punto": "Gol: 1. Gol tras centro de extremo: 2. Gol de contra en 5 s: 2.",
+ "consigna": "Abre con los extremos y busca al delantero.",
+ "variantes": {
+  "facil": "Los extremos pueden tocar sin límite y la defensa no presiona (propuesta).",
+  "dificil": "Los extremos pueden entrar al centro solo si otro compañero ocupa su sitio, y hay 10 pases antes de tirar."
+ },
+ "adaptacion": "Solo cadete y juvenil. En infantil (12–13) hacer 7 contra 7 en 40 × 40 m.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "4-2-3-1 Drills Rotation of positions.",
+  "ref": "LeicesterCity.pdf · p. 137"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 137): dos equipos, uno en 4-2-3-1 y el otro en 4-2-2; el portero rueda a los centrales con primer toque libre; los extremos juegan entre conos a dos toques sin ir al centro; el equipo que roba tiene 5 segundos para tirar; progresiones: rotación de posiciones y número de pases; medio campo, 18 jugadores y 2 porteros, 20 min. (propuesta): puntos, series, edad, variantes. Dibujo propio y simplificado.",
+ "diagrama": {
+  "field": [
+   45,
+   50
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 48,
+   "ymin": -4,
+   "ymax": 52
+  },
+  "tag": "45 × 50 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 25,
+    "lado": "L",
+    "ancho": 7.32,
+    "portero": true
+   },
+   {
+    "x": 45,
+    "y": 25,
+    "lado": "R",
+    "ancho": 7.32,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     18,
+     0,
+     45,
+     8
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     18,
+     42,
+     45,
+     50
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 17,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 33,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 28,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 27,
+    "y": 33,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 33,
+    "y": 25,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7.7,
+     17.8
+    ],
+    "b": [
+     15.4,
+     24
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     16.8,
+     24
+    ],
+    "b": [
+     23.4,
+     5.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     25,
+     5
+    ],
+    "b": [
+     36,
+     14.8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    31,
+    -2.2,
+    "CARRIL EXTREMO: 2 TOQUES",
+    "middle"
+   ]
+  ]
+ }
+}

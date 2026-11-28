@@ -1,0 +1,142 @@
+{
+ "id": "LEI-064",
+ "bloque": "Técnica y duelos",
+ "titulo": "Engaña al defensor: puertas",
+ "formato": "2v1 + comodín",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "4–6 jug.",
+ "espacio": "10 × 15 m",
+ "duracion": "10 min",
+ "series": "Cada jugador hace 10 pases como atacante; cambian al recuperar el defensor (fuente).",
+ "objetivo": "Recibir con el primer toque fuera de línea, engañar al defensor con un doble movimiento y pasar de primera por la puerta que deja libre. Cómo explicarlo: «haz creer que vas a un lado y juega al otro». Errores típicos: pase flojo, solo un movimiento. Qué observar: los movimientos falsos y el timing del pase del jugador de detrás de las puertas.",
+ "montaje": "Zona de 10 × 15 m con dos puertas de 2 m separadas 4 m en un fondo. Entrenador con balones en el otro. Delantero y defensor en el centro; otro delantero tras las puertas.",
+ "juego": "El entrenador pasa al delantero, que juega de primera por una puerta mientras el defensor intenta cortar. El de detrás señala la puerta libre. Si roba, el defensor cambia con el delantero.",
+ "punto": "Pase de primera por puerta: 1 punto. 10 por jugador.",
+ "consigna": "Haz creer que vas a un lado y juega al otro.",
+ "variantes": {
+  "facil": "Defensor que no se mueve hasta que el delantero toca el balón (propuesta).",
+  "dificil": "Un solo toque para controlar y pasar, y el comodín se mueve para cambiar la puerta libre."
+ },
+ "adaptacion": "Alevín (10–11): puertas de 3 m. Infantil (12–13): medidas de la ficha y pase raso fuerte.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "Piggy in the middle.",
+  "ref": "LeicesterCity.pdf · p. 71"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, págs. 70–71): dos puertas de 2 m separadas 4 m; el entrenador pasa al delantero, que debe jugar de primera por una puerta mientras el defensor intenta interceptar; 10 pases cada uno; progresión: otro delantero detrás de las puertas que juega a la espalda del defensor y muestra por qué cono pasar; si el defensor roba sustituye al atacante; 8 × 15 m, 10 min, grupos de 6. (propuesta): ampliación a 10 m de ancho, puntos, edad, variantes. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   10,
+   15
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 11.5,
+   "ymin": -3.5,
+   "ymax": 17
+  },
+  "tag": "10 × 15 m",
+  "cones": [
+   [
+    1,
+    3
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    9,
+    3
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 9,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 6.2,
+    "y": 6.6,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 5,
+    "y": 14.6,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 1,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     13.6
+    ],
+    "b": [
+     5,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     4.4,
+     8.2
+    ],
+    "b": [
+     2.2,
+     3.8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    2,
+    -1.6,
+    "PUERTA",
+    "middle"
+   ],
+   [
+    8,
+    -1.6,
+    "PUERTA",
+    "middle"
+   ],
+   [
+    5,
+    16.6,
+    "ENTRENADOR",
+    "middle"
+   ]
+  ]
+ }
+}

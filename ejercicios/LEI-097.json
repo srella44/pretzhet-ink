@@ -1,0 +1,152 @@
+{
+ "id": "LEI-097",
+ "bloque": "Técnica y duelos",
+ "titulo": "Gana solo por un gol",
+ "formato": "4v4 + 2 PT",
+ "edad": "10–13 años",
+ "nivel": "Fácil",
+ "jugadores": "8 jug. + 2 porteros",
+ "espacio": "40 × 30 m",
+ "duracion": "15 min",
+ "series": "3 partidos de 5 min con 1 min de pausa; el resultado empieza 0–0 cada vez (fuente).",
+ "objetivo": "Cambiar la forma de jugar según el marcador: si vas ganando por uno, conservas el balón; si pierdes, atacas rápido. Cómo explicarlo: «un gol arriba, a conservar; un gol abajo, a atacar». Errores típicos: seguir atacando con ventaja, desordenarse al perder. Qué observar: la calma con el balón y la velocidad al recuperar.",
+ "montaje": "Campo de 30 × 40 m con portería y portero en cada fondo. Dos equipos de 4. Partidos de 5 minutos con marcador visible.",
+ "juego": "Partido normal. Al marcar, el equipo solo conserva el balón: si tira, se anula el gol y saca de puerta el rival. Si el otro empata, ambos pueden marcar para ir 2–1.",
+ "punto": "Gana quien termina el partido con 1 gol de ventaja; con 2 o más, no cuenta.",
+ "consigna": "Un gol arriba, conserva; un gol abajo, ataca.",
+ "variantes": {
+  "facil": "Se gana por 2 goles y el equipo que va ganando juega con un jugador menos (propuesta).",
+  "dificil": "Se gana por un gol, pero el equipo que lidera solo puede tocar el balón 3 veces seguidas por jugador."
+ },
+ "adaptacion": "Alevín (10–11): partidos de 4 min y campo de 25 × 35 m. Infantil (12–13): medidas de la ficha. Cadete: 6 min.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "Win by one.",
+  "ref": "LeicesterCity.pdf · p. 110"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 110): solo se gana por un gol; partido de 4 contra 4 normal; al marcar, el equipo que marca solo conserva la posesión y si tira se anula el gol y saca de puerta el rival; si el rival empata 1–1, cualquiera puede marcar para ir 2–1; partido de 5 minutos; transición; 30 × 40 m, 10 jugadores, 15 min. (propuesta): series, variantes, edad. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -3.5,
+   "ymax": 33.5
+  },
+  "tag": "30 × 40 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 15,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 40,
+    "y": 15,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 31,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 31,
+    "y": 23,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 12,
+    "y": 6,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14.8,
+     14.4
+    ],
+    "b": [
+     19.2,
+     7.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     20.8,
+     7
+    ],
+    "b": [
+     28.2,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    20,
+    -1.8,
+    "VAS GANANDO 1–0: SOLO CONSERVAS",
+    "middle"
+   ]
+  ]
+ }
+}
