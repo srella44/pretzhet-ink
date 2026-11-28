@@ -1,0 +1,184 @@
+{
+ "id": "JL-0014",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 3v3+3 triángulo",
+ "formato": "3v3+3",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug.",
+ "espacio": "Triángulo de 24 m",
+ "duracion": "15 min",
+ "series": "3 rondas de 4 min con 1 min de pausa; en cada ronda se cambian los 3 comodines.",
+ "objetivo": "Conservar y mover el balón hacia el lado libre. Cómo explicarlo: «los comodines en los lados son tus salidas: pasa, vuelve a mirar y cambia de lado cuando el rival se cierre». Errores típicos: solo jugar dentro, comodines parados, pase sin mirar. Observar: cambio de orientación, apoyo del comodín y posición del que no tiene el balón.",
+ "montaje": "Triángulo de 24 m de lado. 3 amarillos (A) contra 3 rojos (B) dentro y un comodín (C) en cada lado, que se mueve a lo largo de él y juega con quien tiene el balón.",
+ "juego": "El equipo con balón juega con sus comodines (1, 2) y busca el cambio de lado; los comodines no entran. Si roban o sale, cambia la posesión y los comodines.",
+ "punto": "10 pases con 3 a comodín, 1 punto. Relevo cada 4 min.",
+ "consigna": "Usa el lado libre.",
+ "variantes": {
+  "facil": "Comodines a 2 toques y triángulo de 26 m.",
+  "dificil": "Comodines a un toque y se prohíbe el pase entre comodines."
+ },
+ "adaptacion": "Infantil: 24 m. Cadete: 20 m. Alevín: no recomendado (usa 3v1 y 3v3 en cuadrado).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 3:3+3 | entrada 14",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 19"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto cortado): juego 3:3 + 3 comodines que van con el equipo en posesión y apoyan uno por cada lado del triángulo, pudiendo desplazarse lateralmente. (propuesta): medida del triángulo, puntuación, series, variantes y adaptación. Gráfico original no visto.",
+ "diagrama": {
+  "field": [
+   26,
+   23
+  ],
+  "extent": {
+   "xmin": -1.8,
+   "xmax": 27.8,
+   "ymin": -1.8,
+   "ymax": 24.8
+  },
+  "dashed": true,
+  "tag": "triángulo 24 m",
+  "cones": [
+   [
+    13,
+    1
+   ],
+   [
+    1.0,
+    21.78
+   ],
+   [
+    25.0,
+    21.78
+   ]
+  ],
+  "lines": [
+   [
+    [
+     13,
+     1
+    ],
+    [
+     1.0,
+     21.78
+    ],
+    "6 5"
+   ],
+   [
+    [
+     1.0,
+     21.78
+    ],
+    [
+     25.0,
+     21.78
+    ],
+    "6 5"
+   ],
+   [
+    [
+     25.0,
+     21.78
+    ],
+    [
+     13,
+     1
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 17.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 17.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": 10,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 16,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 19.5,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": 6.13,
+    "y": 10.89,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 13.0,
+    "y": 22.78,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 19.87,
+    "y": 10.89,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7,
+     17.5
+    ],
+    "b": [
+     6.13,
+     10.89
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     6.13,
+     10.89
+    ],
+    "b": [
+     13,
+     8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

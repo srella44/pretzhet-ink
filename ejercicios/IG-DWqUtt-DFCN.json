@@ -1,0 +1,146 @@
+{
+ "id": "IG-DWqUtt-DFCN",
+ "bloque": "Técnica y duelos",
+ "titulo": "Servir y cerrar la puerta",
+ "formato": "1v1",
+ "edad": "8–9 años",
+ "nivel": "Normal",
+ "jugadores": "2–6 jug.",
+ "espacio": "24 × 16 m",
+ "duracion": "12 min",
+ "series": "4 rondas de 3 min con 45 s de pausa; después de cada duelo, los dos cambian de papel.",
+ "objetivo": "Servir y cerrar: el defensor pasa al atacante y sale a tapar el centro; el atacante debe cruzar la puerta central conduciendo para poder rematar. Cómo explicarlo: «pasa bien, sal rápido y cierra por dentro; atacante, engaña al defensor y entra por la puerta». Errores típicos: pasar flojo, salir sin cerrar el centro, atacar por fuera. Observar: velocidad de salida, perfil del defensor y cambio de ritmo del atacante.",
+ "montaje": "Campo de 24 × 16 m con miniportería de 3 m en cada fondo y una puerta central de 3 m (2 conos). El defensor (B) con balón junto a su portería; el atacante (A) a 6 m de él.",
+ "juego": "El defensor pasa al atacante (1) y sale a cerrar el centro (2). El atacante cruza la puerta conduciendo (3) y remata (4). Si el defensor roba, finaliza directo en la meta opuesta.",
+ "punto": "Gol, 1 punto; si el defensor roba y marca, 2.",
+ "consigna": "Sirve y cierra el centro.",
+ "variantes": {
+  "facil": "Puerta de 4 m y el defensor sale solo cuando el atacante controla.",
+  "dificil": "Puerta de 2 m y el defensor sale al pasar, sin esperar."
+ },
+ "adaptacion": "Prebenjamín: 18 × 12 m. Benjamín: 24 × 16 m. Alevín: 28 × 18 m y puerta de 2 m.",
+ "fuente": {
+  "autor": "Reel de Instagram · @labofsoms",
+  "titulo_original": "Servir y cerrar la puerta interior",
+  "ref": "https://www.instagram.com/labofsoms/reel/DWqUtt-DFCN/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (descripción pública del reel de @labofsoms; no hay fotogramas en el repositorio): el defensor pasa al atacante y sale a cerrar el centro; el atacante debe atravesar una puerta central en conducción para poder rematar; si el defensor roba, puede finalizar directamente en la meta opuesta. Edad U9 y 2–6 jugadores ya venían como (propuesta). Medidas, puntuación, series, variantes y adaptación son (propuesta).",
+ "diagrama": {
+  "field": [
+   24,
+   16
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 27,
+   "ymin": -3,
+   "ymax": 19
+  },
+  "tag": "24 × 16 m",
+  "cones": [
+   [
+    12,
+    6.5
+   ],
+   [
+    12,
+    9.5
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    8,
+    "L"
+   ],
+   [
+    24,
+    8,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "B",
+    "x": 3,
+    "y": 4.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 13,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     4.5
+    ],
+    "b": [
+     8,
+     13
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     3.4,
+     4
+    ],
+    "b": [
+     10.6,
+     6
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     8,
+     13
+    ],
+    "b": [
+     11.5,
+     9.8
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 9,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     12.5,
+     8.6
+    ],
+    "b": [
+     23.4,
+     8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 3,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

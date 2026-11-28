@@ -1,0 +1,137 @@
+{
+ "id": "JL-0003",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 3v1 en cuadrado",
+ "formato": "3v1",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "4 jug.",
+ "espacio": "10 × 10 m",
+ "duracion": "8 min",
+ "series": "4 rondas de 2 min con 30 s de pausa; en cada ronda defiende otro jugador.",
+ "objetivo": "Moverse por todo el cuadrado para ofrecer siempre una línea de pase libre. Cómo explicarlo: «pasa y muévete; si el balón va a tu compañero, tú ya buscas el hueco». Errores típicos: los tres atacantes en línea, pasar al que está tapado, no mirar antes de recibir. Observar: separación entre atacantes, pase y movimiento y cambio de ritmo.",
+ "montaje": "Cuadrado de 10 × 10 m con 4 conos. 3 atacantes (A) se reparten por el cuadrado y 1 defensor (D) en el centro. Empieza con balón un atacante.",
+ "juego": "Los atacantes pasan y se mueven por todo el cuadrado (1, 2) para tener siempre línea de pase; el defensor intenta robar. Si roba o el balón sale, el último que pasó defiende.",
+ "punto": "6 pases seguidos, 1 punto. Se rota a los 2 min.",
+ "consigna": "Pasa y muévete a un hueco libre.",
+ "variantes": {
+  "facil": "Cuadrado de 12 × 12 m y dos toques.",
+  "dificil": "Cuadrado de 8 × 8 m, un toque y el defensor roba también tocando el balón con cualquier parte del cuerpo."
+ },
+ "adaptacion": "Benjamín: 12 × 12 m, pases libres. Alevín: 10 × 10 m. Infantil: 8 × 8 m a un toque.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 3:1 | entrada 3",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 18"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto cortado): juego 3:1 en el interior de un cuadrado; los 3 atacantes se desplazan por todo el interior contra 1 defensor que trata de recuperar el balón. (propuesta): medidas, toques, puntuación, rotación, series, variantes y adaptación. Gráfico original no visto.",
+ "diagrama": {
+  "field": [
+   10,
+   10
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 12,
+   "ymin": -2,
+   "ymax": 12
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    0,
+    10
+   ]
+  ],
+  "tag": "10 × 10 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 8.5,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 5,
+    "f": -150
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     3
+    ],
+    "b": [
+     8,
+     3.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     8,
+     3.5
+    ],
+    "b": [
+     5,
+     8.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     5,
+     5
+    ],
+    "b": [
+     2.8,
+     3.6
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

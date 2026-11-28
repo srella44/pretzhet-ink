@@ -1,0 +1,163 @@
+{
+ "id": "IG-DNqZk9BxzxL",
+ "bloque": "Defensa y presión",
+ "titulo": "El defensor inicia el ataque",
+ "formato": "2v2",
+ "edad": "8–9 años",
+ "nivel": "Normal",
+ "jugadores": "4–12 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "12 min",
+ "series": "4 rondas de 3 min con 45 s de pausa; en cada ronda se alternan los turnos y cambian las parejas.",
+ "objetivo": "Salir jugando desde atrás con un pase a quien se desmarca y terminar con un 1 contra 1. Cómo explicarlo: «tú defiendes, pero el ataque empieza en tus pies: mira, pasa al compañero que se ofrece y apoya». Errores típicos: pase sin mirar, atacante que no se desmarca, 1v1 sin decidir. Observar: perfil de recepción, pase al pie y decisión del atacante en el duelo.",
+ "montaje": "Campo de 30 × 20 m con miniportería de 3 m en cada fondo y líneas a 10 m. Defensor amarillo (A) con balón en su zona, atacante amarillo en el centro y defensor rojo (B) en la suya.",
+ "juego": "El defensor pasa al atacante (1), que se desmarca (2) y resuelve el 1v1 ante el defensor rojo para finalizar (3). Si el rojo roba, sale conduciendo.",
+ "punto": "Gol, 1 punto; si el defensor roba y pasa la línea central, 1.",
+ "consigna": "Mira, pasa y llega al duelo.",
+ "variantes": {
+  "facil": "El defensor rojo solo marca, sin robar, hasta que el atacante recibe.",
+  "dificil": "El defensor amarillo tiene 5 s para sacar y los rojos pueden presionarlo."
+ },
+ "adaptacion": "Prebenjamín: 20 × 14 m. Benjamín: 25 × 18 m. Alevín: 30 × 20 m con 5 s para sacar.",
+ "fuente": {
+  "autor": "Reel de Instagram · @edf.futebol",
+  "titulo_original": "El defensor inicia el ataque con un pase",
+  "ref": "https://www.instagram.com/edf.futebol/reel/DNqZk9BxzxL/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (descripción pública del reel de @edf.futebol; no hay fotogramas en el repositorio): se divide cada pareja entre defensa y ataque; el jugador retrasado debe encontrar al compañero que se desmarca y, tras recibir, el atacante resuelve el 1 contra 1 para finalizar. Edad U9 y 6–12 jugadores ya venían como (propuesta). Medidas, miniporterías, turnos, puntuación, series, variantes y adaptación son (propuesta).",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -3,
+   "ymax": 23
+  },
+  "tag": "30 × 20 m",
+  "lines": [
+   [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     20
+    ],
+    "6 5"
+   ],
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    10,
+    "L"
+   ],
+   [
+    30,
+    10,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 27,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 8,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     10
+    ],
+    "b": [
+     14,
+     4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     4
+    ],
+    "b": [
+     20.6,
+     7.8
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 9,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     21.4,
+     8.2
+    ],
+    "b": [
+     29.4,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 3,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

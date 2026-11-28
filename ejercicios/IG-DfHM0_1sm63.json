@@ -1,0 +1,135 @@
+{
+ "id": "IG-DfHM0_1sm63",
+ "bloque": "Técnica y duelos",
+ "titulo": "Amago entre dos balones",
+ "formato": "1v1",
+ "edad": "8–9 años",
+ "nivel": "Normal",
+ "jugadores": "2–6 jug.",
+ "espacio": "20 × 14 m",
+ "duracion": "12 min",
+ "series": "4 rondas de 3 min con 45 s de pausa; después de cada duelo los dos cambian de papel.",
+ "objetivo": "Amagar para engañar al defensor, elegir balón y atacar la minipuerta libre. Cómo explicarlo: «finge ir a un lado, elige el balón contrario y ataca la puerta que deje abierta el defensor». Errores típicos: amago sin intención, elegir el balón demasiado pronto, mirar el balón en vez del defensor. Observar: finta de cuerpo, primer control y lectura del defensor.",
+ "montaje": "Campo de 20 × 14 m. Dos balones en el centro separados 6 m y, al fondo, 2 minipuertas de 2 m. El atacante (A) sale de un extremo y el defensor (D), del otro.",
+ "juego": "A y D avanzan uno hacia el otro. A amaga hacia un lado (1), elige un balón (2) y lo conduce a una minipuerta (3). D cierra la salida.",
+ "punto": "Minipuerta cruzada con balón dominado, 1 punto; si D roba y cruza, 1.",
+ "consigna": "Amaga, elige y ataca.",
+ "variantes": {
+  "facil": "D solo se mueve cuando A toca el balón y las minipuertas miden 2 m.",
+  "dificil": "D sale a la vez que A y las minipuertas miden 1 m."
+ },
+ "adaptacion": "Prebenjamín: 16 × 12 m y puertas de 2 m. Benjamín: 20 × 14 m. Alevín: 20 × 14 m con puertas de 1 m.",
+ "fuente": {
+  "autor": "Reel de Instagram · @labofsoms",
+  "titulo_original": "Amago entre dos balones",
+  "ref": "https://www.instagram.com/labofsoms/reel/DfHM0_1sm63/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (descripción pública del reel de @labofsoms; no hay fotogramas en el repositorio): dos jugadores se aproximan desde extremos opuestos; el atacante amaga hacia una puerta lateral, elige uno de los dos balones y ataca cualquiera de las dos minipuertas de enfrente; el defensor lee el primer control para cerrar la salida. Edad U9 y 2–6 jugadores ya venían como (propuesta). Medidas, puntuación, series, variantes y adaptación son (propuesta).",
+ "diagrama": {
+  "field": [
+   20,
+   14
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 23,
+   "ymin": -3,
+   "ymax": 17
+  },
+  "tag": "20 × 14 m",
+  "cones": [
+   [
+    17,
+    3
+   ],
+   [
+    17,
+    5.5
+   ],
+   [
+    17,
+    8.5
+   ],
+   [
+    17,
+    11
+   ]
+  ],
+  "balls": [
+   [
+    7,
+    3.5
+   ],
+   [
+    7,
+    10.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 7,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.5,
+     7
+    ],
+    "b": [
+     5.8,
+     3.8
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     7,
+     10.5
+    ],
+    "b": [
+     16.5,
+     9.7
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 9,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     1.9,
+     7.5
+    ],
+    "b": [
+     6.6,
+     10.6
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "id": "ATH-090",
+ "bloque": "Técnica y duelos",
+ "titulo": "Profundidad con dos porterías",
+ "formato": "3v3+2P",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug. + 2 porteros",
+ "espacio": "30 × 20 m",
+ "duracion": "16 min",
+ "series": "4 partidos de 3 min con 1 min de pausa; al terminar cada uno, rotan los porteros y un jugador de cada equipo.",
+ "objetivo": "Atacar la profundidad (rebasar la línea de fondo con el balón controlado) y finalizar de verdad, con portero. Cómo explicarlo: «si llegas al fondo con el balón dominado, punto; si te ofrecen portería, remata». Errores típicos: pasar tarde, tirar sin ver al portero, quedarse conduciendo sin mirar. Observar: desmarque a la espalda, conducción hacia delante y elección entre cruzar la línea o rematar.",
+ "montaje": "Campo de 30 × 20 m con portería de 5 m y portero en cada fondo y línea de conos a 4 m de cada fondo. 3 amarillos (A) contra 3 rojos (B).",
+ "juego": "3v3: se ataca la portería rival. Se puntúa cruzando la línea rival con el balón controlado en conducción o marcando. Tras punto o balón fuera, saca el rival desde su fondo.",
+ "punto": "Cruzar la línea con balón controlado, 1 punto; gol, 2.",
+ "consigna": "Gana la espalda y remata.",
+ "variantes": {
+  "facil": "Sin defensores en los 4 m previos a la línea y portero sin poder salir.",
+  "dificil": "Línea a 6 m y los porteros pueden salir a cortar fuera del área."
+ },
+ "adaptacion": "Alevín: 25 × 18 m, 2v2. Infantil: 30 × 20 m, 3v3. Cadete: 35 × 25 m, 4v4.",
+ "fuente": {
+  "autor": "Athletic Club Lezama 2005",
+  "titulo_original": "P.2 P.G. LÍNEA IMAGINARIA.   8/ 8",
+  "ref": "Manual-de-ejercicios-athleticclub-futbol.pdf · p. 134"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Manual del Athletic Club, texto cortado): el objetivo es la búsqueda de la profundidad, que se conseguía al permitir el gol al rebasar con el balón controlado la línea imaginaria del fondo; aquí se mantiene la premisa y se añade una finalización real con las dos porterías. (propuesta): jugadores, medidas, distancia de la línea, puntuación, series, variantes y adaptación. Gráfico original no visto.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -5,
+   "xmax": 35,
+   "ymin": -1.8,
+   "ymax": 21.8
+  },
+  "tag": "30 × 20 m",
+  "lines": [
+   [
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     20
+    ],
+    "6 5"
+   ],
+   [
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 5,
+    "portero": true
+   },
+   {
+    "x": 30,
+    "y": 10,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 5.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6.5,
+    "y": 16.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 6.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 19,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 23.5,
+    "y": 9.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 24.5,
+    "y": 16,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     5.5
+    ],
+    "b": [
+     12,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     15
+    ],
+    "b": [
+     23.6,
+     16
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     24.5,
+     16
+    ],
+    "b": [
+     29.4,
+     11
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 3,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

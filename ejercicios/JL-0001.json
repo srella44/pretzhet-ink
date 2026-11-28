@@ -1,0 +1,154 @@
+{
+ "id": "JL-0001",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 3v1 en triángulo",
+ "formato": "3v1",
+ "edad": "10–13 años",
+ "nivel": "Fácil",
+ "jugadores": "4 jug.",
+ "espacio": "Triángulo de 10 m",
+ "duracion": "8 min",
+ "series": "4 rondas de 2 min con 30 s de pausa; en cada ronda defiende otro jugador.",
+ "objetivo": "Mantener el balón con pases rápidos y buen ángulo de apoyo. Cómo explicarlo: «el que recibe ya sabe a quién pasa; el que no tiene balón se ofrece con el pie abierto». Errores típicos: pase flojo, mirar solo el balón, quedarse parado en el cono. Observar: control orientado, pase al pie y perfil abierto.",
+ "montaje": "Triángulo de 10 m de lado con un cono en cada vértice. 3 atacantes (A), uno en cada cono, y 1 defensor (D) dentro. Un atacante empieza con el balón.",
+ "juego": "Los atacantes se pasan el balón de vértice a vértice (1, 2), a ras de suelo y con 2 toques como máximo; el defensor presiona e intenta tocarlo. Si lo roba o el balón sale, el último en pasarlo defiende.",
+ "punto": "Cada 6 pases seguidos, 1 punto. Se rota a los 2 min.",
+ "consigna": "Pasa y ofrece el ángulo.",
+ "variantes": {
+  "facil": "Pases libres, sin límite de toques, y el defensor solo puede tocar el balón.",
+  "dificil": "Un toque, y el defensor roba también con el pie al control."
+ },
+ "adaptacion": "Prebenjamín: triángulo de 8 m. Alevín: 10 m a 2 toques. Infantil y cadete: 12 m a un toque.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 3:1 | entrada 1",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 18"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto cortado en la base): juego 3:1 con 3 atacantes en las esquinas del triángulo y 1 defensor que trata de recuperar el balón. (propuesta): medida del triángulo, límite de toques, puntuación, rotación, series, variantes y adaptación. Gráfico original no visto.",
+ "diagrama": {
+  "field": [
+   14,
+   12
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 16,
+   "ymin": -2,
+   "ymax": 14
+  },
+  "dashed": true,
+  "tag": "triángulo 10 m",
+  "cones": [
+   [
+    7,
+    1.5
+   ],
+   [
+    2.0,
+    10.16
+   ],
+   [
+    12.0,
+    10.16
+   ]
+  ],
+  "lines": [
+   [
+    [
+     7,
+     1.5
+    ],
+    [
+     2.0,
+     10.16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     2.0,
+     10.16
+    ],
+    [
+     12.0,
+     10.16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     12.0,
+     10.16
+    ],
+    [
+     7,
+     1.5
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7.0,
+    "y": 0.5,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 1.13,
+    "y": 10.66,
+    "f": -30
+   },
+   {
+    "r": "A",
+    "x": 12.87,
+    "y": 10.66,
+    "f": 210
+   },
+   {
+    "r": "D",
+    "x": 7.0,
+    "y": 8.07,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7.0,
+     0.5
+    ],
+    "b": [
+     1.13,
+     10.66
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     1.13,
+     10.66
+    ],
+    "b": [
+     12.87,
+     10.66
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}
