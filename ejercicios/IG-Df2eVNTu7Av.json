@@ -1,0 +1,209 @@
+{
+ "id": "IG-Df2eVNTu7Av",
+ "bloque": "Rondos",
+ "titulo": "Dos saltan, uno vigila",
+ "formato": "3v2 + pasillo",
+ "edad": "10–11 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug.",
+ "espacio": "24 × 20 m",
+ "duracion": "14 min",
+ "series": "4 × 3′ con 1′ de pausa; en cada serie los tres tríos rotan de papel (poseedor, defensor, receptor). (propuesta)",
+ "objetivo": "Atraer la presión de dos defensores y usar el pasillo para encontrar al trío contrario (fuente: el tercer defensor vigila el cambio). Cómo explicarlo: «cinco pases para mover a los dos que saltan y luego busca el pasillo». Errores típicos: pasar al pasillo con prisa antes de los 5 pases, el trío receptor no se ofrece, los que saltan no cierran juntos. Qué observar: la distancia entre los dos que saltan y el momento en que el vigilante deja el pasillo. Material: 6 conos, 3 colores de petos y 1 balón.",
+ "montaje": "Campo de 24 × 20 m con pasillo central de 6 m. Trío amarillo con balón a la izquierda, con 2 defensores que presionan. Trío rojo a la derecha. 1 defensor vigila el pasillo.",
+ "juego": "El trío amarillo hace 5 pases bajo presión y después juega a través del pasillo al trío rojo, que se ofrece. El vigilante intenta cortarlo sin entrar en las zonas.",
+ "punto": "Pase recibido por el trío rojo: 1 punto. Pase cortado: se cambian los papeles.",
+ "consigna": "Cinco pases para atraer y luego al pasillo.",
+ "variantes": {
+  "facil": "Solo 3 pases antes de poder pasar al otro trío (propuesta).",
+  "dificil": "El trío receptor se mueve y los pases son a 2 toques (propuesta)."
+ },
+ "adaptacion": "Benjamín (8–9): campo de 20 × 18 m y 3 pases. Infantil (12–13): campo de 26 × 22 m y 6 pases. Con 6 jugadores: 2 contra 1 en cada zona y sin tercer defensor (propuesta).",
+ "fuente": {
+  "autor": "@coachesviewsfootball · Instagram",
+  "titulo_original": "Dos saltan y uno defiende el pasillo",
+  "ref": "https://www.instagram.com/coachesviewsfootball/reel/Df2eVNTu7Av/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (descripción del reel): 3 tríos en 24 × 20 m con pasillo central de 6 m, 2 defensores presionan en un extremo y el tercero vigila el cambio, tras 5 pases se conecta con el trío contrario. Sin fotogramas en el repositorio. (propuesta): colocación, 9 jugadores (la base decía 5–8), puntuación, rotación, series, variantes y adaptación.",
+ "diagrama": {
+  "field": [
+   24,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 26.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "lines": [
+   [
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     20
+    ],
+    "6 5"
+   ],
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     9,
+     0,
+     15,
+     20
+    ]
+   }
+  ],
+  "tag": "24 × 20 m · pasillo 6 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 3,
+    "f": [
+     7.5,
+     10
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 7.5,
+    "y": 10.5,
+    "f": [
+     1.5,
+     3
+    ]
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 17,
+    "f": [
+     7.5,
+     10
+    ]
+   },
+   {
+    "r": "D",
+    "x": 5.5,
+    "y": 4,
+    "f": [
+     1.5,
+     3
+    ]
+   },
+   {
+    "r": "D",
+    "x": 6.5,
+    "y": 16.5,
+    "f": [
+     2,
+     17
+    ]
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 5.5,
+    "f": [
+     7.5,
+     10
+    ]
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 4,
+    "f": [
+     22,
+     10
+    ]
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 10.5,
+    "f": [
+     17,
+     4
+    ]
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 16,
+    "f": [
+     22,
+     10
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.5,
+     3
+    ],
+    "b": [
+     7.5,
+     10.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     7.5,
+     10.5
+    ],
+    "b": [
+     2,
+     17
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     7.5,
+     10.5
+    ],
+    "b": [
+     22,
+     10.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 14,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "id": "AO-01",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "JdP 4v4+3 hombre libre",
+ "formato": "4v4+3 comodines",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "11 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "14 min",
+ "series": "4 × 3′ con 1′ de pausa. Los 3 comodines (lateral y extremos) cambian en cada serie (propuesta).",
+ "objetivo": "Buscar siempre al hombre libre y progresar sin parar (objetivos de la fuente). Con los 3 comodines exteriores el equipo con balón tiene superioridad (7 contra 4): se trata de elegir bien dónde está el libre. Cómo explicarlo: «mira quién está sin marca y juega ahí; después muévete para que te vuelva a llegar». Errores típicos: pasar al más cercano aunque esté marcado, quedarse mirando el pase, comodines pegados a un solo lado. Qué observar: pases a hombre libre frente a pases a marcado. Material: 4 conos, 3 colores de petos y 1 balón.",
+ "montaje": "Cuadrado de 30 × 30 m. 4 amarillos con balón y 4 azules dentro. 3 comodines en las bandas: 2 a la izquierda y 1 a la derecha.",
+ "juego": "Los amarillos conservan con los comodines (2 toques) y buscan siempre al hombre libre. Si los azules roban, atacan y los amarillos defienden.",
+ "punto": "8 pases seguidos: 1 punto. Pase a un comodín y de ahí a un libre dentro: 1 extra.",
+ "consigna": "Busca al hombre libre y vuelve a ofrecerte.",
+ "variantes": {
+  "facil": "Toques libres para todos y solo 3 defensores (propuesta).",
+  "dificil": "Los comodines a un toque y los 8 pases deben incluir 2 cambios de banda (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): campo de 26 × 26 m y toques libres. Infantil (12–13): como en la ficha. Cadete (14–15): comodines a un toque (propuesta).",
+ "fuente": {
+  "autor": "Alex Ortiz · Ebook 2018",
+  "titulo_original": "Juego de posición 1 — Juego de posición 4 vs 4 + 3 (LAT - EXT)",
+  "ref": "Ebook-2018-Alex-Ortiz-.pdf · p. 4"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (base, PDF no disponible en el repositorio): 4 contra 4 más 3 comodines (lateral y extremos), objetivo búsqueda de hombres libres y sentido continuo de progresión. (propuesta): medidas, colocación de los comodines, regla de toques, puntuación, series, variantes, adaptación y diagrama.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 32.5,
+   "ymin": -2.5,
+   "ymax": 32.5
+  },
+  "tag": "30 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 15,
+    "f": [
+     15,
+     15
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 7,
+    "f": [
+     15,
+     15
+    ]
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 23,
+    "f": [
+     15,
+     15
+    ]
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 15,
+    "f": [
+     8,
+     15
+    ]
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 12,
+    "f": [
+     3,
+     15
+    ]
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 19,
+    "f": [
+     3,
+     15
+    ]
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 8,
+    "f": [
+     3,
+     15
+    ]
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 20,
+    "f": [
+     3,
+     15
+    ]
+   },
+   {
+    "r": "C",
+    "x": 0,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 0,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 30,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     15
+    ],
+    "b": [
+     0,
+     9
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     0,
+     9
+    ],
+    "b": [
+     10,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     7
+    ],
+    "b": [
+     19,
+     15
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ]
+ }
+}

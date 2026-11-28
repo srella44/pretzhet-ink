@@ -1,0 +1,159 @@
+{
+ "id": "AO-09",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "JdP 3v3+2 fuera-dentro",
+ "formato": "3v3+2 comodines",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug.",
+ "espacio": "20 × 20 m",
+ "duracion": "12 min",
+ "series": "5 × 2′ con 40″ de pausa. Cada serie los comodines cambian con 2 de los de dentro (propuesta).",
+ "objetivo": "Dar amplitud con los exteriores y mover a los compañeros de fuera hacia dentro y de dentro hacia fuera, ofreciendo siempre líneas de pase (objetivos de la fuente). Cómo explicarlo: «cuando el balón sale a la banda, uno entra por dentro; si el balón vuelve, abre». Errores típicos: comodín que no se mueve, interior que no ocupa el hueco que deja el compañero, pase sin mirar. Qué observar: la sincronía del movimiento fuera-dentro. Material: 4 conos, 3 colores de petos y 1 balón.",
+ "montaje": "Cuadrado de 20 × 20 m. 3 amarillos con balón y 3 azules dentro. 2 comodines (lateral y extremo), uno en cada banda corta, que juegan con quien tiene el balón. 1 balón.",
+ "juego": "Los amarillos conservan con los comodines (5 contra 3) a 2 toques. Al pasar a un comodín, otro amarillo se mueve fuera-dentro para recibir la devolución. Robo: cambio de papeles.",
+ "punto": "Pase al comodín y devolución con movimiento fuera-dentro: 1 punto. 6 pases seguidos: 1 extra.",
+ "consigna": "Pasa a la banda y entra por dentro.",
+ "variantes": {
+  "facil": "Toques libres y 2 defensores (propuesta).",
+  "dificil": "3 defensores y los comodines a un toque, sin poder pasarse entre sí (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): campo algo menor y toques libres. Infantil (12–13): como en la ficha. Cadete (14–15): comodines a un toque (propuesta).",
+ "fuente": {
+  "autor": "Alex Ortiz · Ebook 2018",
+  "titulo_original": "Juego de posición 9 — Juego de Posición 3 vs 3 + 2 (LAT / EXT - MC / INT)",
+  "ref": "Ebook-2018-Alex-Ortiz-.pdf · p. 12"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (base; el PDF no está en el repositorio): 3 contra 3 más 2 comodines (laterales/extremos con mediocentros/interiores) y solo el objetivo (ver «objetivo»). (propuesta): medidas, colocación, reparto de comodines, regla de toques, puntuación, series, variantes, adaptación, edad de la base y diagrama.",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "tag": "20 × 20 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 12,
+    "f": [
+     10,
+     10
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 6,
+    "f": [
+     10,
+     10
+    ]
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 16,
+    "f": [
+     10,
+     10
+    ]
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 10,
+    "f": [
+     6,
+     12
+    ]
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 13.5,
+    "f": [
+     6,
+     12
+    ]
+   },
+   {
+    "r": "D",
+    "x": 14.5,
+    "y": 10,
+    "f": [
+     6,
+     12
+    ]
+   },
+   {
+    "r": "C",
+    "x": 0,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     12
+    ],
+    "b": [
+     0,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     0,
+     10
+    ],
+    "b": [
+     12,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     12,
+     6
+    ],
+    "b": [
+     20,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ]
+ }
+}

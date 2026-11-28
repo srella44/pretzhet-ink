@@ -1,0 +1,236 @@
+{
+ "id": "ATH-010",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Pasar sobre la presión",
+ "formato": "4+4v4 en 3 zonas",
+ "edad": "10–13 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "40 × 30 m (15-10-15)",
+ "duracion": "15 min",
+ "series": "5 × 2′30″ con 30″ de pausa. Los 4 defensores se turnan con 4 atacantes en cada serie (propuesta).",
+ "objetivo": "Pasar el balón de un lado al otro sin que lo intercepte el equipo de dentro, que juega en la zona intermedia y trabaja la presión zonal en sus posiciones (fuente). Se exige un número mínimo y máximo de toques (fuente). Cómo explicarlo: «los de fuera mueven el balón rápido; los de dentro cierran el pasillo juntos». Errores típicos: pases al pie del defensor, no cambiar de lado a tiempo, defensores que salen de uno en uno. Qué observar: la sincronía de los 4 defensores y la elección de pase. Material: 6 conos, 2 colores de petos y 1 balón.",
+ "montaje": "Campo de 40 × 30 m en 3 zonas: 15, 10 (central rayada) y 15 m. 4 atacantes en cada zona exterior, con balón en una. 4 defensores en la central, sin salir.",
+ "juego": "El balón debe pasar de una zona exterior a la otra cruzando la central. Se exige entre 1 y 3 toques. Los defensores intentan interceptar. Si lo tocan, cambia quien pasó por el defensor.",
+ "punto": "Pase de zona a zona: 1 punto. 5 cambios seguidos: 1 extra. Intercepción: 1 para el defensor.",
+ "consigna": "Mueve el balón rápido y pasa sobre la presión.",
+ "variantes": {
+  "facil": "Toques libres y 3 defensores (propuesta).",
+  "dificil": "Un toque máximo y los defensores tienen 5 toques para recuperar (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): zona central de 12 m y 3 defensores. Infantil (12–13): como en la ficha. Cadete (14–15): zona central de 8 m y 2 toques (propuesta).",
+ "fuente": {
+  "autor": "Athletic Club Lezama 2005",
+  "titulo_original": "POSESIÓN PRESIÓN ZONAL POSICIONES (15-10-15X30)",
+  "ref": "Manual-de-ejercicios-athleticclub-futbol.pdf · p. 16"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado en la base; el PDF no está en el repositorio): tres zonas, exteriores con los equipos con balón e intermedia con el equipo defensor, pasar el balón de un lado a otro sin interceptación y exigir un número mínimo y máximo de toques. (propuesta): nº de jugadores, medidas, colocación, reglas no citadas, puntuación, series, variantes, adaptación por edades y diagrama.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 42.5,
+   "ymin": -2.5,
+   "ymax": 32.5
+  },
+  "lines": [
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     30
+    ],
+    "6 5"
+   ],
+   [
+    [
+     25,
+     0
+    ],
+    [
+     25,
+     30
+    ],
+    "6 5"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     15,
+     0,
+     25,
+     30
+    ]
+   }
+  ],
+  "tag": "15 · 10 · 15 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 6,
+    "f": [
+     10,
+     15
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 12,
+    "f": [
+     20,
+     15
+    ]
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 24,
+    "f": [
+     10,
+     15
+    ]
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 21,
+    "f": [
+     20,
+     15
+    ]
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 6,
+    "f": [
+     30,
+     15
+    ]
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 12,
+    "f": [
+     20,
+     15
+    ]
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 24,
+    "f": [
+     30,
+     15
+    ]
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 21,
+    "f": [
+     20,
+     15
+    ]
+   },
+   {
+    "r": "D",
+    "x": 17.5,
+    "y": 6,
+    "f": [
+     10,
+     12
+    ]
+   },
+   {
+    "r": "D",
+    "x": 22.5,
+    "y": 9,
+    "f": [
+     10,
+     12
+    ]
+   },
+   {
+    "r": "D",
+    "x": 17.5,
+    "y": 24,
+    "f": [
+     30,
+     21
+    ]
+   },
+   {
+    "r": "D",
+    "x": 22.5,
+    "y": 21,
+    "f": [
+     30,
+     21
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     6
+    ],
+    "b": [
+     10,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     12
+    ],
+    "b": [
+     30,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     30,
+     12
+    ],
+    "b": [
+     36,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ]
+ }
+}

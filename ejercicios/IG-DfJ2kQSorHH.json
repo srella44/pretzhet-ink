@@ -1,0 +1,218 @@
+{
+ "id": "IG-DfJ2kQSorHH",
+ "bloque": "Rondos",
+ "titulo": "El pase prohibido en banda",
+ "formato": "6v3 con bandas",
+ "edad": "10–11 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug.",
+ "espacio": "30 × 25 m",
+ "duracion": "14 min",
+ "series": "4 × 3′ con 1′ de pausa. Si hay robo, defiende el trío que perdió el balón (fuente).",
+ "objetivo": "Obligar a salir de la banda: como los apoyos de una misma banda no pueden pasarse entre sí, hay que buscar un apoyo interior o el lado contrario, es decir, cambiar de orientación (fuente). Cómo explicarlo: «si el de tu banda está prohibido, mira dentro o al otro lado». Errores típicos: forzar el pase prohibido, quedarse solo en la banda, no ofrecerse por dentro. Qué observar: cuántos pases al interior y cuántos cambios de banda hace cada trío. Material: 6 conos, 3 colores de petos y 2 balones.",
+ "montaje": "Campo de 30 × 25 m con 2 bandas rayadas de 5 m. Dos tríos conservan: 1 apoyo de cada trío en cada banda y 1 apoyo interior por trío. 3 defensores en el centro.",
+ "juego": "Los dos tríos conservan a 2 toques. Está prohibido el pase entre los dos apoyos de una misma banda: se juega por dentro o a la otra banda. Si hay robo, defiende el trío que perdió.",
+ "punto": "8 pases seguidos: 1 punto. Pase prohibido: pierde el balón.",
+ "consigna": "Si tu banda está prohibida, juega dentro o cambia.",
+ "variantes": {
+  "facil": "Prohibido solo el pase entre apoyos de la banda de arriba (propuesta).",
+  "dificil": "Prohibido también el pase del apoyo de banda al interior de su mismo trío (propuesta)."
+ },
+ "adaptacion": "Benjamín (8–9): campo de 24 × 20 m y 3 toques. Infantil (12–13): como en la ficha. Cadete (14–15): bandas de 4 m y 2 toques (propuesta).",
+ "fuente": {
+  "autor": "@misterelite_coach · Instagram",
+  "titulo_original": "El pase prohibido en banda",
+  "ref": "https://www.instagram.com/misterelite_coach/reel/DfJ2kQSorHH/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (descripción del reel): dos tríos conservan frente a otro en 30 × 25 m, apoyos de una misma banda sin poder conectarse, tras robo defiende el trío que perdió. Sin fotogramas en el repositorio. (propuesta): colocación de las bandas y apoyos, puntuación, series, variantes y adaptación.",
+ "diagrama": {
+  "field": [
+   30,
+   25
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 32.5,
+   "ymin": -2.5,
+   "ymax": 27.5
+  },
+  "lines": [
+   [
+    [
+     0,
+     5
+    ],
+    [
+     30,
+     5
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     20
+    ],
+    [
+     30,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     30,
+     5
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     20,
+     30,
+     25
+    ]
+   }
+  ],
+  "tag": "30 × 25 m · 2 bandas de 5 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 2.5,
+    "f": [
+     15,
+     12.5
+    ]
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 2.5,
+    "f": [
+     15,
+     12.5
+    ]
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 22.5,
+    "f": [
+     15,
+     12.5
+    ],
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 25,
+    "y": 22.5,
+    "f": [
+     15,
+     12.5
+    ]
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 12.5,
+    "f": [
+     15,
+     12.5
+    ]
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 12.5,
+    "f": [
+     15,
+     12.5
+    ]
+   },
+   {
+    "r": "D",
+    "x": 12.5,
+    "y": 13.5,
+    "f": [
+     5,
+     22.5
+    ]
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 14,
+    "f": [
+     5,
+     22.5
+    ]
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 17.5,
+    "f": [
+     5,
+     22.5
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     22.5
+    ],
+    "b": [
+     8,
+     12.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     8,
+     12.5
+    ],
+    "b": [
+     24,
+     2.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     24,
+     2.5
+    ],
+    "b": [
+     22,
+     12.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ]
+ }
+}

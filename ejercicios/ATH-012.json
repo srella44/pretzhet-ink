@@ -1,0 +1,174 @@
+{
+ "id": "ATH-012",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 4v4+4 exteriores",
+ "formato": "4v4+4 exteriores",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "12 jug.",
+ "espacio": "30 × 24 m",
+ "duracion": "14 min",
+ "series": "4 × 3′ con 1′ de pausa; cada serie, los 4 exteriores se turnan con 4 interiores (propuesta).",
+ "objetivo": "Trabajo muy exigente a nivel defensivo (fuente), con 2 formas de puntuar: 10 toques consecutivos, o pase y devolución a un toque con un comodín exterior. Obliga a los defensores a robar con orden y a los atacantes a mover rápido. Cómo explicarlo: «pasa al exterior y ofrécete a la devolución de primera». Errores típicos: pase por alto (no vale), repetir con el mismo comodín, pasar entre exteriores. Qué observar: la reacción defensiva tras el pase al exterior. Material: 4 conos, 3 colores de petos y 1 balón.",
+ "montaje": "Campo de 30 × 24 m. 4 amarillos con balón y 4 azules dentro. 4 comodines exteriores, uno por lado, con el equipo que tiene el balón.",
+ "juego": "Los amarillos suman 10 pases o hacen pase y devolución a un toque con un comodín. No vale el pase por alto, no se repite el mismo comodín dos veces seguidas y los comodines no se pasan entre sí.",
+ "punto": "Gol: 10 pases, o pase y devolución con comodín. Robo: atacan los azules.",
+ "consigna": "Pase al exterior y devolución de primera.",
+ "variantes": {
+  "facil": "Permitir 2 toques con el comodín y 8 pases para el gol (propuesta).",
+  "dificil": "12 pases y el gol por comodín solo si el pase cruza el campo (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): 3v3+4 en 24 × 20 m. Infantil (12–13): como en la ficha. Cadete (14–15): campo de 34 × 26 m (propuesta).",
+ "fuente": {
+  "autor": "Athletic Club Lezama 2005",
+  "titulo_original": "POSESIÓN 4/ 4 + 4/ 4 C EXTERIORES 1",
+  "ref": "Manual-de-ejercicios-athleticclub-futbol.pdf · p. 18"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado en la base; el PDF no está en el repositorio): juego de posesión con 10 toques = gol, pase y devolución a un toque con comodín exterior = gol, no vale el pase por alto, no repetir dos veces seguidas con el mismo comodín, los comodines exteriores no se pasan entre sí. (propuesta): nº de jugadores, medidas, colocación, reglas no citadas, puntuación, series, variantes, adaptación por edades y diagrama.",
+ "diagrama": {
+  "field": [
+   30,
+   24
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 32.5,
+   "ymin": -2.5,
+   "ymax": 26.5
+  },
+  "tag": "30 × 24 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 8,
+    "f": [
+     15,
+     12
+    ]
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 17,
+    "f": [
+     15,
+     12
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 12,
+    "f": [
+     15,
+     12
+    ]
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 19,
+    "f": [
+     15,
+     12
+    ]
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 9,
+    "f": [
+     8,
+     17
+    ]
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 17,
+    "f": [
+     8,
+     17
+    ]
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 12,
+    "f": [
+     8,
+     17
+    ]
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 6,
+    "f": [
+     8,
+     17
+    ]
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 30,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": 24,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": 0,
+    "y": 12,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     17
+    ],
+    "b": [
+     15,
+     24
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     15,
+     24
+    ],
+    "b": [
+     8,
+     17
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 12,
+    "n": 2
+   }
+  ]
+ }
+}

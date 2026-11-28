@@ -1,0 +1,192 @@
+{
+ "id": "PIK-AV-008",
+ "bloque": "Rondos",
+ "titulo": "Rondo 4v4+3 con presión",
+ "formato": "4v4+3 comodines",
+ "edad": "11–13 años",
+ "nivel": "Normal",
+ "jugadores": "11 jug.",
+ "espacio": "24 × 24 m",
+ "duracion": "14 min",
+ "series": "4 × 3′ con 1′ de pausa. Los 3 comodines cambian en cada serie (propuesta).",
+ "objetivo": "Conservar con superioridad (7 contra 4 con los comodines) y presionar de inmediato al perder (fuente: conservación y transición). Cómo explicarlo: «si pierdes, tienes 5 segundos para recuperar con todos juntos». Errores típicos: presionar de uno en uno, no cerrar el pase al comodín, el equipo con balón sin apoyos cercanos. Qué observar: la distancia entre presionadores y el orden de salida tras la pérdida. Patrón muy común: se distingue por la presión de 5 segundos (propuesta). Material: 4 conos, 3 colores de petos y 1 balón.",
+ "montaje": "Cuadrado de 24 × 24 m. 4 amarillos contra 4 rojos dentro. 3 comodines blancos en el borde, siempre con el equipo que tiene el balón. 1 balón.",
+ "juego": "Se conserva con los comodines a 2 toques. Al perder el balón, ese equipo defiende y tiene 5 segundos de presión total para recuperarlo.",
+ "punto": "8 pases: 1 punto. Recuperar en 5 segundos: 1 punto.",
+ "consigna": "Pierdes, presionas todos juntos y recuperas en 5 segundos.",
+ "variantes": {
+  "facil": "8 segundos para recuperar y comodines a 3 toques (propuesta).",
+  "dificil": "3 segundos para recuperar y los comodines a un toque (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): campo de 20 × 20 m y 3 toques. Infantil (12–13): como en la ficha. Cadete (14–15): 2 comodines y un toque (propuesta).",
+ "fuente": {
+  "autor": "Samy Ayoub Kassri · YouTube",
+  "titulo_original": "Rondo 4v4+3 con presión tras pérdida",
+  "ref": "https://www.youtube.com/watch?v=BVxI1BHAYxw"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (descripción del creador): 4v4+3 comodines, el equipo que pierde pasa a defender y presiona. (propuesta): medidas, colocación, 5 segundos de presión, puntuación, series, variantes y adaptación. La base avisa de que es un patrón común; se distingue de PSC y Level Up por la regla de los 5 segundos.",
+ "diagrama": {
+  "field": [
+   24,
+   24
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 26.5,
+   "ymin": -2.5,
+   "ymax": 26.5
+  },
+  "tag": "24 × 24 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 6,
+    "f": [
+     12,
+     12
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 18,
+    "f": [
+     12,
+     12
+    ]
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 6,
+    "f": [
+     12,
+     12
+    ]
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 17,
+    "f": [
+     12,
+     12
+    ]
+   },
+   {
+    "r": "B",
+    "x": 8,
+    "y": 11,
+    "f": [
+     5,
+     6
+    ]
+   },
+   {
+    "r": "B",
+    "x": 12,
+    "y": 8,
+    "f": [
+     5,
+     6
+    ]
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 14,
+    "f": [
+     5,
+     6
+    ]
+   },
+   {
+    "r": "B",
+    "x": 16,
+    "y": 12,
+    "f": [
+     5,
+     6
+    ]
+   },
+   {
+    "r": "C",
+    "x": 12,
+    "y": 0,
+    "f": [
+     12,
+     12
+    ]
+   },
+   {
+    "r": "C",
+    "x": 0,
+    "y": 14,
+    "f": [
+     12,
+     12
+    ]
+   },
+   {
+    "r": "C",
+    "x": 24,
+    "y": 12,
+    "f": [
+     12,
+     12
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     6
+    ],
+    "b": [
+     12,
+     0
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     0
+    ],
+    "b": [
+     17,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     17,
+     6
+    ],
+    "b": [
+     19,
+     17
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ]
+ }
+}

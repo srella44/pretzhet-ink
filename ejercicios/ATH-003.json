@@ -1,0 +1,204 @@
+{
+ "id": "ATH-003",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión por cuadrantes",
+ "formato": "5v3 por cuadrantes",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug.",
+ "espacio": "20 × 20 m",
+ "duracion": "12 min",
+ "series": "5 × 2′30″ con 30″ de pausa; cada serie cambian los 3 defensores (propuesta).",
+ "objetivo": "Trabajar la basculación defensiva, la orientación de los defensores en función del balón, la reducción de espacios, la presión al poseedor y el compromiso de recuperar el balón desde arriba (fuente). Cómo explicarlo: «cuando el balón cambia de cuadrante, bascula todo el equipo y aprieta al que lo recibe». Errores típicos: defensores en línea, salir a presionar sin cobertura, llegar tarde al nuevo cuadrante. Qué observar: la orientación del cuerpo de los defensores y la distancia entre ellos. Material: 4 conos, 2 colores de petos y 1 balón.",
+ "montaje": "Cuadrado de 20 × 20 m dividido en 4 cuadrantes de 10 × 10 m. 5 atacantes y 3 defensores dentro. 1 balón. Máximo 2 atacantes por cuadrante.",
+ "juego": "Los 5 atacantes pasan a 2 toques y cambian de cuadrante cuando quieran. Los 3 defensores basculan hacia el balón y presionan. Quien pierde el balón cambia con el defensor.",
+ "punto": "8 pases: 1 punto. Cambio en diagonal: 2 puntos. Robo: 1 para los defensores.",
+ "consigna": "Bascula con el balón y aprieta desde arriba.",
+ "variantes": {
+  "facil": "2 toques libres y cuadrantes de 12 × 12 m (propuesta).",
+  "dificil": "Un toque y solo 1 atacante por cuadrante cuando el balón está cerca (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): 4v2 en 16 × 16 m. Infantil (12–13): como en la ficha. Cadete (14–15): 6v4 en 24 × 24 m (propuesta).",
+ "fuente": {
+  "autor": "Athletic Club Lezama 2005",
+  "titulo_original": "POSESIÓN (CUADRANTE)",
+  "ref": "Manual-de-ejercicios-athleticclub-futbol.pdf · p. 7"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado en la base; el PDF no está en el repositorio): cuadrante con trabajo de basculación defensiva, orientación según el balón, reducción de espacios, presión al poseedor y recuperación desde arriba. (propuesta): nº de jugadores, medidas, colocación, reglas no citadas, puntuación, series, variantes, adaptación por edades y diagrama.",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "lines": [
+   [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     20
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     10
+    ],
+    [
+     20,
+     10
+    ],
+    "6 5"
+   ]
+  ],
+  "tag": "20 × 20 m · 4 cuadrantes",
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": [
+     10,
+     10
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 3,
+    "f": [
+     10,
+     10
+    ]
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 16,
+    "f": [
+     10,
+     10
+    ]
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 15,
+    "f": [
+     10,
+     10
+    ]
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 11.5,
+    "f": [
+     10,
+     10
+    ]
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 6,
+    "f": [
+     3,
+     4
+    ]
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 8,
+    "f": [
+     3,
+     4
+    ]
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 13,
+    "f": [
+     3,
+     4
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     4
+    ],
+    "b": [
+     14,
+     3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     3
+    ],
+    "b": [
+     16,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     16,
+     15
+    ],
+    "b": [
+     11,
+     11.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 3
+   },
+   {
+    "a": [
+     7,
+     6
+    ],
+    "b": [
+     11,
+     5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 12,
+    "s1": 4,
+    "n": 4
+   }
+  ]
+ }
+}

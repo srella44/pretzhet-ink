@@ -1,0 +1,195 @@
+{
+ "id": "ATH-001",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión posicional",
+ "formato": "5v5+2 por posiciones",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug.",
+ "espacio": "35 × 25 m",
+ "duracion": "15 min",
+ "series": "4 × 3′ con 1′ de pausa. En cada serie los equipos rotan de posición (propuesta).",
+ "objetivo": "Trabajar la posesión por un lado y la recuperación por el otro, con cada jugador en su puesto y sin una finalización fija: hay que mirar los espacios y llevar el balón allí donde el contrario tenga menos presión (fuente). Cómo explicarlo: «juega donde no hay presión y mantén tu puesto». Errores típicos: abandonar la posición, pasar sin mirar, defensa sin cerrar el espacio. Qué observar: la ocupación de espacios y si el equipo cambia de lado al ver la presión. Material: 4 conos, 3 colores de petos y 1 balón.",
+ "montaje": "Campo de 35 × 25 m. Cada equipo de 5 en 2-2-1 (2 defensas, 2 medios, 1 delantero) en su puesto. 2 comodines, 1 por banda larga, con quien tiene el balón.",
+ "juego": "Se juega a 2 toques sin porterías. Cada jugador ocupa su zona de puesto (puede salir 3 m). El equipo con balón busca el espacio libre; el otro cierra y presiona. Si hay robo, se cambian los papeles.",
+ "punto": "10 pases seguidos: 1 punto. Pase al comodín y salida al otro lado: 1 extra. Gana quien sume 5.",
+ "consigna": "Mantén tu puesto y lleva el balón al espacio libre.",
+ "variantes": {
+  "facil": "Toques libres y sin comodines (propuesta).",
+  "dificil": "Un toque y los comodines no pueden repetir seguidos (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): 4v4+2 en 30 × 22 m. Infantil (12–13): como en la ficha. Cadete (14–15): campo de 40 × 28 m y 2 toques (propuesta).",
+ "fuente": {
+  "autor": "Athletic Club Lezama 2005",
+  "titulo_original": "POSESIÓN POSICIONAL",
+  "ref": "Manual-de-ejercicios-athleticclub-futbol.pdf · p. 5"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado en la base; el PDF no está en el repositorio): equipos por posiciones, posesión por un lado y recuperación por el otro, sin finalización de las acciones. (propuesta): nº de jugadores, medidas, colocación, reglas no citadas, puntuación, series, variantes, adaptación por edades y diagrama.",
+ "diagrama": {
+  "field": [
+   35,
+   25
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 37.5,
+   "ymin": -2.5,
+   "ymax": 27.5
+  },
+  "tag": "35 × 25 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 7,
+    "f": [
+     15,
+     12.5
+    ]
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 18,
+    "f": [
+     15,
+     12.5
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 6,
+    "f": [
+     15,
+     12.5
+    ]
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 19,
+    "f": [
+     15,
+     12.5
+    ]
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 12.5,
+    "f": [
+     15,
+     12.5
+    ]
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 6.5,
+    "f": [
+     5,
+     12.5
+    ]
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 18.5,
+    "f": [
+     5,
+     12.5
+    ]
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 8,
+    "f": [
+     5,
+     12.5
+    ]
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 17,
+    "f": [
+     5,
+     12.5
+    ]
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 12.5,
+    "f": [
+     5,
+     12.5
+    ]
+   },
+   {
+    "r": "C",
+    "x": 17.5,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 17.5,
+    "y": 25,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     18
+    ],
+    "b": [
+     15,
+     19
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     15,
+     19
+    ],
+    "b": [
+     17.5,
+     25
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     17.5,
+     25
+    ],
+    "b": [
+     27,
+     12.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ]
+ }
+}
