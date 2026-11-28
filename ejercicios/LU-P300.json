@@ -1,0 +1,184 @@
+{
+ "id": "LU-P300",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Juego de posición 7v7+2",
+ "formato": "7v7 + 2 comodines",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "16 jug.",
+ "espacio": "40 × 40 m",
+ "duracion": "18 min",
+ "series": "3 × 5′ con 1′ de pausa; en cada serie cambian los comodines y quien juega de punta (propuesta).",
+ "objetivo": "Circular para atraer al rival y conseguir que el punta o un centrocampista reciba con un desmarque de ruptura en la zona final (basculaciones, coberturas, cerrar líneas de pase, desmarques y progresión, de la fuente). Cómo explicarlo: «mueve el balón hasta que el rival bascule y entonces rompe a su espalda». Errores típicos: el desmarque sale antes del pase, el punta no baja a ayudar, el bloque azul se parte entre líneas. Qué observar: el momento de la ruptura y la distancia entre las líneas. Material: 8 conos, petos de 3 colores y balones.",
+ "montaje": "Cuadrado de 40 × 40 m con zona de ruptura de 8 m (rayada) en cada fondo. 7 amarillos contra 7 azules, ambos en 2-4-1, y 1 comodín en cada lateral que juega con el poseedor.",
+ "juego": "El equipo con balón circula y busca que el punta o un medio reciba en la zona de ruptura tras un desmarque. Los azules basculan y cierran líneas; al robar, atacan su zona.",
+ "punto": "Balón controlado en zona de ruptura: 1 punto; tras 8 pases: 2. Tras punto saca el rival.",
+ "consigna": "Circula y rompe a la espalda con el desmarque.",
+ "variantes": {
+  "facil": "Comodines libres y 3 azules menos en la línea de atrás (propuesta).",
+  "dificil": "Máximo 3 toques y la ruptura debe llegar en 10 segundos desde el pase al punta (propuesta)."
+ },
+ "adaptacion": "Cadete (14–15): campo de 36 × 36 m. Juvenil (16–18): como en la ficha. Con 12 jugadores: 5v5 + 2 (2-2-1) en 32 × 32 m (propuesta).",
+ "fuente": {
+  "autor": "Level Up Coach (autor sin identificar en la ficha)",
+  "titulo_original": "JUEGO DE POSICIÓN - 7vs7+2 - PROGRESIÓN - DESMARQUES RUPTURA",
+  "ref": "300-Ejercicios-base-de-datos-Level-Up-Coach.pdf · p. 300"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Level Up Coach, p. 300): 2 equipos de 7 (2-4-1) + 2 comodines exteriores en los vértices de cada lado, el punta o un medio debe conectar en la zona de desmarques de ruptura, 16 jugadores, 40 × 40 m. (propuesta): tamaño de la zona de ruptura, lateral de los comodines, puntuación, series, variantes y adaptación. Se dibuja una parte de los jugadores.",
+ "diagrama": {
+  "field": [
+   40,
+   40
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 42.5,
+   "ymin": -2.5,
+   "ymax": 42.5
+  },
+  "tag": "40 × 40 m · se dibuja una parte",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     40,
+     8
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     32,
+     40,
+     40
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 1,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 39,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 33,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 32,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 24,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 24,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 25,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 5,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 13,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 13,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 18,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 18,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9.6,
+     32.4
+    ],
+    "b": [
+     20.4,
+     24.8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     21,
+     22.4
+    ],
+    "b": [
+     21,
+     6.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     24,
+     16
+    ],
+    "b": [
+     22,
+     8.6
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 0,
+    "s1": 6
+   }
+  ]
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "id": "AX-E23",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Circulación y progresión",
+ "formato": "7v7 + 2 comodines",
+ "edad": "14–18 años",
+ "nivel": "Alto",
+ "jugadores": "16 jug.",
+ "espacio": "40 × 35 m",
+ "duracion": "16 min",
+ "series": "4 × 3′ con 1′ de pausa; los comodines de fondo cambian de equipo cada serie (propuesta).",
+ "objetivo": "Circular con paciencia y progresar de golpe cuando se abre una línea de pase hasta el comodín de fondo (objetivo de la fuente: posesión y progresión). Cómo explicarlo: «mueve el balón hasta que el rival se abra y entonces juega al fondo». Errores típicos: progresar con el primer pase, comodines estáticos, no ofrecer apoyo cerca. Qué observar: el cambio de ritmo entre circular y progresar. Material: 8 conos, petos de 3 colores y balones de reserva.",
+ "montaje": "Campo de 40 × 35 m con zona de fondo de 5 m (rayada) en cada lado. 7 amarillos contra 7 azules en el centro y 1 comodín en cada fondo, que juega con el poseedor.",
+ "juego": "Se circula y se busca el pase al comodín del fondo contrario, que devuelve de primera. Luego se ataca al otro fondo. Nadie defiende dentro de las zonas de fondo.",
+ "punto": "Pase al comodín y devolución: 1 punto; si antes hubo 8 pases seguidos: 2.",
+ "consigna": "Circula, abre línea y progresa.",
+ "variantes": {
+  "facil": "4 pases antes de poder progresar y un defensor menos (propuesta).",
+  "dificil": "Máximo 3 toques y el comodín solo recibe si hay 6 pases previos (propuesta)."
+ },
+ "adaptacion": "Cadete (14–15): campo de 36 × 30 m y 6v6 + 2. Juvenil (16–18): como en la ficha. Con 12 jugadores: 5v5 + 2 en 32 × 28 m (propuesta).",
+ "fuente": {
+  "autor": "Alex Ortiz · Base de datos de ejercicios",
+  "titulo_original": "JDP Circulación Progresión",
+  "ref": "BASE-DATOS-EJERCICIOS-@ALEXORTIZ1987.xlsm · BASE DE DATOS!28"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Excel): juego de posición, circulación y progresión, 40 × 35 m, 16 jugadores, todas las fases. (propuesta): 7v7 + 2 comodines, zonas de fondo, reglas, puntuación, series, variantes, adaptación y diagrama.",
+ "diagrama": {
+  "field": [
+   40,
+   35
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 42.5,
+   "ymin": -2.5,
+   "ymax": 37.5
+  },
+  "tag": "40 × 35 m · se dibuja una parte",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     5,
+     35
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     35,
+     0,
+     40,
+     35
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 0.8,
+    "y": 17.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 39.2,
+    "y": 17.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 29,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 17,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 12,
+    "f": [
+     17,
+     17
+    ]
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 23,
+    "f": [
+     17,
+     17
+    ]
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 15,
+    "f": [
+     17,
+     17
+    ]
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 23,
+    "f": [
+     17,
+     17
+    ]
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 17,
+    "f": [
+     17,
+     17
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     17.7,
+     16.4
+    ],
+    "b": [
+     26.4,
+     6.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     27.6,
+     6.8
+    ],
+    "b": [
+     38.6,
+     16.6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     38.8,
+     18.4
+    ],
+    "b": [
+     28.6,
+     27.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 10,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "id": "LEI-108",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Pasar al suplente y cambiar",
+ "formato": "3v3 + 2 suplentes",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug. + 2 porteros",
+ "espacio": "30 × 20 m",
+ "duracion": "20 min",
+ "series": "2 × 10 min con 2′ de pausa; a mitad de cada parte los suplentes entran en el campo y los 3 de campo pasan a suplentes (propuesta).",
+ "objetivo": "Mantener la posesión en un 3v3 y usar al suplente de la esquina para cambiar de rol: pasar al suplente y ocupar su puesto es la llave para poder marcar (objetivo de la fuente: crear espacio con los jugadores exteriores). Cómo explicarlo: «pasa al suplente, cambia el puesto con él y entra con ventaja». Errores típicos: chutar sin hacer el cambio, el suplente no se ofrece, los tres del campo se juntan. Qué observar: el triángulo del trío y la rapidez del cambio. Material: 6 conos, 2 porterías de 4 m, petos de 3 colores y 12 balones.",
+ "montaje": "Campo de 30 × 20 m con medio campo y portería de 4 m con portero en cada fondo. 3 amarillos contra 3 azules; sus suplentes esperan en las esquinas del fondo rival.",
+ "juego": "Los tríos conservan el balón. Para poder chutar, el balón debe cruzar el medio campo hasta un suplente, que cambia de puesto con quien pasó. Chutar sin hacerlo no vale.",
+ "punto": "Gol tras cambio: 1 punto. 5 pases seguidos en una mitad: 1 gol. Saca el portero rival.",
+ "consigna": "Pasa al suplente y cambia de puesto.",
+ "variantes": {
+  "facil": "Sin porteros ni goles: se puntúa por cada cambio con suplente (propuesta).",
+  "dificil": "Solo pases rasos, 2 toques y suplentes con 1 toque (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): campo de 25 × 18 m. Infantil (12–13): como en la ficha. Con 8 jugadores: 2v2 + 2 suplentes y 1 portero (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "Improve the build up of an attacking midfield.",
+  "ref": "LeicesterCity.pdf · p. 122"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 122; el texto inglés viene muy deformado): 2 equipos de 6 (portero, 2 suplentes en las esquinas y 3 en cada campo), 3v3 con posesión, pasar a un suplente y cambiar de rol, gol solo tras cruzar el medio campo, 5 pases seguidos en una mitad = gol, 10–15 min, 20 × 30 m. (propuesta): colocación de suplentes, puntuación exacta, series, variantes y adaptación. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 34,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "tag": "30 × 20 m",
+  "lines": [
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 4,
+    "portero": true
+   },
+   {
+    "x": 30,
+    "y": 10,
+    "lado": "R",
+    "ancho": 4,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 7,
+    "f": [
+     8,
+     10
+    ]
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 10,
+    "f": [
+     8,
+     10
+    ]
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 14,
+    "f": [
+     8,
+     10
+    ]
+   },
+   {
+    "r": "C",
+    "x": 28.5,
+    "y": 1.5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 28.5,
+    "y": 18.5,
+    "f": 180
+   }
+  ],
+  "labels": [
+   [
+    30,
+    -1.3,
+    "SUPLENTES",
+    "end"
+   ]
+  ],
+  "arrows": [
+   {
+    "a": [
+     8.7,
+     10.5
+    ],
+    "b": [
+     16.4,
+     15.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     17.8,
+     16.6
+    ],
+    "b": [
+     27.6,
+     18
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 8,
+    "n": 2
+   }
+  ]
+ }
+}

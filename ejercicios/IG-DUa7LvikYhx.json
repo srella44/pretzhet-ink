@@ -1,0 +1,158 @@
+{
+ "id": "IG-DUa7LvikYhx",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Pared en campo rival",
+ "formato": "2v2 + 2 apoyos",
+ "edad": "10–11 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "12 min",
+ "series": "6 intentos por pareja (3 por cada lado) y rotan: pareja que ataca, pareja que defiende y 2 apoyos (propuesta).",
+ "objetivo": "Avanzar en pareja sin precipitarse y combinar una pared con el apoyo exterior solo al entrar en campo rival. La regla de que quien pasa no puede marcar obliga al compañero a esperar el momento (fuente). Cómo explicarlo: «entra juntos, pared con el apoyo y rompe cuando tu compañero ya ha pasado». Errores típicos: pared demasiado pronto, los dos en la misma línea, el que pasa se queda parado. Qué observar: la distancia entre los dos atacantes y el ritmo de la pared. Material: 4 conos para 2 minipuertas, 2 conos de medio campo, petos de 3 colores y balones.",
+ "montaje": "Campo de 30 × 20 m con medio campo y 2 minipuertas de 2 m al fondo. 2 atacantes contra 2 defensores y 2 apoyos, uno en cada banda del campo rival.",
+ "juego": "Los atacantes avanzan sin usar a los apoyos hasta cruzar el medio campo; allí hacen una pared con un apoyo y buscan una minipuerta. Quien pasa no puede marcar: su compañero temporiza.",
+ "punto": "Gol tras pared: 2 puntos; sin pared: 1. Si roban, cambian las parejas.",
+ "consigna": "Cruza el medio campo y entonces haz la pared.",
+ "variantes": {
+  "facil": "Los defensores no pueden entrar en el campo rival hasta la pared (propuesta).",
+  "dificil": "Los apoyos juegan a 1 toque y la pared debe salir en menos de 5 segundos (propuesta)."
+ },
+ "adaptacion": "Benjamín (8–9): campo de 24 × 16 m y minipuertas de 3 m. Infantil (12–13): como en la ficha. Con 6 jugadores: 1 apoyo y 1 defensor menos (propuesta).",
+ "fuente": {
+  "autor": "@edf.futebol · Instagram",
+  "titulo_original": "Solo se puede activar el apoyo en campo rival",
+  "ref": "https://www.instagram.com/edf.futebol/reel/DUa7LvikYhx/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (descripción pública del reel): 2 contra 2 hacia minipuertas, solo al entrar en campo atacante pueden combinar con un apoyo exterior para una pared y finalizar, quien pasa no puede marcar. (propuesta): medidas, número de apoyos, puntuación, series, variantes y adaptación. Sin fotogramas en el repositorio: dibujo propio a partir de la descripción.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 32.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "tag": "30 × 20 m",
+  "lines": [
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "cones": [
+   [
+    30,
+    6
+   ],
+   [
+    30,
+    8
+   ],
+   [
+    30,
+    12
+   ],
+   [
+    30,
+    14
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": 1.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": 18.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6.7,
+     9
+    ],
+    "b": [
+     20.4,
+     3.4
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     9.7,
+     13.4
+    ],
+    "b": [
+     20,
+     17
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 6
+   },
+   {
+    "a": [
+     22,
+     3
+    ],
+    "b": [
+     27,
+     9
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   }
+  ]
+ }
+}

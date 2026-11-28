@@ -1,0 +1,198 @@
+{
+ "id": "AX-E29",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Franjas y cambio de rol",
+ "formato": "6v6 + 3 comodines",
+ "edad": "14–18 años",
+ "nivel": "Alto",
+ "jugadores": "15 jug.",
+ "espacio": "40 × 36 m",
+ "duracion": "16 min",
+ "series": "4 × 3′ con 1′ de pausa; tras cada serie se rotan las franjas de cada pareja (propuesta).",
+ "objetivo": "Conectar zonas con pases entre líneas y cambiar de rol al pasar (objetivos de la fuente: posesión y conectar zonas). Cómo explicarlo: «quien pasa a otra franja ocupa el sitio de quien recibe». Errores típicos: pasar y quedarse mirando, receptores pegados a la línea, defensores que se salen de su franja. Qué observar: el cambio de lugar inmediato tras el pase y la altura de los receptores. Material: 8 conos, petos de 3 colores y balones de reserva.",
+ "montaje": "Campo de 40 × 36 m en 3 franjas de 12 m. En cada franja: 2 amarillos, 2 azules y 1 comodín que juega con el poseedor. Nadie sale de su franja salvo al cambiar de rol.",
+ "juego": "Se circula en la franja y se pasa a otra: quien pasa corre a ocupar el sitio del receptor, y este el suyo. Los defensores siguen a su pareja sin salir de su franja.",
+ "punto": "Pase que cambia de franja: 1 punto. Las 3 franjas en una posesión: 3 puntos.",
+ "consigna": "Pasa, cambia de sitio y vuelve a ofrecerte.",
+ "variantes": {
+  "facil": "Los comodines juegan a 2 toques y los defensores no pueden robar en el primer pase de franja (propuesta).",
+  "dificil": "A 2 toques y solo vale el pase que supera a un defensor entre líneas (propuesta)."
+ },
+ "adaptacion": "Cadete (14–15): franjas de 10 m (36 × 30 m). Juvenil (16–18): como en la ficha. Con 12 jugadores: 5v5 + 2 en 3 franjas de 10 m (propuesta).",
+ "fuente": {
+  "autor": "Alex Ortiz · Base de datos de ejercicios",
+  "titulo_original": "JPO Cambios rol - Líneas Pase",
+  "ref": "BASE-DATOS-EJERCICIOS-@ALEXORTIZ1987.xlsm · BASE DE DATOS!34"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Excel): juego de posición, cambios de rol y líneas de pase, conectar zonas, 40 × 36 m, 15 jugadores. (propuesta): reparto por franjas, regla de cambio de lugar, puntuación, series, variantes, adaptación y diagrama.",
+ "diagrama": {
+  "field": [
+   40,
+   36
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 42.5,
+   "ymin": -2.5,
+   "ymax": 38.5
+  },
+  "tag": "40 × 36 m · 3 franjas",
+  "lines": [
+   [
+    [
+     0,
+     12
+    ],
+    [
+     40,
+     12
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     24
+    ],
+    [
+     40,
+     24
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 3,
+    "f": [
+     24,
+     6
+    ]
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 8,
+    "f": [
+     24,
+     6
+    ]
+   },
+   {
+    "r": "C",
+    "x": 38,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 30,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 31,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 34,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 23,
+    "y": 34,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     24.7,
+     6.6
+    ],
+    "b": [
+     28.6,
+     18.2
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     29.5,
+     19.8
+    ],
+    "b": [
+     30,
+     30
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "id": "IG-Df6gInyBcQz",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Volver a la línea y romper",
+ "formato": "2v2 + portero",
+ "edad": "12–13 años",
+ "nivel": "Medio",
+ "jugadores": "5 jug.",
+ "espacio": "34 × 26 m",
+ "duracion": "12 min",
+ "series": "5 intentos por pareja de atacantes y rotan: atacantes, centrales y portero (propuesta).",
+ "objetivo": "Que el delantero baje a combinar, vuelva a la altura de la línea y arranque en diagonal justo cuando sale el pase a su espalda, sin caer en fuera de juego (fuente). Cómo explicarlo: «baja, combina y arranca cuando el pase sale, no antes». Errores típicos: arrancar con el balón aún en el pie, correr recto en vez de en diagonal, no ver al último defensor. Qué observar: el inicio de la carrera respecto al golpeo y la altura del último defensor. Material: 4 conos, 1 portería de 6 m, 1 línea de conos y balones.",
+ "montaje": "Campo de 34 × 26 m con portería de 6 m y portero. Línea de fuera de juego a 10 m de la portería, con 2 centrales azules. Mediapunta con balón y delantero amarillo al inicio.",
+ "juego": "El delantero baja a combinar con el mediapunta y vuelve a la línea. Arranca en diagonal cuando sale el pase a la espalda de los centrales y finaliza. Si sale antes, fuera de juego.",
+ "punto": "Gol: 2 puntos. Remate sin gol: 1. Fuera de juego: 0 y se repite.",
+ "consigna": "Combina, vuelve a la línea y arranca al pase.",
+ "variantes": {
+  "facil": "Los centrales solo defienden la línea y no persiguen (propuesta).",
+  "dificil": "Los centrales pueden salir a cortar y el pase debe ser a 1 toque (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): campo de 30 × 24 m y portería de 5 m. Infantil (12–13): como en la ficha. Con 4 jugadores: 1 central y 1 atacante menos (propuesta).",
+ "fuente": {
+  "autor": "@klube.ai · Instagram",
+  "titulo_original": "Volver a la línea y romper en diagonal",
+  "ref": "https://www.instagram.com/klube.ai/reel/Df6gInyBcQz/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (descripción pública del reel): 2 atacantes contra 2 centrales y portero con fuera de juego, el punta baja a combinar, recupera altura y arranca cuando sale el pase, el gol exige recibir a la espalda de la línea. (propuesta): medidas, mediapunta, puntuación, series, variantes y adaptación. Sin fotogramas en el repositorio: dibujo propio a partir de la descripción.",
+ "diagrama": {
+  "field": [
+   34,
+   26
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 36.5,
+   "ymin": -2.5,
+   "ymax": 28.5
+  },
+  "tag": "34 × 26 m · fuera de juego",
+  "lines": [
+   [
+    [
+     24,
+     0
+    ],
+    [
+     24,
+     26
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 34,
+    "y": 13,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 17,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 18,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9.7,
+     16.6
+    ],
+    "b": [
+     16.4,
+     13.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     16.4,
+     13.9
+    ],
+    "b": [
+     9.9,
+     16.3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     17.4
+    ],
+    "b": [
+     30,
+     12.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     17.6,
+     12.6
+    ],
+    "b": [
+     29,
+     10.5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 6
+   }
+  ]
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "id": "LU-P216",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "6v6 con cuatro porterías",
+ "formato": "6v6 + 5 comodines",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "17 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "18 min",
+ "series": "3 × 5′ con 1′ de pausa; en cada serie cambian los comodines y quien juega de interior (propuesta).",
+ "objetivo": "Jugar un partido reducido con ventaja numérica: atacar con superioridad buscando la portería más libre y defender las cuatro porterías con reorganizaciones rápidas (anticipaciones, presión al poseedor, cambio de rol ataque-defensa, de la fuente). Cómo explicarlo: «mira las cuatro porterías: ataca la que está libre y cierra todas al perder». Errores típicos: atacar siempre la misma portería, comodines quietos, defensa que se olvida de la portería de la espalda. Qué observar: cuántos cambios de orientación hacen y la velocidad de la recolocación. Material: 4 miniporterías o 8 conos, petos de 3 colores y balones de reserva.",
+ "montaje": "Cuadrado de 30 × 30 m con una miniportería de 3 m en el centro de cada lado. 6 amarillos contra 6 azules dentro, 4 comodines en las esquinas y 1 en el centro.",
+ "juego": "Se puede marcar en cualquier portería. Los comodines juegan con quien tiene el balón (2 toques) y no se les roba. Al perder, todo el equipo se reorganiza al instante.",
+ "punto": "Gol: 1 punto; con pase previo por un comodín: 2. Quien encaja saca de su portería.",
+ "consigna": "Ataca la portería libre y cierra las cuatro.",
+ "variantes": {
+  "facil": "4 contra 6 jugadores y comodines con libertad de toques (propuesta).",
+  "dificil": "Solo vale el gol con 3 pases previos y un comodín de esquina a 1 toque (propuesta)."
+ },
+ "adaptacion": "Cadete (14–15): cuadrado de 28 × 28 m. Juvenil (16–18): como en la ficha. Con 12 jugadores: 4v4 + 4 comodines en 24 × 24 m (propuesta).",
+ "fuente": {
+  "autor": "Level Up Coach · Juanlu Toledo (@JuanluAxel)",
+  "titulo_original": "JUEGO DE POSESION (6X6+5 COMODINES) CON FINALIZACION 4 PORTERIAS",
+  "ref": "300-Ejercicios-base-de-datos-Level-Up-Coach.pdf · p. 216"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Level Up Coach, p. 216): 6v6 en 2 mitades del cuadrado, 5 comodines (4 en espacios exteriores y 1 interior), 4 porterías, gol en cualquiera, cambio de rol ataque-defensa, 17 jugadores en 30 × 30 m. (propuesta): posición de porterías y comodines, regla de 2 toques, puntuación, series, variantes y adaptación. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "30 × 30 m · 4 porterías",
+  "porterias": [
+   {
+    "x": 15,
+    "y": 0,
+    "lado": "T",
+    "ancho": 3,
+    "portero": false
+   },
+   {
+    "x": 15,
+    "y": 30,
+    "lado": "B",
+    "ancho": 3,
+    "portero": false
+   },
+   {
+    "x": 0,
+    "y": 15,
+    "lado": "L",
+    "ancho": 3,
+    "portero": false
+   },
+   {
+    "x": 30,
+    "y": 15,
+    "lado": "R",
+    "ancho": 3,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 17,
+    "f": [
+     16,
+     12
+    ]
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 13,
+    "f": [
+     16,
+     12
+    ]
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 26,
+    "f": [
+     16,
+     12
+    ]
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 15,
+    "f": [
+     16,
+     12
+    ]
+   },
+   {
+    "r": "C",
+    "x": 1.5,
+    "y": 1.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 28.5,
+    "y": 1.5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 1.5,
+    "y": 28.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 28.5,
+    "y": 28.5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": 19.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     16.6,
+     12.8
+    ],
+    "b": [
+     15.2,
+     18.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     15.7,
+     19.6
+    ],
+    "b": [
+     21.4,
+     21.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     22.6,
+     21.4
+    ],
+    "b": [
+     29.4,
+     16.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}
