@@ -1,0 +1,246 @@
+{
+ "id": "JL-0051",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 4v4+4: 4 zonas",
+ "formato": "4v4+4",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "12 jug.",
+ "espacio": "32 × 32 m",
+ "duracion": "20 min",
+ "series": "4 rondas de 4 min con 1 min de pausa; los comodines rotan de zona.",
+ "objetivo": "Circular el balón entre zonas con superioridad en cada una (2 contra 1). Cómo explicarlo: «cada zona es un 2 contra 1: pasa a tu comodín y busca otra zona». Errores típicos: pases largos sin ángulo, salir de la zona, comodín sin apoyo. Observar: ángulos de apoyo, ritmo del pase y vigilancia del defensor.",
+ "montaje": "Campo de 32 × 32 m en 4 zonas de 16 × 16 m. En cada zona: 1 amarillo, 1 azul y 1 comodín (blanco) con quien tenga balón. Nadie sale de su zona.",
+ "juego": "El equipo con balón (más comodines) pasa entre zonas: en cada una hay un 2v1. Quien pierde defiende. Si sale, saca el rival.",
+ "punto": "1 punto cada vez que el balón recorre las 4 zonas sin perderse; 2 si acaba en la zona de inicio",
+ "consigna": "Dos contra uno en cada zona.",
+ "variantes": {
+  "facil": "Defensor sin robar en la primera circulación.",
+  "dificil": "Máximo 2 toques y no repetir zona consecutiva."
+ },
+ "adaptacion": "Infantil: 32 × 32 m. Alevín: 28 × 28 m y sin límite de toques. Cadete: 36 × 36 m a 1-2 toques.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:4+ 4 | entrada 51",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 25"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: 4:4 + 4 comodines; campo en 4 zonas con un jugador de cada equipo y un comodín en cada una (texto cortado). (propuesta): medidas, restricciones, puntuación, series, variantes y adaptación. Texto de la base cortado (140 caracteres) y gráfico original no visto: reglas interpretadas.",
+ "diagrama": {
+  "field": [
+   32,
+   32
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 34,
+   "ymin": -2,
+   "ymax": 34
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    32,
+    0
+   ],
+   [
+    32,
+    32
+   ],
+   [
+    0,
+    32
+   ]
+  ],
+  "tag": "32 × 32 m",
+  "lines": [
+   [
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     32
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     16
+    ],
+    [
+     32,
+     16
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 6,
+    "f": [
+     16,
+     16
+    ],
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 6,
+    "f": [
+     16,
+     16
+    ]
+   },
+   {
+    "r": "C",
+    "x": 8,
+    "y": 12,
+    "f": [
+     16,
+     16
+    ]
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 6,
+    "f": [
+     16,
+     16
+    ]
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 6,
+    "f": [
+     16,
+     16
+    ]
+   },
+   {
+    "r": "C",
+    "x": 24,
+    "y": 12,
+    "f": [
+     16,
+     16
+    ]
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 22,
+    "f": [
+     16,
+     16
+    ]
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 22,
+    "f": [
+     16,
+     16
+    ]
+   },
+   {
+    "r": "C",
+    "x": 8,
+    "y": 28,
+    "f": [
+     16,
+     16
+    ]
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 22,
+    "f": [
+     16,
+     16
+    ]
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 22,
+    "f": [
+     16,
+     16
+    ]
+   },
+   {
+    "r": "C",
+    "x": 24,
+    "y": 28,
+    "f": [
+     16,
+     16
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     6
+    ],
+    "b": [
+     24,
+     6
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     27,
+     6
+    ],
+    "b": [
+     24,
+     24
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     24,
+     24
+    ],
+    "b": [
+     8,
+     24
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5
+   }
+  ]
+ }
+}

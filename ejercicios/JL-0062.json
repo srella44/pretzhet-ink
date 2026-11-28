@@ -1,0 +1,249 @@
+{
+ "id": "JL-0062",
+ "bloque": "Superioridades",
+ "titulo": "Superioridad 8v4: 3 zonas",
+ "formato": "8v4",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "12 jug.",
+ "espacio": "36 × 22 m",
+ "duracion": "18 min",
+ "series": "4 rondas de 4 min con 1 min de pausa; cada ronda cambian los 4 defensores.",
+ "objetivo": "Mantener la posesión en superioridad (4 contra 2) y cambiar de zona con pase por alto. Cómo explicarlo: «en tu zona sois 4 contra 2: pasad y, cuando haya hueco, cambiad de zona con un pase elevado». Errores típicos: pase raso por el centro, pase elevado sin dirección. Observar: tiempo de espera y calidad del pase por alto.",
+ "montaje": "Campo de 36 × 22 m: 2 laterales de 14 × 22 m y una central de 8 × 22 m (rayada, no se juega). En cada lateral, 4 atacantes (amarillos izquierda, rojos derecha) y 2 defensores azules.",
+ "juego": "En cada lateral, 4v2 a 2 toques; con hueco, pase por alto al otro lateral. Quien roba cambia con quien falló; si cae en la central, saca el otro.",
+ "punto": "6 pases en una zona + cambio por alto = 1 punto",
+ "consigna": "Pasa, espera el hueco y cambia por alto.",
+ "variantes": {
+  "facil": "El cambio puede ser raso por el lado.",
+  "dificil": "Los defensores pueden presionar a la vez en una zona."
+ },
+ "adaptacion": "Infantil: 36 × 22 m. Alevín: 30 × 20 m y cambio raso. Cadete: 40 × 24 m a 2 toques.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 8:4 | entrada 62",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 27"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: 8:4; 2 equipos de 4 atacan; campo en 3 zonas (2 laterales y 1 central en la que no puede jugarse el balón) (texto cortado). (propuesta): reparto 4+2 por lado, medidas, puntuación, relevo, series, variantes y adaptación. Texto de la base cortado (140 caracteres) y gráfico original no visto: reparto interpretado.",
+ "diagrama": {
+  "field": [
+   36,
+   22
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -2,
+   "ymax": 24
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    36,
+    22
+   ],
+   [
+    0,
+    22
+   ]
+  ],
+  "tag": "36 × 22 m",
+  "lines": [
+   [
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     22
+    ],
+    "6 5"
+   ],
+   [
+    [
+     22,
+     0
+    ],
+    [
+     22,
+     22
+    ],
+    "6 5"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     14,
+     0,
+     22,
+     22
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 5,
+    "f": [
+     8,
+     11
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 7,
+    "f": [
+     3,
+     5
+    ]
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 16,
+    "f": [
+     3,
+     5
+    ]
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 18,
+    "f": [
+     3,
+     5
+    ]
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 11,
+    "f": [
+     3,
+     5
+    ]
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 17,
+    "f": [
+     3,
+     5
+    ]
+   },
+   {
+    "r": "B",
+    "x": 25,
+    "y": 5,
+    "f": [
+     30,
+     11
+    ]
+   },
+   {
+    "r": "B",
+    "x": 32,
+    "y": 7,
+    "f": [
+     30,
+     11
+    ]
+   },
+   {
+    "r": "B",
+    "x": 26,
+    "y": 16,
+    "f": [
+     30,
+     11
+    ]
+   },
+   {
+    "r": "B",
+    "x": 33,
+    "y": 18,
+    "f": [
+     30,
+     11
+    ]
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 11,
+    "f": [
+     33,
+     7
+    ]
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 17,
+    "f": [
+     33,
+     7
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     5
+    ],
+    "b": [
+     10,
+     7
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     10,
+     7
+    ],
+    "b": [
+     32,
+     7
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    18,
+    1.2,
+    "CENTRO",
+    "middle"
+   ]
+  ]
+ }
+}

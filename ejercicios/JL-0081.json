@@ -1,0 +1,228 @@
+{
+ "id": "JL-0081",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Juego 5v5: cuatro zonas",
+ "formato": "5v5",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug.",
+ "espacio": "36 × 24 m",
+ "duracion": "24 min",
+ "series": "4 partidos de 5 min con 1 min de pausa.",
+ "objetivo": "Moverse por todo el campo sin quedarse en una zona. Cómo explicarlo: «cuatro pases como máximo y cambiad de zona: buscad siempre el espacio libre». Errores típicos: amontonarse, contar mal los pases, pase lateral sin sentido. Observar: cambio de zona, cambio de ritmo y ayudas.",
+ "montaje": "Campo de 36 × 24 m en 4 zonas de 18 × 12 m. 5 amarillos contra 5 azules, libres.",
+ "juego": "No se pueden dar más de 4 pases seguidos dentro de la misma zona: antes del 5.º hay que pasar o conducir a otra zona; si no, lo pierde.",
+ "punto": "1 punto cada vez que el equipo recorre las 4 zonas sin perder",
+ "consigna": "Cuatro pases y cambia de zona.",
+ "variantes": {
+  "facil": "Máximo 6 pases en cada zona.",
+  "dificil": "Máximo 3 pases en cada zona y no repetir zona consecutiva."
+ },
+ "adaptacion": "Infantil: 36 × 24 m. Alevín: 30 × 20 m. Cadete: 40 × 28 m con máximo 3 pases.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 5:5 | entrada 81",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 30"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: 5:5; campo en 4 zonas; al equipo en posesión se le prohíbe dar más de 4 pases en el interior de una zona (texto cortado). (propuesta): reparto en cuadrantes, medidas, castigo, puntuación, series, variantes y adaptación. Texto de la base cortado (140 caracteres) y gráfico original no visto: regla interpretada.",
+ "diagrama": {
+  "field": [
+   36,
+   24
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -2,
+   "ymax": 26
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    36,
+    24
+   ],
+   [
+    0,
+    24
+   ]
+  ],
+  "tag": "36 × 24 m",
+  "lines": [
+   [
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     24
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     12
+    ],
+    [
+     36,
+     12
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5.8,
+    "y": 6,
+    "f": [
+     14.5,
+     8
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14.5,
+    "y": 8,
+    "f": [
+     5.8,
+     6
+    ]
+   },
+   {
+    "r": "A",
+    "x": 10.15,
+    "y": 18,
+    "f": [
+     5.8,
+     6
+    ]
+   },
+   {
+    "r": "A",
+    "x": 20.3,
+    "y": 18,
+    "f": [
+     5.8,
+     6
+    ]
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 7,
+    "f": [
+     5.8,
+     6
+    ]
+   },
+   {
+    "r": "D",
+    "x": 11.6,
+    "y": 5,
+    "f": [
+     5.8,
+     6
+    ]
+   },
+   {
+    "r": "D",
+    "x": 17.4,
+    "y": 14,
+    "f": [
+     5.8,
+     6
+    ]
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 16,
+    "f": [
+     5.8,
+     6
+    ]
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 19,
+    "f": [
+     5.8,
+     6
+    ]
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 5,
+    "f": [
+     5.8,
+     6
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5.8,
+     6
+    ],
+    "b": [
+     14.5,
+     8
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     14.5,
+     8
+    ],
+    "b": [
+     20.3,
+     18
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     20.3,
+     18
+    ],
+    "b": [
+     33,
+     18
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.4
+   }
+  ]
+ }
+}

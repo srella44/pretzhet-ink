@@ -1,0 +1,268 @@
+{
+ "id": "JL-0105",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Juego 5v5: zona de remate",
+ "formato": "5v5",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug.",
+ "espacio": "40 × 26 m",
+ "duracion": "24 min",
+ "series": "4 partidos de 5 min con 1 min de pausa; cada partido cambian los campos.",
+ "objetivo": "Llegar con un jugador solo a la zona de finalización y rematar. Cómo explicarlo: «un compañero entra solo en la zona, recibe y dispara: moved el balón para liberarlo». Errores típicos: entrar sin que te pasen, finalizar con prisa, defensas sin cerrar la zona. Observar: desmarque de ruptura y decisión.",
+ "montaje": "Campo de 40 × 26 m con zona de remate de 12 × 14 m delante de cada mini portería (3 × 2 m). 5 amarillos contra 5 azules; sin porteros. Cada equipo ataca una portería.",
+ "juego": "El equipo con balón solo puede rematar tras recibir dentro de la zona rival; como mucho 2 defensores dentro.",
+ "punto": "Gol tras recepción en la zona = 2 puntos; sin entrar, anulado",
+ "consigna": "Entra libre y remata.",
+ "variantes": {
+  "facil": "Se puede finalizar desde la entrada de la zona.",
+  "dificil": "Máximo 3 toques desde que se recibe en la zona hasta el remate."
+ },
+ "adaptacion": "Infantil: 40 × 26 m. Alevín: 32 × 22 m. Cadete: 44 × 30 m con porterías de 4 m.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 5:5 | entrada 105",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 34"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: 5:5; cada equipo ataca y defiende una zona marcada; para finalizar un jugador tiene que [entrar en la zona] (texto cortado). (propuesta): mini porterías, medidas, límite de defensores, puntuación, series, variantes y adaptación. Texto de la base cortado (140 caracteres) y gráfico original no visto: regla interpretada.",
+ "diagrama": {
+  "field": [
+   40,
+   26
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 42.5,
+   "ymin": -2,
+   "ymax": 28
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    40,
+    0
+   ],
+   [
+    40,
+    26
+   ],
+   [
+    0,
+    26
+   ]
+  ],
+  "tag": "40 × 26 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     28,
+     6,
+     40,
+     20
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     6,
+     12,
+     20
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     12,
+     6
+    ],
+    [
+     12,
+     20
+    ],
+    "6 5"
+   ],
+   [
+    [
+     28,
+     6
+    ],
+    [
+     28,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    13,
+    "L"
+   ],
+   [
+    40,
+    13,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 11.6,
+    "y": 13,
+    "f": [
+     21.75,
+     6
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 21.75,
+    "y": 6,
+    "f": [
+     11.6,
+     13
+    ]
+   },
+   {
+    "r": "A",
+    "x": 23.2,
+    "y": 20,
+    "f": [
+     11.6,
+     13
+    ]
+   },
+   {
+    "r": "A",
+    "x": 36.25,
+    "y": 10,
+    "f": [
+     11.6,
+     13
+    ]
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 15,
+    "f": [
+     11.6,
+     13
+    ]
+   },
+   {
+    "r": "D",
+    "x": 18.85,
+    "y": 12,
+    "f": [
+     11.6,
+     13
+    ]
+   },
+   {
+    "r": "D",
+    "x": 31.9,
+    "y": 8,
+    "f": [
+     11.6,
+     13
+    ]
+   },
+   {
+    "r": "D",
+    "x": 30.45,
+    "y": 18,
+    "f": [
+     11.6,
+     13
+    ]
+   },
+   {
+    "r": "D",
+    "x": 37,
+    "y": 11,
+    "f": [
+     11.6,
+     13
+    ]
+   },
+   {
+    "r": "D",
+    "x": 37,
+    "y": 18,
+    "f": [
+     11.6,
+     13
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11.6,
+     13
+    ],
+    "b": [
+     23.2,
+     20
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     23.2,
+     20
+    ],
+    "b": [
+     36.25,
+     10
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     36.25,
+     10
+    ],
+    "b": [
+     37,
+     15
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    34,
+    4.6,
+    "ZONA DE REMATE",
+    "middle"
+   ]
+  ]
+ }
+}
