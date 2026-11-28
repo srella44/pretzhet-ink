@@ -1,0 +1,439 @@
+{
+ "id": "JL-0135",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 4v4+4: esquinas",
+ "formato": "4v4+4",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "12 jug.",
+ "espacio": "24 × 24 m",
+ "duracion": "20 min",
+ "series": "4 series de 5 min sin descanso; cada serie rotan los comodines con 4 jugadores.",
+ "objetivo": "Mantener el balón en 4v4 con 4 defensores extra que cierran las esquinas, usando bien el centro y el cambio de orientación. Cómo explicarlo: «no te metas en las esquinas: busca al compañero libre en el centro y cambia el lado». Errores típicos: pases hacia la esquina, controles que te encajonan, no ofrecerse. Observar: ángulos y tiempo hasta el segundo pase.",
+ "montaje": "Campo de 24 × 24 m con zona de 3 × 3 m en cada esquina. 4 amarillos con balón contra 4 azules. 4 comodines, uno por esquina, ayudan a quien defiende sin salir.",
+ "juego": "Los amarillos juegan a 2 toques. Los azules presionan y los comodines cortan pases en su esquina. Si roban, se invierten los roles.",
+ "punto": "1 punto por 6 pases; cambio por alto de lado, +1. Pérdida: cambian los roles.",
+ "consigna": "Juega al centro, no a la esquina.",
+ "variantes": {
+  "facil": "Los comodines no pueden tocar el balón; solo marcan.",
+  "dificil": "A 1 toque y 8 pases por punto."
+ },
+ "adaptacion": "Alevín: 26 × 26 m. Infantil: 24 × 24 m. Cadete: 22 × 22 m con 1 toque.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:4 + 4 | entrada 135",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 39"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: 4:4 + 4 comodines que van con el equipo que defiende, situados en las 4 esquinas del campo, «no pudiendo intr[oducirse…]» (texto cortado). (propuesta): zonas de 3 × 3 m, que no salgan, puntuación, rotaciones, series, variantes y adaptación. Texto de la base cortado (140 caracteres) y gráfico original no visto: regla interpretada.",
+ "diagrama": {
+  "field": [
+   24,
+   24
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 26.5,
+   "ymin": -2.5,
+   "ymax": 26.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    24,
+    0
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    0,
+    24
+   ]
+  ],
+  "tag": "24 × 24 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 19,
+    "f": [
+     5,
+     8
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 5,
+    "f": [
+     5,
+     19
+    ]
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 8,
+    "f": [
+     19,
+     5
+    ]
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 17,
+    "f": [
+     5,
+     19
+    ]
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 14,
+    "f": [
+     5,
+     19
+    ]
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 8,
+    "f": [
+     19,
+     5
+    ]
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 13,
+    "f": [
+     19,
+     17
+    ]
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 18,
+    "f": [
+     5,
+     19
+    ]
+   },
+   {
+    "r": "C",
+    "x": 1.5,
+    "y": 1.5,
+    "f": [
+     12,
+     12
+    ]
+   },
+   {
+    "r": "C",
+    "x": 22.5,
+    "y": 1.5,
+    "f": [
+     12,
+     12
+    ]
+   },
+   {
+    "r": "C",
+    "x": 1.5,
+    "y": 22.5,
+    "f": [
+     12,
+     12
+    ]
+   },
+   {
+    "r": "C",
+    "x": 22.5,
+    "y": 22.5,
+    "f": [
+     12,
+     12
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     19
+    ],
+    "b": [
+     5,
+     8
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     5,
+     8
+    ],
+    "b": [
+     19,
+     5
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     19,
+     5
+    ],
+    "b": [
+     19,
+     17
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    "0"
+   ],
+   [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     3
+    ],
+    "0"
+   ],
+   [
+    [
+     3,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    "0"
+   ],
+   [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     0
+    ],
+    "0"
+   ],
+   [
+    [
+     21,
+     0
+    ],
+    [
+     24,
+     0
+    ],
+    "0"
+   ],
+   [
+    [
+     24,
+     0
+    ],
+    [
+     24,
+     3
+    ],
+    "0"
+   ],
+   [
+    [
+     24,
+     3
+    ],
+    [
+     21,
+     3
+    ],
+    "0"
+   ],
+   [
+    [
+     21,
+     3
+    ],
+    [
+     21,
+     0
+    ],
+    "0"
+   ],
+   [
+    [
+     0,
+     21
+    ],
+    [
+     3,
+     21
+    ],
+    "0"
+   ],
+   [
+    [
+     3,
+     21
+    ],
+    [
+     3,
+     24
+    ],
+    "0"
+   ],
+   [
+    [
+     3,
+     24
+    ],
+    [
+     0,
+     24
+    ],
+    "0"
+   ],
+   [
+    [
+     0,
+     24
+    ],
+    [
+     0,
+     21
+    ],
+    "0"
+   ],
+   [
+    [
+     21,
+     21
+    ],
+    [
+     24,
+     21
+    ],
+    "0"
+   ],
+   [
+    [
+     24,
+     21
+    ],
+    [
+     24,
+     24
+    ],
+    "0"
+   ],
+   [
+    [
+     24,
+     24
+    ],
+    [
+     21,
+     24
+    ],
+    "0"
+   ],
+   [
+    [
+     21,
+     24
+    ],
+    [
+     21,
+     21
+    ],
+    "0"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     3,
+     3
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     21,
+     0,
+     24,
+     3
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     21,
+     3,
+     24
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     21,
+     21,
+     24,
+     24
+    ]
+   }
+  ],
+  "labels": []
+ }
+}

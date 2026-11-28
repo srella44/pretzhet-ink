@@ -1,0 +1,328 @@
+{
+ "id": "JL-0164",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 4v4+2: dos zonas de gol",
+ "formato": "4v4+2",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "10 jug.",
+ "espacio": "36 × 24 m",
+ "duracion": "20 min",
+ "series": "4 series de 5 min con 1 min de pausa; los comodines cambian cada 2 min con 2 jugadores (1 de cada equipo).",
+ "objetivo": "Progresar hacia una zona de finalización y proteger la propia con ayuda de los comodines. Cómo explicarlo: «ataca la zona rival con un pase al que llega solo; al perder, vuelve a cerrar la tuya». Errores típicos: pasar al jugador marcado, no volver tras perder, comodines fuera de sitio. Observar: transición ataque-defensa y desmarque.",
+ "montaje": "Campo de 36 × 24 m con una zona de 6 × 16 m en cada fondo. Cada equipo defiende la suya y ataca la contraria: 4 amarillos contra 4 azules y 2 comodines.",
+ "juego": "Se puntúa recibiendo y controlando dentro de la zona rival un pase de un compañero. Si roban, se invierten los roles.",
+ "punto": "1 punto por control en la zona rival; 2 si hubo 5 pases antes. Si pierden, cambian.",
+ "consigna": "Llega solo a la zona.",
+ "variantes": {
+  "facil": "Los defensores no entran en su zona.",
+  "dificil": "Control en la zona a 1 toque y comodines pueden robar."
+ },
+ "adaptacion": "Alevín: 32 × 22 m con zonas de 5 × 14 m. Infantil: 36 × 24 m. Cadete: 40 × 26 m con zonas de 6 × 18 m.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:4 + 2 | entrada 164",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 44"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: 4:4 + 2 comodines que van con el equipo que defiende; cada 2 min se cambia a los comodines; cada equipo ataca y defiende una zona marcada (texto cortado). (propuesta): forma de puntuar en la zona, medidas, rotación, series, variantes y adaptación. Texto de la base cortado (140 caracteres) y gráfico original no visto: regla interpretada.",
+ "diagrama": {
+  "field": [
+   36,
+   24
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 38.5,
+   "ymin": -2.5,
+   "ymax": 26.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    36,
+    24
+   ],
+   [
+    0,
+    24
+   ]
+  ],
+  "tag": "36 × 24 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 10,
+    "y": 14,
+    "f": [
+     31,
+     12
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 7,
+    "f": [
+     10,
+     14
+    ]
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 17,
+    "f": [
+     18,
+     7
+    ]
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 10,
+    "f": [
+     26,
+     17
+    ]
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 12,
+    "f": [
+     10,
+     14
+    ]
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 10,
+    "f": [
+     18,
+     7
+    ]
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 14,
+    "f": [
+     26,
+     17
+    ]
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 16,
+    "f": [
+     33,
+     10
+    ]
+   },
+   {
+    "r": "C",
+    "x": 24,
+    "y": 6,
+    "f": [
+     18,
+     7
+    ]
+   },
+   {
+    "r": "C",
+    "x": 21,
+    "y": 18,
+    "f": [
+     26,
+     17
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10,
+     14
+    ],
+    "b": [
+     18,
+     7
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     7
+    ],
+    "b": [
+     26,
+     17
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.4,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     17
+    ],
+    "b": [
+     33,
+     10
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    "0"
+   ],
+   [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     20
+    ],
+    "0"
+   ],
+   [
+    [
+     6,
+     20
+    ],
+    [
+     0,
+     20
+    ],
+    "0"
+   ],
+   [
+    [
+     0,
+     20
+    ],
+    [
+     0,
+     4
+    ],
+    "0"
+   ],
+   [
+    [
+     30,
+     4
+    ],
+    [
+     36,
+     4
+    ],
+    "0"
+   ],
+   [
+    [
+     36,
+     4
+    ],
+    [
+     36,
+     20
+    ],
+    "0"
+   ],
+   [
+    [
+     36,
+     20
+    ],
+    [
+     30,
+     20
+    ],
+    "0"
+   ],
+   [
+    [
+     30,
+     20
+    ],
+    [
+     30,
+     4
+    ],
+    "0"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     4,
+     6,
+     20
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     30,
+     4,
+     36,
+     20
+    ]
+   }
+  ],
+  "labels": [
+   [
+    3,
+    2.4,
+    "ZONA AMARILLA",
+    "middle"
+   ],
+   [
+    33,
+    2.4,
+    "ZONA AZUL",
+    "middle"
+   ]
+  ]
+ }
+}
