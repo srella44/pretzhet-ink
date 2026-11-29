@@ -1,0 +1,158 @@
+{
+ "id": "TLC-0230",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 3v3+3 y tiro",
+ "formato": "3v3+3",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "9 jug.",
+ "espacio": "26 × 26 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; los apoyos y los equipos rotan cada serie.",
+ "objetivo": "Circular con intención entre jugadores interiores y exteriores para acabar a portería usando 2 comodines distintos. Cómo explicarlo: «dentro, fuera, dentro y tiro». Errores típicos: pasar solo al exterior, olvidar el pase interior obligatorio, tiro precipitado. Qué observar: tercer hombre y calidad del último pase.",
+ "montaje": "Cuadrado de 26 × 26 m con miniportería de 3 m arriba. 3 amarillos y 3 azules dentro; 3 comodines blancos fuera (izquierda, derecha y abajo) con el equipo que tiene el balón.",
+ "juego": "6v3: tras pasar a un comodín hace falta 1 pase interior antes de volver a uno. Se puede tirar tras 8 pases con 2 comodines distintos. Si roban, cambia el equipo atacante.",
+ "punto": "Gol: 2 puntos. 8 pases con 2 comodines sin tiro: 1 punto.",
+ "consigna": "Dentro, fuera, dentro y tiro.",
+ "variantes": {
+  "facil": "Tirar tras 6 pases y 1 solo comodín (propuesta).",
+  "dificil": "2 toques y 10 s para tirar tras el segundo comodín."
+ },
+ "adaptacion": "Alevín: 22 × 22 m y 6 pases. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Arteta)",
+  "titulo_original": "ARTETA,POSESIÓN 3X3+3",
+  "ref": "toplidercoach.com/artetaposesion-3x33/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): 26 × 26 m (la fuente da 30 × 30), 8 pases, puntuación y que el portero sea opcional (la fuente propone portero real o miniporterías en variantes).",
+ "diagrama": {
+  "field": [
+   26,
+   26
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 30,
+   "ymin": -3,
+   "ymax": 30
+  },
+  "tag": "3v3+3 · 26 × 26 m",
+  "porterias": [
+   {
+    "x": 13,
+    "y": 0,
+    "lado": "T",
+    "ancho": 3.5
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 21,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 16.5,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 10.5,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": -2,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 28,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 13,
+    "y": 28,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     8
+    ],
+    "b": [
+     -2,
+     12
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     -2,
+     12
+    ],
+    "b": [
+     13,
+     21
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     13,
+     21
+    ],
+    "b": [
+     13,
+     1
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.3,
+    "n": 3
+   }
+  ]
+ }
+}

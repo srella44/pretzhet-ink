@@ -1,0 +1,190 @@
+{
+ "id": "TLC-0268",
+ "bloque": "Rondos",
+ "titulo": "Rondo triple 4v2",
+ "formato": "4v2",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "3 × 12 × 12 m",
+ "duracion": "16 min",
+ "series": "3 series de 5 min; rotan los equipos al llegar a 8 robos.",
+ "objetivo": "Cambiar de espacio rápido manteniendo 4v2, con 2v1 momentáneos en los demás. Cómo explicarlo: «cambias de cuadrado y vuelve el 4v2». Errores típicos: llegar tarde al nuevo cuadrado, dejar a un compañero solo, defensores que no saltan. Qué observar: orientación corporal y reacción en el 2v1 momentáneo.",
+ "montaje": "3 cuadrados contiguos de 12 × 12 m. Central: 4 amarillos y 2 azules. Cada lateral: 2 amarillos y 1 azul.",
+ "juego": "Los amarillos del central juegan 4v2. Al pasar a un lateral, los 2 de allí y 2 que corren forman 4v2; un azul salta y el otro se queda en el 2v1. Se cuentan los robos azules.",
+ "punto": "Cada robo azul: 1 punto. A 8 robos, cambio de equipos.",
+ "consigna": "Cambia de cuadrado y vuelve el 4v2.",
+ "variantes": {
+  "facil": "4v3 en el cuadrado de juego (propuesta).",
+  "dificil": "A 2 toques y cambio solo tras 5 pases."
+ },
+ "adaptacion": "Alevín: 3 cuadrados de 10 × 10 m. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Nagelsmann)",
+  "titulo_original": "NAGELSMANN, RONDO TRIPLE",
+  "ref": "toplidercoach.com/nagelsmann-rondo-triple/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): 3 cuadrados de 12 × 12 m (la fuente da 30 × 30 en total), el reparto de los azules y 8 robos (la fuente dice «por ejemplo, 8»).",
+ "diagrama": {
+  "field": [
+   36,
+   12
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -2,
+   "ymax": 14
+  },
+  "tag": "4v2 · 3 × 12 × 12 m",
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     12
+    ]
+   ],
+   [
+    [
+     24,
+     0
+    ],
+    [
+     24,
+     12
+    ]
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 14.5,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 14.5,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5.5,
+    "y": 6.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 6.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     22,
+     3.5
+    ],
+    "b": [
+     29,
+     3
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     22,
+     10
+    ],
+    "b": [
+     27,
+     9
+    ],
+    "k": "run",
+    "s0": 6,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     8
+    ],
+    "b": [
+     26,
+     6
+    ],
+    "k": "run",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

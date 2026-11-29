@@ -1,0 +1,194 @@
+{
+ "id": "TLC-0225",
+ "bloque": "Rondos",
+ "titulo": "Rondo 7v2 y pared",
+ "formato": "7v2",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug. + portero",
+ "espacio": "40 × 24 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; rotan los 3 equipos de 4.",
+ "objetivo": "Conservar en superioridad y activar una pared para progresar y finalizar sin oposición. Cómo explicarlo: «haces la pared y rematas». Errores típicos: pared con mala orientación, pase sin intención, remate sin preparar. Qué observar: decisión colectiva del momento de la pared y calidad del remate.",
+ "montaje": "Campo de 40 × 24 m en 2 zonas: rondo (20 × 24) y remate con portería de 7 m y portero. 4 amarillos y 3 comodines blancos en el rondo y 1 comodín de pared en la zona 2, contra 2 azules (otros 2 esperan).",
+ "juego": "Los 7 hacen 5 pases seguidos (7v2). Entonces un amarillo juega pared con el comodín de la zona 2, recibe en carrera y remata sin oposición. Rotan los equipos.",
+ "punto": "Gol: 2 puntos. Balón robado en el rondo: 1 punto azul.",
+ "consigna": "Pared y remate.",
+ "variantes": {
+  "facil": "4 pases y pared con el comodín que escoge el jugador (propuesta).",
+  "dificil": "Defensor en la zona de remate tras 3 fallos."
+ },
+ "adaptacion": "Alevín: 7v3 y 6 m de portería. Infantil: tal cual. Cadete: 2 toques en el rondo.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Xabi Alonso)",
+  "titulo_original": "XABI ALONSO, RONDO + FINALIZACIÓN",
+  "ref": "toplidercoach.com/xabi-alonso-rondo-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas, quién espera, 5 pases (la fuente dice «por ejemplo, 5»), 3 comodines en el rondo + 1 de pared y puntuación.",
+ "diagrama": {
+  "field": [
+   40,
+   24
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 44,
+   "ymin": -1.5,
+   "ymax": 25.5
+  },
+  "tag": "7v2 · 40 × 24 m",
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     24
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 12,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 10,
+    "y": 2,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 2,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 18,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 28,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     17,
+     19
+    ],
+    "b": [
+     28,
+     10
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     17,
+     19
+    ],
+    "b": [
+     32,
+     14
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     28,
+     10
+    ],
+    "b": [
+     32,
+     14
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     32,
+     14
+    ],
+    "b": [
+     39.5,
+     12
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 4,
+    "side": 1,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "id": "TLC-0251",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 4v4+4",
+ "formato": "4v4+4",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; rotan los comodines con los jugadores de dentro.",
+ "objetivo": "Mantener el balón y, tras recuperar, girar el juego con rapidez hacia el comodín más lejano para salir de la zona de presión. Cómo explicarlo: «recuperas y cambias de lado». Errores típicos: pasar al comodín cercano, precipitar el giro, comodines sin ajustar. Qué observar: lectura de la zona libre y reorganización tras pérdida.",
+ "montaje": "Rectángulo de 30 × 20 m. Dentro: 4 amarillos y 4 azules. Fuera: 2 comodines amarillos en los lados cortos y 2 azules en los largos, solo a favor de su equipo.",
+ "juego": "4v4 con comodines. Tras usar uno, 1 pase interior antes de otro. Tras robar, 3 pases como máximo para llegar al comodín más lejano del robo. 8 pases: 1 punto.",
+ "punto": "8 pases: 1 punto. Giro con éxito (comodín lejano en 3 pases): 2 puntos.",
+ "consigna": "Recupera y gira.",
+ "variantes": {
+  "facil": "5 pases para el punto y 5 pases para el giro (propuesta).",
+  "dificil": "2 toques y 6 s para completar el giro."
+ },
+ "adaptacion": "Alevín: 24 × 16 m. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Arne Slot)",
+  "titulo_original": "ARNE SLOT, POSESIÓN 6X6",
+  "ref": "toplidercoach.com/arne-slot-posesion-6x6/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): 30 × 20 m (la fuente da 40 × 20), 12 jugadores (6v6 del título; la base indica 10), 8 pases y puntuación; qué lados ocupa cada equipo de comodines.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 33.5,
+   "ymin": -3.5,
+   "ymax": 23.5
+  },
+  "tag": "4v4+4 · 30 × 20 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 14.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": -2,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": -2,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 22,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     5
+    ],
+    "b": [
+     -2,
+     10
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     -2,
+     10
+    ],
+    "b": [
+     8,
+     16
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     8,
+     16
+    ],
+    "b": [
+     32,
+     10
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.35,
+    "n": 3
+   }
+  ]
+ }
+}

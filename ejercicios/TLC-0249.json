@@ -1,0 +1,169 @@
+{
+ "id": "TLC-0249",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión tricolor",
+ "formato": "5v2+3",
+ "edad": "12–13 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "15 min",
+ "series": "4 series de 4 min; rotan los 3 equipos de 3.",
+ "objetivo": "Movilidad de los interiores y asociación rápida para crear y aprovechar superioridades, con un sector de espera para el cambio. Cómo explicarlo: «cerca del balón, cortos y rápidos». Errores típicos: interiores que tapan líneas de pase, no cambiar de sector tras el robo, defensas que no coordinan. Qué observar: distancias de apoyo y temporización defensiva.",
+ "montaje": "Campo de 30 × 20 m en 2 sectores. 3 equipos de 3 y 1 comodín. Sector 1: 2 amarillos, 2 rojos de apoyo en los lados, comodín y 2 azules. Sector 2: 1 amarillo, 1 azul y 1 rojo esperan.",
+ "juego": "5v2 con apoyos a 2 toques. Si roban los azules, juegan al sector 2 y los que perdieron pasan allí a defender. Se rota cada robo o cada 2 min.",
+ "punto": "Robo: 1 punto. 8 pases con un apoyo: 1 punto.",
+ "consigna": "Corto y rápido, y cambia de sector.",
+ "variantes": {
+  "facil": "Los apoyos a 3 toques y sin cambio de sector (propuesta).",
+  "dificil": "Cada sector con 4 toques y paso obligatorio entre sectores."
+ },
+ "adaptacion": "Benjamín: 24 × 16 m. Alevín: tal cual. Infantil: 1 toque en los apoyos.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Luis de la Fuente)",
+  "titulo_original": "LUIS DE LA FUENTE,POSESIÓN TRICOLOR",
+  "ref": "toplidercoach.com/luis-de-la-fuenteposesion-tricolor/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (12–13 años). (propuesta): quién ocupa cada sector, los apoyos como parte del tercer equipo, la rotación y la puntuación (la fuente solo dice «roles cambian al perder» o «equipo defensor permanece»).",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 31.5,
+   "ymin": -3.5,
+   "ymax": 23.5
+  },
+  "tag": "5v2+3 · 30 × 20 m",
+  "lines": [
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 7,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 5,
+    "y": -1.5,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": 12,
+    "y": 21.5,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     6
+    ],
+    "b": [
+     7,
+     10
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     7,
+     10
+    ],
+    "b": [
+     11,
+     13
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     11,
+     13
+    ],
+    "b": [
+     12,
+     21.5
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

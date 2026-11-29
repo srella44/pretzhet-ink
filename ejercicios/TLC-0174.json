@@ -1,0 +1,174 @@
+{
+ "id": "TLC-0174",
+ "bloque": "Rondos",
+ "titulo": "Rondo 4 espacios",
+ "formato": "4v3",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "15 min",
+ "series": "3 series de 5 min; rotan los equipos al acabar cada serie.",
+ "objetivo": "Mantener el balón y moverse como bloque al cambiar de cuadrado, limitando quién puede acudir. Cómo explicarlo: «solo caben 4 atacantes y 3 defensores en cada cuadrado». Errores típicos: acudir 5 al mismo cuadrado, no vaciar el cuadrado que se deja, defensores que no saltan. Qué observar: lectura de cuándo pasar al siguiente cuadrado y orden de los apoyos.",
+ "montaje": "Campo de 30 × 30 m en 4 cuadrados de 15 × 15. Arriba izquierda: 4 amarillos y 3 azules con balón. En 2 cuadrados espera 1 amarillo; en los otros 3, 1 azul.",
+ "juego": "Con 4 pases, los amarillos pasan a un compañero libre de otro cuadrado. Allí entran como máximo 4 amarillos y 3 azules (el que estaba y 2 que saltan); el resto no cruza.",
+ "punto": "Cambio con 4 pases en el nuevo cuadrado: 1 punto. Robo azul: 1 punto.",
+ "consigna": "Máximo 4 y 3 por cuadrado.",
+ "variantes": {
+  "facil": "4v3 sin límite de azules que salten (propuesta).",
+  "dificil": "3 pases por cuadrado a 2 toques; el cuarto cuadrado queda vacío."
+ },
+ "adaptacion": "Alevín: 12 × 12 m por cuadrado. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Cristian Chivu)",
+  "titulo_original": "CRISTIAN CHIVU, RONDO 4 ESPACIOS",
+  "ref": "toplidercoach.com/cristian-chivu-rondo-4-espacios/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas de los 4 cuadrados, quién espera en cada uno, 4 pases y puntuación (la fuente solo dice que gana punto el defensor que roba y el atacante que progresa y mantiene).",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 31.5,
+   "ymin": -1.5,
+   "ymax": 31.5
+  },
+  "tag": "4v3 · 30 × 30 m",
+  "lines": [
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     30
+    ]
+   ],
+   [
+    [
+     0,
+     15
+    ],
+    [
+     30,
+     15
+    ]
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 2.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9.5,
+    "y": 9.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 4.5,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 3.5,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26.5,
+    "y": 25,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12.5,
+     12.5
+    ],
+    "b": [
+     8,
+     22
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     9.5,
+     9.5
+    ],
+    "b": [
+     10.5,
+     19
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

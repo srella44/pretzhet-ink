@@ -1,0 +1,204 @@
+{
+ "id": "TLC-0191",
+ "bloque": "Rondos",
+ "titulo": "Rondo físico-técnico",
+ "formato": "8v2+2",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "20 × 20 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; entran otros 2 defensores en cada serie y ahí rotan los roles.",
+ "objetivo": "Rondo con transiciones y finalización con una carga física antes de presionar. Cómo explicarlo: «llegas cansado y decides igual». Errores típicos: finalizar sin la secuencia, no cerrar tras la acción física, atacantes parados al robar. Qué observar: decisiones bajo cansancio y velocidad del contraataque.",
+ "montaje": "Cuadrado de 20 × 20 m con una miniportería en cada lado. 8 amarillos dentro con balón. 2 azules salen de 2 esquinas opuestas tras un sprint de 8 m con un cono y 2 azules más esperan fuera.",
+ "juego": "Los azules entran a presionar tras el sprint. Con 8 pases, los amarillos pueden tirar a cualquier miniportería. Si los azules roban, contraatacan a las mismas porterías con 2 pases como máximo.",
+ "punto": "Gol amarillo tras 8 pases: 1 punto. Gol azul: 2 puntos.",
+ "consigna": "Corre, presiona, decide.",
+ "variantes": {
+  "facil": "6 pases y sin sprint (propuesta).",
+  "dificil": "10 pases para tirar y sprint de 15 m."
+ },
+ "adaptacion": "Alevín: 15 × 15 m, sin sprint. Infantil: tal cual. Cadete: 10 pases.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Ancelotti)",
+  "titulo_original": "ANCELOTTI,RONDO FÍSICO TÉCNICO",
+  "ref": "toplidercoach.com/ancelottirondo-fisico-tecnico/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): cuántos jugadores presionan a la vez (la fuente habla de 2 defensores en las esquinas y equipos de 8), el sprint con cono de 8 m, 8 pases y puntuación.",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "tag": "8v2+2 · 20 × 20 m",
+  "cones": [
+   [
+    1,
+    1
+   ],
+   [
+    19,
+    19
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    10,
+    "L"
+   ],
+   [
+    20,
+    10,
+    "R"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 10,
+    "y": 0,
+    "lado": "T",
+    "ancho": 3
+   },
+   {
+    "x": 10,
+    "y": 20,
+    "lado": "B",
+    "ancho": 3
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": -1.5,
+    "y": -1.5,
+    "f": 45
+   },
+   {
+    "r": "D",
+    "x": 21.5,
+    "y": 21.5,
+    "f": 225
+   },
+   {
+    "r": "D",
+    "x": 21.5,
+    "y": -1.5,
+    "f": 135
+   },
+   {
+    "r": "D",
+    "x": -1.5,
+    "y": 21.5,
+    "f": -45
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     6
+    ],
+    "b": [
+     8,
+     3
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     -1.5,
+     -1.5
+    ],
+    "b": [
+     6,
+     8
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     21.5,
+     21.5
+    ],
+    "b": [
+     15,
+     13
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

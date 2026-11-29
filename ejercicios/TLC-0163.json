@@ -1,0 +1,241 @@
+{
+ "id": "TLC-0163",
+ "bloque": "Rondos",
+ "titulo": "Rondo 5v3 y cambio",
+ "formato": "5v3",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; rotan los 3 defensores de la franja y los azules del cuadrado.",
+ "objetivo": "Conservar en superioridad para atraer a los defensores y cambiar de sector con un pase largo o interior sobre la franja. Cómo explicarlo: «atrae a un lado y cambia al otro». Errores típicos: cambiar sin atraer, pase flojo, no abrir el pasillo. Qué observar: momento del cambio, perfil del receptor y comunicación del apoyo exterior.",
+ "montaje": "Campo de 40 × 30 m: 2 cuadrados de 14 × 14 m y franja central de 12 m. Cuadrado derecho: 3 amarillos y 3 azules, más 2 amarillos de apoyo fuera. Franja: 3 azules. Cuadrado izquierdo: 1 amarillo.",
+ "juego": "Con 6 pases, los amarillos cambian de cuadrado pasando al amarillo libre sin que lo corten los 3 azules de la franja; 3 corren allí y se repite. Si roban, cambian los roles.",
+ "punto": "Cambio logrado: 1 punto. Balón robado: 1 punto azul.",
+ "consigna": "Atrae y cambia.",
+ "variantes": {
+  "facil": "Sin franja: un solo defensor en medio y 4 pases (propuesta).",
+  "dificil": "Franja de 3 defensores que pueden entrar al cuadrado; cambio a 1 toque."
+ },
+ "adaptacion": "Alevín: cuadrados de 12 × 12 m. Infantil: tal cual. Cadete: 6 pases.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Nicky Hayen)",
+  "titulo_original": "NICKY HAYEN RONDO 5X3",
+  "ref": "toplidercoach.com/nicky-hayen-rondo-5x3/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas de los cuadrados y la franja, 6 pases, quién corre al otro cuadrado tras el cambio, puntuación y rotaciones (la fuente solo habla de «número determinado de pases»).",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 41.5,
+   "ymin": -1.5,
+   "ymax": 31.5
+  },
+  "tag": "5v3 · 40 × 30 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     14,
+     8,
+     26,
+     22
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     8
+    ],
+    [
+     14,
+     8
+    ]
+   ],
+   [
+    [
+     14,
+     8
+    ],
+    [
+     14,
+     22
+    ]
+   ],
+   [
+    [
+     14,
+     22
+    ],
+    [
+     0,
+     22
+    ]
+   ],
+   [
+    [
+     26,
+     8
+    ],
+    [
+     40,
+     8
+    ]
+   ],
+   [
+    [
+     26,
+     8
+    ],
+    [
+     26,
+     22
+    ]
+   ],
+   [
+    [
+     26,
+     22
+    ],
+    [
+     40,
+     22
+    ]
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 28.5,
+    "y": 10.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 38,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 20.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 3,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 27,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 32.5,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 16.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29.5,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 20,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     33,
+     20.5
+    ],
+    "b": [
+     28.5,
+     10.5
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     28.5,
+     10.5
+    ],
+    "b": [
+     7,
+     15
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.4,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     15
+    ],
+    "b": [
+     24,
+     14
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

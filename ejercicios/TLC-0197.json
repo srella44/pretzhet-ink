@@ -1,0 +1,156 @@
+{
+ "id": "TLC-0197",
+ "bloque": "Rondos",
+ "titulo": "Rondo 6v2 y gol",
+ "formato": "6v2",
+ "edad": "12–13 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. por rondo",
+ "espacio": "20 × 20 m",
+ "duracion": "14 min",
+ "series": "5 series de 3 min; se cambia de rondo tras cada gol.",
+ "objetivo": "Conservar con una secuencia mínima de pases antes de poder marcar en superioridad, con presión coordinada de los 2 defensores. Cómo explicarlo: «sin 8 pases no hay gol». Errores típicos: tirar sin la secuencia, pases cortos y juntos, 2 defensores que no cierran. Qué observar: amplitud del 6v2 y presión por parejas.",
+ "montaje": "Cuadrado de 20 × 20 m con 2 miniporterías en lados opuestos. 6 amarillos en los bordes y 2 azules dentro. Con 16–24 jugadores, 2 o 3 rondos iguales.",
+ "juego": "Los amarillos hacen 8 pases seguidos y entonces pueden marcar. Tras el gol empieza otro rondo. Si los azules interceptan, el amarillo que perdió el balón cambia el puesto con el azul que lo robó.",
+ "punto": "Gol tras 8 pases: 1 punto. Pase interceptado: cambio de rol.",
+ "consigna": "Sin 8 pases no hay gol.",
+ "variantes": {
+  "facil": "6 pases para marcar y 3 toques (propuesta).",
+  "dificil": "10 pases a 2 toques; solo se cambia de rol tras 2 robos."
+ },
+ "adaptacion": "Alevín: 16 × 16 m y 6 pases. Infantil: tal cual. Cadete: 10 pases y 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Kompany)",
+  "titulo_original": "KOMPANY, RONDO 6X2 +GOL",
+  "ref": "toplidercoach.com/kompany-rondo-6x2-gol/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (12–13 años). (propuesta): medidas, material, 8 pases (la fuente dice «por ejemplo, 8»), 8 jugadores por rondo (la fuente da 22 en 3 espacios) y puntuación.",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "tag": "6v2 · 20 × 20 m",
+  "goals": [
+   [
+    0,
+    10,
+    "L"
+   ],
+   [
+    20,
+    10,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 2,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 12,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     3
+    ],
+    "b": [
+     10,
+     2
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     2
+    ],
+    "b": [
+     17,
+     4
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     17,
+     4
+    ],
+    "b": [
+     19.5,
+     10
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 4,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

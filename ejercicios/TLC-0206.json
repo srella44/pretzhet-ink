@@ -1,0 +1,186 @@
+{
+ "id": "TLC-0206",
+ "bloque": "Rondos",
+ "titulo": "Rondo posicional 2v2+1",
+ "formato": "2v2+1+4",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "13 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "15 min",
+ "series": "3 series de 5 min; rotan los comodines exteriores y el interior.",
+ "objetivo": "Mantener el balón en 2 zonas con 1 comodín interior y 4 comodines exteriores a un toque. Cómo explicarlo: «el comodín de dentro juega con quien tiene el balón». Errores típicos: comodines exteriores que paran el balón, no moverse en la zona sin balón, olvidar al comodín interior. Qué observar: movilidad y orientación de los receptores.",
+ "montaje": "Cuadrado de 30 × 30 m en 2 zonas de 15 × 30 m. Cada zona: 2 amarillos y 2 azules. 1 comodín blanco interior en las 2 zonas. 2 amarillos de apoyo en los lados largos y 2 azules en los cortos, a 1 toque.",
+ "juego": "Cada equipo juega 2v2 + comodín + apoyos, y el balón pasa de zona. 6 pases seguidos (con el comodín y los apoyos) valen 1 punto. Si pierden el balón, cambia la posesión. Los apoyos no entran.",
+ "punto": "6 pases seguidos: 1 punto. Con un apoyo exterior: 2 puntos.",
+ "consigna": "A un toque y mueve.",
+ "variantes": {
+  "facil": "4 pases para el punto y apoyos a 2 toques (propuesta).",
+  "dificil": "10 pases y comodín interior a 1 toque."
+ },
+ "adaptacion": "Alevín: 24 × 24 m y 4 pases. Infantil: tal cual. Cadete: 10 pases.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Kompany)",
+  "titulo_original": "KOMPANY, RONDO POSICIONAL",
+  "ref": "toplidercoach.com/kompany-rondo-posicional/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): quién ocupa cada banda (la fuente dice «horizontales» y «verticales»), 6 pases (la fuente da 6 o 10) y puntuación con apoyo exterior.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "2v2+1+4 · 30 × 30 m",
+  "lines": [
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     30
+    ]
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": -2,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 32,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": -2,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     8
+    ],
+    "b": [
+     8,
+     -2
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     8,
+     -2
+    ],
+    "b": [
+     15,
+     15
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     15,
+     15
+    ],
+    "b": [
+     10,
+     22
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "id": "TLC-0159",
+ "bloque": "Rondos",
+ "titulo": "Rondo 4 porterías",
+ "formato": "6+1v3",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug.",
+ "espacio": "20 × 20 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; tras cada serie rotan los 3 defensores.",
+ "objetivo": "Mantener el balón en superioridad y, al robar, finalizar rápido sin perder la presión. Cómo explicarlo: «si pierdes, ya defiendes». Errores típicos: juntarse todos en el centro, no abrir el campo, tardar en reaccionar tras perder. Qué observar: amplitud, perfil corporal y reacción en los 3 primeros segundos tras la pérdida.",
+ "montaje": "Cuadrado de 20 × 20 m con una miniportería en cada lado. 6 amarillos repartidos por los bordes, 1 comodín blanco que juega siempre con quien tiene el balón y 3 azules dentro.",
+ "juego": "Los amarillos y el comodín hacen 8 pases seguidos. Si los azules roban, tienen 5 s para marcar en cualquier miniportería. Tras punto o gol, el entrenador pone otro balón.",
+ "punto": "8 pases seguidos: 1 punto. Gol azul en 5 s: 1 punto.",
+ "consigna": "Si pierdes, reacciona ya.",
+ "variantes": {
+  "facil": "6 pases para el punto y 8 s para marcar tras robar (propuesta).",
+  "dificil": "A 2 toques y 5 s para finalizar; el comodín solo juega a 1 toque."
+ },
+ "adaptacion": "Alevín: 16 × 16 m y 6 pases. Infantil: 18 × 18 m. Cadete: tal cual.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Arteta)",
+  "titulo_original": "ARTETA RONDO 4 PORTERÍAS",
+  "ref": "toplidercoach.com/arteta-rondo-4-porterias/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas de los márgenes, 8 pases (la fuente da 8–10), 5 s para finalizar tras robar, reinicio con otro balón y rotación de defensores.",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 22,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "tag": "6+1v3 · 20 × 20 m",
+  "goals": [
+   [
+    0,
+    10,
+    "L"
+   ],
+   [
+    20,
+    10,
+    "R"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 10,
+    "y": 0,
+    "lado": "T",
+    "ancho": 3
+   },
+   {
+    "x": 10,
+    "y": 20,
+    "lado": "B",
+    "ancho": 3
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 3,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 16.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 17,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 16.5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 14,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 7.5,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11.5,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 13.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     3.5
+    ],
+    "b": [
+     10,
+     3
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     3
+    ],
+    "b": [
+     17,
+     16.5
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.45,
+    "n": 2
+   },
+   {
+    "a": [
+     11.5,
+     12.5
+    ],
+    "b": [
+     19.5,
+     10
+    ],
+    "k": "cond",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

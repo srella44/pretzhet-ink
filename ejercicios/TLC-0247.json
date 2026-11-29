@@ -1,0 +1,175 @@
+{
+ "id": "TLC-0247",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Salida y pase al punta",
+ "formato": "6v2+P",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "8 jug. + portero",
+ "espacio": "40 × 30 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; rotan los pasadores y el delantero.",
+ "objetivo": "Circular con ritmo desde el portero hasta dar un pase filtrado al delantero que se desmarca entre líneas o a la espalda. Cómo explicarlo: «sale, circula y encuentra al punta». Errores típicos: pase al delantero sin tiempo, delantero fuera de juego, circulación lenta. Qué observar: temporización del pase y movimientos del punta.",
+ "montaje": "Campo de 40 × 30 m con portero a un lado y miniportería de 5 m al otro. Amarillos: 2 centrales, 1 pivote, 2 interiores y 1 delantero, contra 2 azules que presionan.",
+ "juego": "El portero saca a un central. Circulan y buscan el pase al delantero; el entrenador dice quién puede darlo (interiores, laterales o cualquiera). El delantero se desmarca sin caer en fuera de juego y remata o descarga.",
+ "punto": "Pase al delantero: 1 punto. Gol del delantero: 2 puntos.",
+ "consigna": "Circula con ritmo y encuentra al punta.",
+ "variantes": {
+  "facil": "Sin defensores y 3 s de espera (propuesta).",
+  "dificil": "Defensores que presionan al poseedor y 6 pases como máximo."
+ },
+ "adaptacion": "Alevín: 32 × 24 m. Infantil: tal cual. Cadete: 4 toques como máximo.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Michel)",
+  "titulo_original": "MICHEL SANCHEZ POSESIÓN POSICIONAL Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/michel-sanchez-posesion-posicional-y-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas, 2 azules presionando (la fuente pone la oposición como variante), miniportería de 5 m, el reparto de roles, la puntuación y las rotaciones. Diagrama con el portero que saca.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -1.5,
+   "ymax": 31.5
+  },
+  "tag": "6v2+P · 40 × 30 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 15,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 40,
+    "y": 15,
+    "lado": "R",
+    "ancho": 5
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 17,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.5,
+     15
+    ],
+    "b": [
+     7,
+     7
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 7,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     7,
+     7
+    ],
+    "b": [
+     14,
+     15
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 7,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     15
+    ],
+    "b": [
+     22,
+     24
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     22,
+     24
+    ],
+    "b": [
+     34,
+     15
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

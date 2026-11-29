@@ -1,0 +1,176 @@
+{
+ "id": "TLC-0243",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión por zonas 5v5",
+ "formato": "5v5",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; rotan los 2 equipos.",
+ "objetivo": "Mantener el balón con propósito: llevarlo a zonas clave o enlazar una secuencia, con defensas que presionan y cubren. Cómo explicarlo: «no basta con conservar, hay que llegar». Errores típicos: circulación lenta, no atacar la zona libre, defensores atados a las zonas. Qué observar: decisión de zona y movilidad de los receptores.",
+ "montaje": "Campo de 40 × 30 m con 2 zonas rayadas de 6 × 12 m en los lados. 5 amarillos contra 5 azules y 1 balón. Los 2 equipos pueden puntuar en cualquiera de las 2 zonas (propuesta).",
+ "juego": "Gana 2 puntos el equipo que pasa a un compañero que recibe en carrera dentro de una zona rayada, sin marca. También 1 punto con 6 pases seguidos. Tras punto, saca el otro equipo.",
+ "punto": "Pase recibido en zona: 2 puntos. 6 pases: 1 punto.",
+ "consigna": "Pase a la zona, recibe en carrera.",
+ "variantes": {
+  "facil": "Zona de 10 × 14 m y 5 pases (propuesta).",
+  "dificil": "Receptores asignados y 8 pases seguidos."
+ },
+ "adaptacion": "Alevín: 32 × 24 m y 5 pases. Infantil: tal cual. Cadete: 8 pases.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Hansi Flick)",
+  "titulo_original": "HANSI FLICK, POSESIÓN ALCANZAR ESPACIOS",
+  "ref": "toplidercoach.com/hansi-flick-posesion-alcanzar-espacios/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): 40 × 30 m (la fuente da 40 × 40; se reduce para 14–15 años), medidas (la fuente solo dice «espacio medio o amplio»), tamaño y colocación de las zonas, 6 pases (la fuente da «por ejemplo, 6») y puntuación.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 41.5,
+   "ymin": -1.5,
+   "ymax": 31.5
+  },
+  "tag": "5v5 · 40 × 30 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     9,
+     6,
+     21
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     34,
+     9,
+     40,
+     21
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 22,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     5
+    ],
+    "b": [
+     19,
+     9
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     27,
+     24
+    ],
+    "b": [
+     36,
+     17
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     19,
+     9
+    ],
+    "b": [
+     36,
+     17
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

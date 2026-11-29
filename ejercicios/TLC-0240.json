@@ -1,0 +1,173 @@
+{
+ "id": "TLC-0240",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión círculo central",
+ "formato": "5v4",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "9 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "15 min",
+ "series": "4 series de 4 min; rotan atacantes, defensores y receptor interior.",
+ "objetivo": "Encontrar al jugador entre líneas, descargar fuera y acabar. Cómo explicarlo: «fuera, dentro, fuera». Errores típicos: pasar al interior sin que gire, no atacar el espacio libre, defensores que se juntan. Qué observar: momento del pase al interior, perfil del receptor y desmarques de apoyo.",
+ "montaje": "Campo de 40 × 30 m en 3 zonas: 2 exteriores de 12 m con 2 amarillos cada una y 1 amarillo en la zona central. 4 azules tapan líneas entre las zonas. Miniporterías en los extremos del campo.",
+ "juego": "Los amarillos buscan un pase filtrado al interior, que descarga al exterior libre para centrar o tirar. Si interceptan los azules, atacan las miniporterías de los extremos en 2 pases. Rotan tras cada acción.",
+ "punto": "Gol amarillo tras el interior: 2 puntos. Gol azul: 1 punto.",
+ "consigna": "Fuera, dentro, fuera.",
+ "variantes": {
+  "facil": "Defensores a media presión y 5 s sin presión sobre el interior (propuesta).",
+  "dificil": "Segundo interior y 6 s para completar la jugada."
+ },
+ "adaptacion": "Alevín: 32 × 24 m. Infantil: tal cual. Cadete: 1 toque en el interior.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Maresca)",
+  "titulo_original": "MARESCA,POSESIÓN CÍRCULO CENTRAL",
+  "ref": "toplidercoach.com/marescaposesion-circulo-central/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas, jugadores por zona, miniporterías en los extremos (la fuente dice «porterías exteriores» sin posición), 2 pases tras recuperar y puntuación.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 42.5,
+   "ymin": -2.5,
+   "ymax": 32.5
+  },
+  "tag": "5v4 · 40 × 30 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     12,
+     0,
+     28,
+     30
+    ]
+   }
+  ],
+  "goals": [
+   [
+    0,
+    15,
+    "L"
+   ],
+   [
+    40,
+    15,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 35,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 21,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     8
+    ],
+    "b": [
+     20,
+     15
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.45,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     15
+    ],
+    "b": [
+     33,
+     22
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     33,
+     22
+    ],
+    "b": [
+     39.5,
+     16
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 4,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

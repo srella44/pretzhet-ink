@@ -1,0 +1,169 @@
+{
+ "id": "TLC-0189",
+ "bloque": "Rondos",
+ "titulo": "Rondo triangular 3v1",
+ "formato": "3v1+1",
+ "edad": "12–13 años",
+ "nivel": "Medio",
+ "jugadores": "7 jug.",
+ "espacio": "Triángulo de 24 × 16 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; las 3 parejas pasan por todos los roles.",
+ "objetivo": "Rondo con presión tras pérdida y rotación de roles entre tres parejas, con el comodín siempre del lado del balón. Cómo explicarlo: «quien pierde, defiende en el otro lado». Errores típicos: no correr al otro lado, comodín fuera del balón, rotaciones lentas. Qué observar: activación tras pérdida y control orientado.",
+ "montaje": "Triángulo de 24 × 16 m en 2 mitades. 3 parejas (amarilla, azul, roja) y 1 comodín. Mitad 1: pareja amarilla + comodín contra 1 azul. Mitad 2: el otro azul y la pareja roja esperan.",
+ "juego": "Los amarillos y el comodín juegan a 2 toques. Si el azul roba, pasa a su compañero de la otra mitad y se unen al comodín. La pareja amarilla corre a defender allí y la roja pasa a esperar.",
+ "punto": "Robo: 1 punto para la pareja que roba. 10 pases seguidos: 1 punto.",
+ "consigna": "Pierdes, defiendes allí.",
+ "variantes": {
+  "facil": "Tres toques, sin comodín (propuesta).",
+  "dificil": "1 toque, o 2 defensores contra la pareja y el comodín."
+ },
+ "adaptacion": "Benjamín: triángulo de 30 × 20 m. Alevín: tal cual. Infantil: 1 toque.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Nagelsmann)",
+  "titulo_original": "NAGELSMANN, RONDO TRIANGULAR",
+  "ref": "toplidercoach.com/nagelsmann-rondo-triangular/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (12–13 años). (propuesta): forma exacta (la fuente solo dice «triángulo dividido en dos mitades»), formato 3v1 en lugar del «4vs1» del título, quién rota, medidas y puntuación. Jugadores 7 en lugar de 5–8.",
+ "diagrama": {
+  "field": [
+   24,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 26,
+   "ymin": -2,
+   "ymax": 18
+  },
+  "nofield": true,
+  "tag": "3v1+1 · triángulo",
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     0,
+     16
+    ],
+    "0"
+   ],
+   [
+    [
+     12,
+     0
+    ],
+    [
+     24,
+     16
+    ],
+    "0"
+   ],
+   [
+    [
+     0,
+     16
+    ],
+    [
+     24,
+     16
+    ],
+    "0"
+   ],
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     16
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 14.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 6.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 10,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6.5,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 11.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 14,
+    "y": 14.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 14.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     14.5
+    ],
+    "b": [
+     10,
+     6.5
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     6.5,
+     10
+    ],
+    "b": [
+     16,
+     11.5
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "id": "TLC-0236",
+ "bloque": "Rondos",
+ "titulo": "Rondo 7v3 y presión",
+ "formato": "7v3",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "21 jug.",
+ "espacio": "40 × 20 m",
+ "duracion": "18 min",
+ "series": "4 series de 4 min; rotan los 3 equipos de 7.",
+ "objetivo": "Mantener el balón en superioridad y cambiar de sector antes de que lleguen más defensores. Cómo explicarlo: «cada cambio sin robo trae un defensor más». Errores típicos: cambio sin preparar, pase largo flojo, no salir del sector. Qué observar: amplitud, perfil abierto y comunicación al cambiar.",
+ "montaje": "Campo de 40 × 20 m en 2 sectores de 20 × 20. Sector 1: 6 amarillos y 3 azules. Sector 2: 1 amarillo receptor y otros 3 azules esperan. El tercer equipo (7 rojos) descansa y entra de relevo.",
+ "juego": "Los 6 amarillos hacen 5 pases y cambian de sector con un pase largo al receptor; todos pasan allí y presionan los 3 azules que esperaban. Cada cambio sin robo suma 1 azul más. A 3 fallos, rotan.",
+ "punto": "Robo azul: 1 punto. Cambio logrado: 1 punto amarillo.",
+ "consigna": "Cada cambio, un defensor más.",
+ "variantes": {
+  "facil": "5 pases y 2 defensores en cada sector (propuesta).",
+  "dificil": "7v2 al empezar y cambio con pase aéreo o raso cruzado."
+ },
+ "adaptacion": "Alevín: 30 × 15 m y 7v4. Infantil: tal cual. Cadete: 6 pases.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Marco Silva)",
+  "titulo_original": "MARCO SILVA,RONDO 7x7x7 EN TRES ZONAS",
+  "ref": "toplidercoach.com/marco-silvarondo-7x7x7-en-tres-zonas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas (la fuente da 30 × 20), receptor en el sector 2, la entrada de los 3 azules con el cambio, 5 pases (la fuente dice «por ejemplo, 5»), 3 fallos para rotar y puntuación.",
+ "diagrama": {
+  "field": [
+   40,
+   20
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 41.5,
+   "ymin": -1.5,
+   "ymax": 21.5
+  },
+  "tag": "7v3 · 40 × 20 m",
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 35,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 17,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     17
+    ],
+    "b": [
+     17,
+     11
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     17,
+     11
+    ],
+    "b": [
+     35,
+     10
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     28,
+     11
+    ],
+    "b": [
+     34,
+     10
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "id": "TLC-0255",
+ "bloque": "Rondos",
+ "titulo": "Rondo 5v2 y remate",
+ "formato": "5v2",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug. + portero",
+ "espacio": "44 × 30 m",
+ "duracion": "15 min",
+ "series": "4 series de 4 min; rotan los 2 defensores y los 3 que llegan.",
+ "objetivo": "Conservar en el rondo y, tras una secuencia, activar la llegada coordinada de 3 compañeros para finalizar sin oposición. Cómo explicarlo: «6 pases y llegamos». Errores típicos: pase sin tiempo para la llegada, desmarques a la vez, remate tímido. Qué observar: sincronía de las 3 llegadas y calidad de la finalización.",
+ "montaje": "Campo de 44 × 30 m. Izquierda: rondo de 14 × 14 m con 5 amarillos y 2 azules. Derecha: portería de 7 m con portero y 3 amarillos más repartidos por carriles (lateral, centro, otro lateral) a 20 m del área.",
+ "juego": "Los 5 amarillos hacen 6 pases en el rondo; al sexto juegan al compañero central y los 3 atacan la portería (pared, centro o remate), sin oposición. Luego rotan los azules.",
+ "punto": "Gol: 2 puntos. Remate a puerta: 1 punto.",
+ "consigna": "Seis pases y llegada.",
+ "variantes": {
+  "facil": "4 pases y una sola llegada (propuesta).",
+  "dificil": "Defensor en la zona de remate y 8 pases."
+ },
+ "adaptacion": "Alevín: rondo de 12 × 12 m. Infantil: tal cual. Cadete: 8 pases.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Postecoglou)",
+  "titulo_original": "POSTECOGLOU RONDO 5X2 Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/postecoglou-rondo-5x2-y-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas, 3 amarillos que llegan (la fuente dice «uno o varios jugadores del rondo»), 6 pases (la fuente dice «6 o 8») y puntuación.",
+ "diagrama": {
+  "field": [
+   44,
+   30
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 48,
+   "ymin": -1.5,
+   "ymax": 31.5
+  },
+  "tag": "5v2 · 44 × 30 m",
+  "lines": [
+   [
+    [
+     0,
+     8
+    ],
+    [
+     14,
+     8
+    ]
+   ],
+   [
+    [
+     14,
+     8
+    ],
+    [
+     14,
+     22
+    ]
+   ],
+   [
+    [
+     14,
+     22
+    ],
+    [
+     0,
+     22
+    ]
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 44,
+    "y": 15,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11.5,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 11.5,
+    "y": 20.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 20.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 15.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 13.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9.5,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 26,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11.5,
+     10
+    ],
+    "b": [
+     27,
+     15
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.45,
+    "n": 1
+   },
+   {
+    "a": [
+     26,
+     26
+    ],
+    "b": [
+     37,
+     20
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     27,
+     15
+    ],
+    "b": [
+     37,
+     20
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     37,
+     20
+    ],
+    "b": [
+     43.5,
+     15
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 4,
+    "side": -1,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

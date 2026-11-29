@@ -1,0 +1,161 @@
+{
+ "id": "TLC-0181",
+ "bloque": "Rondos",
+ "titulo": "Rondo de 4 parejas",
+ "formato": "4v2",
+ "edad": "12–13 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "2 × 8 × 8 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; las parejas ya han rotado de roles solas.",
+ "objetivo": "Jugar en parejas, presionar en pareja y cambiar de espacio sin dejar de jugar tras pérdida. Cómo explicarlo: «si pierdes, corre al otro cuadrado». Errores típicos: pareja que no se coordina al presionar, no saltar tras pérdida, pase demasiado largo al cuadrado libre. Qué observar: quién orienta y quién cierra, y la velocidad del relevo.",
+ "montaje": "Dos cuadrados de 8 × 8 m a 3 m. 8 jugadores en 4 parejas. Cuadrado 1: 2 parejas amarillas con balón y 1 pareja azul defiende. Cuadrado 2: la pareja roja espera.",
+ "juego": "4v2 a 2 toques. Si la pareja azul roba, pasa a la pareja roja y se juntan (4v2). La pareja que perdió corre allí a defender; la otra pareja amarilla espera en el cuadrado 1.",
+ "punto": "Cada robo: 1 punto para la pareja que roba. Gana la pareja con más puntos.",
+ "consigna": "Pierdes, corres.",
+ "variantes": {
+  "facil": "Toques libres y cuadrados de 10 × 10 m (propuesta).",
+  "dificil": "A 1 toque o cuadrados de 6 × 6 m."
+ },
+ "adaptacion": "Benjamín: sin límite de toques. Alevín: tal cual. Infantil: 1 toque.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Arne Slot)",
+  "titulo_original": "ARNE SLOT, RONDO 4 PAREJAS",
+  "ref": "toplidercoach.com/arne-slot-rondo-4-parejas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (12–13 años). (propuesta): qué pareja corre y cuál espera tras el robo (la fuente solo dice que la pareja que pierde pasa al otro espacio), 2 toques, puntuación y rotaciones.",
+ "diagrama": {
+  "field": [
+   19,
+   8
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 21,
+   "ymin": -2,
+   "ymax": 10
+  },
+  "tag": "4v2 · 2 cuadrados de 8 × 8 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     8,
+     0,
+     11,
+     8
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   [
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     8
+    ]
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.8,
+    "y": 1.8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6.2,
+    "y": 1.8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1.8,
+    "y": 6.2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6.2,
+    "y": 6.2,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 3,
+    "y": 3.6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5.2,
+    "y": 4.8,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 13.5,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 16.5,
+    "y": 5.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6.2,
+     1.8
+    ],
+    "b": [
+     13.5,
+     2.5
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     3,
+     3.6
+    ],
+    "b": [
+     12,
+     6.5
+    ],
+    "k": "run",
+    "s0": 6,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

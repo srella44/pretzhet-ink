@@ -1,0 +1,177 @@
+{
+ "id": "TLC-0273",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 8v4 en círculo",
+ "formato": "8v4",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "Círculo de 24 m",
+ "duracion": "15 min",
+ "series": "3 series de 5 min; los 3 equipos pasan por todos los roles.",
+ "objetivo": "Paciencia en la circulación, juego interior con apoyos exteriores y cambio rápido de funciones. Cómo explicarlo: «dentro, fuera y dentro». Errores típicos: circular solo por fuera, perfil cerrado para recibir, rotar tarde. Qué observar: intención en el pase al interior y movilidad de los apoyos.",
+ "montaje": "Círculo de 24 m (o cuadrado de 24 × 24). 3 equipos de 4. Dentro: 4 amarillos y 2 rojos contra 4 azules. Fuera: otros 2 rojos de apoyo. 1 balón.",
+ "juego": "Los 6 poseedores usan los 2 apoyos del perímetro; 8 pases valen punto. Si pierden el balón, los azules pasan fuera, los apoyos entran y quien perdió defiende.",
+ "punto": "8 pases seguidos: 1 punto. Pase interior desde un apoyo: 1 punto extra.",
+ "consigna": "Dentro, fuera y dentro.",
+ "variantes": {
+  "facil": "6 pases y los azules a media presión (propuesta).",
+  "dificil": "Solo 2 toques y obligado a pasar por un apoyo."
+ },
+ "adaptacion": "Alevín: círculo de 20 m y 6 pases. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Guardiola)",
+  "titulo_original": "GUARDIOLA,POSESIÓN CÍRCULO CENTRAL 4X4+4",
+  "ref": "toplidercoach.com/guardiolaposesion-circulo-central-4x44/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): tamaño del círculo (la fuente dice «círculo central o espacio similar»), el reparto exacto de roles, 8 pases y puntuación (la fuente solo describe una rotación «según el gráfico»).",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 31.5,
+   "ymin": -1.5,
+   "ymax": 31.5
+  },
+  "nofield": true,
+  "tag": "8v4 · círculo de 24 m",
+  "zones": [
+   {
+    "t": "circle",
+    "x": 15,
+    "y": 15,
+    "r": 12
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 15,
+    "y": 4,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": 15,
+    "y": 26,
+    "f": -90
+   },
+   {
+    "r": "B",
+    "x": 0.5,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 29.5,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 11.5,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 11.5,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 18.5,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 18.5,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7,
+     10
+    ],
+    "b": [
+     0.5,
+     15
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     0.5,
+     15
+    ],
+    "b": [
+     7,
+     20
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     7,
+     20
+    ],
+    "b": [
+     15,
+     26
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "id": "TLC-0227",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Pases y posesión 4v4+2",
+ "formato": "4v4+2",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "24 × 24 m",
+ "duracion": "16 min",
+ "series": "Fase 1: 5 min. Fase 2: 3 series de 3 min; rotan los 2 comodines y los 2 que esperan.",
+ "objetivo": "Precisión y velocidad en secuencias de pase y luego posesión con comodines exteriores y pase interior obligatorio. Cómo explicarlo: «comodín, pase dentro, comodín». Errores típicos: pases flojos, quedarse parado tras pasar al comodín, intercambiar mal las posiciones. Qué observar: ritmo del pase y movilidad tras el intercambio.",
+ "montaje": "Fase 1: 3 grupos de 4 hacen secuencias de pared y cambio de orientación (5 min). Fase 2: cuadrado de 24 × 24 m, 4 amarillos contra 4 azules y 2 comodines blancos en esquinas opuestas fuera; 2 jugadores esperan.",
+ "juego": "4v4 con comodines a favor de quien tiene el balón. Quien pasa al comodín cambia su sitio con él. Tras usar uno, hace falta 1 pase interior antes de otro. 10 pases: 1 punto.",
+ "punto": "10 pases: 1 punto. Balón robado: 1 punto para quien roba.",
+ "consigna": "Comodín, pase dentro, comodín.",
+ "variantes": {
+  "facil": "Comodines libres, sin intercambio (propuesta).",
+  "dificil": "A 2 toques y 2 pases interiores tras cada comodín."
+ },
+ "adaptacion": "Alevín: 20 × 20 m y 8 pases. Infantil: tal cual. Cadete: 2 pases interiores.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Rúben Amorim)",
+  "titulo_original": "RÚBEN AMORIM, COMBINACIÓN EXTERIOR Y POSESIÓN 6X6",
+  "ref": "toplidercoach.com/ruben-amorim-combinacion-exterior-y-posesion-6x6/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): las secuencias de la fase 1, 24 × 24 m (la fuente da 30 × 30), 12 jugadores (6v6 del título), 10 pases y puntuación.",
+ "diagrama": {
+  "field": [
+   24,
+   24
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 27.5,
+   "ymin": -1.5,
+   "ymax": 25.5
+  },
+  "tag": "4v4+2 · 24 × 24 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9.5,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14.5,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": -2,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 26,
+    "y": 20,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     4
+    ],
+    "b": [
+     -2,
+     4
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     4,
+     20
+    ],
+    "b": [
+     20,
+     19
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     19
+    ],
+    "b": [
+     26,
+     20
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}
