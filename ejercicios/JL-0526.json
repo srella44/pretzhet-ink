@@ -1,0 +1,233 @@
+{
+ "id": "JL-0526",
+ "bloque": "Finalización",
+ "titulo": "5v5+1 en dos zonas",
+ "formato": "5v5+1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "11 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "10 min",
+ "series": "5 series de 2 min con 30 s de pausa. Cambia el comodín al empezar cada serie.",
+ "objetivo": "Progresar por zonas con orden y rematar tras un ataque completo. Cómo explicarlo: «primero sal de tu zona, luego busca el remate». Errores típicos: dar el pase largo sin preparar, ir todos a la zona del balón, tirar con prisa. Observar: ocupación de ambas zonas y apoyos tras cruzar la línea.",
+ "montaje": "Campo de 30 × 20 m en 2 zonas de 15 × 20 m, portería por fondo (sin portero: propuesta). Dos equipos de 5 (amarillos y rojos) atacan una portería. Comodín blanco con quien defiende.",
+ "juego": "Juegan 5v5; máximo 3 jugadores del mismo equipo por zona (propuesta). Hay que tirar antes del 4.º pase. Quien roba ataca y el comodín cambia de bando.",
+ "punto": "1 gol = 1 punto. Sin tiro a tiempo, balón al rival.",
+ "consigna": "Cruza la línea y remata.",
+ "variantes": {
+  "facil": "Sin límite de jugadores por zona.",
+  "dificil": "Máximo 2 jugadores por zona y tiro antes del 3.er pase."
+ },
+ "adaptacion": "Alevín: 25 × 18 m y 5 pases. Cadete: con porteros y 4 pases.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 5:5 + 1 | entrada 526",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 118"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto leído en el PDF del proyecto): 5:5 + 1 comodín que va con el equipo que defiende una portería, campo de 30 × 20 m dividido en dos zonas, 5 × 2 min, tirar antes del 4.º pase. (propuesta): cómo se reparten las zonas (máx. 3 por zona), una portería por fondo sin portero y variantes. El texto no aclara qué hace cada zona. Gráfico original no visto.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 32.5,
+   "ymin": -3.5,
+   "ymax": 22.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    30,
+    0
+   ],
+   [
+    30,
+    20
+   ],
+   [
+    0,
+    20
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 14,
+    "y": 13.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 21,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 16,
+    "y": 10,
+    "f": [
+     15.0,
+     10.0
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     10
+    ],
+    "b": [
+     10,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     4
+    ],
+    "b": [
+     18,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     18,
+     6
+    ],
+    "b": [
+     30,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 0,
+    "n": 3
+   }
+  ],
+  "lines": [
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     15,
+     0,
+     30,
+     20
+    ]
+   }
+  ],
+  "labels": [
+   [
+    7.5,
+    -1.2,
+    "ZONA 1",
+    "middle"
+   ],
+   [
+    22.5,
+    -1.2,
+    "ZONA 2",
+    "middle"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10.0,
+    "lado": "L",
+    "ancho": 7,
+    "portero": false
+   },
+   {
+    "x": 30,
+    "y": 10.0,
+    "lado": "R",
+    "ancho": 7,
+    "portero": false
+   }
+  ]
+ }
+}

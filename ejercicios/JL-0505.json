@@ -1,0 +1,174 @@
+{
+ "id": "JL-0505",
+ "bloque": "Finalización",
+ "titulo": "3v3+1 a dos porterías",
+ "formato": "3v3+1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "7 jug.",
+ "espacio": "25 × 20 m",
+ "duracion": "10 min",
+ "series": "10 series de 1 min seguidas. Cada minuto cambia el comodín entre los 7 jugadores.",
+ "objetivo": "Pasar con intención de tirar: no más de 4 pases para encontrar el remate. Cómo explicarlo: «cuenta tus pases, el cuarto es tiro». Errores típicos: circular sin profundidad, tirar sin ángulo, olvidar al comodín. Observar: apoyos al poseedor y velocidad de circulación.",
+ "montaje": "Campo de 25 × 20 m, portería normal por fondo (sin portero: propuesta). Dos equipos de 3 (amarillos y rojos) atacan una portería y defienden la otra. Comodín blanco con quien defiende.",
+ "juego": "Juegan 3v3 y el equipo con balón se enfrenta a 4. Hay que tirar antes del 4.º pase. Quien roba ataca ya y el comodín cambia de bando.",
+ "punto": "1 gol = 1 punto. Sin tiro a tiempo, balón al rival.",
+ "consigna": "Cuarto pase, tiro.",
+ "variantes": {
+  "facil": "Tirar antes del 6.º pase.",
+  "dificil": "Tirar antes del 3.er pase y portería de 5 m."
+ },
+ "adaptacion": "Alevín: 20 × 16 m y tiro antes del 5.º pase. Cadete: 25 × 20 m con porteros.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 3:3 + 1 | entrada 505",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 114"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto leído en el PDF del proyecto): 3:3 + 1 comodín que va con el equipo que defiende, 25 × 20 m, dos porterías normales, 10 × 1 min, tirar antes del 4.º pase. (propuesta): sin portero y gol raso, qué pasa si no se tira a tiempo y variantes. Gráfico original no visto.",
+ "diagrama": {
+  "field": [
+   25,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 27.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    25,
+    20
+   ],
+   [
+    0,
+    20
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 4.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15.5,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 21,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 12,
+    "y": 11,
+    "f": [
+     12.5,
+     10.0
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     10
+    ],
+    "b": [
+     10,
+     4.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     4.5
+    ],
+    "b": [
+     15.5,
+     13
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     15.5,
+     13
+    ],
+    "b": [
+     25,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 0,
+    "n": 3
+   }
+  ],
+  "lines": [],
+  "zones": [],
+  "labels": [],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10.0,
+    "lado": "L",
+    "ancho": 7,
+    "portero": false
+   },
+   {
+    "x": 25,
+    "y": 10.0,
+    "lado": "R",
+    "ancho": 7,
+    "portero": false
+   }
+  ]
+ }
+}

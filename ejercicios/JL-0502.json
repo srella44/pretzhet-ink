@@ -1,0 +1,142 @@
+{
+ "id": "JL-0502",
+ "bloque": "Finalización",
+ "titulo": "1v1+1 a portería abierta",
+ "formato": "1v1+1",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "4 jug.",
+ "espacio": "20 × 20 m",
+ "duracion": "9 min",
+ "series": "9 series de 1 min seguidas, sin descanso. Al empezar cada serie cambia el comodín (rota entre los jugadores que esperan o entre los propios).",
+ "objetivo": "Decidir rápido en un 1v2 y finalizar con el reloj encima. Cómo explicarlo: «robas y tienes 10 segundos para tirar». Errores típicos: conducir de espaldas a la portería, esperar al comodín, tirar sin mirar al portero. Observar: primer control orientado, elección del lado de tiro y reacción al perder.",
+ "montaje": "Campo de 20 × 20 m. Portería de 7 m (2 conos) en el centro, abierta por los dos lados, con portero neutral. Un jugador amarillo, uno rojo y un comodín blanco que ayuda al que defiende.",
+ "juego": "Quien tiene el balón tira por cualquier lado. Al robar, el defensor ataca y el comodín cambia de bando. Hay 10 s para tirar tras recuperar. El portero que bloca saca al rival.",
+ "punto": "1 gol = 1 punto. Comodín nuevo cada minuto.",
+ "consigna": "Roba y tira en 10 s.",
+ "variantes": {
+  "facil": "Sin límite de 10 segundos y campo de 25 × 20 m.",
+  "dificil": "7 segundos para tirar y campo de 15 × 15 m."
+ },
+ "adaptacion": "Alevín: portería de 6 m y 12 segundos. Infantil: como la ficha. Cadete: 7 segundos y portería de 6 m.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 1:1+1 | entrada 502",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 113"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto leído en el PDF del proyecto): 1:1 + 1 comodín que va con el que defiende, 20 × 20 m, portería de 7 m abierta por los dos lados con portero neutral, 9 × 1 min, tirar en menos de 10 s tras recuperar, el portero que bloca saca al rival. (propuesta): puntuación, quién hace de comodín y variantes. Gráfico original no visto.",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    0,
+    20
+   ],
+   [
+    10,
+    6.5
+   ],
+   [
+    10,
+    13.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 6,
+    "y": 11.5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "G",
+    "x": 10.5,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.5,
+     15
+    ],
+    "b": [
+     6.5,
+     17
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     6.5,
+     17
+    ],
+    "b": [
+     10,
+     12.3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   }
+  ],
+  "lines": [
+   [
+    [
+     10,
+     6.5
+    ],
+    [
+     10,
+     13.5
+    ],
+    "2 0"
+   ]
+  ],
+  "zones": [],
+  "labels": []
+ }
+}
