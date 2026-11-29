@@ -1,0 +1,139 @@
+{
+ "id": "JL-1232",
+ "bloque": "Defensa y presión",
+ "titulo": "1v1 despejar, 2 porterías",
+ "formato": "1v1",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "2 jug.",
+ "espacio": "25 × 15 m, 2 porterías sin portero",
+ "duracion": "8 min",
+ "series": "2 series de 4 min; cada 4 min se cambian los papeles.",
+ "objetivo": "Despejar con seguridad cerca de la propia portería: anticiparse al centro, ponerse entre balón y portería, atacar el balón con decisión y alejarlo alto, largo o hacia banda, nunca al centro. Cómo explicarlo: «ve primero, golpea fuerte y lejos». Errores típicos: esperar al balón, despejar al pasillo central, mirar solo el balón y perder al rematador, dudar entre pie y cabeza. Qué observar: la colocación inicial del defensor, el primer paso hacia el balón y la dirección del despeje. Material: 2 porterías normales (conos), 1 balón y balones de repuesto. Reglas completas: cada jugador ataca una portería y defiende la otra. El atacante intenta marcar con un tiro; el otro debe evitarlo despejando con cualquier superficie de contacto que no sean las manos.",
+ "montaje": "Campo de 25 × 15 m con portería normal sin portero en cada fondo. Un jugador con balón; el otro defiende la portería contraria.",
+ "juego": "El atacante conduce y tira. El defensor cierra el tiro y despeja con pie, pecho o cabeza. Si el balón sale, se reanuda desde el centro.",
+ "punto": "Gol = 1 punto. Despeje a 5 m de la portería = 1 punto al defensor (propuesta). Cada 4 min cambian los papeles.",
+ "consigna": "Cierra el ángulo y despeja a la banda, no al centro.",
+ "variantes": {
+  "facil": "Portería de 10 m y atacante con 3 toques máximo (propuesta).",
+  "dificil": "Portería de 5 m y atacante con solo 1 toque antes del tiro (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): campo de 20 × 12 m. Infantil (12–13): como en la ficha (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 1:1 | entrada 1232",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 269"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto en el PDF del proyecto): 1:1, 25 × 15 m con dos porterías normales, 2 × 4 min; cada jugador ataca y defiende una portería; el defensor evita el gol despejando con cualquier superficie que no sean las manos; cada 4 min cambian el atacante y el defensor. (propuesta): puntuación por despeje, reanudación, variantes. Gráfico original no visto.",
+ "diagrama": {
+  "field": [
+   25,
+   15
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 28.5,
+   "ymin": -2,
+   "ymax": 17
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    25,
+    15
+   ],
+   [
+    0,
+    15
+   ]
+  ],
+  "tag": "25 × 15 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 7.5,
+    "lado": "L",
+    "ancho": 7.3,
+    "portero": false
+   },
+   {
+    "x": 25,
+    "y": 7.5,
+    "lado": "R",
+    "ancho": 7.3,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 15.5,
+    "y": 7,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7,
+     8
+    ],
+    "b": [
+     12,
+     8.4
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 10,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     8.4
+    ],
+    "b": [
+     25,
+     6.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     15.5,
+     7
+    ],
+    "b": [
+     18.5,
+     7.5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 6,
+    "n": 3
+   }
+  ]
+ }
+}

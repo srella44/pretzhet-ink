@@ -1,0 +1,156 @@
+{
+ "id": "JL-1234",
+ "bloque": "Defensa y presión",
+ "titulo": "2v2 despejar línea de fondo",
+ "formato": "2v2",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "4 jug.",
+ "espacio": "25 × 15 m",
+ "duracion": "8 min",
+ "series": "2 series de 4 min; cada 4 min se cambian los papeles.",
+ "objetivo": "Despejar con seguridad cerca de la propia portería: anticiparse al centro, ponerse entre balón y portería, atacar el balón con decisión y alejarlo alto, largo o hacia banda, nunca al centro. Cómo explicarlo: «ve primero, golpea fuerte y lejos». Errores típicos: esperar al balón, despejar al pasillo central, mirar solo el balón y perder al rematador, dudar entre pie y cabeza. Qué observar: la colocación inicial del defensor, el primer paso hacia el balón y la dirección del despeje. Material: 4 conos, petos de 2 colores y 1 balón. Reglas completas: cada equipo ataca una línea de fondo y defiende la otra, sin porteros. El atacante tira para que el balón cruce la línea de fondo rival; los defensores lo evitan despejando con cualquier superficie que no sean las manos.",
+ "montaje": "Campo de 25 × 15 m con línea de fondo marcada con conos en cada lado. 2 amarillos con balón y 2 rojos defendiendo la línea contraria.",
+ "juego": "Los amarillos combinan y tiran para que el balón cruce la línea de fondo rival rasa o por alto. Los rojos cierran el tiro y despejan.",
+ "punto": "1 punto si el balón cruza la línea rival. Despeje que lo saca = 1 punto al defensor (propuesta). Cada 4 min cambian los papeles.",
+ "consigna": "Cerrad el tiro entre los dos y despejad a banda.",
+ "variantes": {
+  "facil": "Línea de fondo de 10 m y tiro desde 20 m (propuesta).",
+  "dificil": "Línea de fondo de 15 m y máximo 2 toques por jugador (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): campo de 20 × 12 m. Infantil (12–13): como en la ficha (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 2:2 | entrada 1234",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 269"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto en el PDF del proyecto): 2:2, 25 × 15 m, 2 × 4 min; cada equipo ataca y defiende una línea de fondo; el atacante intenta con un tiro que el balón atraviese la línea de fondo rival y los defensores lo evitan despejando con cualquier superficie que no sean las manos; cada 4 min cambian los papeles. (propuesta): puntuación por despeje, variantes. Gráfico original no visto.",
+ "diagrama": {
+  "field": [
+   25,
+   15
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 27.5,
+   "ymin": -2,
+   "ymax": 17
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    25,
+    15
+   ],
+   [
+    0,
+    15
+   ]
+  ],
+  "tag": "25 × 15 m · línea de fondo",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     0.8,
+     15
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     24.2,
+     0,
+     25,
+     15
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 10.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 17.5,
+    "y": 5.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     5
+    ],
+    "b": [
+     9,
+     10.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 11,
+    "s1": 11,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     10.5
+    ],
+    "b": [
+     25,
+     6.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 11,
+    "s1": 8,
+    "n": 2,
+    "nt": 0.6
+   },
+   {
+    "a": [
+     17.5,
+     5.5
+    ],
+    "b": [
+     20.5,
+     6.5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 11,
+    "s1": 6,
+    "n": 3
+   }
+  ]
+ }
+}

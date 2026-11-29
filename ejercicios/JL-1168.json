@@ -1,0 +1,203 @@
+{
+ "id": "JL-1168",
+ "bloque": "Defensa y presión",
+ "titulo": "4v4 cuadrados, interceptar",
+ "formato": "4v4",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug.",
+ "espacio": "15 × 15 m + 2 cuadrados de 2 × 2 m",
+ "duracion": "8 min",
+ "series": "4 turnos de 2 min; en cada uno defiende un equipo.",
+ "objetivo": "Interceptar pases cerrando líneas: leer al pasador, mover a los defensores en bloque hacia el lado del balón y cortar la trayectoria con el pie, el pecho o el muslo, para atacar nada más robar. Cómo explicarlo: «mira al pasador, cierra la línea y corta». Errores típicos: perseguir el balón en lugar de cerrar pases, moverse a destiempo, dejar un hueco entre defensores, quedarse parado tras el robo. Qué observar: distancias entre defensores, quién presiona al pasador y la reacción al recuperar. Material: 4 conos del campo, 8 platos para los cuadrados, petos de 2 colores y 1 balón. Reglas completas: 4 atacantes (2 dentro de los cuadrados y 2 libres por el campo) frente a 4 defensores; atacantes a 2 toques; cada 2 min cambia el equipo defensor.",
+ "montaje": "Cuadrado de 15 × 15 m con 2 cuadrados de 2 × 2 m en esquinas opuestas. 1 amarillo en cada cuadrado y 2 por el campo; 4 rojos dentro.",
+ "juego": "Los amarillos pasan a 2 toques entre cuadrados y campo; los de los cuadrados no salen. Los 4 rojos cortan pases.",
+ "punto": "1 punto por interceptación. Cada 2 min cambia el equipo defensor. Gana quien más sume.",
+ "consigna": "Mira el pase y cierra la línea antes de que salga.",
+ "variantes": {
+  "facil": "Pasar a 3 toques y cuadrados de 3 × 3 m (propuesta).",
+  "dificil": "Pasar a 1 toque y 1 defensor menos fuera de los cuadrados (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): 3 toques y campo de 18 × 18 m. Infantil y cadete: como en la ficha (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:4 | entrada 1168",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 254"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto en el PDF del proyecto): 4:4, 15 × 15 m con 2 cuadrados de 2 × 2 m, 4 × 2 min; 2 atacantes dentro de los cuadrados y 2 en el interior del campo contra 4 defensores; interceptar el mayor número de pases; 2 toques; cada 2 min cambia el equipo defensor. (propuesta): puntuación por interceptación y posición de los cuadrados. Gráfico original no visto.",
+ "diagrama": {
+  "field": [
+   15,
+   15
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 17.5,
+   "ymin": -2.5,
+   "ymax": 17.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    0,
+    15
+   ]
+  ],
+  "tag": "15 × 15 m · 2 cuadrados de 2 × 2 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     2,
+     2,
+     4,
+     4
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     11,
+     11,
+     13,
+     13
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": [
+     7.5,
+     7.5
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 12,
+    "f": [
+     7.5,
+     7.5
+    ]
+   },
+   {
+    "r": "A",
+    "x": 11.5,
+    "y": 4.5,
+    "f": [
+     7.5,
+     7.5
+    ]
+   },
+   {
+    "r": "A",
+    "x": 3.5,
+    "y": 10.5,
+    "f": [
+     7.5,
+     7.5
+    ]
+   },
+   {
+    "r": "B",
+    "x": 9.13,
+    "y": 9.13,
+    "f": [
+     7.5,
+     7.5
+    ]
+   },
+   {
+    "r": "B",
+    "x": 5.87,
+    "y": 9.13,
+    "f": [
+     7.5,
+     7.5
+    ]
+   },
+   {
+    "r": "B",
+    "x": 5.87,
+    "y": 5.87,
+    "f": [
+     7.5,
+     7.5
+    ]
+   },
+   {
+    "r": "B",
+    "x": 9.13,
+    "y": 5.87,
+    "f": [
+     7.5,
+     7.5
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     3
+    ],
+    "b": [
+     11.5,
+     4.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 11,
+    "s1": 11,
+    "n": 1
+   },
+   {
+    "a": [
+     11.5,
+     4.5
+    ],
+    "b": [
+     12,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 11,
+    "s1": 11,
+    "n": 2
+   },
+   {
+    "a": [
+     5.87,
+     5.87
+    ],
+    "b": [
+     11.68,
+     7.12
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 6,
+    "n": 3
+   }
+  ]
+ }
+}

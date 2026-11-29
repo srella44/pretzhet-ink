@@ -1,0 +1,183 @@
+{
+ "id": "JL-1171",
+ "bloque": "Defensa y presión",
+ "titulo": "4v4 esquinas, interceptar",
+ "formato": "4v4",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug.",
+ "espacio": "20 × 20 m",
+ "duracion": "8 min",
+ "series": "4 turnos de 2 min (2 × 4 min); cada 2 min cambia el equipo defensor.",
+ "objetivo": "Interceptar pases cerrando líneas: leer al pasador, mover a los defensores en bloque hacia el lado del balón y cortar la trayectoria con el pie, el pecho o el muslo, para atacar nada más robar. Cómo explicarlo: «mira al pasador, cierra la línea y corta». Errores típicos: perseguir el balón en lugar de cerrar pases, moverse a destiempo, dejar un hueco entre defensores, quedarse parado tras el robo. Qué observar: distancias entre defensores, quién presiona al pasador y la reacción al recuperar. Material: 4 conos, petos de 2 colores y 1 balón. Reglas completas: 4 atacantes en las esquinas contra 4 defensores dentro del cuadrado; atacantes a 2–3 toques; cada 2 min cambia el equipo defensor (la fuente da 2 × 4 min y cambio cada 2 min).",
+ "montaje": "Cuadrado de 20 × 20 m con un cono en cada esquina. 4 amarillos, uno por esquina, y 4 rojos defensores dentro.",
+ "juego": "Los amarillos se pasan el balón de esquina en esquina a 2–3 toques sin salir de ellas. Los 4 rojos cierran líneas y cortan.",
+ "punto": "1 punto por interceptación. Cada 2 min cambia el equipo defensor. Gana quien más sume en 4 turnos.",
+ "consigna": "Cerrad el pase moviéndoos a la vez.",
+ "variantes": {
+  "facil": "Pasar a 4 toques y cuadrado de 25 × 25 m (propuesta).",
+  "dificil": "Pasar a 2 toques y cuadrado de 15 × 15 m (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): 3 toques y 25 × 25 m. Infantil y cadete: como en la ficha (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:4 | entrada 1171",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 255"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto en el PDF del proyecto): 4:4, 20 × 20 m, 2 × 4 min; 4 atacantes en las esquinas del cuadrado contra 4 defensores en el interior; 2–3 toques; cada 2 min cambia el equipo defensor. (propuesta): puntuación y variantes. Gráfico original no visto.",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    0,
+    20
+   ]
+  ],
+  "tag": "20 × 20 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 1.3,
+    "y": 1.3,
+    "f": [
+     10.0,
+     10.0
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 18.7,
+    "y": 1.3,
+    "f": [
+     10.0,
+     10.0
+    ]
+   },
+   {
+    "r": "A",
+    "x": 18.7,
+    "y": 18.7,
+    "f": [
+     10.0,
+     10.0
+    ]
+   },
+   {
+    "r": "A",
+    "x": 1.3,
+    "y": 18.7,
+    "f": [
+     10.0,
+     10.0
+    ]
+   },
+   {
+    "r": "B",
+    "x": 12.26,
+    "y": 12.26,
+    "f": [
+     10.0,
+     10.0
+    ]
+   },
+   {
+    "r": "B",
+    "x": 7.74,
+    "y": 12.26,
+    "f": [
+     10.0,
+     10.0
+    ]
+   },
+   {
+    "r": "B",
+    "x": 7.74,
+    "y": 7.74,
+    "f": [
+     10.0,
+     10.0
+    ]
+   },
+   {
+    "r": "B",
+    "x": 12.26,
+    "y": 7.74,
+    "f": [
+     10.0,
+     10.0
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.3,
+     1.3
+    ],
+    "b": [
+     18.7,
+     1.3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 11,
+    "s1": 11,
+    "n": 1
+   },
+   {
+    "a": [
+     18.7,
+     1.3
+    ],
+    "b": [
+     18.7,
+     18.7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 11,
+    "s1": 11,
+    "n": 2
+   },
+   {
+    "a": [
+     12.26,
+     12.26
+    ],
+    "b": [
+     18.7,
+     10.0
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 6,
+    "n": 3
+   }
+  ]
+ }
+}

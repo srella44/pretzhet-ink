@@ -1,0 +1,190 @@
+{
+ "id": "JL-1221",
+ "bloque": "Defensa y presión",
+ "titulo": "3v3+1 despeje, porterías 10 m",
+ "formato": "3v3 + 1",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "7 jug.",
+ "espacio": "20 × 30 m, 2 porterías de 10 m",
+ "duracion": "12 min",
+ "series": "6 series de 2 min; cada 2 min cambian los puestos.",
+ "objetivo": "Despejar con seguridad cerca de la propia portería: anticiparse al centro, ponerse entre balón y portería, atacar el balón con decisión y alejarlo alto, largo o hacia banda, nunca al centro. Cómo explicarlo: «ve primero, golpea fuerte y lejos». Errores típicos: esperar al balón, despejar al pasillo central, mirar solo el balón y perder al rematador, dudar entre pie y cabeza. Qué observar: la colocación inicial del defensor, el primer paso hacia el balón y la dirección del despeje. Material: 2 porterías de 10 m (conos), petos de 3 colores y varios balones. Reglas completas: cada equipo ataca una portería ancha de 10 m y defiende la otra, con 2 jugadores en las bandas del campo hacia el que ataca y 1 dentro; el comodín defiende con quien no tiene el balón. La portería más ancha permite más goles, así que el despeje debe ser más rápido.",
+ "montaje": "Campo de 20 × 30 m con portería de 10 m en cada fondo, sin portero. Cada equipo: 2 en las bandas de su campo de ataque y 1 dentro; comodín con el defensor.",
+ "juego": "El interior pasa a un compañero de banda, que centra. El interior remata sin control. El defensor y el comodín despejan.",
+ "punto": "Gol = 1 punto. Despeje fuera del área = 1 punto al defensor (propuesta). Cada 2 min rotan los puestos.",
+ "consigna": "Cierra el centro, no el palo: la portería es ancha.",
+ "variantes": {
+  "facil": "Portería de 7 m y centros desde la banda con balón parado (propuesta).",
+  "dificil": "Rematar a 1 toque y 2 defensores contra 1 atacante interior (propuesta)."
+ },
+ "adaptacion": "Infantil (12–13): campo de 25 × 35 m. Cadete (14–15): como en la ficha (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 3:3 + 1 | entrada 1221",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 266"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto en el PDF del proyecto): 3:3 + 1 comodín que va con el equipo que defiende, 20 × 30 m con dos porterías anchas de 10 m, 6 × 2 min; 2 jugadores en las bandas y 1 dentro; solo se finaliza con remate sin control previo tras centro desde la banda; el defensor debe despejar. (propuesta): bandas del campo hacia el que ataca (el texto está cortado), puntuación, variantes. Gráfico original no visto.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -4.5,
+   "xmax": 34.5,
+   "ymin": -3,
+   "ymax": 23
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    30,
+    0
+   ],
+   [
+    30,
+    20
+   ],
+   [
+    0,
+    20
+   ]
+  ],
+  "tag": "20 × 30 m · porterías de 10 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10.0,
+    "lado": "L",
+    "ancho": 10,
+    "portero": false
+   },
+   {
+    "x": 30,
+    "y": 10.0,
+    "lado": "R",
+    "ancho": 10,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 13,
+    "y": 10,
+    "f": [
+     30,
+     10.0
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": -1.2,
+    "f": [
+     30,
+     10.0
+    ]
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 21.2,
+    "f": [
+     30,
+     10.0
+    ]
+   },
+   {
+    "r": "B",
+    "x": 8,
+    "y": -1.2,
+    "f": [
+     0,
+     10.0
+    ]
+   },
+   {
+    "r": "B",
+    "x": 8,
+    "y": 21.2,
+    "f": [
+     0,
+     10.0
+    ]
+   },
+   {
+    "r": "B",
+    "x": 22.5,
+    "y": 8,
+    "f": [
+     30,
+     10.0
+    ]
+   },
+   {
+    "r": "C",
+    "x": 25.5,
+    "y": 12.5,
+    "f": [
+     30,
+     10.0
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     13,
+     10
+    ],
+    "b": [
+     22,
+     -1.2
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 11,
+    "s1": 11,
+    "n": 1
+   },
+   {
+    "a": [
+     13,
+     10
+    ],
+    "b": [
+     20,
+     9.5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 11,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     -1.2
+    ],
+    "b": [
+     26.2,
+     9.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 11,
+    "s1": 10,
+    "n": 3
+   }
+  ]
+ }
+}
