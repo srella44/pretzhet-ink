@@ -1,0 +1,156 @@
+{
+ "id": "LEI-101",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "4 contra 4 en dos minimetas",
+ "formato": "4v4 · 2 minimetas",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "20 × 15 m",
+ "duracion": "15 min",
+ "series": "3 series de 5′ con 1′ de pausa; en cada serie cambia la composición de los equipos (propuesta).",
+ "objetivo": "Jugar rápido, mover el balón de una meta a otra y cambiar el punto de ataque cuando el rival se junta. Cómo explicarlo: «si se juntan a un lado, la otra minimeta está libre». Errores típicos: todos pegados al balón, tirar siempre a la misma meta, pase sin mirar el lado débil. Qué observar: cambios de orientación, apoyos al poseedor y velocidad de los que no tienen el balón (la fuente pide seguir el balón con rapidez).",
+ "montaje": "Campo de 20 × 15 m con una minimeta de 2 m en cada fondo. 2 equipos de 4 con petos y un balón; reserva fuera.",
+ "juego": "4 contra 4 libre. Se marca pasando o tirando el balón por la minimeta rival. Tras gol, saca el equipo que lo encajó desde su fondo. Tras 3 pases seguidos se puede cambiar de lado y atacar la otra meta. Balón fuera: saque con el pie.",
+ "punto": "Gol: 1. Gol tras cambio de orientación: 2.",
+ "consigna": "Cambia el punto de ataque.",
+ "variantes": {
+  "facil": "Minimetas de 4 m y toques libres (propuesta).",
+  "dificil": "Máximo 2 toques y minimetas de 1,5 m."
+ },
+ "adaptacion": "Alevín: 24 × 18 m y 3 toques. Infantil: tal cual. Cadete: 2 toques (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "4v4 on two small goals.",
+  "ref": "LeicesterCity.pdf · p. 114"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 114): campo de 15 × 20 m, 2 equipos de 4, 2 minimetas de 2 m, gol tirando o pasando por la meta; variante: limitar toques; idea clave: cambiar el punto de ataque. (propuesta): saque, puntuación, series, variantes, edad y adaptación.",
+ "diagrama": {
+  "field": [
+   20,
+   15
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 23.5,
+   "ymin": -1.6,
+   "ymax": 16.6
+  },
+  "tag": "20 × 15 m · 2 minimetas",
+  "goals": [
+   [
+    0,
+    7.5,
+    "L"
+   ],
+   [
+    20,
+    7.5,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3.5,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 10.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 14.5,
+    "y": 7.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16.5,
+    "y": 3,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     4
+    ],
+    "b": [
+     6,
+     11
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     11
+    ],
+    "b": [
+     11,
+     7.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     11,
+     7.5
+    ],
+    "b": [
+     19,
+     7.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

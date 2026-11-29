@@ -1,0 +1,192 @@
+{
+ "id": "PIK-AV-019",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Tercer hombre y basculación",
+ "formato": "4v4 + 2 puntas",
+ "edad": "U13 (12–13 años)",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "44 × 30 m",
+ "duracion": "20 min",
+ "series": "4 series de 4′ con 1′ de pausa; cambian los puntas cada serie (propuesta).",
+ "objetivo": "Los 4 poseedores buscan el pase entre líneas a un punta; este descarga de primeras al compañero que llega de atrás (tercer hombre). Los 4 defensores basculan y el más cercano al balón presiona. Cómo explicarlo: «el punta es pared, el tercero llega lanzado». Errores típicos: el punta controla y se gira, el tercero llega tarde, nadie cubre al saltar. Qué observar: pase antes de la presión, descarga de primeras, basculación y cobertura.",
+ "montaje": "Campo de 44 × 30 m en 3 zonas (10 / 24 / 10). 4 contra 4 en el centro y 2 puntas de cada equipo en la zona de fondo contraria.",
+ "juego": "El equipo con balón busca un pase entre líneas a uno de sus 2 puntas. Este descarga de primeras a un compañero que llega de atrás. El rival bascula y presiona con el más cercano. Si roba, ataca hacia sus puntas.",
+ "punto": "Pase al punta y descarga de primeras al tercero: 1 punto.",
+ "consigna": "Salta uno; los demás basculan.",
+ "variantes": {
+  "facil": "Puntas sin oposición y 3 toques en el centro (propuesta).",
+  "dificil": "Punta a 1 toque y presión inmediata de 2 defensores."
+ },
+ "adaptacion": "Alevín: 3 contra 3 y 1 punta, en 30 × 24 m. Infantil: tal cual (propuesta).",
+ "fuente": {
+  "autor": "@tareasfutbolbase · reel de Instagram",
+  "titulo_original": "Tercer hombre y basculación en cuatro zonas",
+  "ref": "https://www.instagram.com/reel/Df7kWI5sIw9/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (reel, @tareasfutbolbase): 4 defensores basculan y presiona el más próximo; los 4 poseedores buscan un pase entre líneas a un punta; la descarga de primeras activa al compañero que llega de atrás. (propuesta): medidas, zonas, puntuación, series, variantes y edad (U13).",
+ "diagrama": {
+  "field": [
+   44,
+   30
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 46,
+   "ymin": -1.8,
+   "ymax": 31.8
+  },
+  "tag": "3 zonas · 44 × 30 m",
+  "lines": [
+   [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     30
+    ],
+    "6 5"
+   ],
+   [
+    [
+     34,
+     0
+    ],
+    [
+     34,
+     30
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 38,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 38,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 19,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     15
+    ],
+    "b": [
+     38,
+     12
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     38,
+     12
+    ],
+    "b": [
+     27,
+     15
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 14,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     22
+    ],
+    "b": [
+     30,
+     22
+    ],
+    "k": "run",
+    "s0": 14,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

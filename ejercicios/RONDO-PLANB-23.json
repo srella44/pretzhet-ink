@@ -1,0 +1,159 @@
+{
+ "id": "RONDO-PLANB-23",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Tiros en serie",
+ "formato": "Series de tiro · 2 porterías",
+ "edad": "10–13 años",
+ "nivel": "Fácil",
+ "jugadores": "10–16 jug.",
+ "espacio": "32 × 18 m",
+ "duracion": "10 min",
+ "series": "4 series de 2′; el portero se cambia cada 5 tiros, con 30″ de pausa (propuesta).",
+ "objetivo": "Plan B para campo frío o pesado: mantener a todos en movimiento con muchos tiros y vueltas corriendo. Cómo explicarlo: «tiro, recojo corriendo y a la otra fila». Errores típicos: pararse tras el tiro, dos tiradores a la vez, tiros sin apuntar. Qué observar: ritmo continuo, tiro raso a las esquinas y relevos de portero sin perder tiempo. Cuantos más jugadores, más filas de espera: máximo 8 por fila.",
+ "montaje": "Campo de 32 × 18 m con 2 porterías y 2 porteros. Dos filas de 4 en el centro, una por portería, cada una con balones.",
+ "juego": "El primero de cada fila tira a su portería. Después recoge su balón corriendo y se coloca al final de la fila contraria, para tirar a la otra portería. Cada 5 tiros, los porteros cambian con un jugador de las filas. Ritmo continuo, sin parar.",
+ "punto": "Gol: 1 punto. Gana la fila con más goles al final.",
+ "consigna": "Tira, recoge y cambia de fila.",
+ "variantes": {
+  "facil": "Tiro desde 10 m y sin cuenta de goles (propuesta).",
+  "dificil": "Tiro de primeras tras un pase de la otra fila."
+ },
+ "adaptacion": "Prebenjamín: 20 m de campo y balón del nº 3. Infantil: tiro de primeras (propuesta).",
+ "fuente": {
+  "autor": "RONDO · Bonus 3 · Plan B",
+  "titulo_original": "Tiros en serie",
+  "ref": "RONDO Bonus 3 · Plan B"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (RONDO Bonus 3, Plan B «Frío o campo pesado»): 2 porterías y 2 porteros que cambian cada 5 tiros; se tira, se recoge el balón corriendo y se vuelve a la fila del otro lado. (propuesta): medidas, nº de filas, puntuación, series, variantes y edades. Duplicado cercano: revisar con otras series de tiro.",
+ "diagrama": {
+  "field": [
+   32,
+   18
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 35.5,
+   "ymin": -1.6,
+   "ymax": 19.6
+  },
+  "tag": "32 × 18 m · 2 porterías",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 9,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 32,
+    "y": 9,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 11,
+    "y": 7,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 21,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 19,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 15,
+    "y": 11,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11,
+     7
+    ],
+    "b": [
+     1,
+     9
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     3,
+     12
+    ],
+    "b": [
+     20,
+     14
+    ],
+    "k": "run",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    11,
+    16.5,
+    "Fila 1",
+    "middle"
+   ],
+   [
+    21,
+    16.5,
+    "Fila 2",
+    "middle"
+   ]
+  ]
+ }
+}

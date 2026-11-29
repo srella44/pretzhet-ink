@@ -1,0 +1,171 @@
+{
+ "id": "TLC-0005",
+ "bloque": "Rondos",
+ "titulo": "Rondo 4v2 y ataque 3v2",
+ "formato": "4v2 → 3v2",
+ "edad": "12–13 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug.",
+ "espacio": "48 × 24 m",
+ "duracion": "20 min",
+ "series": "4 series de 5′ con 1′ de pausa; cambian los 2 rojos del rondo (propuesta).",
+ "objetivo": "Posesión en espacio reducido, progresión hacia el gol y transición con dirección. Cómo explicarlo: «cuando suena el sexto pase, tres salen a por la meta». Errores típicos: contar mal los pases, salir sin velocidad, los rojos no se dan cuenta del cambio. Qué observar: número de pases, ocupación de espacios al salir del rondo y reacción inmediata tras robar. Variantes de la fuente: rondo 6v3 y limitar o ampliar los toques.",
+ "montaje": "Cuadrado de 12 × 12 m en el centro, 4 azules contra 2 rojos. 2 metas con portero en los fondos y 2 rojos esperando junto a la meta izquierda.",
+ "juego": "Los 4 azules juegan el rondo. Tras 6 pases, 3 atacan la meta derecha contra los 2 rojos del rondo. Si estos roban, salen hacia la meta izquierda con sus 2 compañeros contra el 4.º azul (2 contra 1).",
+ "punto": "Gol: 2. Robo en el rondo: 1.",
+ "consigna": "Seis pases y ataca rápido.",
+ "variantes": {
+  "facil": "Rondo 5v2 y 4 pases (propuesta).",
+  "dificil": "Rondo a 2 toques y 8 s para atacar."
+ },
+ "adaptacion": "Alevín: 10 × 10 m y 3 toques. Infantil: tal cual (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Kompani)",
+  "titulo_original": "KOMPANI, RONDO 5X2, ATAQUE 3X2 Y TRANSICIÓN 2X1",
+  "ref": "toplidercoach.com/kompani-rondo-5x2-ataque-3x2-y-transicion-2x1/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (12–13 años). (propuesta): medidas, nº de jugadores, series, puntuación, variantes y adaptación. Original: 13 jugadores y 2 porteros, medio campo.",
+ "diagrama": {
+  "field": [
+   48,
+   24
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 51,
+   "ymin": -1.8,
+   "ymax": 25.8
+  },
+  "tag": "rondo 12 × 12 + 2 metas",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     18,
+     6,
+     30,
+     18
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 12,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 48,
+    "y": 12,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 18,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 16,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     18,
+     6
+    ],
+    "b": [
+     30,
+     6
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     30,
+     6
+    ],
+    "b": [
+     30,
+     18
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     30,
+     18
+    ],
+    "b": [
+     18,
+     18
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

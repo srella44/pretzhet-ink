@@ -1,0 +1,138 @@
+{
+ "id": "LEI-061",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "3v3 con delantero",
+ "formato": "3v3 + 1 + 1",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug. + portero",
+ "espacio": "20 × 15 m",
+ "duracion": "15 min",
+ "series": "4 series de 3′ con 1′ de pausa; cambian los 2 de fuera (propuesta).",
+ "objetivo": "Conservar con 3 contra 3 y, al robar, contraatacar rápido con un pase al compañero de fuera para llegar a puerta en superioridad. Cómo explicarlo: «robo, pase al delantero y todos arriba». Errores típicos: pasar sin mirar, delantero que no espera de cara, los atacantes no suben tras el pase. Qué observar: primer pase tras robo, desmarque del delantero y llegada de los dos que suben (fuente, Leicester City Academy).",
+ "montaje": "Cuadrado de 20 × 15 m. Dos equipos de 3 dentro; un atacante y un defensor esperan fuera, en la línea del área, con portería y portero.",
+ "juego": "A mantiene la posesión. Si B roba, pasa al compañero de fuera (línea del área) y suben los otros 2; defiende el de fuera. Se tira a la portería. Con 10 pases de A, cambia el ataque.",
+ "punto": "Gol: 2. Parada o fuera: 1. 10 pases de A: 1.",
+ "consigna": "Roba, pasa arriba y todos suben.",
+ "variantes": {
+  "facil": "Sin el defensor de fuera y 3 toques.",
+  "dificil": "2 toques y 8″ para tirar."
+ },
+ "adaptacion": "Alevín: 20 × 15 m. Infantil: 25 × 18 m y 2 toques. Cadete: 1 toque (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "3v3 with forward",
+  "ref": "Leicester City Academy · p. 67"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "De la fuente: 3v3 en 20 × 15 m, un atacante y un defensor fuera, si B roba pasa al compañero de la línea del área y los demás suben. Puntuación, series, qué pasa si no roba, variantes y edad, propuesta. Texto de la base cortado; página 67 del PDF de Leicester no consultada.",
+ "diagrama": {
+  "field": [
+   20,
+   15
+  ],
+  "extent": {
+   "xmin": -7,
+   "xmax": 23.5,
+   "ymin": -1.8,
+   "ymax": 17.8
+  },
+  "tag": "20 × 15 m + portería",
+  "porterias": [
+   {
+    "x": -4,
+    "y": 7.5,
+    "lado": "L",
+    "ancho": 4.5,
+    "portero": true
+   }
+  ],
+  "lines": [],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 3.4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 3.6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 11.4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 21.4,
+    "y": 7.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": -1.6,
+    "y": 10.6,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     3.4
+    ],
+    "b": [
+     10,
+     12
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 14,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     11.4
+    ],
+    "b": [
+     -1.6,
+     10.6
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 14,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "id": "LEI-110",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Tirar los conos 4v4",
+ "formato": "4v4 · conos y pelotas",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "15 min",
+ "series": "3 partidos de 5′ con 1′ de pausa; gana quien tira antes las pelotas del rival (propuesta).",
+ "objetivo": "Tarea de regate y juego: encontrar el mejor modo de atacar los conos en grupo, crear espacio al compañero que ataca y tirar la pelota con un pase raso. Cómo explicarlo: «uno atrae, otro rompe». Errores típicos: todos defienden los conos y nadie ataca; golpeo sin puntería. Qué observar: protección del balón con el pie lejano, fintas, giros y valentía en el 1 contra 1; ambiente relajado y divertido (la fuente pide ritmo, técnica y diversión).",
+ "montaje": "Campo de 40 × 30 m. En cada fondo, 2 conos con pelota de tenis encima (2 colores). 2 equipos de 4; cada uno con su balón.",
+ "juego": "Los dos equipos juegan a la vez, cada uno con su balón. Cada equipo defiende los 2 conos de su fondo y ataca los del rival: derriba la pelota con un pase raso o golpeo. Gana el primero que tira las 2 pelotas rivales. (propuesta)",
+ "punto": "Pelota derribada: 1 punto. Gana quien llega a 2.",
+ "consigna": "Uno atrae y otro rompe.",
+ "variantes": {
+  "facil": "Sin defensor en los conos (propuesta).",
+  "dificil": "Un solo balón para los dos equipos y 3 toques máx."
+ },
+ "adaptacion": "Alevín: 30 × 24 m. Infantil: tal cual. Cadete: balón único (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "4v4 Cone killer",
+  "ref": "LeicesterCity.pdf · p. 125"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 125): 2 equipos, cada uno con su balón; conos en cada fondo con pelotas de tenis de 2 colores; ganan los que derriban todas las pelotas primero; objetivo: tempo, técnica, actitud relajada y diversión. (propuesta): reparto de los conos, medidas del campo, puntuación, series, variantes y edad.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -1.8,
+   "ymax": 31.8
+  },
+  "tag": "40 × 30 m · conos con pelota",
+  "cones": [
+   [
+    1,
+    11
+   ],
+   [
+    1,
+    19
+   ],
+   [
+    39,
+    11
+   ],
+   [
+    39,
+    19
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 20,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 35,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     10
+    ],
+    "b": [
+     22,
+     14
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 14,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     22,
+     14
+    ],
+    "b": [
+     38,
+     12
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     28,
+     20
+    ],
+    "b": [
+     2,
+     19
+    ],
+    "k": "cond",
+    "s0": 14,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "id": "AX-E34",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Mediocentros cercanos",
+ "formato": "8v8 + 3 · 3 zonas",
+ "edad": "14–18 años",
+ "nivel": "Alto",
+ "jugadores": "19 jug.",
+ "espacio": "45 × 30 m",
+ "duracion": "20 min",
+ "series": "3 series de 6′ con 2′ de pausa (propuesta).",
+ "objetivo": "Los mediocentros conectan entre sí y con los cercanos: pasar y apoyar a distancias cortas para mantener la posesión. Cómo explicarlo: «el pase cercano es el más seguro; crea el siguiente». Errores típicos: mediocentros muy separados, pasar largo sin necesidad. Qué observar: distancia entre mediocentros (8–12 m) y apoyos en diagonal. La base de datos solo da título, objetivos (posesión, conectar cercanos), 19 jugadores y espacio original 60 × 45 m (Alex Ortiz); reglas y organización son propuesta. Dibujados 10 de los 19.",
+ "montaje": "Campo de 45 × 30 m (reducido de 60 × 45) en 3 zonas. 8 atacantes con mediocentros en la zona central, 8 defensores y 3 comodines. (Propuesta.)",
+ "juego": "Los atacantes conectan con los mediocentros cercanos (3 toques máx.). Un pase solo vale si va a un compañero a menos de 12 m. Los defensores no salen de su zona. Pérdida: cambio de rol.",
+ "punto": "Cada 8 pases cercanos seguidos: 1 punto.",
+ "consigna": "Pasa cerca y apoya en diagonal.",
+ "variantes": {
+  "facil": "4 toques y 2 defensores menos.",
+  "dificil": "2 toques y 10 pases por punto."
+ },
+ "adaptacion": "Cadete: tal cual. Juvenil: 2 toques. Infantil: 7 contra 7 en 40 × 28 m (propuesta).",
+ "fuente": {
+  "autor": "Alex Ortiz · base de datos",
+  "titulo_original": "PC Trabajo MCs Conectar Cercanos",
+  "ref": "Base de datos Alex Ortiz (xlsm) · fila 39"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente solo trae título, objetivo y medidas originales (60 × 45 m); el dibujo y las macros no están. Organización, reglas, puntuación, series, variantes y edad, propuesta. Posible relación con los juegos de posición del ebook de Alex Ortiz.",
+ "diagrama": {
+  "field": [
+   45,
+   30
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 47,
+   "ymin": -1.8,
+   "ymax": 31.8
+  },
+  "tag": "mitad reducida 45 × 30 m",
+  "lines": [
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     30
+    ],
+    "6 5"
+   ],
+   [
+    [
+     30,
+     0
+    ],
+    [
+     30,
+     30
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 18,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     15
+    ],
+    "b": [
+     9,
+     6
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 14,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     6
+    ],
+    "b": [
+     19,
+     11
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 14,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     19,
+     11
+    ],
+    "b": [
+     24,
+     20
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 14,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

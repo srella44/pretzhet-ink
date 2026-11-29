@@ -1,0 +1,171 @@
+{
+ "id": "IG-DbShIYVMRzo",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Apoyos de banda y fondo",
+ "formato": "6v6 + 6 de apoyo",
+ "edad": "12–13 años",
+ "nivel": "Medio",
+ "jugadores": "18 jug. + 2 port.",
+ "espacio": "36 × 24 m",
+ "duracion": "20 min",
+ "series": "3 partidos de 4′ con 1′ de pausa; el equipo de apoyo cambia en cada partido (propuesta).",
+ "objetivo": "Jugar con apoyos exteriores a un toque, usar las bandas y el fondo rival para progresar y crear superioridades. Cómo explicarlo: «los de fuera son jugadores de tu equipo: úsalos». Errores típicos: no usar a los de fuera, apoyo a 2 toques que frena el juego, olvidar el fondo. Qué observar: pase y paso al apoyo, apoyo que devuelve de primeras y movimiento hacia el espacio libre. Aviso: 18 jugadores y dos porteros: adaptable a 12 (4 contra 4 y 4 de apoyo).",
+ "montaje": "Campo de 36 × 24 m con una portería de 4 m en cada fondo y portero. 3 equipos de 6: dos juegan dentro y el tercero ofrece apoyos por las bandas y los fondos.",
+ "juego": "Juegan 6 contra 6. El equipo de fuera apoya a quien tenga el balón a un toque y se puede usar por la banda y por el fondo rival. Quien marca sigue; el otro equipo sale y entra el de fuera.",
+ "punto": "Gol: 1 punto. Gol tras usar un apoyo: 2 puntos (propuesta).",
+ "consigna": "Usa a los de fuera a un toque.",
+ "variantes": {
+  "facil": "Los apoyos a 2 toques y 5 contra 5.",
+  "dificil": "Apoyos a 1 toque y gol solo tras usar el fondo."
+ },
+ "adaptacion": "Infantil: tal cual. Alevín: 5 contra 5 en 30 × 20 m. Cadete: 1 toque en todo el campo (propuesta).",
+ "fuente": {
+  "autor": "@labofsoms (Instagram)",
+  "titulo_original": "Apoyos de banda y de fondo rival",
+  "ref": "Reel de Instagram · @labofsoms · DbShIYVMRzo"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "De la fuente: 3 equipos de 6 y 2 porteros, 2 juegan y el tercero apoya a un toque desde las bandas y el fondo rival, quien marca se queda dentro. Medidas, puntuación, series, variantes y edad, propuesta. Dibujados 3 + 3 + 4 apoyos.",
+ "diagrama": {
+  "field": [
+   36,
+   24
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 39,
+   "ymin": -3,
+   "ymax": 27
+  },
+  "tag": "36 × 24 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 12,
+    "lado": "L",
+    "ancho": 4,
+    "portero": true
+   },
+   {
+    "x": 36,
+    "y": 12,
+    "lado": "R",
+    "ancho": 4,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": -1.4,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 30,
+    "y": -1.4,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": 25.4,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 30,
+    "y": 25.4,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     12
+    ],
+    "b": [
+     6,
+     -1.4
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 14,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     -1.4
+    ],
+    "b": [
+     15,
+     6
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 14,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     15,
+     6
+    ],
+    "b": [
+     31,
+     6
+    ],
+    "k": "run",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "nt": 0.5
+   }
+  ]
+ }
+}

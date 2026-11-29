@@ -1,0 +1,182 @@
+{
+ "id": "LEI-103",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "4v4: pase por la puerta",
+ "formato": "4v4 · puertas y franjas",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug.",
+ "espacio": "24 × 15 m",
+ "duracion": "15 min",
+ "series": "3 series de 5′ con 1′ de pausa; los equipos rotan de campo (propuesta).",
+ "objetivo": "Que el pase atraviese la puerta y lo reciba un compañero desmarcado por detrás: así el equipo cierra espacios, crea triángulos y hace correr al rival todo el campo. Cómo explicarlo: «pasa, mira la puerta y corre por detrás». Errores típicos: pase sin que el receptor se haya desmarcado, nadie cubre la profundidad. Qué observar: comunicación («yo la llevo, ya voy, estoy aquí») y triángulos al defender.",
+ "montaje": "Campo de 24 × 15 m con una puerta de 3 m (2 conos) en cada fondo y una franja de 4 m detrás. 2 equipos de 4.",
+ "juego": "4 contra 4. El punto solo vale si el pase atraviesa la puerta rival y lo recibe, en la franja, un compañero desmarcado por detrás. Los rivales no pueden entrar en la franja. Tras punto o pérdida, saca el otro equipo desde su puerta.",
+ "punto": "Pase válido a la franja: 1 punto.",
+ "consigna": "Pasa y desmárcate por detrás.",
+ "variantes": {
+  "facil": "Franjas de 6 m y el receptor puede esperar parado (propuesta).",
+  "dificil": "Receptor obligado a llegar de atrás y con 2 toques."
+ },
+ "adaptacion": "Alevín: 20 × 14 m. Infantil: tal cual. Cadete: puertas de 2 m (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "4v4 Pass through the goals",
+  "ref": "LeicesterCity.pdf · p. 116"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Leicester City Academy, p. 116): 4 contra 4; hay que pasar por las porterías a un compañero que se ha desmarcado; cerrar espacios, triángulos y comunicación; variante: receptores detrás de las puertas. (propuesta): medidas, franjas, puntuación, series, adaptación y edad.",
+ "diagrama": {
+  "field": [
+   24,
+   15
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 26,
+   "ymin": -1.6,
+   "ymax": 16.6
+  },
+  "tag": "24 × 15 m · puertas y franjas",
+  "cones": [
+   [
+    4,
+    6
+   ],
+   [
+    4,
+    9
+   ],
+   [
+    20,
+    6
+   ],
+   [
+    20,
+    9
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     4,
+     15
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     20,
+     0,
+     24,
+     15
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16.5,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 3,
+    "y": 4,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     4
+    ],
+    "b": [
+     8,
+     11
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     8,
+     11
+    ],
+    "b": [
+     22,
+     8
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     12
+    ],
+    "b": [
+     22,
+     8
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

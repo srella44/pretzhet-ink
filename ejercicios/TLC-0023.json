@@ -1,0 +1,143 @@
+{
+ "id": "TLC-0023",
+ "bloque": "Superioridades",
+ "titulo": "Duelos 2v1 y 2v2",
+ "formato": "2v1 → 2v2 + portero",
+ "edad": "12–13 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug.",
+ "espacio": "36 × 24 m",
+ "duracion": "15 min",
+ "series": "4 rondas de 5 duelos; en cada una rotan roles y portero (propuesta).",
+ "objetivo": "Mejorar el duelo ofensivo y defensivo en superioridad e igualdad: atacar con agresividad, fijar y soltar con precisión, y defender con coberturas y basculación. Cómo explicarlo: «si fijas, suelta; si defiendes, cubre». Errores típicos: atacar en paralelo, el 2.º defensor tarda en entrar. Qué observar: velocidad de decisión, transición entre fases sin pausa y eficacia en los metros finales. Variantes de la fuente: empezar por el 2 contra 2 y limitar toques.",
+ "montaje": "Campo de 36 × 24 m con portería y portero. 2 atacantes salen contra 1 defensor; otro defensor espera al lado de la zona central.",
+ "juego": "Fase 1: 2 contra 1 hacia la portería. Sin parar, el 2.º defensor entra y se juega un 2 contra 2. La acción se corta cuando los defensores tocan el balón. Siguientes parejas salen desde el centro.",
+ "punto": "Gol: 1. Corte defensivo: 1 para los defensores.",
+ "consigna": "Fija y suelta rápido.",
+ "variantes": {
+  "facil": "Solo 2 contra 1 y portero sin rotar (propuesta).",
+  "dificil": "Entrada del 2.º defensor a los 3 s."
+ },
+ "adaptacion": "Alevín: 30 × 20 m. Infantil: tal cual. Cadete: 2 toques (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Ancelotti)",
+  "titulo_original": "ANCELOTTI DUELOS 2X1 Y 2X2",
+  "ref": "toplidercoach.com/niko-kovac-duelos-2x1-y-2x2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (12–13 años). (propuesta): medidas, nº de jugadores, series, puntuación, variantes y adaptación. Original: 16+, 8 jugadores y 2 porteros, medio campo. La página se titula Niko Kovac en la URL.",
+ "diagrama": {
+  "field": [
+   36,
+   24
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 39,
+   "ymin": -1.8,
+   "ymax": 25.8
+  },
+  "tag": "2v1 → 2v2 · 36 × 24 m",
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     24
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 36,
+    "y": 12,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 2.5,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     8
+    ],
+    "b": [
+     6,
+     16
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     16
+    ],
+    "b": [
+     24,
+     17
+    ],
+    "k": "run",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     2.5
+    ],
+    "b": [
+     27,
+     10
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

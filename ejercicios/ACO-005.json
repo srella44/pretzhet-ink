@@ -1,0 +1,197 @@
+{
+ "id": "ACO-005",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Pivotes y comodín",
+ "formato": "5v5 + comodín · 3 zonas",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "11 jug.",
+ "espacio": "40 × 28 m",
+ "duracion": "20 min",
+ "series": "3 series de 6′ con 2′ de pausa; en cada serie cambian de rol los dos equipos (propuesta).",
+ "objetivo": "Que los pivotes se coloquen a distinta altura, lean la posición del rival y encuentren al comodín en la zona intermedia para que el siguiente pase llegue de cara (tercer hombre). Cómo explicarlo: dos pivotes, dos alturas: uno ofrece apoyo y el otro la línea de pase vertical. Errores típicos: los dos pivotes a la misma altura, pasar al comodín de espaldas, sin buscar la profundidad. Qué observar: perfil del pivote, desmarque del comodín y movimiento del tercer hombre. La fuente llega cortada: reglas, medidas y jugadores son propuesta.",
+ "montaje": "Campo de 40 × 28 m en 3 zonas (14 / 12 / 14 m) con miniportería al fondo. 5 azules contra 5 rojos y 1 comodín en la zona del medio.",
+ "juego": "Los azules deben pasar por el comodín (2 toques máx.) para que un compañero llegue de cara y finalice en la miniportería. Los rojos no entran en su zona. Si roban, atacan la otra meta.",
+ "punto": "Gol tras pasar por el comodín: 2 puntos. Gol sin pasar: 1.",
+ "consigna": "Dos pivotes, dos alturas.",
+ "variantes": {
+  "facil": "Sin rival en la zona del comodín y 4 toques.",
+  "dificil": "Pase al comodín a 1 toque y 15″ para finalizar."
+ },
+ "adaptacion": "Infantil: tal cual. Alevín: 30 × 24 m y 3 toques. Cadete: 2 toques (propuesta).",
+ "fuente": {
+  "autor": "AFOPRO",
+  "titulo_original": "PARTIDO CONDICIONADO – MOVIMIENTOS CENTROCAMPISTAS",
+  "ref": "AFOPRO · 10 juego combinativo · p. 11"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente solo da el objetivo: pivotes bien colocados a distinta altura, circulación buscando la profundidad, tercer hombre y encontrar al comodín de la zona intermedia. El PDF no está en el repositorio y el texto llega cortado: dimensiones, nº de jugadores, zonas, reglas, puntuación, series, variantes y edad, propuesta.",
+ "diagrama": {
+  "field": [
+   40,
+   28
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -1.8,
+   "ymax": 29.8
+  },
+  "tag": "3 zonas · 40 × 28 m",
+  "lines": [
+   [
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     28
+    ],
+    "6 5"
+   ],
+   [
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     28
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    40,
+    14,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2.6,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2.6,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9.5,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 21,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12.5,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 35,
+    "y": 6,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.6,
+     9
+    ],
+    "b": [
+     9.5,
+     8
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 14,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     9.5,
+     8
+    ],
+    "b": [
+     17,
+     21
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 14,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     17,
+     21
+    ],
+    "b": [
+     21,
+     14
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 14,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     21,
+     14
+    ],
+    "b": [
+     33,
+     12
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 14,
+    "side": -1,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

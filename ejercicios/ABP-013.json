@@ -1,0 +1,265 @@
+{
+ "id": "ABP-013",
+ "bloque": "Balón parado",
+ "titulo": "Córner raso al área pequeña",
+ "formato": "5v3+P",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "9–12 jug.",
+ "espacio": "Córner",
+ "duracion": "15 min",
+ "series": "(propuesta) 3 series de 6 saques con 1′ de pausa: 1.ª andando y sin defensores; 2.ª a ritmo real con 3 defensores; 3.ª con balón y portero. Se cambian los papeles.",
+ "objetivo": "Córner tenso y raso al borde del área pequeña, junto al portero, con una carrera escalonada en oleadas de los rematadores desde el borde del área hacia el balón y el 2.º palo. Cómo explicarlo: «sale uno, luego otro, luego el siguiente». Errores típicos: salir todos a la vez (se estorban) y balón alto. Qué observar: saque rápido y raso, escalonado de las carreras y remate al 2.º palo.",
+ "montaje": "Córner izquierdo. Portero y 3 defensores. 4 rematadores en el borde del área, 1 en el semicírculo y 1 lejos.",
+ "juego": "A1 saca tenso y raso al borde del área pequeña (1). Los 4 rematadores salen escalonados en curva: A2 y A3 al balón (2), A4 y A5 al 2.º palo (3). El del semicírculo espera el rechace.",
+ "punto": "Gol: 3. Remate a puerta: 1. Despejado: 0.",
+ "consigna": "Escalona las salidas.",
+ "variantes": {
+  "facil": "Sin defensores y con el balón parado en el suelo (propuesta).",
+  "dificil": "Saque de primeras sin parar el balón (propuesta)."
+ },
+ "adaptacion": "Alevín (fútbol 7): 3 rematadores y 2 defensores. Infantil: como está. Cadete: con 4 defensores y centro de primeras (propuesta).",
+ "fuente": {
+  "autor": "AFOPRO · 25 acciones a balón parado",
+  "titulo_original": "SAQUE DE ESQUINA 2",
+  "ref": "25-jugadas-ensayadas.pdf · p. 13"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente AFOPRO: página con el dibujo de la jugada, sin texto; pensada para 11 contra 11 adultos, aquí adaptada a fútbol base con menos jugadores (dibujo solo orientativo). Reparto, medidas, reglas, puntuación, series, variantes y adaptación: (propuesta).",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 31,
+   "ymin": -1,
+   "ymax": 21
+  },
+  "tag": "córner · 30 × 20 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 7.3,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     16.5,
+     0.85
+    ],
+    [
+     16.5,
+     19.15
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     0.85
+    ],
+    [
+     16.5,
+     0.85
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     19.15
+    ],
+    [
+     16.5,
+     19.15
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     4.5
+    ],
+    [
+     5.5,
+     4.5
+    ],
+    "6 5"
+   ],
+   [
+    [
+     5.5,
+     4.5
+    ],
+    [
+     5.5,
+     15.5
+    ],
+    "6 5"
+   ],
+   [
+    [
+     5.5,
+     15.5
+    ],
+    [
+     0,
+     15.5
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 0.4,
+    "y": 0.4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16.5,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 16.5,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 16.5,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 16.5,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 6.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 10.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 8,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     0.4,
+     0.4
+    ],
+    "b": [
+     5.5,
+     7.5
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     16.5,
+     3
+    ],
+    "b": [
+     6,
+     7
+    ],
+    "k": "run",
+    "s0": 6,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     16.5,
+     6
+    ],
+    "b": [
+     5,
+     11
+    ],
+    "k": "run",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     16.5,
+     9
+    ],
+    "b": [
+     4.5,
+     13.5
+    ],
+    "k": "run",
+    "s0": 6,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     16.5,
+     12
+    ],
+    "b": [
+     6,
+     14
+    ],
+    "k": "run",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

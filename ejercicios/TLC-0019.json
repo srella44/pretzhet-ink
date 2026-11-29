@@ -1,0 +1,147 @@
+{
+ "id": "TLC-0019",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Contraataque 3v2",
+ "formato": "3v2 + transición",
+ "edad": "12–13 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug.",
+ "espacio": "40 × 28 m",
+ "duracion": "15 min",
+ "series": "5 series de 3′ con 1′ de pausa; rotan trío y pareja (propuesta).",
+ "objetivo": "Contraataque rápido en superioridad 3 contra 2: vertical, con circulación veloz y ocupando espacios, para marcar cuanto antes. Cómo explicarlo: «fija al defensor y suelta». Errores típicos: pasar de más y dejar que se reorganicen, los 3 en línea. Qué observar: verticalidad, fijar y soltar, y la reacción de los rojos al robar para atacar las minimetas.",
+ "montaje": "Campo de 40 × 28 m: portería con portero en un fondo y 2 minimetas en las esquinas del otro. 3 azules atacan a 2 rojos.",
+ "juego": "Los 3 azules salen en contraataque, rápidos y en vertical, contra 2 rojos para tirar a portería. Si los rojos roban, cambian de rol y atacan una de las 2 minimetas del fondo contrario. Acaba con gol, tiro o balón fuera.",
+ "punto": "Gol en portería: 2. Gol en minimeta: 1.",
+ "consigna": "Vertical y sin pases de más.",
+ "variantes": {
+  "facil": "3 contra 1 y sin tiempo límite (propuesta).",
+  "dificil": "10 s para tirar y 2 toques."
+ },
+ "adaptacion": "Alevín: 30 × 22 m. Infantil: tal cual. Cadete: 8 s (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Maresca)",
+  "titulo_original": "MARESCA TRANSICIONES EN SUPERIORIDAD",
+  "ref": "toplidercoach.com/maresca-transiciones-en-superioridad/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (12–13 años). (propuesta): medidas, nº de jugadores, series, puntuación, variantes y adaptación. Original: 3/4 de campo, 5 jugadores y 1 portero, 3 conos y 2 muñecos.",
+ "diagrama": {
+  "field": [
+   40,
+   28
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 43,
+   "ymin": -1.8,
+   "ymax": 29.8
+  },
+  "tag": "contraataque · 40 × 28 m",
+  "goals": [
+   [
+    0,
+    6,
+    "L"
+   ],
+   [
+    0,
+    22,
+    "L"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 14,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 14,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 17,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     14
+    ],
+    "b": [
+     14,
+     22
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 14,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     22
+    ],
+    "b": [
+     30,
+     15
+    ],
+    "k": "pass",
+    "s0": 14,
+    "s1": 14,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     6
+    ],
+    "b": [
+     32,
+     8
+    ],
+    "k": "run",
+    "s0": 14,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}
