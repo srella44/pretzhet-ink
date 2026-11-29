@@ -1,0 +1,207 @@
+{
+ "id": "JL-0672",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "4v4+2: zona prohibida",
+ "formato": "4v4+2",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "10 jug.",
+ "espacio": "32 × 24 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; cada serie los comodines cambian de bando con 2 jugadores.",
+ "objetivo": "Circular el balón alrededor de un obstáculo y encontrar el pase por fuera. Cómo explicarlo: «el centro está cerrado: rodea y busca el otro lado». Errores típicos: pisar la zona, pasar siempre al mismo lado, comodines estáticos. Observar: ritmo del pase y cambio de orientación.",
+ "montaje": "Campo de 32 × 24 m con una zona prohibida de 10 × 8 m en el centro. 4 amarillos contra 4 azules y 2 comodines. Saca un amarillo.",
+ "juego": "Pisar la zona o pasar por ella: balón al rival. Los comodines, con el equipo con balón, a 2 toques. Si roban, pasan con los azules.",
+ "punto": "1 punto por 6 pases seguidos sin tocar la zona y con 1 pase a comodín.",
+ "consigna": "Rodea la zona y cambia.",
+ "variantes": {
+  "facil": "Se permite cruzar la zona con el balón por el aire.",
+  "dificil": "Zona de 12 × 10 m y 8 pases para el punto."
+ },
+ "adaptacion": "Alevín: 28 × 20 m. Infantil: 32 × 24. Cadete: 36 × 26 con zona de 12 × 10.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:4 + 2 | entrada 672",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 146"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: 4:4 + 2 comodines que van con el equipo con balón; zona marcada en el interior donde no puede jugarse (texto cortado). (propuesta): medidas de la zona, penalización, puntuación, series, edad, variantes y adaptación. Texto de la base cortado (140 caracteres) y gráfico original no visto: regla interpretada.",
+ "diagrama": {
+  "field": [
+   32,
+   24
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 34.5,
+   "ymin": -2.5,
+   "ymax": 26.5
+  },
+  "tag": "32 × 24 m",
+  "lines": [],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     11,
+     8,
+     21,
+     16
+    ]
+   }
+  ],
+  "labels": [
+   [
+    16,
+    12.6,
+    "ZONA PROHIBIDA"
+   ]
+  ],
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    32,
+    0
+   ],
+   [
+    32,
+    24
+   ],
+   [
+    0,
+    24
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 12,
+    "f": [
+     10,
+     4
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 4,
+    "f": [
+     10,
+     4
+    ]
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 21,
+    "f": [
+     10,
+     4
+    ]
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 12,
+    "f": [
+     10,
+     4
+    ]
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 9,
+    "f": [
+     4,
+     12
+    ]
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 6.5,
+    "f": [
+     4,
+     12
+    ]
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 19,
+    "f": [
+     4,
+     12
+    ]
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 7,
+    "f": [
+     4,
+     12
+    ]
+   },
+   {
+    "r": "C",
+    "x": 28,
+    "y": 2.5,
+    "f": [
+     4,
+     12
+    ]
+   },
+   {
+    "r": "C",
+    "x": 4,
+    "y": 21.5,
+    "f": [
+     4,
+     12
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     12
+    ],
+    "b": [
+     10,
+     4
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     10,
+     4
+    ],
+    "b": [
+     28,
+     2.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 10
+   }
+  ]
+ }
+}

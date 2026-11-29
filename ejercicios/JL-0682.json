@@ -1,0 +1,228 @@
+{
+ "id": "JL-0682",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "4v4+2 con 4 cuadrados",
+ "formato": "4v4+2",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "10 jug.",
+ "espacio": "32 × 22 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; cada serie cambian los comodines.",
+ "objetivo": "Progresar con balón hasta una zona objetivo y proteger la posesión. Cómo explicarlo: «llega con el balón controlado al cuadrado». Errores típicos: entrar sin apoyo, correr sin mirar al rival, no usar a los comodines. Observar: conducción con la cabeza arriba y el apoyo cercano.",
+ "montaje": "Campo de 32 × 22 m con un cuadrado de 4 × 4 m en cada esquina. Amarillos atacan los 2 de la derecha, azules los de la izquierda. 4v4+2.",
+ "juego": "Puntúa quien para el balón en un cuadrado rival conduciendo o recibiendo. Comodines con quien tiene balón, a 2 toques.",
+ "punto": "1 punto por balón parado en un cuadrado rival, sin repetir el mismo seguido. Cada 3 min cambian los comodines.",
+ "consigna": "Llega con el balón controlado.",
+ "variantes": {
+  "facil": "Pueden puntuar en cualquiera de los 4 cuadrados.",
+  "dificil": "Se puntúa solo con pase al compañero que entra al cuadrado."
+ },
+ "adaptacion": "Alevín: 28 × 20 m. Infantil: 32 × 22. Cadete: 36 × 24 con cuadrados de 3 × 3.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:4 + 2 | entrada 682",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 148"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: 4:4 + 2 comodines que van con el equipo con balón; cuatro cuadrados delimitados en el campo (texto cortado). (propuesta): qué cuadrados ataca cada equipo, cómo se puntúa, medidas, series, edad, variantes y adaptación. Texto de la base cortado (140 caracteres) y gráfico original no visto: regla interpretada.",
+ "diagrama": {
+  "field": [
+   32,
+   22
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 34.5,
+   "ymin": -2.5,
+   "ymax": 24.5
+  },
+  "tag": "32 × 22 m",
+  "lines": [],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     1,
+     1,
+     5,
+     5
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     27,
+     1,
+     31,
+     5
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     1,
+     17,
+     5,
+     21
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     27,
+     17,
+     31,
+     21
+    ]
+   }
+  ],
+  "labels": [],
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    32,
+    0
+   ],
+   [
+    32,
+    22
+   ],
+   [
+    0,
+    22
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7.2,
+    "y": 11.0,
+    "f": [
+     27,
+     3
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13.5,
+    "y": 2.2,
+    "f": [
+     27,
+     3
+    ]
+   },
+   {
+    "r": "A",
+    "x": 13.5,
+    "y": 19.8,
+    "f": [
+     27,
+     3
+    ]
+   },
+   {
+    "r": "A",
+    "x": 21.0,
+    "y": 11.0,
+    "f": [
+     27,
+     3
+    ]
+   },
+   {
+    "r": "D",
+    "x": 11.0,
+    "y": 8.5,
+    "f": [
+     9,
+     11
+    ]
+   },
+   {
+    "r": "D",
+    "x": 17.2,
+    "y": 14.8,
+    "f": [
+     9,
+     11
+    ]
+   },
+   {
+    "r": "D",
+    "x": 19.8,
+    "y": 4.8,
+    "f": [
+     9,
+     11
+    ]
+   },
+   {
+    "r": "D",
+    "x": 26.0,
+    "y": 18.5,
+    "f": [
+     9,
+     11
+    ]
+   },
+   {
+    "r": "C",
+    "x": 3.5,
+    "y": 12.2,
+    "f": [
+     9,
+     11
+    ]
+   },
+   {
+    "r": "C",
+    "x": 27.2,
+    "y": 9.8,
+    "f": [
+     9,
+     11
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7.2,
+     11.0
+    ],
+    "b": [
+     21.0,
+     11.0
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     21.0,
+     11.0
+    ],
+    "b": [
+     29,
+     3
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 3
+   }
+  ]
+ }
+}
