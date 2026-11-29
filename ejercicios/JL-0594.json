@@ -1,0 +1,182 @@
+{
+ "id": "JL-0594",
+ "bloque": "Finalización",
+ "titulo": "Cabeza 5v5 con 2 porteros",
+ "formato": "5v5 + 2 porteros",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "12 jug.",
+ "espacio": "20 × 20 m",
+ "duracion": "8 min",
+ "series": "4 series de 2 min con 30 s de pausa; los porteros rotan cada serie (propuesta).",
+ "objetivo": "Rematar de cabeza ante porteros reales y elegir en cuál de las dos porterías se marca. Cómo explicarlo: «el balón no puede tocar el suelo: pasa y remata siempre de cabeza». Errores típicos: cabecear con el cuello flojo, cerrar los ojos, esperar el balón quieto en vez de salir a por él. Qué observar: impulso con las dos piernas, golpeo con la frente y orientación del remate. Material: conos, petos de 2 colores y balones ligeros (nº 4 o 3). Reglas completas: Pases y tiros solo de cabeza; balón al suelo = posesión del rival. Si el portero atrapa el tiro, saca con la mano al equipo contrario al que tiró. Gol de cabeza = 1 punto. Gana quien más marque en las 4 series.",
+ "montaje": "Cuadrado de 20 × 20 m con una portería de 5 m en cada fondo, cada una con un portero neutral. 5 amarillos contra 5 rojos; se puede marcar en cualquiera. Saca el entrenador.",
+ "juego": "Pases y tiros solo de cabeza; balón al suelo: posesión rival. Si el portero atrapa el tiro, saca a mano al equipo contrario al que tiró.",
+ "punto": "Gol = 1 punto. Gana quien más marque en 4 series de 2 min; los porteros rotan.",
+ "consigna": "Cabecea al lado contrario del portero.",
+ "variantes": {
+  "facil": "Porterías de 6 m (propuesta).",
+  "dificil": "Cada equipo debe dar 2 pases de cabeza antes de rematar (propuesta)."
+ },
+ "adaptacion": "Infantil (12–13): balón ligero y blando, sin saltos con oposición. Cadete (14–15): como en la ficha. Con menos jugadores: 4v4 en 16 × 12 m (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 5:5 | entrada 594",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 131"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto leído en el PDF del proyecto): 5:5 + 2 porteros neutrales (12 jug.), 20 × 20 m, 8 min, 2 porterías normales neutrales, se puede finalizar en cualquiera; si el portero blocó, saca al equipo contrario al que tiró; solo cabeza. (propuesta): posición y ancho de las porterías, saque, puntuación, series, variantes y adaptación. Gráfico original no visto: colocación de porterías y jugadores es (propuesta). Diagrama simplificado: se dibujan 3–4 jugadores por equipo para que se lea bien.",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 24,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    0,
+    20
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 5,
+    "portero": true
+   },
+   {
+    "x": 20,
+    "y": 10,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5.5,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9.5,
+    "y": 4.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9.5,
+    "y": 15.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13.5,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 10,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 14,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 14,
+    "y": 15.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5.5,
+     10
+    ],
+    "b": [
+     9.5,
+     4.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     9.5,
+     4.5
+    ],
+    "b": [
+     13.5,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     13.5,
+     10
+    ],
+    "b": [
+     19.3,
+     9
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 6,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    10,
+    -1.3,
+    "SOLO DE CABEZA",
+    "middle"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "id": "JL-1056",
+ "bloque": "Defensa y presión",
+ "titulo": "Carga 1v1, 4 minipuertas",
+ "formato": "1v1",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug.",
+ "espacio": "20 × 20 m (×3)",
+ "duracion": "8 min",
+ "series": "8 turnos de 1 min en 3 campos (uno por pareja); cada minuto cambia el defensor.",
+ "objetivo": "Robar a un atacante que tiene dos salidas posibles; el defensor se coloca para cubrir ambas y llevarlo a un lado. Robar con una entrada y carga limpia: aproximarse de frente, frenar a 2 m, bajar el centro de gravedad y disputar con el hombro y el cuerpo, sin entrar con los pies por detrás. Cómo explicarlo: «cierra la distancia, frena, hombro con hombro y roba». Errores típicos: lanzarse al suelo, entrar con los pies, mirar el balón y no al atacante, no cerrar la línea del pase al comodín. Qué observar: frenada antes del contacto, ángulo de aproximación y qué hace el defensor al robar. Material: conos, balones y petos de 3 colores. Reglas completas: Un 1v1 continuo: quien tiene el balón intenta cruzar conduciendo una minipuerta rival. El defensor roba con entrada y carga limpia y, al robar, pasa a atacar. Tras cruzar una puerta, se sigue con el balón. Robo = 1 punto al defensor. Puerta cruzada conduciendo = 1 punto al atacante (propuesta). Gana quien más puntos sume.",
+ "montaje": "3 campos de 20 × 20 m, uno por pareja, con 4 minipuertas de 2 m: 2 por fondo, a 8 m entre sí. Cada uno ataca las dos del fondo contrario y defiende las otras.",
+ "juego": "Quien tiene el balón intenta cruzar conduciendo una minipuerta rival. El defensor roba con carga limpia y pasa a atacar.",
+ "punto": "Robo = 1 punto (defensor); puerta cruzada = 1 (atacante, propuesta).",
+ "consigna": "Cierra el centro y entra con el hombro.",
+ "variantes": {
+  "facil": "El atacante solo conduce a ritmo medio los primeros 20 s (propuesta).",
+  "dificil": "El campo se reduce a 15 × 15 m y el atacante cambia de dirección sin avisar (propuesta)."
+ },
+ "adaptacion": "Benjamín (8–9): campo de 15 × 15 m y sin carga, solo quitar el balón con el pie. Alevín (10–11): carga permitida, campo de 18 × 18 m. Infantil (12–13) y cadete (14–15): como en la ficha (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 1:1 | entrada 1056",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 227"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto leído en el PDF del proyecto): 1:1 (3 parejas), 20 × 20 m, 8 × 1 min; cuatro porterías pequeñas de 2 m, cada jugador ataca y defiende dos; el defensor suma 1 punto por robo con entrada y carga, tras lo cual pasa a atacar; el atacante intenta desbordar y cruzar conduciendo una portería. (propuesta): separación de las puertas y punto del atacante. Gráfico original no visto: colocación de porterías y jugadores es (propuesta). (propuesta): reparto de parejas en campos propios, qué ocurre tras el robo, series y adaptación.",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    0,
+    20
+   ]
+  ],
+  "tag": "20 × 20 m (3 campos iguales)",
+  "goals": [
+   [
+    0,
+    6,
+    "L"
+   ],
+   [
+    0,
+    14,
+    "L"
+   ],
+   [
+    20,
+    6,
+    "R"
+   ],
+   [
+    20,
+    14,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     10
+    ],
+    "b": [
+     19.3,
+     6
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 10,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     11,
+     10
+    ],
+    "b": [
+     7.5,
+     8.2
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   }
+  ]
+ }
+}

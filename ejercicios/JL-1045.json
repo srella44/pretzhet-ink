@@ -1,0 +1,108 @@
+{
+ "id": "JL-1045",
+ "bloque": "Defensa y presión",
+ "titulo": "Entrada y carga 1v1",
+ "formato": "1v1",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug.",
+ "espacio": "20 × 20 m (×3)",
+ "duracion": "8 min",
+ "series": "8 turnos de 1 min en 3 campos (uno por pareja); cada minuto cambia el defensor.",
+ "objetivo": "Recuperar el mayor número de balones posible en un minuto, con entrada y carga limpia y sin faltas. Robar con una entrada y carga limpia: aproximarse de frente, frenar a 2 m, bajar el centro de gravedad y disputar con el hombro y el cuerpo, sin entrar con los pies por detrás. Cómo explicarlo: «cierra la distancia, frena, hombro con hombro y roba». Errores típicos: lanzarse al suelo, entrar con los pies, mirar el balón y no al atacante, no cerrar la línea del pase al comodín. Qué observar: frenada antes del contacto, ángulo de aproximación y qué hace el defensor al robar. Material: conos, balones y petos de 3 colores. Reglas completas: Durante 1 min el defensor intenta robar el mayor número de balones con entradas y cargas limpias. El atacante intenta mantener la posesión. Tras cada robo, el defensor devuelve el balón y el juego sigue. Cada balón robado con entrada y carga limpia = 1 punto. Gana quien más robe sumando sus 4 minutos de defensa.",
+ "montaje": "3 campos de 20 × 20 m, uno por pareja: un atacante con balón (amarillo) y un defensor (azul) a 3 m, con balones de repuesto en una esquina. Cada minuto cambia el defensor.",
+ "juego": "Durante 1 min el defensor intenta robar tantos balones como pueda con entrada y carga limpia; el atacante conserva. Tras robar, devuelve el balón.",
+ "punto": "Cada robo limpio = 1 punto. Gana quien más robe.",
+ "consigna": "Frena, entra con el hombro y roba.",
+ "variantes": {
+  "facil": "El atacante solo conduce a ritmo medio los primeros 20 s (propuesta).",
+  "dificil": "El campo se reduce a 15 × 15 m y el atacante cambia de dirección sin avisar (propuesta)."
+ },
+ "adaptacion": "Benjamín (8–9): campo de 15 × 15 m y sin carga, solo quitar el balón con el pie. Alevín (10–11): carga permitida, campo de 18 × 18 m. Infantil (12–13) y cadete (14–15): como en la ficha (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 1:1 | entrada 1045",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 225"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto leído en el PDF del proyecto): 1:1 (3 parejas), 20 × 20 m, 8 × 1 min; durante 1 min el defensor trata de recuperar el mayor número de balones mediante entradas y cargas y cada minuto cambia el defensor; el atacante intenta mantener la posesión. Gráfico original no visto: colocación de porterías y jugadores es (propuesta). (propuesta): reparto de parejas en campos propios, qué ocurre tras el robo, series y adaptación.",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    0,
+    20
+   ]
+  ],
+  "tag": "20 × 20 m (3 campos iguales)",
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     10
+    ],
+    "b": [
+     3,
+     5.5
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     11,
+     10
+    ],
+    "b": [
+     7.5,
+     7.2
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   }
+  ]
+ }
+}

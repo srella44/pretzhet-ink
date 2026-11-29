@@ -1,0 +1,136 @@
+{
+ "id": "JL-1034",
+ "bloque": "Defensa y presión",
+ "titulo": "Entrada y carga, 4 puertas",
+ "formato": "1v1 + 1",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "9 jug.",
+ "espacio": "20 × 20 m (×3)",
+ "duracion": "9 min",
+ "series": "9 turnos de 1 min en 3 campos (uno por grupo de 3); cada minuto rotan los 3 papeles: atacante, defensor y comodín.",
+ "objetivo": "Robar a un atacante que tiene dos salidas posibles: el defensor se coloca en el eje entre balón y puertas y obliga a decidir pronto. Robar con una entrada y carga limpia: aproximarse de frente, frenar a 2 m, bajar el centro de gravedad y disputar con el hombro y el cuerpo, sin entrar con los pies por detrás. Cómo explicarlo: «cierra la distancia, frena, hombro con hombro y roba». Errores típicos: lanzarse al suelo, entrar con los pies, mirar el balón y no al atacante, no cerrar la línea del pase al comodín. Qué observar: frenada antes del contacto, ángulo de aproximación y qué hace el defensor al robar. Material: conos, balones y petos de 3 colores. Reglas completas: El atacante intenta cruzar conduciendo una minipuerta rival, apoyado por el comodín. El defensor roba con entrada y carga limpia y al robar pasa a atacar las otras dos. Tras cruzar una puerta se sigue con el balón. Robo = 1 punto al defensor. Puerta cruzada conduciendo = 1 punto al atacante (propuesta).",
+ "montaje": "3 campos de 20 × 20 m (1 por grupo) con 4 minipuertas de 2 m: 2 por fondo, a 8 m entre sí. Amarillo con balón y blanco comodín atacan las del fondo contrario; azul defiende. Rotan.",
+ "juego": "El atacante cruza conduciendo una minipuerta con ayuda del comodín. El defensor roba con carga limpia y pasa a atacar.",
+ "punto": "Robo = 1 punto (defensor); puerta cruzada = 1 (atacante, propuesta).",
+ "consigna": "Cierra el centro y roba con el hombro.",
+ "variantes": {
+  "facil": "Minipuertas de 3 m (propuesta).",
+  "dificil": "Minipuertas de 1,5 m y comodín a 1 toque (propuesta)."
+ },
+ "adaptacion": "Benjamín (8–9): campo de 15 × 15 m y sin carga, solo quitar el balón con el pie. Alevín (10–11): carga permitida, campo de 18 × 18 m. Infantil (12–13) y cadete (14–15): como en la ficha (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 1:1+1 | entrada 1034",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 223"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto leído en el PDF del proyecto): 1:1 + 1 comodín con el atacante (3 grupos), 20 × 20 m, 9 × 1 min; cuatro porterías pequeñas de 2 m, cada jugador ataca y defiende dos; el defensor suma 1 punto por robo con entrada y carga y pasa a atacar. (propuesta): separación de las puertas y punto del atacante. (propuesta): reparto de roles, qué ocurre tras el robo, series y adaptación; fuente de reparto «3 grupos» interpretada como 3 campos iguales de 20 × 20 m. Gráfico original no visto: colocación de porterías y jugadores es (propuesta).",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    0,
+    20
+   ]
+  ],
+  "tag": "20 × 20 m (3 campos iguales)",
+  "goals": [
+   [
+    0,
+    6,
+    "L"
+   ],
+   [
+    0,
+    14,
+    "L"
+   ],
+   [
+    20,
+    6,
+    "R"
+   ],
+   [
+    20,
+    14,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 10.5,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": 15.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     10
+    ],
+    "b": [
+     19.3,
+     14
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 10,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     10.5,
+     10
+    ],
+    "b": [
+     7.6,
+     13.8
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 12,
+    "n": 2
+   }
+  ]
+ }
+}

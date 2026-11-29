@@ -1,0 +1,130 @@
+{
+ "id": "JL-1039",
+ "bloque": "Defensa y presión",
+ "titulo": "Entrada y carga, 2 porterías",
+ "formato": "1v1 + 1",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "9 jug.",
+ "espacio": "25 × 15 m (×3)",
+ "duracion": "9 min",
+ "series": "9 turnos de 1 min en 3 campos (uno por grupo de 3); cada minuto rotan los 3 papeles: atacante, defensor y comodín.",
+ "objetivo": "Robar a un atacante que va a tirar a una portería: el defensor cierra el disparo y el pase al comodín a la vez. Robar con una entrada y carga limpia: aproximarse de frente, frenar a 2 m, bajar el centro de gravedad y disputar con el hombro y el cuerpo, sin entrar con los pies por detrás. Cómo explicarlo: «cierra la distancia, frena, hombro con hombro y roba». Errores típicos: lanzarse al suelo, entrar con los pies, mirar el balón y no al atacante, no cerrar la línea del pase al comodín. Qué observar: frenada antes del contacto, ángulo de aproximación y qué hace el defensor al robar. Material: conos, balones y petos de 3 colores. Reglas completas: El atacante intenta cruzar conduciendo la portería rival, apoyado por el comodín, o tirar a ella. El defensor roba con entrada y carga limpia; si lo logra, pasa a atacar la portería contraria. Robo = 1 punto al defensor. Gol o cruce conduciendo = 1 punto al atacante (propuesta).",
+ "montaje": "3 campos de 25 × 15 m (1 por grupo) con una portería de 5 m en cada fondo. Amarillo con balón y blanco comodín atacan una; azul defiende. Rotan cada minuto.",
+ "juego": "El atacante tira o cruza conduciendo la portería rival con ayuda del comodín. El defensor roba con carga limpia y pasa a atacar.",
+ "punto": "Robo = 1 punto (defensor); gol o cruce = 1 (atacante, propuesta).",
+ "consigna": "Cierra el tiro y roba con el hombro.",
+ "variantes": {
+  "facil": "Porterías de 6 m (propuesta).",
+  "dificil": "Porterías de 4 m y comodín a 1 toque (propuesta)."
+ },
+ "adaptacion": "Benjamín (8–9): campo de 15 × 15 m y sin carga, solo quitar el balón con el pie. Alevín (10–11): carga permitida, campo de 18 × 18 m. Infantil (12–13) y cadete (14–15): como en la ficha (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 1:1 + 1 | entrada 1039",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 224"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto leído en el PDF del proyecto): 1:1 + 1 comodín con el atacante (3 grupos), 9 × 1 min; dos porterías laterales de 5 m, cada jugador ataca y defiende una (25 × 15 m); el defensor suma 1 punto por robo con entrada y carga y pasa a atacar. (propuesta): punto del atacante y dónde se coloca cada portería. (propuesta): reparto de roles, qué ocurre tras el robo, series y adaptación; fuente de reparto «3 grupos» interpretada como 3 campos iguales de 20 × 20 m. Gráfico original no visto: colocación de porterías y jugadores es (propuesta).",
+ "diagrama": {
+  "field": [
+   25,
+   15
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 27.5,
+   "ymin": -2.5,
+   "ymax": 17.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    25,
+    15
+   ],
+   [
+    0,
+    15
+   ]
+  ],
+  "tag": "25 × 15 m (3 campos iguales)",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 7.5,
+    "lado": "L",
+    "ancho": 5,
+    "portero": false
+   },
+   {
+    "x": 25,
+    "y": 7.5,
+    "lado": "R",
+    "ancho": 5,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 7.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 11.5,
+    "y": 7.5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 7,
+    "y": 2.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7,
+     7.5
+    ],
+    "b": [
+     24,
+     7.5
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 10,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     11.5,
+     7.5
+    ],
+    "b": [
+     8.6,
+     4.2
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 12,
+    "n": 2
+   }
+  ]
+ }
+}

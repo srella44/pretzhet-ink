@@ -1,0 +1,188 @@
+{
+ "id": "IG-DQwn5i_ES9s",
+ "bloque": "Defensa y presión",
+ "titulo": "Quien pierde, presiona",
+ "formato": "3v3 + 3",
+ "edad": "10–11 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug.",
+ "espacio": "40 × 25 m",
+ "duracion": "15 min",
+ "series": "5 series de 3 min con 1 min de pausa; el perdedor presiona, el tercero sale y el ganador descansa (propuesta).",
+ "objetivo": "Presionar para robar y marcar en la portería principal, o salir con balón por una minipuerta, y reorganizarse enseguida según el resultado. Cómo explicarlo: «si sales bien, presiona el rival; si pierdes, defiendes ante el siguiente». Errores típicos: presionar de uno en uno sin cerrar el pase, perder el balón en la salida y no volver a posición. Qué observar: coordinación de la presión, qué hace el que descansa. Material: 6 conos, 1 portería de 5 m, 3 colores de peto y balones. Reglas completas: Los amarillos intentan salir con balón por una minipuerta. Los rojos presionan y, si roban, marcan en la portería principal. El perdedor del duelo pasa a presionar al tercer equipo, que sale a continuación; el ganador descansa. Cruzar una minipuerta con balón controlado = 1 punto para el que sale. Gol de los que presionan = 1 punto. Gana el que más sume.",
+ "montaje": "Campo de 40 × 25 m: portería de 5 m a la izquierda y 2 minipuertas de 2 m en el centro. 3 amarillos salen, 3 rojos presionan y 3 azules esperan a la derecha.",
+ "juego": "Los amarillos salen con balón por una minipuerta; si los rojos roban, marcan en la portería. El perdedor presiona al tercero, que sale ahora; el ganador descansa.",
+ "punto": "Salir por minipuerta = 1 punto; gol al robar = 1 punto.",
+ "consigna": "Sal con calma y presiona en bloque.",
+ "variantes": {
+  "facil": "Los que salen juegan 3v2 al principio (propuesta).",
+  "dificil": "Los que presionan solo tienen 6 s para marcar tras el robo (propuesta)."
+ },
+ "adaptacion": "Benjamín (8–9): campo de 30 × 20 m y 2v2 + 2. Alevín (10–11): como en la ficha. Infantil (12–13): sin minipuertas, salida hacia una portería (propuesta).",
+ "fuente": {
+  "autor": "@edf.futebol · Instagram",
+  "titulo_original": "El resultado del ataque elige quién presiona",
+  "ref": "https://www.instagram.com/edf.futebol/reel/DQwn5i_ES9s/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (descripción pública del reel): un equipo sale hacia minipuertas y el rival presiona para marcar en la portería principal; quien pierde el duelo pasa a defender ante un tercer equipo; hay que preparar el siguiente ajuste antes de acabar la jugada. (propuesta): medidas, número de jugadores, rotación detallada, puntuación, series, variantes, adaptación y diagrama. Sin fotogramas en el repositorio: dibujo propio a partir de la descripción.",
+ "diagrama": {
+  "field": [
+   40,
+   25
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 48,
+   "ymin": -2.5,
+   "ymax": 27.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    40,
+    0
+   ],
+   [
+    40,
+    25
+   ],
+   [
+    0,
+    25
+   ],
+   [
+    22,
+    7.0
+   ],
+   [
+    22,
+    9.0
+   ],
+   [
+    22,
+    16.0
+   ],
+   [
+    22,
+    18.0
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 12.5,
+    "lado": "L",
+    "ancho": 5,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 17.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3.5,
+    "y": 12.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 6.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 18.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 42,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 42,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 42,
+    "y": 18,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     7.5
+    ],
+    "b": [
+     21.2,
+     8
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     17,
+     6.5
+    ],
+    "b": [
+     7.5,
+     8
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    22,
+    23.8,
+    "MINIPUERTAS",
+    "middle"
+   ],
+   [
+    42,
+    22.5,
+    "ESPERAN",
+    "middle"
+   ]
+  ]
+ }
+}

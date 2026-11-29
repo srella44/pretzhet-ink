@@ -1,0 +1,114 @@
+{
+ "id": "JL-1021",
+ "bloque": "Defensa y presión",
+ "titulo": "Entrada y carga 1v1+1",
+ "formato": "1v1 + 1",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "9 jug.",
+ "espacio": "20 × 20 m (×3)",
+ "duracion": "9 min",
+ "series": "9 turnos de 1 min en 3 campos (uno por grupo de 3); cada minuto rotan los 3 papeles: atacante, defensor y comodín.",
+ "objetivo": "Robar el balón al poseedor cuando este tiene un compañero de apoyo, y reaccionar al robo. Robar con una entrada y carga limpia: aproximarse de frente, frenar a 2 m, bajar el centro de gravedad y disputar con el hombro y el cuerpo, sin entrar con los pies por detrás. Cómo explicarlo: «cierra la distancia, frena, hombro con hombro y roba». Errores típicos: lanzarse al suelo, entrar con los pies, mirar el balón y no al atacante, no cerrar la línea del pase al comodín. Qué observar: frenada antes del contacto, ángulo de aproximación y qué hace el defensor al robar. Material: conos, balones y petos de 3 colores. Reglas completas: Atacante y comodín mantienen el balón con pases y conducción. El defensor intenta robar con una entrada y carga limpia (hombro con hombro, sin entrar por detrás). Al robar, pasa a atacar y el atacante pasa a defender. Robo con entrada y carga limpia = 1 punto para el defensor. Gana quien más sume en los 9 turnos.",
+ "montaje": "3 campos de 20 × 20 m (uno por grupo de 3): amarillo con balón, azul defensor y blanco comodín del atacante, a 5 m. Cada minuto rotan los 3 papeles.",
+ "juego": "Atacante y comodín conservan el balón. El defensor roba con entrada y carga limpia (hombro con hombro, nunca por detrás) y al robar pasa a atacar.",
+ "punto": "Robo limpio = 1 punto al defensor. Gana quien más sume.",
+ "consigna": "Cierra, frena y entra con el hombro.",
+ "variantes": {
+  "facil": "El comodín solo puede dar un toque (más fácil para el defensor, propuesta).",
+  "dificil": "El campo se reduce a 15 × 15 m y el comodín juega a 2 toques (propuesta)."
+ },
+ "adaptacion": "Benjamín (8–9): campo de 15 × 15 m y sin carga, solo quitar el balón con el pie. Alevín (10–11): carga permitida, campo de 18 × 18 m. Infantil (12–13) y cadete (14–15): como en la ficha (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 1:1 + 1 | entrada 1021",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 220"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto leído en el PDF del proyecto): 1:1 + 1 comodín que va con el jugador en posesión, 9 jugadores (3 parejas + 3 comodines), 20 × 20 m, 9 × 1 min; el defensor suma 1 punto cada vez que recupera con entrada y carga y pasa a atacar; el atacante intenta conservar. (propuesta): reparto de roles, qué ocurre tras el robo, series y adaptación; fuente de reparto «3 grupos» interpretada como 3 campos iguales de 20 × 20 m. Gráfico original no visto: colocación de porterías y jugadores es (propuesta).",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    0,
+    20
+   ]
+  ],
+  "tag": "20 × 20 m (3 campos iguales)",
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 10.5,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 5,
+    "y": 15.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     10
+    ],
+    "b": [
+     5,
+     15.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     10.5,
+     10
+    ],
+    "b": [
+     6.3,
+     14.3
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 12,
+    "n": 2
+   }
+  ]
+ }
+}
