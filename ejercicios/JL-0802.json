@@ -1,0 +1,210 @@
+{
+ "id": "JL-0802",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "5v5+2 con 4 esquinas seguras",
+ "formato": "5v5+2",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "12 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "14 min",
+ "series": "4 × 3 min; 1 min de descanso; los 2 comodines cambian al equipo que defiende cada vez que roba y todos rotan al acabar cada serie.",
+ "objetivo": "Mantener la posesión en inferioridad (5 contra 7) y progresar con calidad. Cómo explicarlo: «somos menos: pase corto, apoyo cerca y muévete tras pasar». Errores típicos: pases largos sin necesidad, apoyos pegados a un defensor, perder la visión del lado libre. Observar: perfil corporal, pausa y pase al lado contrario.",
+ "montaje": "Campo de 40 × 30 m con una zona de 5 × 5 m en cada esquina. 5 amarillos contra 5 azules y 2 comodines con la defensa.",
+ "juego": "Las esquinas son zonas seguras: quien recibe dentro no puede ser robado en 3 s. Si roban fuera, ataca el otro equipo y los comodines cambian de lado.",
+ "punto": "1 punto por 6 pases seguidos con al menos uno recibido en una esquina. Gana quien llegue a 4.",
+ "consigna": "Usa la esquina segura.",
+ "variantes": {
+  "facil": "Esquinas de 6 m y 4 pases.",
+  "dificil": "Esquinas de 4 m, seguridad de 2 s y 8 pases."
+ },
+ "adaptacion": "Infantil: esquinas de 6 m. Cadete: 5 m. Juvenil: 4 m.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Posesión 5:5 + 2 (4 zonas en esquinas)",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 169"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: 5:5 + 2 comodines con la defensa; 4 zonas en las esquinas del campo (corte de la base). Los comodines van siempre con el equipo que defiende. La zona segura de 3 s y el punto son propuesta. Texto de la base cortado a 140 caracteres y gráfico/PDF originales no disponibles: reglas interpretadas. (propuesta): medidas, toques, puntuación, series, edad, variantes y adaptación.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -1.6,
+   "xmax": 41.6,
+   "ymin": -1.6,
+   "ymax": 31.6
+  },
+  "tag": "40 × 30 m",
+  "lines": [],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     5,
+     5
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     35,
+     0,
+     40,
+     5
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     25,
+     5,
+     30
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     35,
+     25,
+     40,
+     30
+    ]
+   }
+  ],
+  "labels": [],
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    40,
+    0
+   ],
+   [
+    40,
+    30
+   ],
+   [
+    0,
+    30
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 14,
+    "f": [
+     20,
+     15
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": [
+     20,
+     15
+    ]
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 16,
+    "f": [
+     20,
+     15
+    ]
+   },
+   {
+    "r": "D",
+    "x": 19.0,
+    "y": 9.2,
+    "f": [
+     12,
+     14
+    ]
+   },
+   {
+    "r": "D",
+    "x": 7.3,
+    "y": 21.1,
+    "f": [
+     12,
+     14
+    ]
+   },
+   {
+    "r": "D",
+    "x": 28.7,
+    "y": 8.9,
+    "f": [
+     12,
+     14
+    ]
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 24,
+    "f": [
+     12,
+     14
+    ]
+   },
+   {
+    "r": "C",
+    "x": 16.7,
+    "y": 1,
+    "f": [
+     12,
+     14
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     14
+    ],
+    "b": [
+     3,
+     3
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     3,
+     3
+    ],
+    "b": [
+     24,
+     16
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 10
+   }
+  ]
+ }
+}
