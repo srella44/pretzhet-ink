@@ -1,0 +1,131 @@
+{
+ "id": "JL-0971",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "4v1 cuadrado",
+ "formato": "4v1",
+ "edad": "10–13 años",
+ "nivel": "Fácil",
+ "jugadores": "5 jug.",
+ "espacio": "10 × 10 m",
+ "duracion": "12 min",
+ "series": "4 × 2 min; 1 min de descanso; el defensor rota.",
+ "objetivo": "Pasar con precisión y moverse para ofrecer líneas de pase. Cómo explicarlo: «no esperes parado: ábrete y pide». Errores típicos: pases blandos, recibir de espaldas. Observar: perfil corporal, control orientado y comunicación.",
+ "montaje": "Cuadrado de 10 × 10 m con conos. 4 atacantes (amarillos), uno en cada esquina, y 1 defensor central (el «portero» de la fuente). 1 balón.",
+ "juego": "Los atacantes se pasan el balón sin que el del centro lo toque; no abandonan su esquina. Si el defensor lo toca o sale fuera, cambia con quien falló.",
+ "punto": "Cada 5 pases seguidos = 1 punto. Gana quien más sume.",
+ "consigna": "Pasa, ábrete y pide.",
+ "variantes": {
+  "facil": "Cuadrado de 12 × 12 m y sin toques limitados.",
+  "dificil": "Cuadrado de 8 × 8 m y 2 toques."
+ },
+ "adaptacion": "Benjamín: 5v2 en 12 × 12 m. Infantil: 1 toque y cuadrado de 8 × 8 m.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:1 | entrada 971",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 207 | bloque 1"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: 4:1; los 4 atacantes en las esquinas del cuadrado se pasan el balón contra un portero situado en el interior (la base llama «portero» al defensor). Texto cortado a 140 caracteres y gráfico/PDF no disponibles. (propuesta): medidas 10 × 10 m, puntuación, series, rotación, edad, variantes y adaptación.",
+ "diagrama": {
+  "field": [
+   10,
+   10
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 12,
+   "ymin": -2,
+   "ymax": 12
+  },
+  "tag": "10 × 10 m",
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    0,
+    10
+   ]
+  ],
+  "lines": [],
+  "zones": [],
+  "labels": [],
+  "players": [
+   {
+    "r": "A",
+    "x": 0.8,
+    "y": 0.8,
+    "f": 45,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9.2,
+    "y": 0.8,
+    "f": 135
+   },
+   {
+    "r": "A",
+    "x": 9.2,
+    "y": 9.2,
+    "f": -135
+   },
+   {
+    "r": "A",
+    "x": 0.8,
+    "y": 9.2,
+    "f": -45
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 5,
+    "f": 45
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     0.8,
+     0.8
+    ],
+    "b": [
+     9.2,
+     0.8
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     9.2,
+     0.8
+    ],
+    "b": [
+     9.2,
+     9.2
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 10
+   }
+  ]
+ }
+}
