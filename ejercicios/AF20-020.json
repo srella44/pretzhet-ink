@@ -1,0 +1,204 @@
+{
+ "id": "AF20-020",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Salida de presión y 4v2",
+ "formato": "Salida + 4v2 + 2v1",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "14 jug. (con 2 PT)",
+ "espacio": "48 × 24 m",
+ "duracion": "12 min",
+ "series": "6 jugadas por equipo con el mismo grupo en cada zona; después se cambian los roles de las dos zonas. 10 s de pausa entre jugadas. Puntuación completa: pase de salida superado 1; gol del 4v2 1; gol del 2v1 final 1. (propuesta)",
+ "objetivo": "Salir jugando bajo presión y transformarlo en contraataque: el pase largo del portero a un compañero de la otra zona abre un 4 contra 2 que debe acabar rápido. Después, la salida contraria devuelve el balón al origen para cerrar un 2 contra 1. Errores típicos: salir con el balón controlado a sitios pequeños, pase sin mirar, atacantes que llegan sin ocupar anchura. Qué observar: la rapidez del primer pase y el movimiento de los 4 atacantes (fuente + propuesta).",
+ "montaje": "Campo de 48 × 24 m con portería en cada fondo y línea en medio. Zona A (izquierda): portero, 1 amarillo y 2 azules en banda. Zona B: portero, 2 centrales azules y 4 amarillos.",
+ "juego": "El portero A saca al amarillo, que pasa a la zona B antes de que los 2 azules le presionen. Si lo logra, 4v2 hasta el tiro. Luego el portero B saca con sus centrales y buscan devolver a la zona A para un 2v1.",
+ "punto": "Pase superado 1; gol 4v2 1; gol 2v1 1.",
+ "consigna": "Sal rápido y termina.",
+ "variantes": {
+  "facil": "Los 2 azules de banda salen 2 s después del primer toque del portero (propuesta).",
+  "dificil": "Los azules salen al soltar el balón el portero y el 4v2 tiene 8 s para tirar (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): campo de 40 × 22 m, porterías de 5 m. Infantil (12–13): 48 × 24 m y 4v2. Con menos jugadores, 3 contra 1 (propuesta).",
+ "fuente": {
+  "autor": "AFOPRO · 20 ejercicios de transiciones en espacio reducido",
+  "titulo_original": "EJERCICIO 20 – SALIDA DE PRESIÓN CON TRANSICIÓN 4x2",
+  "ref": "20 ejercicios de transiciones en espacio reducido · pág. 22"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: descripción y gráfico de la pág. 22 (portero + jugador de la zona, 2 presionadores en carrera desde la banda, 4 compañeros en la otra zona, 4v2 ante los 2 centrales, salida del otro portero con sus 2 centrales y 2v1 final contra el jugador que empezó). (propuesta): medidas del campo (48 × 24 m, dos zonas de 24 × 24 m), tamaño de porterías, número de jugadas, puntos, variantes y adaptación por edades. Edad, jugadores y nivel de la base eran propuestas.",
+ "diagrama": {
+  "field": [
+   48,
+   24
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 51.5,
+   "ymin": -3.5,
+   "ymax": 27.5
+  },
+  "lines": [
+   [
+    [
+     24,
+     0
+    ],
+    [
+     24,
+     24
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 12,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 48,
+    "y": 12,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": -1.8,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 25.8,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 20.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 41,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 41,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7,
+     12
+    ],
+    "b": [
+     30.4,
+     9.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     -1.8
+    ],
+    "b": [
+     8.5,
+     9
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     25.8
+    ],
+    "b": [
+     8.5,
+     15
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     31,
+     15
+    ],
+    "b": [
+     47.4,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 4,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    18,
+    0.9,
+    "ZONA A",
+    "middle"
+   ],
+   [
+    36,
+    0.9,
+    "ZONA B",
+    "middle"
+   ]
+  ]
+ }
+}

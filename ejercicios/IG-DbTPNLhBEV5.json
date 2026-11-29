@@ -1,0 +1,178 @@
+{
+ "id": "IG-DbTPNLhBEV5",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Robar al centro y doblar",
+ "formato": "2v2 + apoyo exterior",
+ "edad": "10–12 años",
+ "nivel": "Medio",
+ "jugadores": "6–10 jug.",
+ "espacio": "36 × 24 m",
+ "duracion": "12 min",
+ "series": "8 jugadas de 1 min con 20 s de pausa; cada 2 jugadas se cambian los roles. Puntuación completa: pasar la línea media con el 2v1 en banda 1 punto; gol del ataque siguiente 1 punto más. (propuesta)",
+ "objetivo": "Convertir el robo en el centro en ventaja por fuera: tras ganar el 2 contra 2, el equipo conecta con el apoyo exterior y un compañero dobla para crear un 2 contra 1 en la banda. Errores típicos: conducir hacia dentro, pase al apoyo sin acompañarlo, el que dobla corre por el mismo carril. Qué observar: el momento del pase exterior y la carrera en dobla (fuente + propuesta).",
+ "montaje": "Campo de 36 × 24 m con línea media, carril central de 12 m y bandas de 6 m. Centro: 2 amarillos contra 2 azules. Banda superior: un amarillo de apoyo y un azul defensor. Minipuerta en el fondo.",
+ "juego": "2 contra 2 en el centro. Al robar, los amarillos pasan al apoyo y un compañero dobla por fuera: 2 contra 1 en banda. Si cruzan la media con el balón, siguen 3 contra 3 hasta tirar.",
+ "punto": "Cruzar la media: 1 punto; gol: 1 más.",
+ "consigna": "Roba, abre y dobla.",
+ "variantes": {
+  "facil": "El defensor de banda juega a 2 m del apoyo en pasivo, sin quitar el balón (propuesta).",
+  "dificil": "Hay dos defensores en banda y solo 4 s para cruzar la media (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): campo de 30 × 20 m. Infantil (12–13): 36 × 24 m. Si hay pocos jugadores, 1 contra 1 en el centro y 2 contra 1 en la banda (propuesta).",
+ "fuente": {
+  "autor": "Reel de Instagram (@edf.futebol)",
+  "titulo_original": "Robar en el eje y doblar en banda",
+  "ref": "https://www.instagram.com/edf.futebol/reel/DbTPNLhBEV5/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: descripción del autor («tras recuperar en el 2 contra 2, conectar con el apoyo exterior y acercarse para crear un 2 contra 1; rebasar la media en esa superioridad habilita el ataque siguiente»). Sin fotogramas. (propuesta): todo lo demás: medidas, carriles, colocación de apoyo y defensor, el ataque siguiente 3 contra 3, puntuación, series, variantes y adaptación.",
+ "diagrama": {
+  "field": [
+   36,
+   24
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -2,
+   "ymax": 26
+  },
+  "lines": [
+   [
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     24
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     6
+    ],
+    [
+     36,
+     6
+    ],
+    "3 6"
+   ],
+   [
+    [
+     0,
+     18
+    ],
+    [
+     36,
+     18
+    ],
+    "3 6"
+   ]
+  ],
+  "goals": [
+   [
+    36,
+    12,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 11,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 12.5,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 3,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     11
+    ],
+    "b": [
+     14,
+     3.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     8,
+     15
+    ],
+    "b": [
+     21,
+     8
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     3
+    ],
+    "b": [
+     28,
+     2
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 10,
+    "s1": 4,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    18,
+    25,
+    "LÍNEA MEDIA",
+    "middle"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "id": "PIK-AV-020",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "2v2 en banda y contra",
+ "formato": "2v2 + 4 minipuertas",
+ "edad": "9–13 años",
+ "nivel": "Fácil",
+ "jugadores": "4–8 jug.",
+ "espacio": "30 × 16 m",
+ "duracion": "10 min",
+ "series": "6 series de 1 min 30 s con 30 s de pausa; las parejas rotan en cada serie. Con 8 jugadores, dos campos. Puntuación completa: gol 1 punto; gol tras robo y contraataque, 2. (propuesta)",
+ "objetivo": "Defender en parejas, tapar el interior y salir al contraataque: el defensor que presiona fuerza hacia fuera y el compañero cubre el pase interior. Errores típicos: los dos defensores presionan al balón, ninguno cierra el interior, la pareja que roba no mira al lado contrario. Qué observar: la distancia entre los dos defensores (3–4 m) y la decisión de contraatacar (fuente + propuesta).",
+ "montaje": "Carril de 30 × 16 m con 2 minipuertas en cada fondo, a 4 m de las bandas. 2 amarillos contra 2 azules dentro; el entrenador, en la banda, con balones.",
+ "juego": "El entrenador sirve a una pareja, que ataca hacia un fondo contra los otros dos. Si los defensores roban, contraatacan al fondo opuesto. Acaba en gol, fuera o a 20 s. Rotan las parejas.",
+ "punto": "Gol: 1; gol tras contraataque: 2.",
+ "consigna": "Cierra el interior y contraataca.",
+ "variantes": {
+  "facil": "Una sola minipuerta por fondo y defensores que no pueden robar hasta el 2.º pase (propuesta).",
+  "dificil": "Minipuertas a 3 m de la banda y 12 s por jugada (propuesta)."
+ },
+ "adaptacion": "Benjamín (8–9): carril de 24 × 14 m. Alevín (10–11): 30 × 16 m. Infantil (12–13): 30 × 16 m y 12 s (propuesta).",
+ "fuente": {
+  "autor": "m777ax",
+  "titulo_original": "2v2 en banda con miniporterías y contraataque",
+  "ref": "https://www.youtube.com/watch?v=GFH92QkQs8k"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: vídeo de YouTube analizado (escenas, 14 s): el entrenador sirve el balón, dos parejas compiten en el carril exterior con varias miniporterías, tras el robo se contraataca hacia el lado opuesto y rotan al terminar. La base avisa de que la descripción habla de 4 miniporterías pero en el clip solo se distinguen 2–3, de que hay 4–6 jugadores en espera y de que las reglas exactas no están confirmadas. (propuesta): 2 minipuertas por fondo, medidas, límite de 20 s, puntuación, series, variantes y adaptación. Posible solape con PIK-AV-003, PIK-AV-014 y Lezama D15.",
+ "diagrama": {
+  "field": [
+   30,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -3,
+   "ymax": 19
+  },
+  "goals": [
+   [
+    0,
+    4,
+    "L"
+   ],
+   [
+    0,
+    12,
+    "L"
+   ],
+   [
+    30,
+    4,
+    "R"
+   ],
+   [
+    30,
+    12,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 5.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 11.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 15,
+    "y": -1.7,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15,
+     -1.7
+    ],
+    "b": [
+     9.6,
+     4.8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     5.5
+    ],
+    "b": [
+     29.4,
+     5
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 10,
+    "s1": 4,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     12
+    ],
+    "b": [
+     0.6,
+     11.4
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 10,
+    "s1": 4,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    15,
+    17.8,
+    "ENTRENADOR SERVE DESDE LA BANDA",
+    "middle"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "id": "JL-0468",
+ "bloque": "Finalización",
+ "titulo": "3v3 a porterías triang.",
+ "formato": "3v3 + 2 PT triang.",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–12 jug.",
+ "espacio": "25 × 20 m",
+ "duracion": "12 min",
+ "series": "4 series de 2 min (8 min de juego) con 1 min de pausa; con 12 jugadores, dos campos y se rota cada serie. Puntuación completa: gol 1 punto; gol por el lado de atrás del triángulo, 2. (propuesta)",
+ "objetivo": "Atacar una portería desde varios ángulos con 3 contra 3: el triángulo se bate por tres lados y obliga a pensar por dónde se tira y desde dónde, incluso rodeando la portería. Errores típicos: atascarse delante, olvidar el lado de atrás, defensas que se agrupan delante del triángulo. Qué observar: el cambio de orientación para llegar al lado libre (fuente + propuesta).",
+ "montaje": "Campo de 25 × 20 m con una portería triangular de 4 m de lado en cada fondo, a 3 m de la línea, hecha con 3 conos. 3 amarillos contra 3 rojos. Cada equipo ataca una portería y defiende la otra.",
+ "juego": "Juego libre 3 contra 3. Se marca por cualquiera de los tres lados del triángulo. Hay que tirar antes del 4.º pase del equipo; si no, el balón pasa al rival. Tras gol o balón fuera, saca el rival.",
+ "punto": "Gol: 1 punto; por el lado de atrás: 2.",
+ "consigna": "Rodea el triángulo y busca el lado libre.",
+ "variantes": {
+  "facil": "6 pases para tirar y triángulo de 5 m de lado (propuesta).",
+  "dificil": "Tirar antes del 3.er pase y gol solo válido si cambia el lado de ataque (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): campo de 22 × 18 m. Infantil (12–13): 25 × 20 m. Con 5 jugadores, 3 contra 2 (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 3:3 | entrada 468",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 107"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: texto completo leído en el PDF del proyecto (medidas, nº de jugadores, duración y regla del 4.º pase o de los 10 s). El gráfico del PDF no se ha consultado: colocación de jugadores, comodines y flechas dibujados a partir del texto. (propuesta): edad exacta, puntuación, saques tras gol, variantes, adaptación y series de descanso. La fuente indica «porterías triangulares de 7 m × 3 lados»; propongo triángulos de 4 m de lado para que quepan en el campo (propuesta).",
+ "diagrama": {
+  "field": [
+   25,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 27,
+   "ymin": -1.5,
+   "ymax": 21.5
+  },
+  "zones": [
+   {
+    "t": "poly",
+    "pts": [
+     [
+      3,
+      8.0
+     ],
+     [
+      3,
+      12.0
+     ],
+     [
+      6.464,
+      10
+     ]
+    ]
+   },
+   {
+    "t": "poly",
+    "pts": [
+     [
+      22,
+      8.0
+     ],
+     [
+      22,
+      12.0
+     ],
+     [
+      18.536,
+      10
+     ]
+    ]
+   }
+  ],
+  "cones": [
+   [
+    3,
+    8.0
+   ],
+   [
+    3,
+    12.0
+   ],
+   [
+    6.464,
+    10
+   ],
+   [
+    22,
+    8.0
+   ],
+   [
+    22,
+    12.0
+   ],
+   [
+    18.536,
+    10
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 18,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 15,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7,
+     5
+    ],
+    "b": [
+     11,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     11,
+     10
+    ],
+    "b": [
+     8,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     8,
+     15
+    ],
+    "b": [
+     20,
+     12.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 6,
+    "n": 3
+   }
+  ]
+ }
+}

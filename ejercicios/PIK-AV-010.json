@@ -1,0 +1,167 @@
+{
+ "id": "PIK-AV-010",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "2v2 y duelos 1v1 en banda",
+ "formato": "2v2 → 2 × 1v1",
+ "edad": "9–13 años",
+ "nivel": "Normal",
+ "jugadores": "4–8 jug.",
+ "espacio": "30 × 22 m",
+ "duracion": "10 min",
+ "series": "4 rondas de 2 min (2v2 + dos duelos por ronda) con 30 s de pausa; los 4 jugadores en espera entran en la ronda siguiente. Puntuación completa: gol en el 2v2 1; gol en el duelo 1; robo y tiro en el duelo 2. (propuesta)",
+ "objetivo": "Reaccionar a un cambio de situación: tras resolver el 2 contra 2 central, los 4 jugadores pasan a un 1 contra 1 en las bandas y deben decidir rápido entre regatear o tirar. Errores típicos: no reaccionar a la señal, defensor sin cerrar el ángulo, atacante que conduce sin mirar la portería. Qué observar: la velocidad de la reacción tras el gol y el cierre del defensor (fuente + propuesta).",
+ "montaje": "Campo de 30 × 22 m con zona central de 30 × 10 m y minipuerta en cada extremo. En cada banda, una minipuerta a la derecha. 2 amarillos contra 2 azules en el centro; entrenador con balones.",
+ "juego": "2 contra 2 hasta que alguien marque. Entonces el entrenador lanza un balón a cada banda: un amarillo y un azul en cada una juegan 1 contra 1 a la minipuerta durante 10 s. Luego, vuelta al centro.",
+ "punto": "Gol 2v2: 1; gol en duelo: 1; robo y gol: 2.",
+ "consigna": "Marca y gana tu duelo.",
+ "variantes": {
+  "facil": "Duelos de 15 s y el defensor no puede entrar hasta el primer toque (propuesta).",
+  "dificil": "Duelos de 6 s y 2 contra 1 en una de las bandas (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): campo de 26 × 20 m. Infantil (12–13): 30 × 22 m y duelos de 8 s. Con 4 jugadores, 1 contra 1 en el centro (propuesta).",
+ "fuente": {
+  "autor": "Precision Play Coaching",
+  "titulo_original": "Transición 2v2 seguida de duelos 1v1",
+  "ref": "https://www.youtube.com/watch?v=oOoOiivsm44"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: vídeo de YouTube; solo descripción del creador («inicio con 2v2 en zona central; después se activan balones en bandas para duelos 1v1»; objetivo: reacción a finalización y duelos en banda). No se ha observado el vídeo en detalle, y la base avisa de que puede ser una secuencia artificial. (propuesta): medidas, quién pasa a banda, minipuertas, duración de los duelos, puntuación, series, variantes y adaptación.",
+ "diagrama": {
+  "field": [
+   30,
+   22
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -1.5,
+   "ymax": 23.5
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     6,
+     30,
+     16
+    ]
+   }
+  ],
+  "goals": [
+   [
+    0,
+    11,
+    "L"
+   ],
+   [
+    30,
+    11,
+    "R"
+   ],
+   [
+    30,
+    3,
+    "R"
+   ],
+   [
+    30,
+    19,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 11,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 13.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 12.5,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 7,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 12.5,
+    "y": 19,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11,
+     9
+    ],
+    "b": [
+     29.4,
+     11
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 4,
+    "n": 1
+   },
+   {
+    "a": [
+     7,
+     3
+    ],
+    "b": [
+     24,
+     3
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 12,
+    "s1": 8,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    15,
+    11.8,
+    "ZONA CENTRAL",
+    "middle"
+   ]
+  ]
+ }
+}

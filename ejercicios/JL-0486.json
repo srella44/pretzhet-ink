@@ -1,0 +1,150 @@
+{
+ "id": "JL-0486",
+ "bloque": "Finalización",
+ "titulo": "4v4 a portería neutral",
+ "formato": "4v4 + 1 PT neutral",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "9 jug.",
+ "espacio": "40 × 16 m",
+ "duracion": "12 min",
+ "series": "3 series de 3 min (9 min de juego) con 1 min de pausa; el portero cambia en cada serie. Puntuación completa: gol 1 punto; gol tras 3 pases, 2; parada, 0. (propuesta)",
+ "objetivo": "Jugar 4 contra 4 en el área con una sola portería: los dos equipos atacan el mismo arco, así que cada recuperación es a la vez un contraataque. Errores típicos: amontonarse delante de la portería, tirar con compañeros en la línea de tiro, no ocupar los lados. Qué observar: la ocupación de ambos lados del área y el tiro rápido tras la recuperación (fuente + propuesta).",
+ "montaje": "En un área de penalti (unos 40 × 16 m) con la portería normal y un portero neutral. 4 amarillos contra 4 rojos repartidos dentro del área. El entrenador, a un lado, con balones de repuesto.",
+ "juego": "Juego libre 4 contra 4: los dos equipos atacan la misma portería. Hay que tirar antes del 4.º pase del equipo; si no, el balón pasa al rival. Si el portero atrapa, saca al equipo contrario al que tiró.",
+ "punto": "Gol: 1 punto; gol tras 3 pases: 2.",
+ "consigna": "Recupera y tira antes del cuarto pase.",
+ "variantes": {
+  "facil": "6 pases para tirar y portería de 8 m (propuesta).",
+  "dificil": "Tirar antes del 3.er pase y solo vale el gol si hay un cambio de lado (propuesta)."
+ },
+ "adaptacion": "Infantil (12–13): 3 contra 3. Cadete (14–15): 4 contra 4. Con un solo portero, rotarlo cada 3 min (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:4 | entrada 486",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 110"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: texto completo leído en el PDF del proyecto (medidas, nº de jugadores, duración y regla del 4.º pase o de los 10 s). El gráfico del PDF no se ha consultado: colocación de jugadores, comodines y flechas dibujados a partir del texto. (propuesta): edad exacta, puntuación, saques tras gol, variantes, adaptación y series de descanso.",
+ "diagrama": {
+  "field": [
+   40,
+   17
+  ],
+  "extent": {
+   "xmin": 4,
+   "xmax": 36,
+   "ymin": -3,
+   "ymax": 19
+  },
+  "dashed": true,
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 13,
+    "y": 13,
+    "f": -45,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 15,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 13,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 19,
+    "y": 6,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": 23,
+    "y": 9,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": 30,
+    "y": 7,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": 21,
+    "y": 13,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     13,
+     13
+    ],
+    "b": [
+     18,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     15
+    ],
+    "b": [
+     27,
+     13
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     27,
+     13
+    ],
+    "b": [
+     21,
+     0.8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 4,
+    "n": 3
+   }
+  ]
+ }
+}

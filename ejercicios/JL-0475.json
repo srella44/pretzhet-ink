@@ -1,0 +1,178 @@
+{
+ "id": "JL-0475",
+ "bloque": "Finalización",
+ "titulo": "4v4 y porterías laterales",
+ "formato": "4v4 + 2 PT lat.",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "12 min",
+ "series": "3 series de 3 min (9 min de juego) con 1 min de pausa. Puntuación completa: gol 1 punto; gol por el lado de atrás de la portería, 2. (propuesta)",
+ "objetivo": "Jugar y tirar por los dos lados de la portería: el equipo debe mover el balón para conseguir tirar por detrás, y el rival debe defender la portería también desde atrás. Errores típicos: defender solo por delante, tirar sin ángulo, jugar siempre por el mismo carril. Qué observar: el ataque por detrás de la portería y la rapidez en cambiar de lado (fuente + propuesta).",
+ "montaje": "Campo de 30 × 20 m con una portería de 7 m en cada fondo, colocada a 3 m de la línea de fondo, de lado a lado, para poder tirar por delante y por detrás. 4 amarillos contra 4 rojos, repartidos.",
+ "juego": "Juego libre 4 contra 4. Cada equipo ataca una portería y defiende la otra, que se puede batir por los dos lados. Hay que tirar antes del 4.º pase del equipo; si no, el balón pasa al rival.",
+ "punto": "Gol: 1 punto; gol por el lado de atrás: 2.",
+ "consigna": "Juega rápido y rodea la portería.",
+ "variantes": {
+  "facil": "6 pases para tirar y porterías de 8 m (propuesta).",
+  "dificil": "Tirar antes del 3.er pase y solo vale el gol tras un cambio de orientación (propuesta)."
+ },
+ "adaptacion": "Infantil (12–13): campo de 28 × 18 m. Cadete (14–15): 30 × 20 m. Con 6 jugadores, 3 contra 3 en 25 × 18 m (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:4 | entrada 475",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 108"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: texto completo leído en el PDF del proyecto (medidas, nº de jugadores, duración y regla del 4.º pase o de los 10 s). El gráfico del PDF no se ha consultado: colocación de jugadores, comodines y flechas dibujados a partir del texto. (propuesta): edad exacta, puntuación, saques tras gol, variantes, adaptación y series de descanso. El texto solo dice «porterías laterales en las que se puede finalizar por sus dos lados»: las dimensiones del campo (30 × 20 m), 3 min y la colocación a 3 m del fondo se han propuesto a partir de las fichas vecinas (propuesta).",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -1.5,
+   "ymax": 21.5
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     2.8,
+     6.5,
+     3.2,
+     13.5
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     26.8,
+     6.5,
+     27.2,
+     13.5
+    ]
+   }
+  ],
+  "cones": [
+   [
+    3,
+    6.5
+   ],
+   [
+    3,
+    13.5
+   ],
+   [
+    27,
+    6.5
+   ],
+   [
+    27,
+    13.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 21,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 23,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 18,
+    "y": 13,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     5
+    ],
+    "b": [
+     14,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     10
+    ],
+    "b": [
+     16,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     16,
+     17
+    ],
+    "b": [
+     26.4,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 4,
+    "n": 3
+   }
+  ]
+ }
+}

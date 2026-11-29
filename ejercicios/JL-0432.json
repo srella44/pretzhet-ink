@@ -1,0 +1,185 @@
+{
+ "id": "JL-0432",
+ "bloque": "Finalización",
+ "titulo": "3v3 y 4 comodines",
+ "formato": "3v3 + 4 com. + 2 PT",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug.",
+ "espacio": "40 × 20 m",
+ "duracion": "10 min",
+ "series": "4 series de 2 min (8 min de juego) con 1 min de pausa entre series; en cada serie cambian los comodines. Puntuación completa: gol 1 punto; si el gol llega tras pasar por 2 comodines distintos, 2. Gana quien sume más tras las 4 series. (propuesta)",
+ "objetivo": "Tirar con ángulo y sin prisa gracias a la superioridad: los comodines de las esquinas abren el campo y el tirador solo dispone de la zona central y de 4 pases. Errores típicos: tirar sin ángulo, ir siempre al mismo comodín, comodines que se meten en la zona. Qué observar: el cuerpo abierto antes del pase y la decisión de tirar en el 3.º o 4.º pase (fuente + propuesta).",
+ "montaje": "Campo de 40 × 20 m con una portería de 7 m en cada fondo y una zona central de 20 × 20 m. Dentro de la zona, 3 amarillos contra 3 rojos; un comodín en cada esquina de la zona, siempre con el equipo que tiene el balón.",
+ "juego": "Se juega 7 contra 3. Solo se puede tirar desde dentro de la zona y antes del 4.º pase; si no, el balón pasa al rival. Cada 2 min cambian los comodines.",
+ "punto": "Gol: 1 punto; tras pasar por 2 comodines distintos: 2.",
+ "consigna": "Abre y tira desde la zona.",
+ "variantes": {
+  "facil": "Zona de 24 × 20 m y 6 pases para tirar (propuesta).",
+  "dificil": "Comodines a un toque y el gol solo vale tras pasar por un comodín (propuesta)."
+ },
+ "adaptacion": "Infantil (12–13): zona de 18 × 18 m. Cadete (14–15): zona de 20 × 20 m. Con 8 jugadores, 2 contra 2 y 4 comodines (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 3:3+ 4 | entrada 432",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 100"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: texto completo leído en el PDF del proyecto (medidas, nº de jugadores, duración y regla del 4.º pase o de los 10 s). El gráfico del PDF no se ha consultado: colocación de jugadores, comodines y flechas dibujados a partir del texto. (propuesta): edad exacta, puntuación, saques tras gol, variantes, adaptación y series de descanso.",
+ "diagrama": {
+  "field": [
+   40,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -1.5,
+   "ymax": 21.5
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     10,
+     0,
+     30,
+     20
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 7
+   },
+   {
+    "x": 40,
+    "y": 10,
+    "lado": "R",
+    "ancho": 7
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 15,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 26,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 27,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 11.2,
+    "y": 1.2,
+    "f": 45
+   },
+   {
+    "r": "C",
+    "x": 28.8,
+    "y": 1.2,
+    "f": 135
+   },
+   {
+    "r": "C",
+    "x": 11.2,
+    "y": 18.8,
+    "f": -45
+   },
+   {
+    "r": "C",
+    "x": 28.8,
+    "y": 18.8,
+    "f": -135
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15,
+     7
+    ],
+    "b": [
+     11.8,
+     1.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     11.2,
+     1.2
+    ],
+    "b": [
+     19.4,
+     7.4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     8
+    ],
+    "b": [
+     39.4,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 4,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    20,
+    0.9,
+    "ZONA DE TIRO",
+    "middle"
+   ]
+  ]
+ }
+}

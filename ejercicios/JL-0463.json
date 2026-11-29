@@ -1,0 +1,99 @@
+{
+ "id": "JL-0463",
+ "bloque": "Finalización",
+ "titulo": "1v1 a una portería",
+ "formato": "1v1 + PT neutral",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "3 jug. (con rotación)",
+ "espacio": "40 × 16 m",
+ "duracion": "10 min",
+ "series": "8 duelos de 1 min (8 min de juego): 4 por cada jugador del par. Si hay más niños, se forman tríos (duelo + portero) y rotan cada 4 min. Puntuación completa: gol 1 punto; el gol tras un regate al rival, 2. (propuesta)",
+ "objetivo": "Resolver un 1 contra 1 hacia portería con poco tiempo: quien recupera el balón dispone de 10 s para tirar, así que debe elegir entre regatear o tirar de lejos. Errores típicos: pararse a pensar, tirar sin armar la pierna, defensor que se tira al suelo. Qué observar: la rapidez en el primer toque y el tiro a los palos que deja al portero sin opciones (fuente + propuesta).",
+ "montaje": "Área de penalti con portería de 7 m y portero neutral. Un amarillo con balón a 14 m de la portería y un rojo frente a él, a 2 m. Los demás, en cola fuera del área.",
+ "juego": "Duelo 1 contra 1. Los dos atacan la misma portería y se defienden entre sí. Quien tiene el balón debe tirar antes de 10 s desde que lo recupera. Si el portero atrapa el tiro, saca al jugador que no ha tirado.",
+ "punto": "Gol: 1 punto; gol tras regate: 2.",
+ "consigna": "Gana el duelo y tira.",
+ "variantes": {
+  "facil": "15 s para tirar y empiezan a 10 m de la portería (propuesta).",
+  "dificil": "6 s para tirar y solo se puede tirar desde fuera del área pequeña (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): portería de 6 m y 15 s. Infantil (12–13): portería de 7 m y 10 s. Con pocos porteros, usar un jugador del par como portero por turnos (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 1:1 | entrada 463",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 106"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: texto completo leído en el PDF del proyecto (medidas, nº de jugadores, duración y regla del 4.º pase o de los 10 s). El gráfico del PDF no se ha consultado: colocación de jugadores, comodines y flechas dibujados a partir del texto. (propuesta): edad exacta, puntuación, saques tras gol, variantes, adaptación y series de descanso. La posición de salida (14 m de la portería, rival a 2 m) es una propuesta.",
+ "diagrama": {
+  "field": [
+   40,
+   17
+  ],
+  "extent": {
+   "xmin": 4,
+   "xmax": 36,
+   "ymin": -3,
+   "ymax": 19
+  },
+  "dashed": true,
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 16,
+    "y": 13,
+    "f": -75,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 20.5,
+    "y": 11,
+    "f": -150
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     16,
+     13
+    ],
+    "b": [
+     18,
+     5.5
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 10,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     5.5
+    ],
+    "b": [
+     21.8,
+     0.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 4,
+    "s1": 4,
+    "n": 2
+   }
+  ]
+ }
+}

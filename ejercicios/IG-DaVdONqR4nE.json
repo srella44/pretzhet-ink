@@ -1,0 +1,185 @@
+{
+ "id": "IG-DaVdONqR4nE",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Dos apoyos tras el robo",
+ "formato": "2v2 + 2 apoyos",
+ "edad": "10–12 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "24 × 20 m",
+ "duracion": "10 min",
+ "series": "6 jugadas de 90 s con 30 s de pausa; cada 2 jugadas los apoyos cambian con los jugadores del campo. Puntuación completa: 1 punto por gol en la minipuerta, por 4 pases seguidos o por pasar el balón conducido por una puerta exterior. (propuesta)",
+ "objetivo": "Decidir bien tras recuperar: al robar llegan 2 compañeros por el fondo y el equipo elige entre asegurar con pases, tirar a minipuerta o progresar con conducción. Errores típicos: conducir contra el rival en vez de pasar, apoyos que no entran a tiempo, no mirar las puertas exteriores. Qué observar: la rapidez con la que se elige la salida y cómo el equipo que pierde se recoloca (fuente + propuesta).",
+ "montaje": "Campo de 24 × 20 m con minipuerta en cada fondo y dos puertas de 2 m en las bandas. 2 amarillos contra 2 azules; detrás de cada fondo, 2 apoyos del equipo de ese lado.",
+ "juego": "El entrenador lanza el balón al centro: 2 contra 2. Quien roba recibe al instante a sus 2 apoyos (4 contra 2) y elige: 4 pases, tiro a minipuerta o conducir por una puerta de banda. Si pierde, entran los apoyos rivales.",
+ "punto": "1 punto por opción lograda.",
+ "consigna": "Roba, asegura y elige.",
+ "variantes": {
+  "facil": "Apoyos que entran antes de robar y 3 pases para puntuar (propuesta).",
+  "dificil": "Solo 1 apoyo entra y los apoyos solo pueden tocar a un toque (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): campo de 22 × 18 m. Infantil (12–13): 24 × 20 m con apoyos a 2 toques. Con 6 jugadores, 1 contra 1 + 1 apoyo por equipo (propuesta).",
+ "fuente": {
+  "autor": "Reel de Instagram (@edf.futebol)",
+  "titulo_original": "Dos apoyos de seguridad tras el robo",
+  "ref": "https://www.instagram.com/edf.futebol/reel/DaVdONqR4nE/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: descripción del autor del reel («al recuperar entran dos compañeros por la línea de fondo; elegir entre conservar con el apoyo de seguridad, finalizar en minipuerta o progresar conduciendo por las puertas exteriores»). No hay fotogramas ni texto adicional. (propuesta): todo lo demás: medidas, 2 contra 2 inicial, puertas, número de jugadores, series, puntuación, variantes y adaptación.",
+ "diagrama": {
+  "field": [
+   24,
+   20
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 27.5,
+   "ymin": -1.5,
+   "ymax": 21.5
+  },
+  "goals": [
+   [
+    0,
+    10,
+    "L"
+   ],
+   [
+    24,
+    10,
+    "R"
+   ]
+  ],
+  "cones": [
+   [
+    11,
+    0
+   ],
+   [
+    13,
+    0
+   ],
+   [
+    11,
+    20
+   ],
+   [
+    13,
+    20
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 11,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11.5,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15.5,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": -2.4,
+    "y": 4.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": -2.4,
+    "y": 15.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 26.4,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 26.4,
+    "y": 15.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     -2.4,
+     4.5
+    ],
+    "b": [
+     4,
+     5.5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     -2.4,
+     15.5
+    ],
+    "b": [
+     4,
+     14.5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     11,
+     9
+    ],
+    "b": [
+     4.8,
+     5.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     11.5,
+     14
+    ],
+    "b": [
+     12,
+     19.4
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 10,
+    "s1": 4,
+    "n": 3
+   }
+  ]
+ }
+}

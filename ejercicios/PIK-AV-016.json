@@ -1,0 +1,157 @@
+{
+ "id": "PIK-AV-016",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Contraataque continuo 3v2",
+ "formato": "3v2 continuo + 2 PT",
+ "edad": "11–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–8 jug. (con 2 PT)",
+ "espacio": "40 × 28 m",
+ "duracion": "12 min",
+ "series": "2 bloques de 5 min con 1 min de pausa; el grupo en descanso (2 jugadores) sustituye a los que han acabado. Puntuación completa: gol 1 punto; si el gol llega en menos de 10 s desde que se recupera el balón, 2. (propuesta)",
+ "objetivo": "Decidir con ventaja y sin pausa: conducir, fijar al defensor, pasar y finalizar con 3 contra 2, y volver a defender al perder o terminar. Errores típicos: pases paralelos, atacantes en la misma línea, el que conduce no fija al defensor. Qué observar: la apertura de los extremos y el pase tras fijar al defensor (fuente + propuesta).",
+ "montaje": "Campo de 40 × 28 m con portería de 7 m y portero en cada fondo. 3 amarillos con balón en el centro; 2 azules defienden la derecha y un tercero espera en la banda junto a la media.",
+ "juego": "Los 3 amarillos atacan 3 contra 2. Al acabar (gol, parada, fuera o robo) el portero saca a los 3 azules, que contraatacan a la izquierda contra 2 amarillos; quien tiró se queda fuera.",
+ "punto": "Gol: 1; en menos de 10 s: 2.",
+ "consigna": "Fija, pasa y tira.",
+ "variantes": {
+  "facil": "3 contra 1 en el primer ataque y 3 contra 2 en los siguientes (propuesta).",
+  "dificil": "3 contra 3 con un defensor que entra 3 s tarde (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): campo de 35 × 25 m. Infantil (12–13): 40 × 28 m. Con un solo portero, rotarlo cada 4 min (propuesta).",
+ "fuente": {
+  "autor": "Formation Football",
+  "titulo_original": "Contraataque continuo 3v2",
+  "ref": "https://www.youtube.com/watch?v=tymO93Yetb0"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: vídeo de YouTube; solo descripción del creador («propuesta de contraataques encadenados en 3v2 para decidir conducir, fijar, pasar y finalizar con ventaja»). La base avisa de que la descripción no permite reconstruir las rotaciones y de que hay mucho solape con otras oleadas (D01 AFOPRO 3v2, PIK-AV-009, PIK-AV-012). (propuesta): medidas, quién espera y cómo se encadenan los ataques, puntuación, series, variantes y adaptación.",
+ "diagrama": {
+  "field": [
+   40,
+   28
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 43,
+   "ymin": -1.5,
+   "ymax": 29.5
+  },
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     28
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 14,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 40,
+    "y": 14,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 15,
+    "y": 14,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 26,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15,
+     14
+    ],
+    "b": [
+     24,
+     14
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 10,
+    "s1": 4,
+    "n": 1
+   },
+   {
+    "a": [
+     15,
+     14
+    ],
+    "b": [
+     17,
+     7
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     17,
+     6
+    ],
+    "b": [
+     39.4,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 4,
+    "n": 3
+   }
+  ]
+ }
+}

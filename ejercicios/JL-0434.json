@@ -1,0 +1,197 @@
+{
+ "id": "JL-0434",
+ "bloque": "Finalización",
+ "titulo": "4v4 y 3 comodines",
+ "formato": "4v4 + 3 com. + 2 PT",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "11 jug.",
+ "espacio": "40 × 20 m",
+ "duracion": "14 min",
+ "series": "6 series de 2 min (12 min de juego) con 1 min de pausa cada 2 series; en cada serie cambian los comodines. Puntuación completa: gol 1 punto; si el gol llega tras un pase de comodín de banda, 2. (propuesta)",
+ "objetivo": "Tirar con ventaja numérica: 7 contra 4 con dos comodines de banda que dan amplitud y uno interior que da apoyo de cara. Errores típicos: forzar el tiro con defensas cerca, comodín de banda que no ofrece línea de pase, comodín interior que se queda pegado a un rival. Qué observar: cuándo se cambia de banda para abrir el tiro (fuente + propuesta).",
+ "montaje": "Campo de 40 × 20 m con una portería de 7 m en cada fondo y zona central de 20 × 20 m. Dentro, 4 amarillos contra 4 rojos. Tres comodines con el balón: uno en cada banda larga, fuera de la zona, y otro libre dentro de la zona.",
+ "juego": "Se juega 7 contra 4. Solo se tira desde dentro de la zona y antes del 4.º pase; si no, el balón pasa al rival. Cada 2 min cambian los comodines.",
+ "punto": "Gol: 1 punto; tras pase de comodín de banda: 2.",
+ "consigna": "Cambia de banda y tira.",
+ "variantes": {
+  "facil": "Los 3 comodines libres dentro de la zona y 6 pases para tirar (propuesta).",
+  "dificil": "Comodines a un toque y solo cuenta el gol tras un cambio de banda (propuesta)."
+ },
+ "adaptacion": "Infantil (12–13): zona de 18 × 18 m. Cadete (14–15): zona de 20 × 20 m. Con 9 jugadores, 3 contra 3 y 3 comodines (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:4+ 3 | entrada 434",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 101"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: texto completo leído en el PDF del proyecto (medidas, nº de jugadores, duración y regla del 4.º pase o de los 10 s). El gráfico del PDF no se ha consultado: colocación de jugadores, comodines y flechas dibujados a partir del texto. (propuesta): edad exacta, puntuación, saques tras gol, variantes, adaptación y series de descanso.",
+ "diagrama": {
+  "field": [
+   40,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -3,
+   "ymax": 23
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     10,
+     0,
+     30,
+     20
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 7
+   },
+   {
+    "x": 40,
+    "y": 10,
+    "lado": "R",
+    "ancho": 7
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 13,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 25,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 28,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": -1.5,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 21.5,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": 16.5,
+    "y": 12,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     13,
+     5
+    ],
+    "b": [
+     19.3,
+     -0.6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     -1.5
+    ],
+    "b": [
+     14.6,
+     14.2
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     15
+    ],
+    "b": [
+     39.4,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 4,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    3,
+    -0.6,
+    "COMODÍN",
+    "start"
+   ],
+   [
+    3,
+    21.2,
+    "COMODÍN",
+    "start"
+   ]
+  ]
+ }
+}

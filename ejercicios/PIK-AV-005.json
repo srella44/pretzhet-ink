@@ -1,0 +1,202 @@
+{
+ "id": "PIK-AV-005",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión con 4 comodines",
+ "formato": "4v4 + 4 com.",
+ "edad": "9–13 años",
+ "nivel": "Normal",
+ "jugadores": "12 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "12 min",
+ "series": "4 series de 2 min (8 min de juego) con 1 min de pausa; en cada serie los comodines rotan con los 4 defensores. Puntuación completa: 1 punto cada vez que el equipo con balón toca los 4 sectores sin perderlo (en cualquier orden). Gana quien sume más. (propuesta)",
+ "objetivo": "Conservar el balón usando toda la amplitud del campo y orientarse para el siguiente pase: los comodines fijos en las esquinas obligan a mirar las cuatro direcciones. Errores típicos: jugar solo por el centro, pasar sin mirar la posición del comodín, quedarse parados tras el pase. Qué observar: cómo se mueven los 4 jugadores para ofrecer línea de pase al comodín y cómo reacciona el equipo al perder el balón (fuente + propuesta).",
+ "montaje": "Cuadrado de 30 × 30 m con un sector de 6 × 6 m en cada esquina y un comodín dentro de cada uno, que no puede salir. 4 amarillos con un balón contra 4 azules en el resto del campo.",
+ "juego": "Los comodines juegan siempre con quien tiene el balón (8 contra 4), a 2 toques. Hay que tocar los 4 sectores sin perder el balón. Al robar, cambian los papeles.",
+ "punto": "1 punto por cada vuelta a los 4 sectores.",
+ "consigna": "Mira las cuatro esquinas y cambia de lado.",
+ "variantes": {
+  "facil": "Comodines libres de toques y sectores de 7 × 7 m (propuesta).",
+  "dificil": "Dos toques para todos y los comodines solo pueden pasar al jugador que no les dio el balón (propuesta)."
+ },
+ "adaptacion": "Benjamín (8–9): 3 contra 3 + 4 comodines en 25 × 25 m. Alevín (10–11): 4 contra 4 en 30 × 30 m. Infantil (12–13): 4 contra 4 en 30 × 30 m y 2 toques (propuesta).",
+ "fuente": {
+  "autor": "Next Level Football Academy",
+  "titulo_original": "Posesión con cuatro comodines en esquinas",
+  "ref": "https://www.youtube.com/watch?v=RY8m5tSzho8"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente: vídeo de YouTube (transcripción 1:08–3:15): cuatro sectores de esquina con jugadores de apoyo, el equipo con balón busca conectar los cuatro sectores, al robo cambian ataque y defensa, series de unos 2 min. La disposición exacta no está clara en la transcripción. (propuesta): medidas (30 × 30 m, sectores de 6 × 6 m), reparto de los 12 jugadores, puntuación, variantes y adaptación por edades. Posible solape con las posesiones multiesquina de Alex Ortiz (dup D0060). No he visto el vídeo.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     6,
+     6
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     24,
+     0,
+     30,
+     6
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     24,
+     6,
+     30
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     24,
+     24,
+     30,
+     30
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 11,
+    "y": 11,
+    "f": -135,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 20,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 20,
+    "f": 45
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 7,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 3,
+    "y": 3,
+    "f": 45
+   },
+   {
+    "r": "C",
+    "x": 27,
+    "y": 3,
+    "f": 135
+   },
+   {
+    "r": "C",
+    "x": 3,
+    "y": 27,
+    "f": -45
+   },
+   {
+    "r": "C",
+    "x": 27,
+    "y": 27,
+    "f": -135
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11,
+     11
+    ],
+    "b": [
+     3.6,
+     3.6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     3,
+     3
+    ],
+    "b": [
+     19,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     19,
+     10
+    ],
+    "b": [
+     27,
+     3.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 3
+   }
+  ]
+ }
+}
