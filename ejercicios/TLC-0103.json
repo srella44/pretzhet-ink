@@ -1,0 +1,158 @@
+{
+ "id": "TLC-0103",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Contraataque y centro",
+ "formato": "banda",
+ "edad": "14–15 años",
+ "nivel": "Normal",
+ "jugadores": "9 jug. + portero",
+ "espacio": "40 × 28 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; los roles de banda, rematador y defensor rotan.",
+ "objetivo": "Atacar por banda a máxima velocidad, centrar en carrera y rematar con el tiempo justo, frente a un defensor que se repliega. Cómo explicarlo: «llega cuando el balón llega». Errores típicos: frenar antes de centrar, rematador que llega antes que el centro, defensor que pierde la referencia del balón. Qué observar: velocidad real en banda, precisión del centro en carrera y lectura del defensor.",
+ "montaje": "Campo de 40 × 28 m con portería, portero y zona de centro (3 conos) en la banda derecha. Un extremo con balón en la banda; un rematador en el otro lado; un defensor en la línea media.",
+ "juego": "El extremo conduce por la banda sin frenar a la zona de centro y centra. El rematador llega cronometrando. El defensor corre hacia su portería para despejar.",
+ "punto": "Gol: 2. Despeje o parada: 1 para la defensa.",
+ "consigna": "Llega cuando el balón llega.",
+ "variantes": {
+  "facil": "Sin defensor y con centro raso (propuesta).",
+  "dificil": "Un 2.º rematador (segunda línea) y centro aéreo; el defensor sale 1 s antes."
+ },
+ "adaptacion": "Alevín: 32 × 24 m. Infantil: tal cual. Cadete: con 2 rematadores.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Paulo Fonseca)",
+  "titulo_original": "PAULO FONSECA, CONTRAATAQUE 2X1",
+  "ref": "toplidercoach.com/paulo-fonseca-contraataque-2x1/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas, nº de jugadores (la fuente indica 9 y 3 conos), puntuación y series. Título de la fuente: «contraataque 2x1»; la mecánica es centro y repliegue.",
+ "diagrama": {
+  "field": [
+   40,
+   28
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 43,
+   "ymin": -2,
+   "ymax": 30
+  },
+  "tag": "centro y repliegue · 40 × 28 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     28,
+     0,
+     38,
+     6
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 14,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 10,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 14,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10,
+     3
+    ],
+    "b": [
+     30,
+     3
+    ],
+    "k": "cond",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     30,
+     3
+    ],
+    "b": [
+     36,
+     13
+    ],
+    "k": "pass",
+    "s0": 4,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     25
+    ],
+    "b": [
+     34,
+     16
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     24,
+     14
+    ],
+    "b": [
+     33,
+     12
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    33,
+    7.8,
+    "ZONA DE CENTRO",
+    "middle"
+   ]
+  ]
+ }
+}

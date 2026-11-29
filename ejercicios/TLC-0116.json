@@ -1,0 +1,184 @@
+{
+ "id": "TLC-0116",
+ "bloque": "Rondos",
+ "titulo": "Rondo 8v3 y minimetas",
+ "formato": "8v3",
+ "edad": "12–13 años",
+ "nivel": "Normal",
+ "jugadores": "11 jug.",
+ "espacio": "20 × 15 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; rotan los 3 defensores y los 2 interiores.",
+ "objetivo": "Mantener la posesión con apoyos exteriores y finalizar rápido tras el robo. Cómo explicarlo: «los de fuera dan ritmo, los de dentro dan salida». Errores típicos: circulación solo horizontal, jugar siempre con el mismo interior, defensores que presionan sueltos. Qué observar: alturas de los apoyos, movilidad de los 2 interiores y reacción tras robo.",
+ "montaje": "Rectángulo de 20 × 15 m con una minimeta en cada esquina. 6 comodines amarillos en los lados largos (3 por lado), 2 amarillos interiores y 3 azules defensores dentro.",
+ "juego": "Los 8 amarillos mantienen el balón usando a los 2 interiores. Tras jugar con un interior, no se repite hasta que intervenga otro. Si los azules roban, finalizan rápido en cualquier minimeta. Rotan cada 3 min.",
+ "punto": "Gol azul: 1. 8 pases seguidos: 1 amarillo.",
+ "consigna": "Los de fuera dan ritmo.",
+ "variantes": {
+  "facil": "Un 3.º interior amarillo (propuesta).",
+  "dificil": "Máximo 4 pases entre comodines; el gol debe ir a la portería contraria al robo."
+ },
+ "adaptacion": "Prebenjamín–benjamín: 16 × 12 m y 4 minimetas de 3 m. Alevín: tal cual. Infantil: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Koeman)",
+  "titulo_original": "KOEMAN, RONDO 8X3 Y TRANSICIÓN",
+  "ref": "toplidercoach.com/koeman-rondo-8x3-y-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (12–13 años). (propuesta): medidas, cuántos comodines, puntuación y rotaciones. Título de la fuente: 8v3.",
+ "diagrama": {
+  "field": [
+   20,
+   15
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 23,
+   "ymin": -3,
+   "ymax": 18
+  },
+  "tag": "8v3 · 20 × 15 m",
+  "goals": [
+   [
+    0,
+    2.5,
+    "L"
+   ],
+   [
+    0,
+    12.5,
+    "L"
+   ],
+   [
+    20,
+    2.5,
+    "R"
+   ],
+   [
+    20,
+    12.5,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 3,
+    "y": -1.5,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 10,
+    "y": -1.5,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": -1.5,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 3,
+    "y": 16.5,
+    "f": 270
+   },
+   {
+    "r": "C",
+    "x": 10,
+    "y": 16.5,
+    "f": 270
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": 16.5,
+    "f": 270
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 6.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 4.5,
+    "y": 10.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 4,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     -1.5
+    ],
+    "b": [
+     6,
+     5
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 7,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     6
+    ],
+    "b": [
+     10,
+     16.5
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     6.5
+    ],
+    "b": [
+     19,
+     12.5
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

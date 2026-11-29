@@ -1,0 +1,150 @@
+{
+ "id": "TLC-0025",
+ "bloque": "Defensa y presión",
+ "titulo": "Duelos 1v1 y 2v1 en cadena",
+ "formato": "1v1 → 2v1 + portero",
+ "edad": "14–15 años",
+ "nivel": "Medio",
+ "jugadores": "7–10 jug. + portero",
+ "espacio": "40 × 30 m",
+ "duracion": "15 min",
+ "series": "4 rondas de 4 min; rota la fila de cada rol (propuesta).",
+ "objetivo": "Entrenar el duelo defensivo en inferioridad y el ataque rápido tras ventaja numérica, enlazando dos fases sin pausa. Cómo explicarlo: «cuando acabas un duelo, ya estás en el siguiente». En el 1v1 el defensor guarda distancia, orienta y temporiza; en el 2v1 el atacante con balón atrae y suelta, y el defensor obliga a un solo lado. Errores típicos: defensor que se lanza al primer regate, atacantes en paralelo, pase del portero tarde que corta el ritmo. Qué observar: velocidad de transición entre fases, distancia de seguridad del defensor, calidad de la finalización.",
+ "montaje": "Campo de 40 × 30 m: a la izquierda 1v1 hacia una minimeta; a la derecha, portería con portero. Atacante con balón y su defensor en el 1v1; 2 rojos con balón en el lado derecho.",
+ "juego": "Los rojos pasan largo al atacante: 1v1 hacia la minimeta. Al empezar, el portero lanza balón a los rojos: 2v1 contra el mismo defensor, que corre a defender la portería grande. Rotan roles.",
+ "punto": "Gol en 1v1 o 2v1: 1. Defensor que roba: 1.",
+ "consigna": "Acaba el duelo y a por el siguiente.",
+ "variantes": {
+  "facil": "Solo 1v1 sin la segunda fase (propuesta); el portero espera la señal del defensor.",
+  "dificil": "Pase inicial aéreo o con control orientado; 2v1 a 2 toques; el defensor sale 3 s después."
+ },
+ "adaptacion": "Alevín: 30 × 20 m y sin límite de toques. Infantil: tal cual. Cadete: tal cual; con juveniles, 2 toques en el 2v1.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Mendilibar)",
+  "titulo_original": "MENDILIBAR DEFENSA EN INFERIORIDAD Y DUELOS",
+  "ref": "toplidercoach.com/mendilibar-defensa-en-inferioridad-y-duelos/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas, nº de jugadores (la fuente usa 19), puntuación, series, rotaciones y adaptación por edades. Dos zonas conectadas: 1v1 con porterías pequeñas y portería grande con portero en el 2v1.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -1.8,
+   "ymax": 31.8
+  },
+  "tag": "1v1 → 2v1 · 40 × 30 m",
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     30
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    15,
+    "L"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 15,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "D",
+    "x": 7,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 29,
+    "y": 6,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 29,
+    "y": 24,
+    "f": 180,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     29,
+     6
+    ],
+    "b": [
+     15.5,
+     14
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     15
+    ],
+    "b": [
+     2.5,
+     15
+    ],
+    "k": "cond",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     37,
+     15
+    ],
+    "b": [
+     31,
+     15
+    ],
+    "k": "pass",
+    "s0": 4,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

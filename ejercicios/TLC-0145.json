@@ -1,0 +1,168 @@
+{
+ "id": "TLC-0145",
+ "bloque": "Rondos",
+ "titulo": "Rondo en 3 zonas",
+ "formato": "4v2",
+ "edad": "12–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–10 jug.",
+ "espacio": "36 × 16 m",
+ "duracion": "15 min",
+ "series": "4 series de 4 min; rotan los equipos al cambiar de roles.",
+ "objetivo": "Conservar en superioridad y cambiar de zona superando la franja central; defender en inferioridad y conectar al recuperar. Cómo explicarlo: «esperas hasta que el cambio sea limpio». Errores típicos: forzar el pase, no desplazarse a la zona nueva, defensores sueltos. Qué observar: paciencia, velocidad del desplazamiento y presión coordinada.",
+ "montaje": "Campo de 36 × 16 m en 3 zonas: dos de 14 m en los extremos y una franja neutra central de 8 m. 4 amarillos y 2 azules juegan en la zona izquierda; los otros 2 azules esperan en la derecha.",
+ "juego": "Con 6 pases, pasan a la zona derecha sobre la franja; los 4 corren allí y juegan 4v2 contra los 2 azules en espera. Si los azules roban y pasan a sus 2 compañeros del otro lado, cambian los roles.",
+ "punto": "Cambio de zona: 1. Robo y pase al otro lado: 2.",
+ "consigna": "Espera el cambio limpio.",
+ "variantes": {
+  "facil": "Rondo con 4 pases y franja de 5 m (propuesta).",
+  "dificil": "Franja de 10 m; 2 toques; 8 pases."
+ },
+ "adaptacion": "Alevín: 28 × 14 m y 4 pases. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Chivu)",
+  "titulo_original": "CHIVU RONDO 3 ZONAS",
+  "ref": "toplidercoach.com/chivu-rondo-3-zonas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (12–13 años). (propuesta): medidas, nº de pases, puntuación y rotaciones. La fuente da 10 jugadores y 3 colores de petos.",
+ "diagrama": {
+  "field": [
+   36,
+   16
+  ],
+  "extent": {
+   "xmin": -1,
+   "xmax": 37,
+   "ymin": -1,
+   "ymax": 17
+  },
+  "tag": "4v2 · 36 × 16 m",
+  "lines": [
+   [
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     22,
+     0
+    ],
+    [
+     22,
+     16
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 2.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 13.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 13.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 11,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     2.5
+    ],
+    "b": [
+     12,
+     2.5
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     13.5
+    ],
+    "b": [
+     28.5,
+     13.5
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     2,
+     13.5
+    ],
+    "b": [
+     26,
+     14
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

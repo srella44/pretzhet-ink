@@ -1,0 +1,136 @@
+{
+ "id": "TLC-0027",
+ "bloque": "Superioridades",
+ "titulo": "Duelos 2v1 con relevos",
+ "formato": "2v1 + portero",
+ "edad": "12–13 años",
+ "nivel": "Normal",
+ "jugadores": "12 jug. + portero",
+ "espacio": "25 × 20 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; los equipos cambian de rol cada serie.",
+ "objetivo": "Decidir rápido en superioridad 2v1 y temporizar en inferioridad. Cómo explicarlo: «atrae al defensor y suelta justo antes de que llegue». Errores típicos: atacantes en paralelo, pase sin ángulo, defensor que se lanza y deja de temporizar. Qué observar: sincronía entre los 2 atacantes, tiro rápido sin exceso de toques, lectura corporal del defensor y cambio de rol inmediato.",
+ "montaje": "Zona de 25 × 20 m con portería y portero. 2 equipos de 6: atacantes en fila a la izquierda, defensores en fila junto a la portería. Entrenador con balones al lateral.",
+ "juego": "El entrenador pasa a una pareja, que ataca 2v1 al primer defensor. Tras gol, parada, fuera o robo, vuelven a su fila y sale otro defensor. Cada 3 min cambian roles.",
+ "punto": "Gol: 1. Robo o corte: 1 para el defensor.",
+ "consigna": "Atrae y suelta rápido.",
+ "variantes": {
+  "facil": "Defensor que empieza más cerca del balón y atacantes a 3 toques (propuesta).",
+  "dificil": "Máximo 2 toques; segundo defensor que entra a los 3 s simulando cobertura."
+ },
+ "adaptacion": "Alevín: 20 × 16 m y portería de 5 m. Infantil: tal cual. Cadete: tiro antes de 6 s.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Zidane)",
+  "titulo_original": "ZIDANE COMPETICIÓN DUELOS 2X1",
+  "ref": "toplidercoach.com/zidane-competicion-duelos-2x1/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (12–13 años). (propuesta): medidas (la fuente da 25 × 20 m aprox.), nº de jugadores por fila, series y puntuación. Original 16+, 6–8 jugadores por equipo.",
+ "diagrama": {
+  "field": [
+   25,
+   20
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 28,
+   "ymin": -3.5,
+   "ymax": 22
+  },
+  "tag": "2v1 · 25 × 20 m",
+  "porterias": [
+   {
+    "x": 25,
+    "y": 10,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 9,
+    "y": -1.8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 10.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 18.5,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     -1.8
+    ],
+    "b": [
+     4.5,
+     6.2
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     4,
+     14
+    ],
+    "b": [
+     18,
+     15
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     4,
+     7
+    ],
+    "b": [
+     13,
+     8
+    ],
+    "k": "cond",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "id": "TLC-0105",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Posesión 4v3 y paso al 2v1",
+ "formato": "4v3 → 2v1",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug. (incl. portero)",
+ "espacio": "50 × 30 m",
+ "duracion": "20 min",
+ "series": "4 series de 4 min; rotan los equipos.",
+ "objetivo": "Progresar con balón desde una zona de posesión a otra de finalización con ocupación racional del espacio y ayuda defensiva. Cómo explicarlo: «un jugador cruza, otro le acompaña». Errores típicos: pasar entre zonas sin ángulo, no ocupar anchura, que el defensor salte tarde. Qué observar: perfiles, tercer hombre y la ayuda de la primera zona.",
+ "montaje": "Rectángulo de 50 × 30 m dividido en 2 zonas con conos. Zona 1: 4 amarillos con portero contra 3 azules. Zona 2: 2 amarillos contra 1 azul y una portería de 5 m (propuesta).",
+ "juego": "El portero saca y los amarillos pasan o conducen a la zona 2 sin perder el balón. En la zona 2 juegan 2v1 hacia la portería; si un azul de la zona 1 salta en ayuda, se iguala a 2v2. Tras cada acción, se rota.",
+ "punto": "Cruzar la línea: 1. Gol: 2. Azules que roban: 1.",
+ "consigna": "Cruza y acompaña.",
+ "variantes": {
+  "facil": "Sin ayuda del azul de la zona 1 y con 2v1 libre (propuesta).",
+  "dificil": "Solo se cruza con pase; zona 1 a 2 toques."
+ },
+ "adaptacion": "Alevín: 40 × 25 m y 3v2. Infantil y cadete: tal cual. Juvenil: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Arne Slot)",
+  "titulo_original": "ARNE SLOT, POSESIÓN POSICIONAL Y TRANSICIÓN",
+  "ref": "toplidercoach.com/arne-slot-posesion-posicional-y-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas, portería de la zona 2 (la fuente lo da como variante), puntuación y rotaciones. En la fuente el portero es opcional.",
+ "diagrama": {
+  "field": [
+   50,
+   30
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 53,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "tag": "4v3 → 2v1 · 50 × 30 m",
+  "lines": [
+   [
+    [
+     30,
+     0
+    ],
+    [
+     30,
+     30
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    50,
+    15,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 43,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     15
+    ],
+    "b": [
+     10,
+     7
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     7
+    ],
+    "b": [
+     18,
+     12
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     18,
+     20
+    ],
+    "b": [
+     35,
+     21
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

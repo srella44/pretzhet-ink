@@ -1,0 +1,181 @@
+{
+ "id": "TLC-0097",
+ "bloque": "Superioridades",
+ "titulo": "3v2 en banda y centro",
+ "formato": "3v2 + portero",
+ "edad": "12–13 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug. + portero",
+ "espacio": "32 × 26 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; los roles rotan en cada serie.",
+ "objetivo": "Aprovechar la superioridad en banda con rapidez y coordinar la llegada al área. Cómo explicarlo: «pase, desmarque y centro antes de que cierren». Errores típicos: centrar sin mirar, llegar los 2 al mismo palo, caer en fuera de juego. Qué observar: referencias visuales, timing del desmarque y calidad del centro (raso, segundo palo o atrás).",
+ "montaje": "Medio campo de 32 × 26 m con portería, portero y un área marcada con conos. Banda inferior: 3 amarillos contra 2 azules; uno con balón, otro de apoyo y otro en la boca del área.",
+ "juego": "Los amarillos combinan en la banda: pase, desmarque y centro. Dos llegan al área sin caer en fuera de juego. Centran solo con opción clara. Acaba con gol, parada o robo.",
+ "punto": "Gol: 2. Remate a portería: 1. Los azules que roban: 1.",
+ "consigna": "Centra con opción clara.",
+ "variantes": {
+  "facil": "Sin portero y sin fuera de juego (propuesta).",
+  "dificil": "Un 3.º defensor en el área (3v3 tras el centro); el centro se hace de primeras."
+ },
+ "adaptacion": "Alevín: 26 × 20 m y portería de 5 m. Infantil: tal cual. Cadete: con fuera de juego.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Nuri Sahin)",
+  "titulo_original": "NURI SAHIN, 3X2 EXTERIOR Y CENTRO",
+  "ref": "toplidercoach.com/nuri-sahin-3x2-exterior-y-centro/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (12–13 años). (propuesta): medidas, posiciones iniciales, puntuación y series. La fuente solo describe el 3v2 y el centro.",
+ "diagrama": {
+  "field": [
+   32,
+   26
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 36,
+   "ymin": -2,
+   "ymax": 28
+  },
+  "tag": "3v2 · 32 × 26 m",
+  "lines": [
+   [
+    [
+     22,
+     6
+    ],
+    [
+     32,
+     6
+    ],
+    "6 5"
+   ],
+   [
+    [
+     32,
+     6
+    ],
+    [
+     32,
+     20
+    ],
+    "6 5"
+   ],
+   [
+    [
+     32,
+     20
+    ],
+    [
+     22,
+     20
+    ],
+    "6 5"
+   ],
+   [
+    [
+     22,
+     20
+    ],
+    [
+     22,
+     6
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 32,
+    "y": 13,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 23,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 21.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     23
+    ],
+    "b": [
+     14,
+     19
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     9
+    ],
+    "b": [
+     27,
+     9
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     19
+    ],
+    "b": [
+     27,
+     13
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

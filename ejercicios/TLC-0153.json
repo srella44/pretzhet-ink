@@ -1,0 +1,191 @@
+{
+ "id": "TLC-0153",
+ "bloque": "Rondos",
+ "titulo": "Rondo 4v2 y gol",
+ "formato": "4v2",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "8 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "15 min",
+ "series": "4 series de 4 min; rotan los 2 defensores.",
+ "objetivo": "Mantener el balón en superioridad y buscar el gol solo después de una secuencia; cambiar de sector rápido tras robar. Cómo explicarlo: «sin 10 pases no hay gol». Errores típicos: tirar sin la secuencia, no jugar rápido al otro sector, perfiles cerrados. Qué observar: orientación de los controles, comunicación y calidad del pase al otro sector.",
+ "montaje": "Cuadrado de 30 × 30 m con línea central y 4 minimetas. Arriba: 4 amarillos contra 2 azules. Abajo: 2 azules esperan sin oposición.",
+ "juego": "Con 10 pases pueden marcar en las minimetas de su zona. Si los azules roban, pasan al rectángulo de abajo a sus 2 compañeros; los 2 que robaron bajan y forman allí un 4.",
+ "punto": "Gol tras 10 pases: 1. Pase azul al otro lado: 1.",
+ "consigna": "Sin 10 pases no hay gol.",
+ "variantes": {
+  "facil": "8 pases para marcar y sin presión en el cambio (propuesta).",
+  "dificil": "A 2 toques; 12 pases."
+ },
+ "adaptacion": "Alevín: 24 × 24 m y 8 pases. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Maresca)",
+  "titulo_original": "MARESCA RONDO DOS SECTORES",
+  "ref": "toplidercoach.com/maresca-rondo-dos-sectores/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): quién presiona tras el cambio, tiempos, puntuación y rotaciones. La orientación de las 4 minimetas es de la fuente y se simplifica.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -1,
+   "xmax": 31,
+   "ymin": -1,
+   "ymax": 31
+  },
+  "tag": "4v2 · 30 × 30 m",
+  "lines": [
+   [
+    [
+     0,
+     15
+    ],
+    [
+     30,
+     15
+    ],
+    "6 5"
+   ]
+  ],
+  "cones": [
+   [
+    3,
+    15
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    11,
+    15
+   ],
+   [
+    14,
+    15
+   ],
+   [
+    16,
+    15
+   ],
+   [
+    19,
+    15
+   ],
+   [
+    24,
+    15
+   ],
+   [
+    27,
+    15
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 24,
+    "f": 270
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 24,
+    "f": 270
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     3
+    ],
+    "b": [
+     8,
+     12
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     13,
+     6
+    ],
+    "b": [
+     10.5,
+     23
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     17,
+     9
+    ],
+    "b": [
+     20,
+     22
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

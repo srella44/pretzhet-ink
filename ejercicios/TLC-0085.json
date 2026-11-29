@@ -1,0 +1,239 @@
+{
+ "id": "TLC-0085",
+ "bloque": "Rondos",
+ "titulo": "Rondo en 3 sectores",
+ "formato": "4v2 → 3v2",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "14 jug. + portero",
+ "espacio": "48 × 20 m",
+ "duracion": "20 min",
+ "series": "4 series de 4 min; rotan los 2 defensores del rondo.",
+ "objetivo": "Mantener la posesión bajo presión y acelerar la transición entre sectores. Cómo explicarlo: «nadie se queda en su zona: el balón manda». Errores típicos: estancarse en el rondo, pases sin ritmo al sector siguiente, no cerrar al perder. Qué observar: velocidad de los pases, calidad del cambio de sector y reacción tras pérdida. El sector central de la fuente es «en inferioridad»; aquí se propone 3v2 para que sea realista en fútbol base.",
+ "montaje": "Campo de 48 × 20 m en 3 sectores de 16 m. Izquierda: rondo 4 amarillos contra 2 azules. Centro: 3 amarillos esperan y hay 2 minimetas laterales. Derecha: portería con portero y 4 azules.",
+ "juego": "Con 6 pases en el rondo, juegan a los 3 del centro, que atacan las minimetas; los 2 azules corren a defender. Si los azules roban en el rondo, pasan a sus 4 compañeros de la derecha, que atacan la portería.",
+ "punto": "Gol en minimeta: 1. Gol en portería: 2.",
+ "consigna": "Rápidos: no te quedes en la zona.",
+ "variantes": {
+  "facil": "Rondo 4v2 sin límite de pases y centro sin defensores (propuesta).",
+  "dificil": "Rondo a 2 toques; el 3v2 central se juega en 8 s."
+ },
+ "adaptacion": "Infantil: sectores de 14 m y 5 pases. Cadete: tal cual. Juvenil: con 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Arteta)",
+  "titulo_original": "ARTETA, RONDO + TRANSICIÓN",
+  "ref": "toplidercoach.com/arteta-rondo-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 18+; aquí adaptado a fútbol base (14–15 años). (propuesta): sectores, número de pases, 3v2 en el centro (la fuente solo dice «inferioridad»), puntuación y rotaciones. La fuente es breve.",
+ "diagrama": {
+  "field": [
+   48,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 51,
+   "ymin": -3,
+   "ymax": 23
+  },
+  "tag": "3 sectores · 48 × 20 m",
+  "lines": [
+   [
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     20
+    ],
+    "6 5"
+   ],
+   [
+    [
+     32,
+     0
+    ],
+    [
+     32,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "cones": [
+   [
+    22,
+    0
+   ],
+   [
+    26,
+    0
+   ],
+   [
+    22,
+    20
+   ],
+   [
+    26,
+    20
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 48,
+    "y": 10,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 2.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 17.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6.5,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 40,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 42,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 42,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 40,
+    "y": 16.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     2.5
+    ],
+    "b": [
+     14,
+     10
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     10
+    ],
+    "b": [
+     20,
+     10
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     21,
+     16
+    ],
+    "b": [
+     25,
+     18.5
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    24,
+    -1.2,
+    "MINIMETA",
+    "middle"
+   ],
+   [
+    24,
+    21.6,
+    "MINIMETA",
+    "middle"
+   ]
+  ]
+ }
+}

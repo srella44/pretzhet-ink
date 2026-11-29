@@ -1,0 +1,177 @@
+{
+ "id": "TLC-0083",
+ "bloque": "Superioridades",
+ "titulo": "4v3 en banda hasta el delantero",
+ "formato": "4v3 + 1v1",
+ "edad": "14–15 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug. + portero",
+ "espacio": "44 × 24 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; rota 1 jugador de cada grupo por turno (propuesta).",
+ "objetivo": "Aprovechar la superioridad en banda sin entretenerse para encontrar al delantero libre. Cómo explicarlo: «la ventaja dura poco: pasa antes de que se cierre». Errores típicos: pases horizontales sin amenaza, no mirar al delantero al recibir, conducir cuando hay pase. Qué observar: velocidad de circulación, perfil corporal del pasador y decisión del delantero en el 1v1.",
+ "montaje": "Sector de 20 × 12 m con 4 conos junto a la banda y portería con portero. 4 amarillos contra 3 azules dentro; un delantero amarillo y su marcador azul esperan al borde del área.",
+ "juego": "Los 4 amarillos combinan sin entretenerse y buscan al delantero con un pase largo o raso. Si lo recibe, juega 1v1 y tira. Si los azules roban, tocan al delantero azul (propuesta). Rotan.",
+ "punto": "Pase al delantero: 1. Gol: +2. Robo azul: 1.",
+ "consigna": "Pasa pronto.",
+ "variantes": {
+  "facil": "Sin marcador en el delantero y tiro libre (propuesta).",
+  "dificil": "Con fuera de juego; el delantero juega a 2 toques."
+ },
+ "adaptacion": "Infantil: sector de 16 × 10 m. Cadete: tal cual. Juvenil: con fuera de juego.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Maresca)",
+  "titulo_original": "MARESCA, 4X3 EN SECTOR LATERAL Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/maresca-4x3-en-sector-lateral-y-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas del sector, rotaciones, puntuación y qué pasa al robar. Original 16+/18+ (campo entero); texto muy escueto en la fuente.",
+ "diagrama": {
+  "field": [
+   44,
+   24
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 47,
+   "ymin": -2,
+   "ymax": 26
+  },
+  "tag": "4v3 en banda · 44 × 24 m",
+  "cones": [
+   [
+    6,
+    13
+   ],
+   [
+    26,
+    13
+   ],
+   [
+    26,
+    24
+   ],
+   [
+    6,
+    24
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 44,
+    "y": 10,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 19.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 22.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 16.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 19.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 38.5,
+    "y": 12,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     19.5
+    ],
+    "b": [
+     16,
+     22.5
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     22.5
+    ],
+    "b": [
+     35,
+     10.5
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     36,
+     9
+    ],
+    "b": [
+     42,
+     9.5
+    ],
+    "k": "cond",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

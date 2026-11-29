@@ -1,0 +1,228 @@
+{
+ "id": "TLC-0070",
+ "bloque": "Superioridades",
+ "titulo": "Salida bajo presión alta",
+ "formato": "8v6 + portero",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "14 jug. + portero",
+ "espacio": "56 × 30 m",
+ "duracion": "20 min",
+ "series": "4 series de 4 min; descanso de 1 min y cambio de equipos (propuesta).",
+ "objetivo": "Salir jugando bajo presión alta (amarillos) y presionar de forma coordinada para robar arriba (azules). Cómo explicarlo: «los delanteros orientan, los medios cierran dentro». Errores típicos: saltar tarde, dejar el pase interior libre, salir con pase largo sin necesidad. Qué observar: coordinación de los saltos, perfiles del triángulo de medios y verticalidad tras el robo.",
+ "montaje": "Campo de 56 × 30 m: portería con portero a la izquierda y 2 puertas de conos (2 m) en la línea media. 8 amarillos (portero, 4 defensas, 3 medios) contra 6 azules (2 delanteros, 4 medios).",
+ "juego": "El portero saca jugado; los amarillos cruzan una puerta conduciendo. Los azules presionan: delanteros orientan y medios cierran por dentro. Si roban, tienen 6 s para marcar.",
+ "punto": "Puerta cruzada: 1 amarillo. Gol azul en 6 s: 2; robo sin gol: 1.",
+ "consigna": "Salta junto y cierra por dentro.",
+ "variantes": {
+  "facil": "Un delantero azul menos y 6 s para ellos sin límite (propuesta).",
+  "dificil": "Los azules solo presionan con 2 toques por jugador amarillo; el gol vale 3 si tarda menos de 4 s."
+ },
+ "adaptacion": "Infantil: 40 × 32 m y 7v5. Cadete: tal cual. Juvenil: 11v11 en medio campo.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Marcelino)",
+  "titulo_original": "MARCELINO 1-4-4-2 VS 1-4-3-3 PRESIÓN ALTA",
+  "ref": "toplidercoach.com/marcelino-1-4-4-2-vs-1-4-3-3-presion-alta/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): reducción de la estructura 1-4-4-2 vs 1-4-3-3 a 8v6 (la fuente indica 13 jugadores y 6 conos), medidas, puntuación y series. Original 16+/18+.",
+ "diagrama": {
+  "field": [
+   56,
+   30
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 58,
+   "ymin": -1.8,
+   "ymax": 31.8
+  },
+  "tag": "8v6 · 56 × 30 m",
+  "cones": [
+   [
+    42,
+    9
+   ],
+   [
+    42,
+    12
+   ],
+   [
+    42,
+    18
+   ],
+   [
+    42,
+    21
+   ]
+  ],
+  "lines": [
+   [
+    [
+     42,
+     0
+    ],
+    [
+     42,
+     30
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 15,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 26,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 26,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     12
+    ],
+    "b": [
+     18,
+     15
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     22
+    ],
+    "b": [
+     41,
+     19.5
+    ],
+    "k": "cond",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     20
+    ],
+    "b": [
+     10,
+     24
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    42,
+    7.6,
+    "PUERTA",
+    "middle"
+   ],
+   [
+    42,
+    23.8,
+    "PUERTA",
+    "middle"
+   ]
+  ]
+ }
+}

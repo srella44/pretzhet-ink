@@ -1,0 +1,279 @@
+{
+ "id": "TLC-0131",
+ "bloque": "Rondos",
+ "titulo": "Dos rondos y duelo 2v2",
+ "formato": "4v2 / 4v2 → 2v2",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "14 jug. + portero",
+ "espacio": "44 × 30 m",
+ "duracion": "20 min",
+ "series": "4 series de 4 min con rotación de rondos y delanteros.",
+ "objetivo": "Circular con velocidad bajo presión y conectar con los delanteros sin dejar de estar atentos. Cómo explicarlo: «el rondo acaba en el delantero». Errores típicos: conducir de más, delanteros quietos, rondo de ritmo lento. Qué observar: velocidad de decisión, movilidad de los delanteros y comunicación.",
+ "montaje": "Campo de 44 × 30 m con portería y portero a la derecha y 2 rondos de 12 × 12 m a la izquierda. En cada rondo, 4 amarillos contra 2 azules. 2 delanteros amarillos en la zona de 3/4 de campo.",
+ "juego": "Juega el rondo activo; tras 8 pases, se conecta con los delanteros. Si los azules roban, los 2 atacan 2v2 contra los delanteros que defienden. El otro rondo alterna. Rotan las parejas cada 4 min.",
+ "punto": "Conectar: 1. Gol azul tras robo: 2. Defensa: 1.",
+ "consigna": "El rondo acaba en el delantero.",
+ "variantes": {
+  "facil": "Rondo con 6 pases y sin 2v2 (propuesta).",
+  "dificil": "A 2 toques; el 2v2 en 8 s."
+ },
+ "adaptacion": "Alevín: rondos de 10 × 10 m. Infantil: tal cual. Cadete y juvenil: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Tuchel)",
+  "titulo_original": "TUCHEL RONDO + TRANSICIÓN Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/tuchel-rondo-transicion-y-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas, quién defiende en el 2v2 (la fuente lo deja abierto), puntuación y rotaciones.",
+ "diagrama": {
+  "field": [
+   44,
+   30
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 47,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "tag": "2 rondos + 2v2 · 44 × 30 m",
+  "lines": [
+   [
+    [
+     1,
+     1
+    ],
+    [
+     13,
+     1
+    ],
+    "6 5"
+   ],
+   [
+    [
+     13,
+     1
+    ],
+    [
+     13,
+     13
+    ],
+    "6 5"
+   ],
+   [
+    [
+     13,
+     13
+    ],
+    [
+     1,
+     13
+    ],
+    "6 5"
+   ],
+   [
+    [
+     1,
+     13
+    ],
+    [
+     1,
+     1
+    ],
+    "6 5"
+   ],
+   [
+    [
+     1,
+     17
+    ],
+    [
+     13,
+     17
+    ],
+    "6 5"
+   ],
+   [
+    [
+     13,
+     17
+    ],
+    [
+     13,
+     29
+    ],
+    "6 5"
+   ],
+   [
+    [
+     13,
+     29
+    ],
+    [
+     1,
+     29
+    ],
+    "6 5"
+   ],
+   [
+    [
+     1,
+     29
+    ],
+    [
+     1,
+     17
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 44,
+    "y": 15,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1,
+    "y": 1,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 1,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 29,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1,
+    "y": 29,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 25,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 20,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     13,
+     1
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     13,
+     13
+    ],
+    "b": [
+     29,
+     10.5
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     9,
+     9
+    ],
+    "b": [
+     22,
+     15
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

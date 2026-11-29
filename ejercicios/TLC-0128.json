@@ -1,0 +1,178 @@
+{
+ "id": "TLC-0128",
+ "bloque": "Superioridades",
+ "titulo": "3v2, 2v1 y llegada",
+ "formato": "3v2 → 2v1",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug. + portero",
+ "espacio": "48 × 26 m",
+ "duracion": "20 min",
+ "series": "4 series de 4 min; rotan las 3 líneas (propuesta).",
+ "objetivo": "Resolver una superioridad central, orientar a banda y llegar desde segunda línea. Cómo explicarlo: «los de segunda línea llegan, no esperan». Errores típicos: jugar el 3v2 sin tercer hombre, banda sin amplitud, llegadas tardías. Qué observar: movilidad del tercer hombre, rapidez en banda y sincronización de la llegada.",
+ "montaje": "Medio campo de 48 × 26 m con portería y portero. Zona central: 3 amarillos contra 2 azules. En la banda superior: 2 amarillos contra 1 azul. 2 amarillos de segunda línea esperan a 10 m de la banda.",
+ "juego": "Se juega 3v2 en el centro y se pasa a la banda. Allí 2v1 y centro rápido; los 2 de segunda línea llegan al remate. Acaba con gol, parada o robo azul. Rotan los roles cada 4 acciones.",
+ "punto": "Gol: 2. Remate a portería: 1. Robo azul: 1.",
+ "consigna": "Segunda línea: llega, no esperes.",
+ "variantes": {
+  "facil": "Sin defensores en la banda (propuesta).",
+  "dificil": "Un defensor más en la banda (2v2); 8 s para finalizar."
+ },
+ "adaptacion": "Alevín: 30 × 24 m. Infantil: tal cual. Cadete: con fuera de juego.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Guardiola)",
+  "titulo_original": "GUARDIOLA JUEGO DE POSICIÓN SUPERIORIDADES",
+  "ref": "toplidercoach.com/guardiola-juego-de-posicion-superioridades/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas, nº de defensores en banda, puntuación y rotaciones. La fuente no precisa jugadores concretos (12 jug. + 1 portero).",
+ "diagrama": {
+  "field": [
+   48,
+   26
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 51,
+   "ymin": -2,
+   "ymax": 28
+  },
+  "tag": "3v2 → 2v1 · 48 × 26 m",
+  "lines": [
+   [
+    [
+     10,
+     12
+    ],
+    [
+     24,
+     12
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 48,
+    "y": 13,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 18,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 21,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 21,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     18
+    ],
+    "b": [
+     14,
+     14
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     14
+    ],
+    "b": [
+     26,
+     6
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     31,
+     21
+    ],
+    "b": [
+     41,
+     14
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

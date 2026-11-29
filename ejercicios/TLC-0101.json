@@ -1,0 +1,286 @@
+{
+ "id": "TLC-0101",
+ "bloque": "Rondos",
+ "titulo": "Rondo 4v2 y duelo 2v2",
+ "formato": "4v2 + 4v2 → 2v2",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug. + portero",
+ "espacio": "44 × 32 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; cambian los roles y las parejas.",
+ "objetivo": "Presionar en pareja con intensidad y atacar en 2v2 al recuperar. Cómo explicarlo: «quien roba primero gana el ataque». Errores típicos: presionar cada uno por su lado, no cerrar la línea de pase, no decidir rápido en el 2v2. Qué observar: coordinación de la pareja, velocidad tras el robo y comunicación en el duelo.",
+ "montaje": "Campo de 44 × 32 m con portería y portero y 2 rondos de 12 × 12 m a la izquierda. 2 equipos de 6: en cada rondo, 4 jugadores de un equipo contra 2 del otro. El entrenador con balones en el lateral.",
+ "juego": "A la señal, las 2 parejas de presión intentan robar en su rondo. La primera que roba recibe un balón del entrenador y ataca 2v2 la portería contra la pareja que tardó más. Luego rotan las parejas.",
+ "punto": "Robar primero: 1. Gol 2v2: 2. Defensa: 1.",
+ "consigna": "Roba primero y ataca ya.",
+ "variantes": {
+  "facil": "Rondos 4v2 con 2 toques y 2v2 con portería de 6 m (propuesta).",
+  "dificil": "Con un comodín (3v2) o límite de 6 s para finalizar."
+ },
+ "adaptacion": "Alevín: rondos de 10 × 10 m. Infantil y cadete: tal cual. Juvenil: 1 toque.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Arne Slot)",
+  "titulo_original": "ARNE SLOT, RONDO FÍSICO Y DUELOS 2X2",
+  "ref": "toplidercoach.com/arne-slot-rondo-fisico-y-duelos-2x2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas, tiempos, puntuación y rotaciones. La fuente incluye 2 porteros; aquí 1 portero.",
+ "diagrama": {
+  "field": [
+   44,
+   32
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 47,
+   "ymin": -3,
+   "ymax": 35
+  },
+  "tag": "2 rondos + 2v2 · 44 × 32 m",
+  "lines": [
+   [
+    [
+     1,
+     2
+    ],
+    [
+     13,
+     2
+    ],
+    "6 5"
+   ],
+   [
+    [
+     13,
+     2
+    ],
+    [
+     13,
+     14
+    ],
+    "6 5"
+   ],
+   [
+    [
+     13,
+     14
+    ],
+    [
+     1,
+     14
+    ],
+    "6 5"
+   ],
+   [
+    [
+     1,
+     14
+    ],
+    [
+     1,
+     2
+    ],
+    "6 5"
+   ],
+   [
+    [
+     1,
+     18
+    ],
+    [
+     13,
+     18
+    ],
+    "6 5"
+   ],
+   [
+    [
+     13,
+     18
+    ],
+    [
+     13,
+     30
+    ],
+    "6 5"
+   ],
+   [
+    [
+     13,
+     30
+    ],
+    [
+     1,
+     30
+    ],
+    "6 5"
+   ],
+   [
+    [
+     1,
+     30
+    ],
+    [
+     1,
+     18
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 44,
+    "y": 16,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 2,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 6,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 9,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 1,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 30,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 1,
+    "y": 30,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 26,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 24,
+    "y": -1.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 14,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1,
+     2
+    ],
+    "b": [
+     13,
+     2
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     26
+    ],
+    "b": [
+     24,
+     15
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     24,
+     -1.5
+    ],
+    "b": [
+     28,
+     13
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}
