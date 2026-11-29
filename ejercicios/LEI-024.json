@@ -1,0 +1,161 @@
+{
+ "id": "LEI-024",
+ "bloque": "Técnica y duelos",
+ "titulo": "1v1 que acaba en 3v2",
+ "formato": "1v1 → 3v2",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug.",
+ "espacio": "50 × 35 m",
+ "duracion": "16 min",
+ "series": "5 rondas de 3 min; 1 min de pausa; se rotan atacante y defensor.",
+ "objetivo": "Ganar un 1v1 con el balón en conducción antes de abrir el juego a un 3v2. Cómo explicarlo: «primero gana a tu rival, luego decide: pasa o sigue». Errores típicos: pasar antes de cruzar la línea, tirar sin mirar. Observar: cambio de ritmo y toma de decisión.",
+ "montaje": "Campo de 50 × 35 m con línea central y portería de 5 m con portero en cada fondo. Izquierda: portero, atacante y defensor. Derecha: 2 apoyos y 2 defensores. 1 balón.",
+ "juego": "El portero saca al atacante, que juega 1v1 y no puede pasar hasta cruzar la línea central; el defensor solo persigue hasta ella. Si cruza, juega 3v2 y tira.",
+ "punto": "Gol = 1 punto. Si el defensor roba, intenta marcar al otro portero. Gana quien más puntos tenga en 5 rondas.",
+ "consigna": "Gana el 1v1 y decide con la cabeza arriba.",
+ "variantes": {
+  "facil": "Defensor que solo acompaña (sin robar) en el 1v1.",
+  "dificil": "Defensor con permiso de perseguir hasta el área rival; 3v2 con tiempo máximo de 8 s."
+ },
+ "adaptacion": "Benjamín: campo de 40 × 28 m. Cadete: añade fuera de juego en el 3v2.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "1v1 in a 5v5.",
+  "ref": "LeicesterCity.pdf · p. 28"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado y sin gráfico; leído en inglés. Fuente: el portero saca al atacante, que debe superar al defensor en 1v1 sin pasar hasta cruzar la línea del medio; si cruza, juega 3v2 en esa mitad; el defensor solo persigue hasta la línea. (propuesta): portería del otro lado, puntuación, series y edad. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   50,
+   35
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 54,
+   "ymin": -3,
+   "ymax": 38
+  },
+  "tag": "50 × 35 m",
+  "lines": [
+   [
+    [
+     25,
+     0
+    ],
+    [
+     25,
+     35
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 50,
+    "y": 17.5,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   },
+   {
+    "x": 0,
+    "y": 17.5,
+    "lado": "L",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 17.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 17.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 26,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 42,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 42,
+    "y": 22,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12.7,
+     17
+    ],
+    "b": [
+     24,
+     15.6
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     25.5,
+     15.6
+    ],
+    "b": [
+     33.4,
+     9.8
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     34.6,
+     9
+    ],
+    "b": [
+     48.5,
+     16
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 10
+   }
+  ]
+ }
+}

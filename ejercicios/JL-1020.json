@@ -1,0 +1,180 @@
+{
+ "id": "JL-1020",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "7v7 con porteros y bandas",
+ "formato": "7v7",
+ "edad": "14–18 años",
+ "nivel": "Alto",
+ "jugadores": "14 jug.",
+ "espacio": "64 × 44 m",
+ "duracion": "20 min",
+ "series": "4 × 5 min; 2 min de pausa; los jugadores de banda rotan cada serie.",
+ "objetivo": "Usar a los jugadores de banda para ensanchar el juego y centrar. Cómo explicarlo: «los de banda fijan al lateral y centran; los de dentro atacan el área». Errores típicos: centro sin mirar, no llegar al segundo palo. Observar: timing de llegada y uso del ancho.",
+ "montaje": "Campo de 64 × 44 m con portería normal y portero en cada fondo. Cada equipo: 5 jugadores libres y 2 de banda (pasillo de 4 m, sin presión). 1 balón.",
+ "juego": "Cada equipo ataca una portería. Los de banda se mueven por su pasillo; los otros 5v5 juegan en el centro. Un centro de banda solo vale si hay 2 atacantes en el área.",
+ "punto": "Gol = 1 punto; gol tras centro de banda = 2. Gana quien más puntos tenga en 4 × 5 min.",
+ "consigna": "Abre, centra y llega al área.",
+ "variantes": {
+  "facil": "Pasillos de 6 m y defensores a 3 m del jugador de banda.",
+  "dificil": "Centro a 1 toque y un solo toque de remate tras centro."
+ },
+ "adaptacion": "Cadete: campo de 56 × 40 m. Juvenil: añadir fuera de juego.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 7:7 · nº 1020",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 218 | bloque 3"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado a 140 caracteres y gráfico no disponible. Fuente: 7:7, portería normal por equipo y dos jugadores en las bandas del campo que defienden; resto cortado. (propuesta): pasillos, regla de centro, medidas, puntuación y series. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   64,
+   44
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 68,
+   "ymin": -3,
+   "ymax": 47
+  },
+  "tag": "64 × 44 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     64,
+     4
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     40,
+     64,
+     44
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 64,
+    "y": 22.0,
+    "lado": "R",
+    "ancho": 7.32,
+    "portero": true
+   },
+   {
+    "x": 0,
+    "y": 22.0,
+    "lado": "L",
+    "ancho": 7.32,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 16,
+    "y": 22,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 32,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 40,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 46,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 46,
+    "y": 28,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 42,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 48,
+    "y": 42,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     16.7,
+     21.4
+    ],
+    "b": [
+     33.4,
+     12.8
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     34.6,
+     12.4
+    ],
+    "b": [
+     39.3,
+     3
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     40.2,
+     2.8
+    ],
+    "b": [
+     57,
+     10
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 10
+   }
+  ]
+ }
+}

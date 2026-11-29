@@ -1,0 +1,156 @@
+{
+ "id": "LEI-008",
+ "bloque": "Técnica y duelos",
+ "titulo": "Conducción entre muchos conos",
+ "formato": "Circuito",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "14 min",
+ "series": "4 rondas de 3 min; 1 min de pausa; cada ronda cambia el pie de conducción.",
+ "objetivo": "Dominar el balón en espacios cortos con ambos pies y acabar con tiro. Cómo explicarlo: «cabeza arriba, toques cortos y tira en cuanto salgas de los conos». Errores típicos: tocar los conos, mirar siempre el balón. Observar: toques cortos, cambio de ritmo y calidad del remate.",
+ "montaje": "Campo de 30 × 30 m con 5 conos en el centro y una portería de 3 m en cada lado, sin portero. 4 equipos de 2, uno por lado, con un balón cada pareja.",
+ "juego": "El primero de cada fila conduce entre los conos, sale y dispara a la portería del lado contrario; luego se une a esa fila. El siguiente sale cuando el anterior pase los conos.",
+ "punto": "Gol = 2 puntos; conducir sin tocar cono = 1 extra. Gana el equipo con más puntos en 4 rondas.",
+ "consigna": "Toques cortos, cabeza arriba y remata.",
+ "variantes": {
+  "facil": "Un solo balón por equipo y 2 conos menos.",
+  "dificil": "Solo con el pie débil y tiro antes de 2 s tras salir de los conos."
+ },
+ "adaptacion": "Benjamín: conos más separados (5 m). Infantil: sin tocar ningún cono y con oposición pasiva.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Ball Mastery Many Cones",
+  "ref": "LeicesterCity.pdf · p. 11"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado y sin gráfico; leído en inglés. Fuente: conos en el centro, equipos de cuatro en los cuatro lados, conducir por los conos y finalizar a portería y pasar al lado contrario. (propuesta): medidas, parejas, puntuación, series y edad. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 34,
+   "ymin": -4,
+   "ymax": 34
+  },
+  "tag": "30 × 30 m",
+  "cones": [
+   [
+    13,
+    15
+   ],
+   [
+    17,
+    15
+   ],
+   [
+    15,
+    13
+   ],
+   [
+    15,
+    17
+   ],
+   [
+    15,
+    15
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 15,
+    "lado": "L",
+    "ancho": 3,
+    "portero": false
+   },
+   {
+    "x": 30,
+    "y": 15,
+    "lado": "R",
+    "ancho": 3,
+    "portero": false
+   },
+   {
+    "x": 15,
+    "y": 0,
+    "lado": "T",
+    "ancho": 3,
+    "portero": false
+   },
+   {
+    "x": 15,
+    "y": 30,
+    "lado": "B",
+    "ancho": 3,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 21,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4.7,
+     9.6
+    ],
+    "b": [
+     12.8,
+     14.2
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     17.5,
+     15.6
+    ],
+    "b": [
+     28.6,
+     15.2
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 10
+   }
+  ]
+ }
+}

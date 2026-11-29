@@ -1,0 +1,163 @@
+{
+ "id": "JL-0982",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "3v3 fútbol-tenis y porteros",
+ "formato": "3v3 + 2 porteros",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "14 min",
+ "series": "4 × 3 min; 1 min de pausa; cambian los porteros neutrales.",
+ "objetivo": "Pasar con precisión y con altura por encima de un obstáculo y controlar el balón recibido. Cómo explicarlo: «pasa fuerte pero al pie de tu compañero». Errores típicos: pase flojo que el portero bloca, controlar con la punta. Observar: calidad del pase largo y del primer control.",
+ "montaje": "Campo de 30 × 20 m con zona central de 8 m (conos). 3 amarillos en un lado, 3 azules en el otro y 2 porteros neutrales dentro de la zona. 1 balón.",
+ "juego": "Fútbol-tenis: cada equipo da hasta 3 pases en su mitad y envía el balón al otro lado cruzando la zona. Los porteros intentan blocarlo. El rival lo controla y repite.",
+ "punto": "Pase que llega controlado sin ser blocado = 1 punto. Blocado, fuera o sin controlar = punto rival. Gana quien llegue a 8.",
+ "consigna": "Pasa fuerte, al pie y sin que lo bloquen.",
+ "variantes": {
+  "facil": "Pase raso y 4 toques por equipo antes de enviar; zona central de 6 m.",
+  "dificil": "Pase aéreo obligatorio (por encima de la zona) y 2 toques por equipo; zona de 10 m."
+ },
+ "adaptacion": "Alevín: zona de 6 m y balón del 4. Cadete: pase aéreo y control orientado de primera.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 3:3 · nº 982",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 208 | bloque 6"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado a 140 caracteres y gráfico no disponible. Fuente: 3:3 de fútbol-tenis con dos porteros dentro de la zona central intentando blocar los pases. (propuesta): medidas, número de pases, puntuación, series, edad y variantes. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -3,
+   "ymax": 23
+  },
+  "tag": "30 × 20 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     11,
+     0,
+     19,
+     20
+    ]
+   }
+  ],
+  "labels": [
+   [
+    15,
+    -1.2,
+    "ZONA CENTRAL",
+    "middle"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "G",
+    "x": 15,
+    "y": 6,
+    "f": 90
+   },
+   {
+    "r": "G",
+    "x": 15,
+    "y": 14,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8.7,
+     10
+    ],
+    "b": [
+     21.3,
+     10
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     22.6,
+     10.8
+    ],
+    "b": [
+     26.6,
+     16.2
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     26,
+     17.7
+    ],
+    "b": [
+     4.2,
+     17.7
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 10
+   }
+  ]
+ }
+}

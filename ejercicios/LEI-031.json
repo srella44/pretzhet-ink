@@ -1,0 +1,204 @@
+{
+ "id": "LEI-031",
+ "bloque": "Técnica y duelos",
+ "titulo": "1v1 en cuatro cuadrados",
+ "formato": "4×(1v1)",
+ "edad": "10–13 años",
+ "nivel": "Fácil",
+ "jugadores": "8 jug.",
+ "espacio": "40 × 10 m",
+ "duracion": "12 min",
+ "series": "4 rondas de 3 min; 1 min de pausa; se rotan cuadrados.",
+ "objetivo": "Ganar el 1v1 en espacio reducido y asociar con el compañero del siguiente cuadrado. Cómo explicarlo: «gana tu duelo y pasa al compañero que está libre». Errores típicos: cruzar la línea, tirar sin pase previo. Observar: pase tras el regate y orientación del cuerpo.",
+ "montaje": "Pista de 40 × 10 m en 4 cuadrados de 10 × 10 m con portería de 3 m con portero al final. En cada cuadrado, 1 amarillo y 1 azul. 1 balón.",
+ "juego": "Cada uno juega 1v1 en su cuadrado sin cruzar líneas. El amarillo con balón gana su duelo y pasa al amarillo del siguiente cuadrado; el 4.º tira. Si roba el azul, pasa a su compañero.",
+ "punto": "Gol del 4.º = 2 puntos; balón que llega al 4.º = 1. Gana el equipo con más puntos.",
+ "consigna": "Gana tu duelo y pasa al libre.",
+ "variantes": {
+  "facil": "Defensor pasivo en los dos primeros cuadrados.",
+  "dificil": "Atacantes a 2 toques y defensores con presión total."
+ },
+ "adaptacion": "Benjamín: cuadrados de 8 × 8 m. Cadete: añade fuera de juego.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "1v1 in four Squares",
+  "ref": "LeicesterCity.pdf · p. 35"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado y sin gráfico; leído en inglés. Fuente: campo dividido en cuatro cuadrados, 1v1 en cada uno sin cruzar las líneas, se puede pasar al compañero y el objetivo es marcar gol. (propuesta): 4 duelos en fila, portería, puntuación y series. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   40,
+   10
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 44,
+   "ymin": -3,
+   "ymax": 13
+  },
+  "tag": "4 cuadrados de 10 m",
+  "lines": [
+   [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     10
+    ],
+    "6 5"
+   ],
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     10
+    ],
+    "6 5"
+   ],
+   [
+    [
+     30,
+     0
+    ],
+    [
+     30,
+     10
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 5,
+    "lado": "R",
+    "ancho": 3,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 37,
+    "y": 3,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3.8,
+     3.3
+    ],
+    "b": [
+     12.2,
+     6.8
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     13.8,
+     7
+    ],
+    "b": [
+     22.2,
+     3.4
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     23.8,
+     3.2
+    ],
+    "b": [
+     32.2,
+     6.8
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     34,
+     7.2
+    ],
+    "b": [
+     39.4,
+     5.4
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 8
+   }
+  ]
+ }
+}

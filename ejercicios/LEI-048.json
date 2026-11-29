@@ -1,0 +1,126 @@
+{
+ "id": "LEI-048",
+ "bloque": "Técnica y duelos",
+ "titulo": "Mejorar el 1v1 a portería",
+ "formato": "1v2 + apoyo",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug.",
+ "espacio": "30 × 25 m",
+ "duracion": "14 min",
+ "series": "6 turnos por jugador; descanso mientras salen los demás.",
+ "objetivo": "Superar a dos defensores en conducción y finalizar, usando al apoyo si hace falta. Cómo explicarlo: «ataca al defensor con velocidad y decide si lo hago solo o con el apoyo». Errores típicos: pasar demasiado pronto, no mirar la portería. Observar: encare, regate y remate.",
+ "montaje": "Campo de 30 × 25 m con portería de 5 m, sin portero. Dos defensores en una línea a 15 m. El atacante A con balón en la salida y el apoyo E a 10 m.",
+ "juego": "A supera a los defensores F y G, que solo se mueven por su línea, solo o con ayuda de E, y dispara. Luego sale el siguiente. Quien pierde el balón pasa a defender.",
+ "punto": "Gol = 2 puntos; superar la línea sin gol = 1. Gana quien más acumule tras 6 turnos.",
+ "consigna": "Ataca al defensor y decide: solo o con apoyo.",
+ "variantes": {
+  "facil": "Defensores sin poder moverse hasta que A pasa de 2 m.",
+  "dificil": "Defensores pueden salir de la línea 3 m y apoyo obligatorio."
+ },
+ "adaptacion": "Benjamín: un solo defensor. Cadete: añade portero.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Improving 1v1 going on goal.",
+  "ref": "LeicesterCity.pdf · p. 53"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado y sin gráfico; leído en inglés. Fuente: el jugador A supera a los defensores F y G con la ayuda del apoyo E y remata; los defensores solo defienden la línea; A puede ir solo; si pierde el balón pasa a defender. (propuesta): medidas, puntos y series. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   30,
+   25
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 34,
+   "ymin": -3,
+   "ymax": 28
+  },
+  "tag": "30 × 25 m",
+  "lines": [
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     25
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 30,
+    "y": 12.5,
+    "lado": "R",
+    "ancho": 5,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 12.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 17,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4.8,
+     12.2
+    ],
+    "b": [
+     13.2,
+     12.8
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     16.4,
+     12.6
+    ],
+    "b": [
+     29,
+     12.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 10
+   }
+  ]
+ }
+}

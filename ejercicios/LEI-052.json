@@ -1,0 +1,192 @@
+{
+ "id": "LEI-052",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Extremos que entran por dentro",
+ "formato": "5v5",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "16 min",
+ "series": "4 × 3 min; 1 min de pausa; se rotan los extremos y los centrales.",
+ "objetivo": "Usar el ancho con extremos y que el extremo rival entre a ayudar en el centro. Cómo explicarlo: «tú abres, el rival cierra: aprovecha el hueco». Errores típicos: extremo que no pisa carril, defensa que no baja. Observar: ocupación de carriles y cobertura.",
+ "montaje": "Campo de 40 × 30 m con 2 carriles exteriores de 6 m y portería de 5 m en cada fondo, sin portero. Cada equipo: 3 en el centro y 2 extremos.",
+ "juego": "Con balón, los extremos solo pisan los carriles exteriores y no son presionados. El extremo del equipo que defiende entra al carril interior y ayuda. Se juega 3v3 en el centro.",
+ "punto": "Gol = 1 punto; tras pasar por un extremo = 2. Gana quien más puntos tenga en 4 × 3 min.",
+ "consigna": "Abre al extremo y aprovecha el hueco.",
+ "variantes": {
+  "facil": "Extremos rivales sin entrar al centro.",
+  "dificil": "Extremos a 2 toques y máximo 8 s por ataque."
+ },
+ "adaptacion": "Benjamín: 4v4 sin extremos rivales. Cadete: añade fuera de juego.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Coming in off the line.",
+  "ref": "LeicesterCity.pdf · p. 57"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado y sin gráfico; leído en inglés. Fuente: dos equipos, campo dividido en áreas; cada equipo tiene un extremo izquierdo y otro derecho que solo juegan por los carriles exteriores sin oposición; el extremo defensor debe entrar al carril interior. (propuesta): medidas, 3v3 central, puntuación y series. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 44,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "40 × 30 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     40,
+     6
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     24,
+     40,
+     30
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 15.0,
+    "lado": "R",
+    "ancho": 5,
+    "portero": false
+   },
+   {
+    "x": 0,
+    "y": 15.0,
+    "lado": "L",
+    "ancho": 5,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 11,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 27,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11.6,
+     14.2
+    ],
+    "b": [
+     13.6,
+     3.8
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     14.8,
+     3.6
+    ],
+    "b": [
+     19.4,
+     8.2
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     28.4,
+     4.2
+    ],
+    "b": [
+     25,
+     8
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

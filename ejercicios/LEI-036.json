@@ -1,0 +1,148 @@
+{
+ "id": "LEI-036",
+ "bloque": "Técnica y duelos",
+ "titulo": "1v1 con recuperación",
+ "formato": "1v1",
+ "edad": "10–13 años",
+ "nivel": "Fácil",
+ "jugadores": "6 jug.",
+ "espacio": "25 × 20 m",
+ "duracion": "12 min",
+ "series": "8 turnos por jugador; fila de espera tras el duelo.",
+ "objetivo": "Atacar con rapidez y recuperar para defender las porterías. Cómo explicarlo: «sprint al balón y levanta la cabeza antes de tirar». Errores típicos: tirar sin mirar, ir al mismo palo. Observar: tempo, concentración y elección de portería.",
+ "montaje": "Zona de 25 × 20 m con 2 miniporterías de 2,4 m en el fondo y una línea de tiro a 10 m de ellas. Fila de atacantes con balón y 1 defensor al lado.",
+ "juego": "El atacante conduce hacia las porterías. Al cruzar la línea de tiro, el defensor sale a recuperar. El atacante elige portería y dispara; el defensor intenta tapar o robar.",
+ "punto": "Gol = 2 puntos; tiro a puerta = 1; robo = 1 para el defensor. Gana el primero a 5.",
+ "consigna": "Mira, elige portería y dispara con decisión.",
+ "variantes": {
+  "facil": "Defensor con 2 m de ventaja al salir.",
+  "dificil": "Línea de tiro a 14 m y 5 s máximo desde la línea."
+ },
+ "adaptacion": "Benjamín: línea a 7 m y porterías de 3 m. Cadete: añade portero.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "1v1 recover drill",
+  "ref": "LeicesterCity.pdf · p. 40"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado y sin gráfico; leído en inglés. Fuente: el jugador 1 conduce hacia una de las dos porterías; al cruzar la línea de tiro el jugador 2 puede atacarlas; tras defender, el 1 pasa al final de la fila; se pide tempo y mirar antes de golpear. (propuesta): roles de salida, medidas, puntos y series. Dibujo propio.",
+ "diagrama": {
+  "field": [
+   25,
+   20
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 29,
+   "ymin": -3,
+   "ymax": 23
+  },
+  "tag": "25 × 20 m",
+  "goals": [
+   [
+    25,
+    6,
+    "R"
+   ],
+   [
+    25,
+    14,
+    "R"
+   ]
+  ],
+  "lines": [
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "labels": [
+   [
+    15,
+    -1.2,
+    "LÍNEA DE TIRO",
+    "middle"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 3,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4.8,
+     9.6
+    ],
+    "b": [
+     14,
+     9
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     3.8,
+     15.4
+    ],
+    "b": [
+     12,
+     13
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     15.5,
+     9
+    ],
+    "b": [
+     24,
+     6.4
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 10
+   }
+  ]
+ }
+}
