@@ -1,0 +1,207 @@
+{
+ "id": "JL-0810",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "8v8+2 cuadrados esquinas",
+ "formato": "8v8+2",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "18 jug.",
+ "espacio": "60 × 45 m",
+ "duracion": "16 min",
+ "series": "4 × 3 min; 1 min de descanso. Al acabar cada serie rotan los jugadores de los cuadrados.",
+ "objetivo": "Mantener la posesión en inferioridad (6 contra 8 en el campo) usando a los compañeros de las esquinas como apoyo seguro. Cómo explicarlo: «el cuadrado es mi salida: paso, devuelvo y me muevo». Errores típicos: pasar al cuadrado sin mirar al rival, quedarse parado tras pasar, devolver siempre al mismo compañero. Observar: perfil corporal, pase tenso al pie y cambio de lado tras la devolución.",
+ "montaje": "Campo de 60 × 45 m con un cuadrado de 8 × 8 m en cada esquina. Cada equipo pone 1 jugador en 2 cuadrados opuestos. Quedan 6 v 6 en campo y 2 comodines con el equipo que defiende.",
+ "juego": "Empieza A con balón. Los de cuadrado no salen y juegan a 1 toque. Si roban, ataca el otro equipo.",
+ "punto": "1 punto por pase a un compañero en cuadrado y devolución a otro del campo. Gana el primero a 6.",
+ "consigna": "Pasa al cuadrado, sal y busca otra esquina.",
+ "variantes": {
+  "facil": "Cuadrados de 10 × 10 m y los jugadores de cuadrado a 2 toques.",
+  "dificil": "Cuadrados de 6 × 6 m y solo vale la devolución a un compañero del lado contrario."
+ },
+ "adaptacion": "Cadete: 60 × 45 m. Juvenil: 55 × 40 m y comodines que solo pueden dar 2 toques.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 8:8 + 2 | entrada 810",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 170 | bloque 4"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado a 140 caracteres y PDF/gráfico original no disponibles: reglas interpretadas. Fuente: 8:8 + 2 comodines con la defensa y 4 cuadrados en las esquinas donde cada equipo sitúa jugadores. (propuesta): 1 jugador por equipo en 2 cuadrados opuestos, medidas, toques, puntuación, series, edad, variantes y adaptación. El diagrama muestra solo parte de los jugadores.",
+ "diagrama": {
+  "field": [
+   60,
+   45
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 62,
+   "ymin": -2,
+   "ymax": 47
+  },
+  "tag": "60 × 45 m · esquema",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     8,
+     8
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     52,
+     0,
+     60,
+     8
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     37,
+     8,
+     45
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     52,
+     37,
+     60,
+     45
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3.5,
+    "y": 3.5,
+    "f": [
+     20,
+     22
+    ]
+   },
+   {
+    "r": "A",
+    "x": 56.5,
+    "y": 41.5,
+    "f": [
+     40,
+     22
+    ]
+   },
+   {
+    "r": "B",
+    "x": 56.5,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 3.5,
+    "y": 41.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 22,
+    "f": [
+     3.5,
+     3.5
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 40,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 42,
+    "y": 33,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 26,
+    "y": 28,
+    "f": [
+     20,
+     22
+    ]
+   },
+   {
+    "r": "B",
+    "x": 33,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 13,
+    "y": 14,
+    "f": [
+     20,
+     22
+    ]
+   },
+   {
+    "r": "C",
+    "x": 44,
+    "y": 24,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     20,
+     22
+    ],
+    "b": [
+     3.5,
+     3.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     3.5,
+     3.5
+    ],
+    "b": [
+     40,
+     10
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 10
+   }
+  ],
+  "labels": [
+   [
+    30,
+    -0.2,
+    "CUADRADOS 8 × 8",
+    "middle"
+   ]
+  ]
+ }
+}
