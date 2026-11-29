@@ -1,0 +1,183 @@
+{
+ "id": "JL-1112",
+ "bloque": "Defensa y presión",
+ "titulo": "4v4 anticipación, lados",
+ "formato": "4v4",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug.",
+ "espacio": "12 × 12 m",
+ "duracion": "8 min",
+ "series": "4 series de 2 min; cada 2 min rotan los puestos (lados ↔ interior).",
+ "objetivo": "Anticiparse al receptor antes de que controle: leer el pase, salir de lado viendo balón y rival, llegar primero al balón y salir jugando. Cómo explicarlo: «mira al pasador, sal antes de que llegue el balón y toca primero». Errores típicos: salir cuando el rival ya controló, ir en línea recta sin ángulo, mirar solo el balón, llegar de espaldas. Qué observar: orientación del cuerpo, distancia al receptor en el momento del pase (1–2 m) y primera superficie de contacto. Material: conos, petos de 3 colores y 1 balón por grupo. Reglas completas: 4 amarillos y 4 rojos, sin comodines. Cada equipo tiene 2 jugadores en los lados y 2 dentro. El equipo con balón juega a 2 toques entre sus lados y sus interiores; los 2 interiores rivales intentan anticiparse. Anticipación = 1 punto y pasa a atacar. Cada 2 min rotan los puestos. Gana el equipo con más puntos en 4 series (propuesta).",
+ "montaje": "Cuadrado de 12 × 12 m: 2 amarillos y 2 rojos alternados en los lados; dentro, 2 amarillos y 2 rojos. Balón a un amarillo de un lado.",
+ "juego": "Los amarillos pasan a 2 toques entre lados e interiores. Los 2 rojos interiores se reparten: uno presiona y otro se anticipa. Quien roba ataca.",
+ "punto": "1 punto por anticipación. Cada 2 min rotan los puestos. Gana quien más sume en 4 series.",
+ "consigna": "Uno presiona, otro lee el pase.",
+ "variantes": {
+  "facil": "Pasar a 3 toques y cuadrado de 15 × 15 m (propuesta).",
+  "dificil": "A 1 toque los pases a los lados y cuadrado de 10 × 10 m (propuesta)."
+ },
+ "adaptacion": "Benjamín (8–9): 3 toques, 15 × 15 m y sin puntuación. Alevín (10–11): como en la ficha. Con 6 jugadores: 3v3 en 10 × 10 m (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:4 | entrada 1112",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 241"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto leído en el PDF del proyecto): 4:4 en 12 × 12 m, 4 × 2 min; cada equipo coloca a dos jugadores en los lados y a dos en el interior; punto por anticipación y pasa a atacar; dos toques. (propuesta): lados por equipo, rotación, puntuación por equipo, adaptación. Gráfico original no visto: colocación exacta de jugadores y conos es (propuesta).",
+ "diagrama": {
+  "field": [
+   12,
+   12
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 14.5,
+   "ymin": -2.5,
+   "ymax": 14.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    0,
+    12
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6.0,
+    "y": 0.9,
+    "f": [
+     6,
+     6
+    ],
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 11.1,
+    "y": 6.0,
+    "f": [
+     6,
+     6
+    ]
+   },
+   {
+    "r": "A",
+    "x": 6.0,
+    "y": 11.1,
+    "f": [
+     6,
+     6
+    ]
+   },
+   {
+    "r": "B",
+    "x": 0.9,
+    "y": 6.0,
+    "f": [
+     6,
+     6
+    ]
+   },
+   {
+    "r": "A",
+    "x": 8.07,
+    "y": 6.75,
+    "f": [
+     6.0,
+     0.9
+    ]
+   },
+   {
+    "r": "A",
+    "x": 3.93,
+    "y": 5.25,
+    "f": [
+     6.0,
+     0.9
+    ]
+   },
+   {
+    "r": "B",
+    "x": 5.25,
+    "y": 8.07,
+    "f": [
+     6.0,
+     0.9
+    ]
+   },
+   {
+    "r": "B",
+    "x": 6.75,
+    "y": 3.93,
+    "f": [
+     6.0,
+     0.9
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6.0,
+     0.9
+    ],
+    "b": [
+     8.07,
+     6.75
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     8.07,
+     6.75
+    ],
+    "b": [
+     6.0,
+     11.1
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     5.25,
+     8.07
+    ],
+    "b": [
+     6.93,
+     9.14
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 12,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "tag": "12 × 12 m"
+ }
+}

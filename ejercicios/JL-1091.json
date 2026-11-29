@@ -1,0 +1,182 @@
+{
+ "id": "JL-1091",
+ "bloque": "Defensa y presión",
+ "titulo": "6 con balón vs 3 que roban",
+ "formato": "6v3",
+ "edad": "10–15 años",
+ "nivel": "Normal",
+ "jugadores": "9 jug.",
+ "espacio": "20 × 20 m",
+ "duracion": "10 min",
+ "series": "2 series de 4 min con 1 min de pausa; al acabar la primera cambian los 3 defensores.",
+ "objetivo": "Quitar el balón con una entrada y carga limpia: acercarse de frente, frenar a 2 m, bajar el cuerpo y disputar hombro con hombro, sin entrar con los pies por detrás ni empujar. Cómo explicarlo: «cierra, frena, hombro con hombro y roba». Errores típicos: lanzarse al suelo, entrar con los pies, mirar solo el balón, no frenar antes del contacto. Qué observar: frenada, ángulo de aproximación y qué hace el defensor nada más robar (pasa a atacar al instante). Material: conos, 6 balones y petos de 2 colores. Reglas completas: 6 atacantes con un balón cada uno contra 3 defensores sin balón. Los atacantes conducen dentro del cuadrado; los defensores intentan quitar un balón con entrada y carga limpia. Si lo consiguen, el que roba pasa a atacar con ese balón y el jugador al que se lo quitó pasa a defender. Robo = 1 punto al defensor. Si un atacante saca el balón del cuadrado sin que lo toquen, pierde 1 punto (propuesta). Gana quien más puntos tenga tras las 2 series.",
+ "montaje": "Cuadrado de 20 × 20 m. 6 atacantes con un balón cada uno, repartidos, y 3 defensores con peto, sin balón, en el centro.",
+ "juego": "Los atacantes conducen sin salir del cuadrado. Los defensores roban con entrada y carga limpia; quien roba ataca y el robado defiende.",
+ "punto": "Robo = 1 punto al defensor. Balón fuera del cuadrado = -1 al atacante (propuesta). 2 series de 4 min.",
+ "consigna": "Protege el balón con el cuerpo y mira al defensor.",
+ "variantes": {
+  "facil": "5 atacantes en lugar de 6 y cuadrado de 25 × 25 m para que haya menos contactos (propuesta).",
+  "dificil": "7 atacantes y cuadrado de 15 × 15 m; el atacante solo puede conducir con la pierna menos hábil (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): sin carga; vale tocar el balón con el pie y sacarlo. Infantil (12–13): carga limpia permitida. Cadete (14–15): como en la ficha (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 6:3 | entrada 1091",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 234"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto leído en el PDF del proyecto): 6:3 con seis atacantes, cada uno con un balón, contra tres defensores que intentan recuperarlo mediante entrada y carga; si lo consiguen pasan a atacar y defiende el jugador al que se lo quitaron; 20 × 20 m, 2 × 4 min. (propuesta): colocación, punto del atacante, pausas y adaptación. Gráfico original no visto: colocación exacta de jugadores y conos es (propuesta).",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    0,
+    20
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 17.14,
+    "y": 12.6,
+    "f": [
+     10,
+     10
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11.32,
+    "y": 17.48,
+    "f": [
+     10,
+     10
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4.18,
+    "y": 14.89,
+    "f": [
+     10,
+     10
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2.86,
+    "y": 7.4,
+    "f": [
+     10,
+     10
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8.68,
+    "y": 2.52,
+    "f": [
+     10,
+     10
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15.82,
+    "y": 5.11,
+    "f": [
+     10,
+     10
+    ],
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 10.0,
+    "y": 13.2,
+    "f": [
+     10,
+     10
+    ]
+   },
+   {
+    "r": "D",
+    "x": 7.23,
+    "y": 8.4,
+    "f": [
+     10,
+     10
+    ]
+   },
+   {
+    "r": "D",
+    "x": 12.77,
+    "y": 8.4,
+    "f": [
+     10,
+     10
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10.0,
+     13.2
+    ],
+    "b": [
+     10.82,
+     15.85
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     11.32,
+     17.48
+    ],
+    "b": [
+     15.82,
+     16.48
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 10,
+    "s1": 6,
+    "n": 2
+   }
+  ],
+  "tag": "20 × 20 m · 6 balones"
+ }
+}

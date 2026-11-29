@@ -1,0 +1,134 @@
+{
+ "id": "JL-1063",
+ "bloque": "Defensa y presión",
+ "titulo": "1v1 robo, 2 zonas neutrales",
+ "formato": "1v1",
+ "edad": "10–15 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug.",
+ "espacio": "20 × 20 m (×3)",
+ "duracion": "10 min",
+ "series": "8 turnos de 1 min en 3 campos (uno por pareja); cada minuto cambia el defensor.",
+ "objetivo": "Quitar el balón con una entrada y carga limpia: acercarse de frente, frenar a 2 m, bajar el cuerpo y disputar hombro con hombro, sin entrar con los pies por detrás ni empujar. Cómo explicarlo: «cierra, frena, hombro con hombro y roba». Errores típicos: lanzarse al suelo, entrar con los pies, mirar solo el balón, no frenar antes del contacto. Qué observar: frenada, ángulo de aproximación y qué hace el defensor nada más robar (pasa a atacar al instante). Material: conos, balones y petos de 2 colores. Reglas completas: 1v1 continuo en el que el atacante busca entrar conduciendo en cualquiera de las 2 zonas neutrales de 2 × 2 m y el defensor roba con entrada y carga limpia. Al robar, el defensor pasa a atacar. Si el atacante cruza una zona, sigue con el balón. Robo = 1 punto al defensor; zona cruzada = 1 punto al atacante (propuesta). Cada 1 min cambia el defensor; gana quien más puntos sume en los 8 turnos.",
+ "montaje": "3 campos de 20 × 20 m, uno por pareja, con 2 zonas neutrales de 2 × 2 m a unos 12 m entre sí. Atacante con balón en el centro y defensor a 3 m.",
+ "juego": "El atacante intenta superar al defensor y entrar conduciendo en una zona. El defensor roba con entrada y carga y pasa a atacar.",
+ "punto": "Robo = 1 punto al defensor; zona cruzada = 1 al atacante (propuesta). Cada 1 min cambia el defensor.",
+ "consigna": "Frena a 2 m y entra con el hombro.",
+ "variantes": {
+  "facil": "Una sola zona de 3 × 3 m y el atacante empieza con 2 m de ventaja (propuesta).",
+  "dificil": "Zonas de 1,5 × 1,5 m y el atacante solo puede cruzarlas con el pie menos hábil (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): sin carga, solo robar con el pie y 15 × 15 m. Infantil (12–13): carga limpia permitida. Cadete (14–15): como en la ficha (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 1:1 | entrada 1063",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 228"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto leído en el PDF del proyecto): 1:1 con 3 parejas, 20 × 20 m, 8 × 1 min, dos zonas marcadas neutrales; el defensor suma 1 punto por robo con entrada y carga y pasa a atacar; el atacante intenta desbordar y cruzar conduciendo una zona, tras lo cual sigue con la posesión. Cada 1 min cambia el defensor. (propuesta): 3 campos separados, posición y distancia entre zonas, punto del atacante, adaptación. Gráfico original no visto: colocación exacta de jugadores y conos es (propuesta).",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    0,
+    20
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5.5,
+    "y": 8,
+    "f": [
+     16,
+     15
+    ],
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 8.6,
+    "f": [
+     5.5,
+     8
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5.5,
+     8
+    ],
+    "b": [
+     14.6,
+     14.4
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 10,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     13,
+     8.6
+    ],
+    "b": [
+     10.2,
+     8.2
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 6,
+    "n": 2
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     15,
+     14,
+     17,
+     16
+    ]
+   }
+  ],
+  "tag": "20 × 20 m (3 campos iguales)"
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "id": "JL-1093",
+ "bloque": "Defensa y presión",
+ "titulo": "3v3+1 anticipación, esquinas",
+ "formato": "3v3 + 1",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "7 jug.",
+ "espacio": "15 × 15 m",
+ "duracion": "12 min",
+ "series": "12 turnos de 1 min; cada minuto se rotan los puestos (esquinas ↔ interior).",
+ "objetivo": "Anticiparse al receptor antes de que controle: leer el pase, salir de lado viendo balón y rival, llegar primero al balón y salir jugando. Cómo explicarlo: «mira al pasador, sal antes de que llegue el balón y toca primero». Errores típicos: salir cuando el rival ya controló, ir en línea recta sin ángulo, mirar solo el balón, llegar de espaldas. Qué observar: orientación del cuerpo, distancia al receptor en el momento del pase (1–2 m) y primera superficie de contacto. Material: conos, petos de 3 colores y 1 balón por grupo. Reglas completas: 3 amarillos y 3 rojos más 1 comodín que siempre se une al defensor interior del equipo sin balón. El equipo con balón juega a 2 toques entre sus esquinas y su jugador interior. El defensor interior (con el comodín) intenta anticiparse a un pase. Anticipación = 1 punto y su equipo pasa a atacar; el comodín cambia de bando. Cada 1 min rotan los puestos. Gana el equipo con más puntos en 12 turnos (propuesta).",
+ "montaje": "Cuadrado de 15 × 15 m con 4 cuadrados de 2 × 2 m en las esquinas (2 amarillos, 2 rojos alternados). Centro: 1 amarillo, 1 rojo y 1 comodín con el rojo.",
+ "juego": "Los amarillos pasan a 2 toques entre esquinas y centro. El rojo central y el comodín cortan un pase. Quien roba ataca.",
+ "punto": "1 punto por anticipación. Cada 1 min rotan los puestos. Gana quien más sume en 12 turnos.",
+ "consigna": "Sal antes de que llegue el balón.",
+ "variantes": {
+  "facil": "Pasar a 3 toques y cuadrado de 18 × 18 m (propuesta).",
+  "dificil": "Pase solo a ras de suelo y 1 punto doble si la anticipación es de cabeza o pecho (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): sin puntuación por equipos, el entrenador cuenta anticipaciones. Infantil (12–13): como en la ficha. Con 4 jugadores: 2v2 + 1 en 12 × 12 m (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 3:3 + 1 | entrada 1093",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 236"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto leído en el PDF del proyecto): 3:3 + 1 comodín defensivo en 15 × 15 m con cuatro cuadrados de 2 × 2 m, 12 × 1 min; cada equipo sitúa a dos jugadores en los cuadrados y uno en el interior; el defensor interior suma 1 punto por anticipación y pasa a atacar; el equipo atacante juega a dos toques. (propuesta): reparto exacto de esquinas por equipo, rotación, puntuación por equipo, adaptación. Gráfico original no visto: colocación exacta de jugadores y conos es (propuesta).",
+ "diagrama": {
+  "field": [
+   15,
+   15
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 17.5,
+   "ymin": -2.5,
+   "ymax": 17.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    0,
+    15
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1,
+    "y": 1,
+    "f": [
+     7.5,
+     7.5
+    ],
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 14,
+    "y": 1,
+    "f": [
+     7.5,
+     7.5
+    ]
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 14,
+    "f": [
+     7.5,
+     7.5
+    ]
+   },
+   {
+    "r": "B",
+    "x": 1,
+    "y": 14,
+    "f": [
+     7.5,
+     7.5
+    ]
+   },
+   {
+    "r": "A",
+    "x": 10.5,
+    "y": 5,
+    "f": [
+     1,
+     1
+    ]
+   },
+   {
+    "r": "B",
+    "x": 4.5,
+    "y": 8.8,
+    "f": [
+     1,
+     1
+    ]
+   },
+   {
+    "r": "C",
+    "x": 6.6,
+    "y": 11.8,
+    "f": [
+     1,
+     1
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     10.5,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     10.5,
+     5
+    ],
+    "b": [
+     14,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     4.5,
+     8.8
+    ],
+    "b": [
+     12.43,
+     9.95
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 12,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     2,
+     2
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     13,
+     0,
+     15,
+     2
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     13,
+     13,
+     15,
+     15
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     13,
+     2,
+     15
+    ]
+   }
+  ],
+  "tag": "15 × 15 m · 4 cuadrados de 2 × 2 m"
+ }
+}

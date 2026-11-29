@@ -1,0 +1,212 @@
+{
+ "id": "JL-1137",
+ "bloque": "Defensa y presión",
+ "titulo": "4v4+1 anticipación, 2 bandas",
+ "formato": "4v4 + 1",
+ "edad": "11–14 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug.",
+ "espacio": "20 × 20 m",
+ "duracion": "8 min",
+ "series": "4 series de 2 min; cada 2 min rotan los puestos (bandas ↔ centro).",
+ "objetivo": "Anticiparse al receptor antes de que controle: leer el pase, salir de lado viendo balón y rival, llegar primero al balón y salir jugando. Cómo explicarlo: «mira al pasador, sal antes de que llegue el balón y toca primero». Errores típicos: salir cuando el rival ya controló, ir en línea recta sin ángulo, mirar solo el balón, llegar de espaldas. Qué observar: orientación del cuerpo, distancia al receptor en el momento del pase (1–2 m) y primera superficie de contacto. Material: conos, petos de 3 colores y balones. Reglas completas: 4 amarillos y 4 rojos más 1 comodín que siempre se une al equipo con balón: los rojos del centro defienden en inferioridad. Campo de 20 × 20 m con 2 bandas laterales de 5 × 20 m. En cada banda hay 1 amarillo y 1 rojo; en la zona central, 2 amarillos y 2 rojos. A 2 toques, usando las bandas para cambiar de lado. Anticipación = 1 punto y pasa a atacar (el comodín cambia de equipo). Cada 2 min rotan los puestos. Gana el equipo con más puntos en 4 series (propuesta).",
+ "montaje": "Campo de 20 × 20 m con 2 bandas laterales de 5 × 20 m: en cada una, 1 amarillo y 1 rojo. Centro: 2 amarillos, 2 rojos y 1 comodín blanco con el balón.",
+ "juego": "Amarillos y comodín pasan a 2 toques entre bandas y centro. Los 2 rojos centrales intentan anticiparse. Si roban, atacan.",
+ "punto": "1 punto por anticipación. Cada 2 min rotan los puestos. Gana quien más sume en 4 series.",
+ "consigna": "Cierra el pase a la banda y salid juntos.",
+ "variantes": {
+  "facil": "El comodín juega a 1 toque y el campo mide 24 × 24 m (propuesta).",
+  "dificil": "Cuadrado de 16 × 16 m y bandas de 4 m (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): 3 toques y sin puntos por equipo. Infantil (12–13): como en la ficha. Con 6 jugadores: 3v3 + 1 en 15 × 15 m (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:4 +1 | entrada 1137",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 247"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (libro de J. López, texto leído en el PDF del proyecto): 4:4 + 1 comodín que va con el equipo en posesión, 20 × 20 m con dos zonas laterales de 5 × 20 m, 4 × 2 min; cada equipo sitúa a un jugador en cada zona lateral y a los otros dos en la zona central; punto por anticipación; dos toques. (propuesta): jugadores exactos por banda, rotación, puntuación por equipo, adaptación. Gráfico original no visto: colocación exacta de jugadores y conos es (propuesta).",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    0,
+    20
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 4,
+    "f": [
+     10,
+     10
+    ],
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 2.5,
+    "y": 16,
+    "f": [
+     10,
+     10
+    ]
+   },
+   {
+    "r": "A",
+    "x": 17.5,
+    "y": 16,
+    "f": [
+     10,
+     10
+    ]
+   },
+   {
+    "r": "B",
+    "x": 17.5,
+    "y": 4,
+    "f": [
+     10,
+     10
+    ]
+   },
+   {
+    "r": "A",
+    "x": 8.5,
+    "y": 6.5,
+    "f": [
+     2.5,
+     4
+    ]
+   },
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 14,
+    "f": [
+     2.5,
+     4
+    ]
+   },
+   {
+    "r": "B",
+    "x": 10,
+    "y": 10.2,
+    "f": [
+     2.5,
+     4
+    ]
+   },
+   {
+    "r": "B",
+    "x": 7.5,
+    "y": 13.8,
+    "f": [
+     2.5,
+     4
+    ]
+   },
+   {
+    "r": "C",
+    "x": 9,
+    "y": 8,
+    "f": [
+     2.5,
+     4
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.5,
+     4
+    ],
+    "b": [
+     8.5,
+     6.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     8.5,
+     6.5
+    ],
+    "b": [
+     17.5,
+     16
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     10.2
+    ],
+    "b": [
+     12.6,
+     11.9
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 12,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     5,
+     20
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     15,
+     0,
+     20,
+     20
+    ]
+   }
+  ],
+  "tag": "20 × 20 m · zonas laterales de 5 × 20 m"
+ }
+}
