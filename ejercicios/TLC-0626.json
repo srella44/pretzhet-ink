@@ -1,0 +1,189 @@
+{
+ "id": "TLC-0626",
+ "bloque": "Defensa y presión",
+ "titulo": "Línea de 4 unida",
+ "formato": "4 defensas + 4 atacantes",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug. + portero",
+ "espacio": "45 × 36 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min, rotando defensas y atacantes cada serie (propuesta).",
+ "objetivo": "Que la línea de 4 se mueva unida: presionar con el lateral, cubrir con el central del lado y reducir distancias cuando el balón entra por el centro.",
+ "montaje": "Medio campo de 45 × 36 m con portería y portero, en 3 carriles. Línea de 4 defensas y 4 atacantes (uno por banda y 2 en el centro). Balones en un lateral.",
+ "juego": "Los atacantes pasan de banda a centro. Con balón en banda, el lateral presiona y el central del lado cubre. Si entra por el centro, un central salta y los demás reducen distancias para la doble cobertura.",
+ "punto": "Robo, 1 punto a la defensa; gol o pase al último carril, 1 a los atacantes.",
+ "consigna": "Mueve la línea unida, presiona y cubre.",
+ "variantes": {
+  "facil": "Atacantes con 2 toques y sin presión de atacar por detrás.",
+  "dificil": "Quinto atacante que ataca la espalda de la línea y 6 s por jugada."
+ },
+ "adaptacion": "En 12–13 años, línea de 3 y 3 atacantes. En 14–15, línea de 4 con extremos más abiertos y atacantes a 1 toque.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester city)",
+  "titulo_original": "GUARDIOLA, TRABAJO LÍNEA DEFENSIVA",
+  "ref": "toplidercoach.com/guardiola-trabajo-linea-defensiva/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da medio campo en carriles, línea de 4 con coberturas simples en banda y dobles en zona central, basculación hacia el balón y rotación; las distancias, los puntos, el quinto atacante y las series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   45,
+   36
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 47,
+   "ymin": -2,
+   "ymax": 38
+  },
+  "tag": "medio campo (recorte)",
+  "porterias": [
+   {
+    "x": 45,
+    "y": 18,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     12
+    ],
+    [
+     45,
+     12
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     24
+    ],
+    [
+     45,
+     24
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "D",
+    "x": 34,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 30,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 32,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     27,
+     4
+    ],
+    "b": [
+     24,
+     18
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     34,
+     6
+    ],
+    "b": [
+     30,
+     5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     34,
+     14
+    ],
+    "b": [
+     33,
+     10
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     34,
+     22
+    ],
+    "b": [
+     33,
+     17
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 3
+   }
+  ]
+ }
+}

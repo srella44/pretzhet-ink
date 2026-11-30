@@ -1,0 +1,173 @@
+{
+ "id": "TLC-0620",
+ "bloque": "Técnica y duelos",
+ "titulo": "Delantero: tiro y vuelta",
+ "formato": "1 delantero + servidores",
+ "edad": "12–15 años",
+ "nivel": "Fácil",
+ "jugadores": "3 jug. + portero",
+ "espacio": "30 × 30 m",
+ "duracion": "10 min",
+ "series": "3 series de 8 acciones por delantero, con 1 min de descanso; rotar delanteros (propuesta).",
+ "objetivo": "Finalizar rápido y con precisión al primer toque, con vuelta intensa al punto de partida entre acciones.",
+ "montaje": "Frontal del área de 30 × 30 m: portería con portero a la derecha y 3 porterías pequeñas a 9 m del cono central. Un servidor con balones frente al cono y otro en la banda.",
+ "juego": "El delantero sale del cono. El servidor central le pasa y chuta al primer toque a la portería pequeña que diga el entrenador. Vuelve al cono a ritmo fuerte. Luego el de banda centra y remata a la grande.",
+ "punto": "Gol en pequeña, 1 punto; en grande, 2. 8 acciones.",
+ "consigna": "Mira, tira de primeras y vuelve rápido.",
+ "variantes": {
+  "facil": "Tiro con un control previo permitido.",
+  "dificil": "Entrenador dice la portería al pase y el centro sale con oposición pasiva."
+ },
+ "adaptacion": "En 12–13 años, un control previo y 6 m a la portería pequeña. En 14–15, a un toque y 9 m, con defensa pasiva en el centro.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (atletico madrid)",
+  "titulo_original": "SIMEONE, TRABAJO ESPECÍFICO DELANTEROS",
+  "ref": "toplidercoach.com/simeone-trabajo-especifico-delanteros/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da golpeos al primer toque a porterías pequeñas, centros laterales para la portería reglamentaria (primer toque o tras control) y regreso intenso al punto central tras cada remate; las distancias, el reparto de servidores, los puntos y las series son propuesta (propuesta). Diagrama dibujado de cero. Jugadores: 1 delantero y 2 servidores (propuesta).",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "goals": [
+   [
+    0,
+    6,
+    "L"
+   ],
+   [
+    0,
+    15,
+    "L"
+   ],
+   [
+    0,
+    24,
+    "L"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 30,
+    "y": 15,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    9,
+    15
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 19,
+    "y": 15,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": 3,
+    "f": 90,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     19,
+     15
+    ],
+    "b": [
+     9,
+     15
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     15
+    ],
+    "b": [
+     1,
+     6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     3
+    ],
+    "b": [
+     24,
+     13
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     9,
+     15
+    ],
+    "b": [
+     24,
+     16
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     24,
+     16
+    ],
+    "b": [
+     29,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

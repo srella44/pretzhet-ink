@@ -1,0 +1,210 @@
+{
+ "id": "TLC-0588",
+ "bloque": "Defensa y presión",
+ "titulo": "Repliegue y salida de 4",
+ "formato": "4v3 + portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. + portero",
+ "espacio": "70 × 35 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min, con 1 min de descanso; se rotan los roles cada serie (propuesta).",
+ "objetivo": "Entrenar el repliegue de la última línea tras pérdida y la salida ordenada después de recuperar. Explicar que el balón se pierde en el centro con el equipo adelantado.",
+ "montaje": "Campo de 70 × 35 m: portería con portero en un extremo y 2 porterías pequeñas en el otro. 4 defensas en el centro, 3 atacantes y 1 servidor con balones.",
+ "juego": "El servidor cede el balón a los atacantes; la línea de 4 repliega y defiende. Al robar, pasa a una portería pequeña; un lateral puede entrar.",
+ "punto": "Pase a portería pequeña tras robar, 2 puntos; gol atacante, 1.",
+ "consigna": "Repliega, cierra el pasillo y sal.",
+ "variantes": {
+  "facil": "Dos atacantes en vez de tres y servidor que marca el momento del pase.",
+  "dificil": "Cuarto atacante y límite de 8 segundos para salir tras recuperar."
+ },
+ "adaptacion": "En 12–13 años, campo de 50 × 30 m y 3 defensas con 2 atacantes. En 14–15, línea de 4 completa y presión inmediata al poseedor.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (chelsea)",
+  "titulo_original": "MARESCA, ATAQUE+DEFENSA 3X4",
+  "ref": "toplidercoach.com/maresca-ataquedefensa-3x4/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da repliegue de la línea de 4, pérdida en zona central, porterías pequeñas como compañeros adelantados y laterales que entran; el reparto 4+3+1, los puntos, el tiempo y las series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   70,
+   35
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 72,
+   "ymin": -2,
+   "ymax": 37
+  },
+  "porterias": [
+   {
+    "x": 0,
+    "y": 17.5,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "goals": [
+   [
+    70,
+    9,
+    "R"
+   ],
+   [
+    70,
+    26,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "D",
+    "x": 36,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 23,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 31,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 48,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 48,
+    "y": 19,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 48,
+    "y": 29,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 62,
+    "y": 17,
+    "f": 180,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     62,
+     17
+    ],
+    "b": [
+     49,
+     19
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     36,
+     14
+    ],
+    "b": [
+     16,
+     14
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     36,
+     5
+    ],
+    "b": [
+     16,
+     6
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2,
+    "nt": 0.6
+   },
+   {
+    "a": [
+     36,
+     23
+    ],
+    "b": [
+     16,
+     23
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     36,
+     31
+    ],
+    "b": [
+     16,
+     31
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2,
+    "nt": 0.6
+   },
+   {
+    "a": [
+     16,
+     23
+    ],
+    "b": [
+     68,
+     9
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3,
+    "nt": 0.8
+   }
+  ]
+ }
+}

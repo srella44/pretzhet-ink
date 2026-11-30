@@ -1,0 +1,157 @@
+{
+ "id": "TLC-0590",
+ "bloque": "Calentamiento",
+ "titulo": "Sprint y remate duelo",
+ "formato": "1v1 en carrera",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug.",
+ "espacio": "40 × 20 m",
+ "duracion": "10 min",
+ "series": "3 rondas de 6 duelos por jugador, con 1 min entre rondas (propuesta).",
+ "objetivo": "Combinar un sprint de 25 m con una decisión técnica: elegir portería y finalizar el atacante, cerrar y bloquear el defensor. Calentar a máxima intensidad solo tras una activación previa.",
+ "montaje": "Pasillo de 40 × 20 m. Salida en la línea izquierda; a 25 m, 2 porterías pequeñas en los laterales. Dos filas de 4: atacantes con balón y defensores sin él.",
+ "juego": "A la voz salen a la vez un atacante y un defensor. El atacante conduce, elige portería en carrera y dispara; el defensor cierra el ángulo y bloquea. Luego ambos pasan al final de la otra fila.",
+ "punto": "Gol, 1 punto al atacante; bloqueo o balón robado, 1 punto al defensor.",
+ "consigna": "Sal explosivo, decide pronto y cierra el tiro.",
+ "variantes": {
+  "facil": "Defensor sale 2 metros por detrás del atacante.",
+  "dificil": "El defensor sale 2 metros por delante y el entrenador grita la portería elegida."
+ },
+ "adaptacion": "En 12–13 años, sprint de 20 m y disparo a portería grande sin portero. En 14–15, 30 m y un tercer jugador que sirve el balón en carrera.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (fc barcelona)",
+  "titulo_original": "HANSI FLICK,VELOCIDAD",
+  "ref": "toplidercoach.com/hansi-flickvelocidad/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da distancia de 20–30 m, 2 porterías pequeñas al final, salida simultánea de atacante y defensor y rotación de roles; los 25 m, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "goals": [
+   [
+    40,
+    4,
+    "R"
+   ],
+   [
+    40,
+    16,
+    "R"
+   ]
+  ],
+  "cones": [
+   [
+    28,
+    0
+   ],
+   [
+    28,
+    20
+   ]
+  ],
+  "lines": [
+   [
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 7.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 4,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 1.2,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 1.2,
+    "y": 16.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 1.2,
+    "y": 10,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     7.5
+    ],
+    "b": [
+     28,
+     5
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     4,
+     12.5
+    ],
+    "b": [
+     28,
+     13
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     28,
+     5
+    ],
+    "b": [
+     39,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   }
+  ]
+ }
+}

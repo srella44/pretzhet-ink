@@ -1,0 +1,201 @@
+{
+ "id": "TLC-0616",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Atacar la profundidad",
+ "formato": "6v6 + 2v2 / 1v1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "16 jug. + 2 porteros",
+ "espacio": "60 × 36 m",
+ "duracion": "18 min",
+ "series": "4 series de 4 min con 1 min de descanso (propuesta).",
+ "objetivo": "Conservar la posesión con igualdad y detectar el momento de romper líneas: pase filtrado y finalización en 1v1 o 2v2.",
+ "montaje": "Campo de 60 × 36 m. Zona de juego de 38 m: 6 amarillos contra 6 rojos con un balón. Zona de finalización de 22 m con portería y portero: 2 delanteros amarillos y 2 defensas azules.",
+ "juego": "Los amarillos circulan buscando un pase vertical o diagonal a un delantero. Con ese pase salen un pasador y el delantero para jugar 2v2 (o solo 1v1) a portería. Si roban, los rojos dan 6 pases.",
+ "punto": "Gol, 3 puntos; 6 pases de los rojos tras robar, 1.",
+ "consigna": "Espera el hueco y rompe con pase vertical.",
+ "variantes": {
+  "facil": "Delanteros sin defensa en los primeros 2 min.",
+  "dificil": "Máximo 8 pases antes de atacar y finalizar en 8 segundos."
+ },
+ "adaptacion": "En 12–13 años, 5v5 en 30 × 30 m con 1v1 final. En 14–15, 6v6 con 2v2 final y portero.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (brighton)",
+  "titulo_original": "DE ZERBI JUEGO DE POSICIÓN Y 1X1",
+  "ref": "toplidercoach.com/de-zerbi-juego-de-posicion-y-1x1/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da 6v6 en espacio intermedio, pase filtrado que activa 1v1 o 2v2 en la zona de finalización y transiciones rápidas; las medidas, la regla de los 6 pases de los rojos, los puntos y las series son propuesta. En el dibujo no salen todos los jugadores (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   60,
+   36
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 62,
+   "ymin": -2,
+   "ymax": 38
+  },
+  "porterias": [
+   {
+    "x": 60,
+    "y": 18,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     38,
+     0
+    ],
+    [
+     38,
+     36
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 31,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 11,
+    "y": 24,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 26,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 31,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 46,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 46,
+    "y": 26,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 51,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 51,
+    "y": 22,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     8
+    ],
+    "b": [
+     16,
+     18
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     18
+    ],
+    "b": [
+     27,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     27,
+     10
+    ],
+    "b": [
+     46,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     46,
+     12
+    ],
+    "b": [
+     54,
+     18
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "id": "TLC-0618",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Partidillo con comodines",
+ "formato": "3v3 + 3 comodines",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "9 jug. + 2 porteros",
+ "espacio": "40 × 33 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; se rotan los comodines cada serie (propuesta).",
+ "objetivo": "Generar apoyos constantes, hacer circular el balón en superioridad (6v3) y encadenar la transición hasta la finalización.",
+ "montaje": "Zona central de 20 × 33 m y 10 m de finalización a cada lado, con portería y portero. 2 equipos de 3 y 3 comodines blancos neutrales que juegan con quien tenga el balón.",
+ "juego": "El equipo con balón (6v3 con comodines) da 6 pases seguidos en la zona central. Solo entonces entra con 2 jugadores en la finalización y chuta. Si pierde el balón, el rival empieza su cuenta.",
+ "punto": "Gol, 3 puntos; 6 pases completados, 1; remate a puerta, 1.",
+ "consigna": "Mueve el balón rápido y llega con un solo toque.",
+ "variantes": {
+  "facil": "4 pases en lugar de 6 y portería sin portero.",
+  "dificil": "Máximo 2 toques y solo se puede chutar desde la franja central."
+ },
+ "adaptacion": "En 12–13 años, 4 pases y comodines que no se pueden marcar. En 14–15, 6 pases a 2 toques y comodines con 1 toque.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (borussia dortmund)",
+  "titulo_original": "EDIN TERZIC PARTIDILLO 3X3",
+  "ref": "toplidercoach.com/edin-terzic-partidillo-3x3/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da zona central octogonal, 3v3 con 3 comodines (6v3 en posesión), un nº de pases (por ejemplo 6) antes de invadir zonas de finalización y la opción de condicionar la zona de disparo; la dirección de ataque, los puntos y las series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   33
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -2,
+   "ymax": 35
+  },
+  "tag": "doble área 40 × 33 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 16.5,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 40,
+    "y": 16.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     33
+    ],
+    "6 5"
+   ],
+   [
+    [
+     30,
+     0
+    ],
+    [
+     30,
+     33
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 26,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 24,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 1.5,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 11,
+    "y": 31,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 29,
+    "y": 31,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     6
+    ],
+    "b": [
+     20,
+     1.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     1.5
+    ],
+    "b": [
+     26,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     14
+    ],
+    "b": [
+     29,
+     31
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3,
+    "nt": 0.6
+   },
+   {
+    "a": [
+     26,
+     14
+    ],
+    "b": [
+     37,
+     13
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4,
+    "nt": 0.6
+   }
+  ]
+ }
+}

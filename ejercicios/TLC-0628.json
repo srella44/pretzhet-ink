@@ -1,0 +1,162 @@
+{
+ "id": "TLC-0628",
+ "bloque": "Defensa y presión",
+ "titulo": "Coberturas 2v2",
+ "formato": "2v2 + apoyo en fondo",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "5 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "12 min",
+ "series": "5 series de 2 min por pareja; se cambian roles cada serie (propuesta).",
+ "objetivo": "Defender en pareja: uno temporiza sobre el balón, el otro cubre la línea de pase al apoyo. Perfil del cuerpo abierto y comunicación.",
+ "montaje": "Campo de 30 × 20 m. 2 atacantes salen de un fondo con balón; 2 defensas esperan a 10 m. Un apoyo ofensivo en el fondo contrario, entre 2 conos.",
+ "juego": "Los atacantes juegan 2v2 y buscan pasar al apoyo o cruzar la línea. El defensor cercano temporiza y el otro cubre el pase. Si superan al primero, el segundo hace cobertura. Se reinicia al robar o perder.",
+ "punto": "Atacantes: pase al apoyo o cruzar línea, 1 punto. Defensas: robo o pase evitado, 1.",
+ "consigna": "Uno presiona, el otro cubre, y habladlo.",
+ "variantes": {
+  "facil": "El apoyo no se mueve y los atacantes parten a 5 m.",
+  "dificil": "Segundo apoyo en el fondo y obligación de cerrar el juego en 10 s."
+ },
+ "adaptacion": "En 12–13 años, 2v1 con apoyo y campo de 25 × 15 m. En 14–15, 2v2 con 2 apoyos y tiempo límite.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (wolverhamptom)",
+  "titulo_original": "GARY O´NEAL, COBERTURAS",
+  "ref": "toplidercoach.com/gary-oneal-coberturas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da 2v2 defensivo con apoyo ofensivo en la línea de fondo, control del poseedor, línea de pase al apoyo, cobertura tras desborde y reinicio al recuperar, perder o finalizar; las medidas, los puntos y las series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "cones": [
+   [
+    29,
+    6
+   ],
+   [
+    29,
+    14
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     7
+    ],
+    "b": [
+     12,
+     9
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     14
+    ],
+    "b": [
+     12,
+     14
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     9
+    ],
+    "b": [
+     29,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     17,
+     8
+    ],
+    "b": [
+     16,
+     9
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 4,
+    "s1": 4,
+    "n": 3
+   },
+   {
+    "a": [
+     19,
+     14
+    ],
+    "b": [
+     22,
+     11
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 3
+   }
+  ]
+ }
+}

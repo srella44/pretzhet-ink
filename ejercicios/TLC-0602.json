@@ -1,0 +1,158 @@
+{
+ "id": "TLC-0602",
+ "bloque": "Calentamiento",
+ "titulo": "Triángulo, pared y tiro",
+ "formato": "Triángulo + tiro",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "7 jug.",
+ "espacio": "20 × 20 m",
+ "duracion": "10 min",
+ "series": "3 series de 3 min; cada jugador pasa por los 3 puestos (propuesta).",
+ "objetivo": "Activar con pase, pared y un tiro de precisión a portería pequeña, rotando por los tres puestos.",
+ "montaje": "Cuadrado de 20 × 20 m. 3 conos en triángulo a 8 m (salida, apoyo, llegada) y una portería pequeña a 10 m. Trabajan 3 jugadores; los 4 restantes esperan y recogen balones.",
+ "juego": "El de salida pasa al apoyo y corre; el apoyo devuelve de primeras (pared) y el jugador dispara raso a la portería. El apoyo pasa a la salida y el que ha tirado va al apoyo.",
+ "punto": "Gol, 1 punto. Meta: 10 goles en 3 min.",
+ "consigna": "Pasa, pared a un toque y tira con precisión.",
+ "variantes": {
+  "facil": "Pared a dos toques y portería más ancha.",
+  "dificil": "Pared de un toque y tiro con perfil contrario o al primer toque."
+ },
+ "adaptacion": "En 12–13 años, distancias de 6 m y tiro con balón parado tras la pared. En 14–15, a un toque con dos paredes.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (inter milan)",
+  "titulo_original": "INZAGHI, ACTIVACIÓN CON BALÓN",
+  "ref": "toplidercoach.com/inzaghi-activacion-con-balon/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da tres posiciones en triángulo o en línea, paredes, tiro de precisión a portería pequeña, rotación y recogebalones; distancias, orden de roles, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 22,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "goals": [
+   [
+    20,
+    10,
+    "R"
+   ]
+  ],
+  "cones": [
+   [
+    3,
+    10
+   ],
+   [
+    10,
+    3
+   ],
+   [
+    10,
+    17
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 19,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     10
+    ],
+    "b": [
+     10,
+     3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     3
+    ],
+    "b": [
+     8,
+     9
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     3,
+     10
+    ],
+    "b": [
+     8,
+     10
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     8,
+     10
+    ],
+    "b": [
+     19,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

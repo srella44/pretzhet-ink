@@ -1,0 +1,204 @@
+{
+ "id": "TLC-0622",
+ "bloque": "Calentamiento",
+ "titulo": "Tres en raya con relevos",
+ "formato": "Relevos 3v3",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "10 min",
+ "series": "3 partidas al mejor de 3; se cambian los equipos entre partidas (propuesta).",
+ "objetivo": "Combinar velocidad, conducción con balón, trabajo en equipo y estrategia con un juego conocido.",
+ "montaje": "Campo de 30 × 20 m. A la derecha, 9 aros en cuadrícula de 3 × 3. Cada equipo tiene 3 conos de su color como fichas. A la izquierda, un carril por equipo con 3 conos de slalom y un balón.",
+ "juego": "Sale el primero de cada equipo: slalom con balón, deja el balón, corre al cuadro, pone una ficha en un aro y vuelve haciendo slalom a dar el relevo. Tras 3 fichas, cada uno mueve una puesta.",
+ "punto": "Gana quien forme 3 fichas en línea. Primero en ganar 2 partidas.",
+ "consigna": "Conduce rápido y decide dónde ponerla.",
+ "variantes": {
+  "facil": "Sin conducción de ida y con aros más cerca.",
+  "dificil": "Slalom con pierna no dominante y 4 conos de slalom."
+ },
+ "adaptacion": "En 12–13 años, un solo slalom y 3 aros por equipo. En 14–15, conducción de ida y vuelta con pierna débil y comunicación obligatoria.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (fc barcelona)",
+  "titulo_original": "XAVI HERNÁNDEZ, VELOCIDAD 3 EN RAYA",
+  "ref": "toplidercoach.com/xavi-hernandez-velocidad-3-en-raya/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da 9 aros en cuadrícula de 3 × 3, fichas de color por equipo, slalom con balón de ida y vuelta, relevo y juego de tres en raya; las distancias, las partidas y el movimiento de fichas tras tres colocadas son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "cones": [
+   [
+    7,
+    6
+   ],
+   [
+    11,
+    6
+   ],
+   [
+    15,
+    6
+   ],
+   [
+    7,
+    14
+   ],
+   [
+    11,
+    14
+   ],
+   [
+    15,
+    14
+   ]
+  ],
+  "discs": [
+   [
+    21.5,
+    6.5
+   ],
+   [
+    24,
+    6.5
+   ],
+   [
+    26.5,
+    6.5
+   ],
+   [
+    21.5,
+    10
+   ],
+   [
+    24,
+    10
+   ],
+   [
+    26.5,
+    10
+   ],
+   [
+    21.5,
+    13.5
+   ],
+   [
+    24,
+    13.5
+   ],
+   [
+    26.5,
+    13.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 1.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 2,
+    "y": 14,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 2,
+    "y": 18.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     6
+    ],
+    "b": [
+     18,
+     6
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     6
+    ],
+    "b": [
+     21,
+     8
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     2,
+     14
+    ],
+    "b": [
+     18,
+     14
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     14
+    ],
+    "b": [
+     21,
+     12
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    24,
+    3.5,
+    "3 EN RAYA",
+    "middle"
+   ]
+  ]
+ }
+}

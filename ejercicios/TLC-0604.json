@@ -1,0 +1,161 @@
+{
+ "id": "TLC-0604",
+ "bloque": "Técnica y duelos",
+ "titulo": "Circuito físico y disparo",
+ "formato": "Dos filas + tiro",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "12 min",
+ "series": "4 rondas de 3 min; cada ronda se cambia el trabajo físico (propuesta).",
+ "objetivo": "Mantener la técnica con cansancio: conducir entre conos, intercambiar balón al centro y disparar con precisión a portería pequeña.",
+ "montaje": "Medio campo recortado de 40 × 30 m. Dos filas de 3 enfrentadas a 34 m. Fila A: slalom con balón entre 3 conos. Fila B: saltos sobre 2 muñecos. Portería pequeña a 8 m del centro.",
+ "juego": "Salen a la vez el primero de A (slalom) y el de B (saltos y carrera). En el centro A pasa su balón a B, que remata de primeras a la portería. Cambian de fila y de trabajo.",
+ "punto": "Gol, 1 punto. Gana la fila con más goles en 4 rondas.",
+ "consigna": "Controla cansado y tira con precisión.",
+ "variantes": {
+  "facil": "Un solo salto y sin slalom previo.",
+  "dificil": "Cuatro saltos, slalom corto y tiro a un toque con tope de 10 segundos por pareja."
+ },
+ "adaptacion": "En 12–13 años, saltos bajos y 2 conos; solo precisión. En 14–15, 3 conos, saltos con pausa y tiro a un toque.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (boca juniors)",
+  "titulo_original": "ALMIRÓN, FÍSICO-TÉCNICO",
+  "ref": "toplidercoach.com/diego-martinez-fisico-tecnico/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da dos filas enfrentadas, slalom con balón en una, trabajo físico en la otra, intercambio de balones en el centro y disparo a portería pequeña; el tipo de trabajo, las distancias, los puntos y las series son propuesta (propuesta). Diagrama dibujado de cero. En el dibujo solo salen 2 jugadores por fila (propuesta).",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "tag": "medio campo (recorte)",
+  "goals": [
+   [
+    40,
+    7,
+    "R"
+   ]
+  ],
+  "cones": [
+   [
+    9,
+    19
+   ],
+   [
+    14,
+    23
+   ],
+   [
+    19,
+    19
+   ],
+   [
+    29,
+    26
+   ],
+   [
+    33,
+    26
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 22,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 37,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 37,
+    "y": 28,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     22
+    ],
+    "b": [
+     22,
+     19
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     37,
+     22
+    ],
+    "b": [
+     24,
+     16
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     22,
+     19
+    ],
+    "b": [
+     25,
+     16
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     25,
+     16
+    ],
+    "b": [
+     39,
+     7
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

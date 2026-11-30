@@ -1,0 +1,187 @@
+{
+ "id": "TLC-0610",
+ "bloque": "Técnica y duelos",
+ "titulo": "Combina con el nueve",
+ "formato": "3 jug. + extremo + portero",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "3 jug. + extremo + portero",
+ "espacio": "50 × 40 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; se rotan los puestos (propuesta).",
+ "objetivo": "Automatizar combinaciones en la zona central del último tercio: apoyos, desmarques de ruptura, paredes y centro desde banda.",
+ "montaje": "Medio campo de 50 × 40 m con portería y portero. 4 jugadores: mediocentro con balón, interior, delantero y extremo. Balones junto al mediocentro.",
+ "juego": "El mediocentro pasa al interior, que hace pared con el delantero. El extremo rompe y recibe en profundidad; centra y rematan el delantero (primer palo) y el interior (segundo). 6 veces y cambio de banda.",
+ "punto": "Gol, 3 puntos; remate a puerta, 1.",
+ "consigna": "Pared con el nueve, rompe y centra.",
+ "variantes": {
+  "facil": "Sin portero y con centro raso.",
+  "dificil": "Un defensa que cierra el primer palo y pase en profundidad a un toque."
+ },
+ "adaptacion": "En 12–13 años, 3 jugadores sin extremo y portería de 6 m. En 14–15, con defensa activo y cambio de banda cada secuencia.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (arsenal)",
+  "titulo_original": "ARTETA, TRABAJO ESPECÍFICO DE DELANTEROS",
+  "ref": "toplidercoach.com/arteta-trabajo-especifico-de-delanteros/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da estructura 1-4-1-4-1 o 1-4-3-3, trabajo en la franja central con un extremo, desmarques de ruptura, paredes y centros; el orden de los pases, los puntos, los 12 s y las series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   40
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 52,
+   "ymin": -2,
+   "ymax": 42
+  },
+  "tag": "medio campo (recorte)",
+  "porterias": [
+   {
+    "x": 50,
+    "y": 20,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 10,
+    "y": 24,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 4,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10,
+     24
+    ],
+    "b": [
+     22,
+     17
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     22,
+     17
+    ],
+    "b": [
+     34,
+     22
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     17
+    ],
+    "b": [
+     30,
+     12
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2,
+    "nt": 0.6
+   },
+   {
+    "a": [
+     34,
+     22
+    ],
+    "b": [
+     30,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     22,
+     4
+    ],
+    "b": [
+     40,
+     6
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     30,
+     12
+    ],
+    "b": [
+     40,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 8,
+    "n": 4
+   },
+   {
+    "a": [
+     40,
+     6
+    ],
+    "b": [
+     46,
+     19
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 5
+   }
+  ]
+ }
+}

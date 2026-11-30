@@ -1,0 +1,195 @@
+{
+ "id": "TLC-0608",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Progresar con vigilancia",
+ "formato": "10v10 + portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "20 jug. + portero",
+ "espacio": "60 × 40 m",
+ "duracion": "20 min",
+ "series": "4 series de 4 min con 1 min de pausa; se cambian los equipos cada serie (propuesta).",
+ "objetivo": "Atacar por zonas y escalones sin descuidar la vigilancia: si se pierde el balón, la estructura debe aguantar la transición.",
+ "montaje": "Medio campo de 60 × 40 m con portería y portero, en 3 carriles y 3 líneas. 10 atacantes con 3 de vigilancia (2 centrales y un pivote). Defensa de 10 anclada a sus zonas.",
+ "juego": "Los atacantes progresan entre zonas buscando el tercer hombre. Los defensores solo se mueven en su zona y se ayudan con el pase. Si pierden el balón, los 3 de vigilancia presionan 6 s.",
+ "punto": "Pase al delantero entre líneas, 1 punto; gol, 3.",
+ "consigna": "Progresa y no pierdas la estructura.",
+ "variantes": {
+  "facil": "Defensa pasiva en 2 de los 3 carriles.",
+  "dificil": "Un solo toque en línea de ataque y 6 segundos para finalizar."
+ },
+ "adaptacion": "En 12–13 años, 7v7 en 50 × 35 m. En 14–15, 10v10 con transición inmediata y portero.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (girona)",
+  "titulo_original": "MICHEL, JUEGO DE POSICIÓN",
+  "ref": "toplidercoach.com/michel-juego-de-posicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da medio campo con zonas, atacantes que progresan con circulación y defensa anclada a zonas, y vigilancia para la transición; el nº de jugadores por equipo, los 3 de vigilancia, los 6 s, los puntos y los tiempos son propuesta. En el dibujo no salen todos los jugadores (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   60,
+   40
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 62,
+   "ymin": -2,
+   "ymax": 42
+  },
+  "tag": "medio campo (recorte)",
+  "porterias": [
+   {
+    "x": 60,
+    "y": 20,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     13
+    ],
+    [
+     60,
+     13
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     27
+    ],
+    [
+     60,
+     27
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 20,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 35,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 50,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 34,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 43,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 43,
+    "y": 30,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 56,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 56,
+    "y": 27,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     20
+    ],
+    "b": [
+     34,
+     28
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     34,
+     28
+    ],
+    "b": [
+     50,
+     20
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   }
+  ]
+ }
+}

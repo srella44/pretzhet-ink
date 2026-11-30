@@ -1,0 +1,143 @@
+{
+ "id": "TLC-0596",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Paredes en fila",
+ "formato": "Paredes 3+2+1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug.",
+ "espacio": "20 × 20 m",
+ "duracion": "10 min",
+ "series": "4 bloques de 2 min con 30 s de descanso; se cambia el apoyo cada bloque (propuesta).",
+ "objetivo": "Automatizar la pared: distancia justa de apoyo, perfil corporal abierto y pase al ritmo del compañero.",
+ "montaje": "Cuadrado de 20 × 20 m. Dos filas enfrentadas a 16 m: 3 jugadores a la izquierda (el primero con balón) y 2 a la derecha. 1 apoyo en el centro, a 8 m de cada fila.",
+ "juego": "El primero de la izquierda pasa al apoyo, recibe la pared y pasa al primero de la derecha; luego corre a esa fila. Este repite hacia la izquierda con el mismo apoyo. Continuo, un balón.",
+ "punto": "Pared limpia (pase, devolución a un toque, pase siguiente), 1 punto. Meta: 20 limpias en 2 min.",
+ "consigna": "Pasa, desmárcate y recibe de cara.",
+ "variantes": {
+  "facil": "Pared a dos toques y balón en el suelo.",
+  "dificil": "Pared a un toque, sin conducción, y dos balones a la vez (cruzados)."
+ },
+ "adaptacion": "En 12–13 años, filas a 12 m y dos toques. En 14–15, un toque y segundo apoyo a 5 m para alternar pared corta y larga.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (italy national team)",
+  "titulo_original": "SPALLETTI, JUEGO DE PAREDES",
+  "ref": "toplidercoach.com/spalletti-juego-de-paredes/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da dos filas enfrentadas con un apoyo central y paredes continuas; el reparto 3+2+1, las distancias, el objetivo de 20 paredes y las series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 22,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 10,
+    "y": 10,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     4
+    ],
+    "b": [
+     10,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     10
+    ],
+    "b": [
+     6,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     6,
+     5
+    ],
+    "b": [
+     18,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     2,
+     4
+    ],
+    "b": [
+     6,
+     5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   }
+  ]
+ }
+}

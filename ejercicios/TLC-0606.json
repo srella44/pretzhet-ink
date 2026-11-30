@@ -1,0 +1,200 @@
+{
+ "id": "TLC-0606",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Tres zonas, 4 contra 2",
+ "formato": "12v6 en 3 zonas",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "18 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; cada serie cambian de rol los tres equipos (propuesta).",
+ "objetivo": "Alternar juego interior y exterior: mantener el balón bajo presión, ocupar bien las zonas y cambiar de zona con pase.",
+ "montaje": "Campo de 40 × 30 m con 3 zonas verticales (12, 16 y 12 m). En cada zona, 4 atacantes (2 de cada equipo amarillo) y 2 defensas azules que no salen de ella. Un balón por zona.",
+ "juego": "Los 4 atacantes circulan con apoyos exteriores e interiores. Tras 5 pases pueden pasar a la zona contigua. El defensor que roba cambia el peto con quien perdió. Cada 4 min rotan los tres equipos.",
+ "punto": "Ciclo de 5 pases, 1 punto; cambio de zona tras 5 pases, +2.",
+ "consigna": "Ofrece línea de pase dentro y fuera.",
+ "variantes": {
+  "facil": "Pasa de 3 en 3 y un solo defensor por zona.",
+  "dificil": "Máximo 2 toques y 8 segundos para cambiar de zona."
+ },
+ "adaptacion": "En 12–13 años, 5 atacantes contra 1 defensor por zona. En 14–15, 4v2 con tope de 2 toques y cambio solo tras pase entre líneas.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayer leverkusen)",
+  "titulo_original": "XABI ALONSO, JUEGO DE POSICIÓN + PROGRESIÓN",
+  "ref": "toplidercoach.com/xabi-alonso-juego-de-posesion-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da 3 zonas, 3 equipos de 6 y alternancia de roles tras robos o por tiempo; el reparto 4v2 por zona, el nº de pases, los puntos y los tiempos son propuesta (el texto de la fuente habla de 7v3 y no cuadra con 18 jugadores). En el dibujo no salen todos los jugadores (propuesta). Diagrama dibujado de cero. Solo se dibujan 14 de los 18 jugadores (propuesta).",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     30
+    ],
+    "6 5"
+   ],
+   [
+    [
+     28,
+     0
+    ],
+    [
+     28,
+     30
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 26,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 3,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 26,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 37,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     15
+    ],
+    "b": [
+     16,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     5
+    ],
+    "b": [
+     24,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     24,
+     5
+    ],
+    "b": [
+     31,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

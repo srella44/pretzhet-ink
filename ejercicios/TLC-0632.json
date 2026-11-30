@@ -1,0 +1,177 @@
+{
+ "id": "TLC-0632",
+ "bloque": "Calentamiento",
+ "titulo": "Pared y circuito por sectores",
+ "formato": "2 grupos de 6",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "12 jug.",
+ "espacio": "40 × 40 m",
+ "duracion": "10 min",
+ "series": "4 vueltas por grupo, cambiando de sector cada vuelta; 30 s de descanso (propuesta).",
+ "objetivo": "Activar el cuerpo con una pared técnica y un circuito de agilidad, velocidad y coordinación, con intensidad ajustable.",
+ "montaje": "Campo de 40 × 40 m con 2 sectores y un grupo de 6 en cada uno. Por sector: 1 apoyo para la pared, circuito de 4 conos, zona de saltos de 2 m y portería pequeña.",
+ "juego": "El primero pasa al apoyo, recibe la pared, hace el circuito (slalom, 3 saltos, sprint de 8 m) y dispara a la portería pequeña. Después va al sector contrario y repite en sentido inverso.",
+ "punto": "Sin puntos. Meta: 6 vueltas por grupo sin pisar conos.",
+ "consigna": "Pared limpia y circuito a ritmo fuerte.",
+ "variantes": {
+  "facil": "Circuito de 2 conos y sin saltos.",
+  "dificil": "Circuito con balón y cronómetro por jugador."
+ },
+ "adaptacion": "En 12–13 años, un cono menos, saltos bajos y ritmo progresivo. En 14–15, sprint de 10 m y tiempo medido.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (oporto)",
+  "titulo_original": "SERGIO CONCEIÇAO, ACTIVACIÓN CON BALÓN",
+  "ref": "toplidercoach.com/sergio-conceicao-activacion-con-balon/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da dos subgrupos en dos sectores, pase y pared inicial, circuito físico de agilidad, velocidad y coordinación, paso al sector opuesto y ajuste de la intensidad; el circuito concreto, las distancias y las vueltas son propuesta. En el dibujo solo se muestra un sector (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   40
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -2,
+   "ymax": 42
+  },
+  "goals": [
+   [
+    20,
+    32,
+    "R"
+   ]
+  ],
+  "cones": [
+   [
+    8,
+    16
+   ],
+   [
+    10,
+    21
+   ],
+   [
+    8,
+    26
+   ],
+   [
+    10,
+    31
+   ]
+  ],
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     40
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 11,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 17,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     10
+    ],
+    "b": [
+     11,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     11,
+     5
+    ],
+    "b": [
+     6,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     6,
+     10
+    ],
+    "b": [
+     13,
+     30
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     13,
+     30
+    ],
+    "b": [
+     19,
+     32
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    10,
+    38.5,
+    "SECTOR 1",
+    "middle"
+   ],
+   [
+    30,
+    38.5,
+    "SECTOR 2",
+    "middle"
+   ]
+  ]
+ }
+}

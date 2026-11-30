@@ -1,0 +1,187 @@
+{
+ "id": "TLC-0634",
+ "bloque": "Calentamiento",
+ "titulo": "Circuito de pases y asistencia",
+ "formato": "Circuito 4+4",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. + portero",
+ "espacio": "40 × 30 m",
+ "duracion": "12 min",
+ "series": "4 vueltas por jugador, con 30 s de descanso; se cambian los apoyos cada 2 vueltas (propuesta).",
+ "objetivo": "Calentar con pases en movimiento, orientación corporal y un último pase fuerte que acaba en tiro a portería.",
+ "montaje": "Campo de 40 × 30 m con portería y portero. 4 apoyos fijos en estaciones de conos y 4 corredores en fila en el centro, con un balón cada uno. Se rota cada 2 vueltas.",
+ "juego": "El corredor hace pase y devolución con el apoyo 1 y con el 2. Con el 3 hace un pase fuerte (asistencia), corre al área y remata de primeras el balón que le deja el apoyo. Vuelve a la fila.",
+ "punto": "Gol, 2 puntos; remate a puerta, 1; vuelta sin errores, +1.",
+ "consigna": "Pasa con precisión y llega fuerte al remate.",
+ "variantes": {
+  "facil": "Un apoyo menos y remate con balón parado.",
+  "dificil": "Pases a un toque y tope de 12 s por vuelta."
+ },
+ "adaptacion": "En 12–13 años, 3 apoyos, pases a dos toques y remate libre. En 14–15, a un toque y cambio de perfil.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real sociedad)",
+  "titulo_original": "ALGUACIL, ACTIVACIÓN CON BALÓN",
+  "ref": "toplidercoach.com/alguacil-activacion-con-balon/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da una salida desde zona central, estaciones técnicas con pases dinámicos, pase final intenso tipo asistencia y finalización a portería, con rotaciones constantes; el nº de apoyos y estaciones, los puntos y las series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "porterias": [
+   {
+    "x": 40,
+    "y": 15,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    11,
+    5
+   ],
+   [
+    13,
+    5
+   ],
+   [
+    20,
+    25
+   ],
+   [
+    22,
+    25
+   ],
+   [
+    29,
+    6
+   ],
+   [
+    31,
+    6
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 12,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 21,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 30,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 32,
+    "y": 22,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     15
+    ],
+    "b": [
+     12,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     5
+    ],
+    "b": [
+     16,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     16,
+     14
+    ],
+    "b": [
+     21,
+     25
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     21,
+     25
+    ],
+    "b": [
+     28,
+     16
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   },
+   {
+    "a": [
+     28,
+     16
+    ],
+    "b": [
+     39,
+     15
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 5
+   }
+  ]
+ }
+}

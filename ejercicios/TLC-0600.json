@@ -1,0 +1,160 @@
+{
+ "id": "TLC-0600",
+ "bloque": "Calentamiento",
+ "titulo": "Cuadrado activo",
+ "formato": "12 jug. en cuadrado",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "10 min",
+ "series": "4 bloques de 2 min con 30 s para cambiar de acción física (propuesta).",
+ "objetivo": "Entrar en la sesión con pases y devoluciones simples, una acción física corta y rotación, con ritmo creciente.",
+ "montaje": "Cuadrado de 30 × 30 m con 4 conos en las esquinas. 12 jugadores, 3 por lado, y 3 balones. Cada uno tiene enfrente a otro. El entrenador fija la acción física del bloque.",
+ "juego": "El del balón pasa al de enfrente, ocupa su sitio y recibe la devolución. Luego hace la acción física (3 saltos, skipping o sprint de 5 m) y todos rotan una posición en el sentido del reloj.",
+ "punto": "Sin puntos. Meta: 8 rotaciones seguidas sin perder balón.",
+ "consigna": "Pasa, mueve el cuerpo y rota con ritmo.",
+ "variantes": {
+  "facil": "Pase y devolución con las manos y sin acción física.",
+  "dificil": "Un toque, dos balones a la vez y cambio de sentido a la voz."
+ },
+ "adaptacion": "En 12–13 años, cuadrado de 20 m, un solo balón y acción de saltos. En 14–15, a un toque y acción de sprint.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (borussia dortmund)",
+  "titulo_original": "EDIN TERZIC, ACTIVACIÓN.",
+  "ref": "toplidercoach.com/edin-terzic-activacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da figura cerrada o abierta, pases y devoluciones, acción física y rotación posicional; la distribución 3 por lado, las acciones físicas, los tiempos y la meta son propuesta (propuesta). Diagrama dibujado de cero. Solo se dibujan 8 de los 12 jugadores (propuesta).",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    30,
+    0
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    30,
+    30
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 10,
+    "y": 3,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 3,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 27,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 27,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 20,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10,
+     3
+    ],
+    "b": [
+     10,
+     27
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1,
+    "nt": 0.3
+   },
+   {
+    "a": [
+     10,
+     27
+    ],
+    "b": [
+     12,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2,
+    "nt": 0.7
+   },
+   {
+    "a": [
+     10,
+     3
+    ],
+    "b": [
+     19,
+     3
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

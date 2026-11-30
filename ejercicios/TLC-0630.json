@@ -1,0 +1,199 @@
+{
+ "id": "TLC-0630",
+ "bloque": "Finalización",
+ "titulo": "Tres zonas de remate",
+ "formato": "10 jug. + 3 porteros",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug. + 3 porteros",
+ "espacio": "50 × 40 m",
+ "duracion": "14 min",
+ "series": "3 rondas de 4 min, rotando de zona cada ronda; descanso de 1 min (propuesta).",
+ "objetivo": "Finalizar con rapidez desde banda, centro y pase atrás, con variedad de perfiles y precisión.",
+ "montaje": "Medio campo de 50 × 40 m con 3 porterías con portero: arriba, centro-derecha y abajo. 10 jugadores en 3 grupos (4, 3 y 3), uno por zona, y un balón por grupo.",
+ "juego": "Zona 1: el extremo conduce y pasa atrás al llegador, que remata. Zona 2: pase al delantero, control orientado y tiro. Zona 3: centro lateral y remate de primeras. Después el grupo repone el balón y rota.",
+ "punto": "Gol, 2 puntos; remate a puerta, 1.",
+ "consigna": "Prepara el cuerpo y remata con criterio.",
+ "variantes": {
+  "facil": "Sin oposición y con un solo toque de control.",
+  "dificil": "Defensa activa en cada zona y 6 segundos por secuencia."
+ },
+ "adaptacion": "En 12–13 años, secuencias de 2 pases y remate libre. En 14–15, a un toque, con defensa y 6 segundos.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (argentina national team)",
+  "titulo_original": "LIONEL SCALONI, FINALIZACIÓN 3 ZONAS",
+  "ref": "toplidercoach.com/lionel-scaloni-finalizacion-3-zonas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da 3 porterías reglamentarias repartidas a lo ancho de medio campo (2 lateralizadas y 1 central), secuencias de pase por sector con distintos perfiles de remate y rotación por estaciones; el reparto 4+3+3, las secuencias concretas, los puntos y las series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   40
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 54,
+   "ymin": -4,
+   "ymax": 44
+  },
+  "tag": "medio campo (recorte)",
+  "porterias": [
+   {
+    "x": 30,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 50,
+    "y": 20,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 30,
+    "y": 40,
+    "lado": "B",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 20,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 34,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 30,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     6
+    ],
+    "b": [
+     24,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     24,
+     10
+    ],
+    "b": [
+     30,
+     2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     8,
+     20
+    ],
+    "b": [
+     34,
+     20
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     34,
+     20
+    ],
+    "b": [
+     49,
+     20
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     8,
+     34
+    ],
+    "b": [
+     22,
+     30
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     22,
+     30
+    ],
+    "b": [
+     30,
+     38
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   }
+  ]
+ }
+}

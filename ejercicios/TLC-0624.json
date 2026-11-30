@@ -1,0 +1,172 @@
+{
+ "id": "TLC-0624",
+ "bloque": "Calentamiento",
+ "titulo": "Relevos con balón",
+ "formato": "Relevos 5v5",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "10 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "10 min",
+ "series": "4 carreras de 2 min; descanso de 45 s entre carreras (propuesta).",
+ "objetivo": "Conducir a velocidad con control, girar bien y entregar el balón al compañero sin perder el ritmo del grupo.",
+ "montaje": "Campo de 30 × 20 m con 2 carriles. Cada equipo de 5: 3 en el lado izquierdo y 2 en el derecho. En cada carril, 3 conos de slalom a 6 m y un cono en cada fondo.",
+ "juego": "El primero de la izquierda conduce entre los conos, gira y entrega el balón al primero de la derecha, que repite a la inversa. Siguen hasta que han salido los 5.",
+ "punto": "Gana quien termine primero sin perder balón. Cono tocado o balón perdido, +3 s.",
+ "consigna": "Conduce rápido, mira arriba y entrega limpio.",
+ "variantes": {
+  "facil": "Menos conos (2) y entrega a la mano.",
+  "dificil": "Un toque con el exterior en cada cono y entrega con pase raso."
+ },
+ "adaptacion": "En 12–13 años, 2 conos y carrera de 20 m. En 14–15, 4 conos, superficie obligatoria y cambio de perfil en el giro.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (fc barcelona)",
+  "titulo_original": "XAVI HERNÁNDEZ ,FÍSICO TÉCNICO ,RELEVOS",
+  "ref": "toplidercoach.com/xavi-hernandez-fisico-tecnico-relevos/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da dos filas que compiten, conducción entre picas, regates y giros y entrega a un compañero en el extremo opuesto en relevo; la distribución 3+2, la distancia entre conos y los castigos son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "cones": [
+   [
+    9,
+    6
+   ],
+   [
+    15,
+    6
+   ],
+   [
+    21,
+    6
+   ],
+   [
+    9,
+    14
+   ],
+   [
+    15,
+    14
+   ],
+   [
+    21,
+    14
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 1.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 2,
+    "y": 14,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 2,
+    "y": 18.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 28,
+    "y": 14,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     6
+    ],
+    "b": [
+     27,
+     6
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     2,
+     14
+    ],
+    "b": [
+     27,
+     14
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     28,
+     8.5
+    ],
+    "b": [
+     4,
+     8.5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2,
+    "nt": 0.4
+   },
+   {
+    "a": [
+     28,
+     11.5
+    ],
+    "b": [
+     4,
+     11.5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2,
+    "nt": 0.4
+   }
+  ]
+ }
+}

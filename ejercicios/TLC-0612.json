@@ -1,0 +1,138 @@
+{
+ "id": "TLC-0612",
+ "bloque": "Calentamiento",
+ "titulo": "Duelo de cabeza",
+ "formato": "1v1 con cabeza",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "2 jug. (parejas)",
+ "espacio": "10 × 10 m",
+ "duracion": "8 min",
+ "series": "4 duelos de 2 min por pareja, cambiando de rival (propuesta).",
+ "objetivo": "Jugar con la cabeza de forma lúdica y segura, con control corporal y precisión; despertar la competitividad al inicio.",
+ "montaje": "Círculo de 4 m de radio con conos en el centro de un cuadrado de 10 × 10 m. Dos jugadores a 3 m del círculo, uno a cada lado, con un balón blando.",
+ "juego": "Uno saca con la mano; el rival controla (máx. 3 toques) y devuelve de cabeza para que bote dentro del círculo. Pierde el punto el que no devuelve de cabeza o bota fuera.",
+ "punto": "El que acierta suma 1 punto; el fallo da punto al rival. Gana el primero en llegar a 5.",
+ "consigna": "Controla, mira y devuelve de cabeza.",
+ "variantes": {
+  "facil": "Balón de espuma y 5 toques para controlar.",
+  "dificil": "Un solo toque antes de devolver y tope de 4 puntos para ganar."
+ },
+ "adaptacion": "En 12–13 años, balón blando y botar en cualquier zona del círculo. En 14–15, balón normal desinflado y círculo de 3 m.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (wolfsburgo)",
+  "titulo_original": "KOVAC, JUEGO LÚDICO DE CABEZA",
+  "ref": "toplidercoach.com/kovac-juego-ludico-de-cabeza/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da círculo reducido, dos jugadores, balón que bota dentro y se devuelve de cabeza, máximo 3 toques y control libre; el tamaño, la forma de sacar, los puntos y los duelos son propuesta; no abusar de los remates de cabeza en edades jóvenes (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   10,
+   10
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 12,
+   "ymin": -2,
+   "ymax": 12
+  },
+  "tag": "10 × 10 m (círculo 4 m)",
+  "zones": [
+   {
+    "t": "circle",
+    "x": 5,
+    "y": 5,
+    "r": 2
+   }
+  ],
+  "cones": [
+   [
+    5,
+    1
+   ],
+   [
+    8.5,
+    2
+   ],
+   [
+    9,
+    5
+   ],
+   [
+    8.5,
+    8
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    1.5,
+    8
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    1.5,
+    2
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.2,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 8.8,
+    "y": 5,
+    "f": 180
+   }
+  ],
+  "balls": [
+   [
+    5,
+    5
+   ]
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.2,
+     5
+    ],
+    "b": [
+     5,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     5,
+     5
+    ],
+    "b": [
+     8.8,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   }
+  ]
+ }
+}

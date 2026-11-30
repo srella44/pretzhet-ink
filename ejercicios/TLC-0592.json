@@ -1,0 +1,184 @@
+{
+ "id": "TLC-0592",
+ "bloque": "Finalización",
+ "titulo": "Centro y llegada al lado débil",
+ "formato": "6 jug. + portero",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug. + portero",
+ "espacio": "50 × 40 m",
+ "duracion": "14 min",
+ "series": "Turnos de 3 min por banda, 2 por cada lado; se rotan los puestos (propuesta).",
+ "objetivo": "Combinar por banda, centrar tenso antes de la línea defensiva y atacar desde el lado contrario la espalda del segundo central.",
+ "montaje": "Medio campo de 50 × 40 m con portería y portero. 6 atacantes: lateral, interior, extremo, delantero, extremo contrario y mediapunta. 2 muñecos de centrales. Balones en el lateral.",
+ "juego": "El lateral abre al interior y recibe pared; este toca para el extremo, que centra tenso entre los centrales. El delantero ataca el primer palo; el extremo contrario rompe tras el segundo central y el mediapunta llega al rechace.",
+ "punto": "Gol, 3 puntos; remate a puerta, 1; llegan los tres al área, +1.",
+ "consigna": "Centra pronto y rompe desde el lado contrario.",
+ "variantes": {
+  "facil": "Sin muñecos y con el centro raso al punto de penalti.",
+  "dificil": "Dos defensas activos y 8 segundos desde el primer pase hasta el remate."
+ },
+ "adaptacion": "En 12–13 años, centro raso y 4 atacantes con 1 central. En 14–15, centro tenso con 2 defensas pasivos y cambio de perfil.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (aston villa)",
+  "titulo_original": "EMERY FINALIZACIÓN+RÚPTURA",
+  "ref": "toplidercoach.com/25654-2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da combinaciones por banda, centro tenso por delante de la defensa y ruptura desde el lado contrario a la espalda del segundo central; reparto, puntos, tiempos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   40
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 52,
+   "ymin": -2,
+   "ymax": 42
+  },
+  "tag": "medio campo (recorte)",
+  "porterias": [
+   {
+    "x": 50,
+    "y": 20,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 33,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 36,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 41,
+    "y": 16,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 41,
+    "y": 24,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     33
+    ],
+    "b": [
+     18,
+     27
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     27
+    ],
+    "b": [
+     28,
+     36
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     28,
+     36
+    ],
+    "b": [
+     44,
+     22
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3,
+    "nt": 0.45
+   },
+   {
+    "a": [
+     37,
+     18
+    ],
+    "b": [
+     46,
+     15
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   },
+   {
+    "a": [
+     34,
+     5
+    ],
+    "b": [
+     46,
+     26
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4,
+    "nt": 0.35
+   }
+  ]
+ }
+}

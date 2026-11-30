@@ -1,0 +1,177 @@
+{
+ "id": "TLC-0594",
+ "bloque": "Finalización",
+ "titulo": "Patrón 1-4-2-3-1 al remate",
+ "formato": "5 jug. + portero",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "5 jug. + portero",
+ "espacio": "50 × 40 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min, 6 secuencias por serie; se rotan los puestos (propuesta).",
+ "objetivo": "Automatizar una secuencia de ataque con cuatro jugadores de ataque: desmarques, pases a tiempo y ocupación del área en el centro.",
+ "montaje": "Medio campo de 50 × 40 m con portería y portero; 3 conos marcan los puestos. 5 jugadores: pivote con balones, mediapunta, extremo, delantero e interior.",
+ "juego": "El pivote pasa al mediapunta, que abre al extremo; este centra. El delantero ataca el primer palo, el interior el segundo y el mediapunta el penalti. Cada 2 secuencias, cambio de banda.",
+ "punto": "Gol, 2 puntos; remate a puerta, 1; los tres en el área, +1.",
+ "consigna": "Pasa, desmárcate y llega al área a tiempo.",
+ "variantes": {
+  "facil": "Centro raso y sin portero.",
+  "dificil": "Defensa pasiva que cierra el primer palo y tope de 7 segundos por secuencia."
+ },
+ "adaptacion": "En 12–13 años, solo delantero y extremo con el centro raso. En 14–15, interior y mediapunta llegan escalonados.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (paises bajos national team)",
+  "titulo_original": "KOEMAN, FINALIZACIÓN",
+  "ref": "toplidercoach.com/koeman-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad de la fuente 16+; se propone 12–15 años (propuesta). La web da un delantero y tres jugadores por detrás, con combinaciones, apoyos y centros según el sistema; el reparto de puestos, el orden de pases, los puntos y las series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   40
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 52,
+   "ymin": -2,
+   "ymax": 42
+  },
+  "tag": "medio campo (recorte)",
+  "porterias": [
+   {
+    "x": 50,
+    "y": 20,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    8,
+    20
+   ],
+   [
+    22,
+    20
+   ],
+   [
+    28,
+    4
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 20,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 32,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     20
+    ],
+    "b": [
+     22,
+     22
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     22,
+     22
+    ],
+    "b": [
+     28,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     28,
+     5
+    ],
+    "b": [
+     44,
+     18
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     36,
+     19
+    ],
+    "b": [
+     46,
+     17
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   },
+   {
+    "a": [
+     27,
+     32
+    ],
+    "b": [
+     46,
+     24
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4,
+    "nt": 0.4
+   }
+  ]
+ }
+}
