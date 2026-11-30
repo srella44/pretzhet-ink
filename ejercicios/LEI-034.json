@@ -1,0 +1,118 @@
+{
+ "id": "LEI-034",
+ "bloque": "Defensa y presión",
+ "titulo": "1v1: cerrar y defender",
+ "formato": "1v1",
+ "edad": "8–11 años",
+ "nivel": "Fácil",
+ "jugadores": "2 jug. por grupo",
+ "espacio": "12 × 8 m",
+ "duracion": "10 min",
+ "series": "6 repeticiones por jugador y cambio de papeles; 30 s de pausa entre series de 3 (propuesta).",
+ "objetivo": "Primer contacto con la defensa 1v1: acercarse rápido al receptor, frenar antes de llegar y defender la puerta sin lanzarse. Se trabajan la aproximación en velocidad, el frenado a 1,5–2 m, el perfil del cuerpo (pies separados, rodillas flexionadas) y el ojo en el balón. Cómo explicarlo: «corre hacia él y frena antes de que controle». Errores típicos: lanzar el pie demasiado pronto y quedar de frente. Qué observar: frenada, postura y reacción ante el regate.",
+ "montaje": "Campo de 12 × 8 m. El jugador 1 defiende su puerta de 2 m (2 conos) a su espalda y empieza con el balón. El jugador 2 espera en el otro extremo, a 8 m.",
+ "juego": "1 pasa a 2 y sale a cerrarlo sin lanzarse. 2 controla y trata de pasar o conducir por la puerta de 1. 1 intenta robar. Tras 6 repeticiones se cambian los papeles.",
+ "punto": "Atacante: 1 punto si cruza la puerta. Defensor: 1 punto si roba o echa el balón fuera.",
+ "consigna": "Corre, frena y cierra la puerta.",
+ "variantes": {
+  "facil": "Puerta de 3 m y el atacante no puede regatear hasta que el defensor frene (propuesta).",
+  "dificil": "Puerta de 1,5 m y el defensor solo tiene 5 s para robar (propuesta)."
+ },
+ "adaptacion": "Benjamín (8–9): 10 × 6 m. Alevín (10–11): medidas de la ficha. Con 3 jugadores: el tercero reparte los balones y cuenta puntos (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "1v1 defending introduction",
+  "ref": "LeicesterCity.pdf · p.38"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto de la base en inglés, solo 1 línea y sin PDF): «1 pasa el balón a 2 y cierra. 2 intenta pasar o regatear por la puerta de 1. Trabajar [la defensa 1v1]». (propuesta): medidas, distancias, repeticiones, puntuación, variantes, adaptación y puntos de coaching; edad 8–11 propuesta (base: 10–13).",
+ "diagrama": {
+  "field": [
+   12,
+   8
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 14.5,
+   "ymin": -1.5,
+   "ymax": 9.5
+  },
+  "tag": "12 × 8 m · 1v1 con puerta",
+  "cones": [
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "players": [
+   {
+    "r": "B",
+    "x": 3,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 4,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     4
+    ],
+    "b": [
+     10,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     3,
+     4
+    ],
+    "b": [
+     7,
+     6
+    ],
+    "k": "run",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     4
+    ],
+    "b": [
+     1.8,
+     2.2
+    ],
+    "k": "cond",
+    "side": -1,
+    "nt": 0.7,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

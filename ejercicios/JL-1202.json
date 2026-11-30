@@ -1,0 +1,185 @@
+{
+ "id": "JL-1202",
+ "bloque": "Defensa y presión",
+ "titulo": "4v2 en tres zonas",
+ "formato": "4v2",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug.",
+ "espacio": "24 × 10 m",
+ "duracion": "12 min",
+ "series": "4 series de 2 min con 45 s de pausa; los 2 defensores cambian con 2 atacantes cada serie (propuesta).",
+ "objetivo": "Defender en un espacio reducido y cerrar el pase entre dos zonas: los 2 defensores deben cubrir la zona central y cambiar de lado al ritmo del balón. Se trabaja la basculación lateral, la coordinación en pareja y la anticipación del pase largo. Errores típicos: ir a por el balón y dejar el pase libre al lado contrario. Qué observar: quién presiona y quién cubre.",
+ "montaje": "Campo de 24 × 10 m con 3 zonas de 8 × 10 m. 2 amarillos en cada zona lateral y 2 rojos en la central. 1 balón.",
+ "juego": "Los amarillos se pasan el balón de una zona lateral a la otra por la central, a 2 toques. Los rojos no salen de su zona e interceptan. Si interceptan, cambian con el amarillo que pasó.",
+ "punto": "Rojos: 1 punto por intercepción. Amarillos: 1 punto por cada pase que llegue a la otra zona sin tocar los rojos.",
+ "consigna": "Basculad: seguid el balón.",
+ "variantes": {
+  "facil": "Zona central de 6 m de ancho y 3 toques (propuesta).",
+  "dificil": "Zona central de 10 m y 1 toque; los amarillos solo pueden pasar al ras (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): 8 m de zona central. Infantil (12–13): 10 m. Con 5 jugadores: 3 amarillos y 2 rojos (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:2 | entrada 1202",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 261 | bloque 2"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado; no hay PDF ni gráfico): juego 4:2; el campo se divide en tres zonas, los atacantes se sitúan dos en cada zona lateral y los dos defensores en la zona central. (propuesta): medidas, rotación, puntuación, series, variantes y adaptación.",
+ "diagrama": {
+  "field": [
+   24,
+   10
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 26.5,
+   "ymin": -2.5,
+   "ymax": 12.5
+  },
+  "tag": "24 × 10 m · 3 zonas",
+  "lines": [
+   [
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     10
+    ],
+    "6 5"
+   ],
+   [
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     10
+    ],
+    "6 5"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     8,
+     0,
+     16,
+     10
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": [
+     5,
+     8
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 8,
+    "f": [
+     20,
+     3
+    ]
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 3,
+    "f": [
+     21,
+     8
+    ]
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 8,
+    "f": [
+     3,
+     3
+    ]
+   },
+   {
+    "r": "B",
+    "x": 11,
+    "y": 3.5,
+    "f": [
+     3,
+     3
+    ]
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 6.5,
+    "f": [
+     19,
+     3
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     3
+    ],
+    "b": [
+     5,
+     8
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     5,
+     8
+    ],
+    "b": [
+     19,
+     3
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     19,
+     3
+    ],
+    "b": [
+     21,
+     8
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}
