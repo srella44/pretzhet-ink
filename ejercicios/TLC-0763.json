@@ -1,0 +1,193 @@
+{
+ "id": "TLC-0763",
+ "bloque": "Finalización",
+ "titulo": "Combinar y filtrar",
+ "formato": "5 jug. con 4 muñecos",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "5 jug. + portero",
+ "espacio": "30 × 24 m",
+ "duracion": "12 min",
+ "series": "5 rondas de 2 min rotando puestos; 30 s de pausa (propuesta).",
+ "objetivo": "Combinar rápido con paredes y tercer hombre, filtrar el pase y rematar escorado sin caer en fuera de juego.",
+ "montaje": "Zona de ataque de 30 × 24 m frente a portería con portero. Línea de 4 muñecos a 12 m de la portería. Cinco jugadores con balones en la salida.",
+ "juego": "El mediocentro abre al media punta y combina una pared con el segundo mediocentro. Este filtra un pase profundo entre muñecos. El delantero rompe a la espalda justo cuando sale el pase, recibe escorado y remata a un toque. Luego rotan puestos.",
+ "punto": "Gol 3 puntos; entre palos 1; ruptura antes del pase (fuera de juego) −1 (propuesta).",
+ "consigna": "Rompe por detrás, nunca por delante.",
+ "variantes": {
+  "facil": "Sin muñecos y con pase a pie al delantero (propuesta).",
+  "dificil": "Un toque en la pared y 6 s para todo el ataque (propuesta)."
+ },
+ "adaptacion": "En 12–13 años 3 muñecos y portería de 5 × 2 m; en 14–15 el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (juventus)",
+  "titulo_original": "ALLEGRI RUEDA DE PASES Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/allegri-rueda-de-pases-y-finalizacion-2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da combinaciones a 1-2 toques, tercer hombre, pase filtrado y remate escorado del que rompe; muñecos, medidas, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "porterias": [
+   {
+    "x": 30,
+    "y": 6.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    18,
+    1.5
+   ],
+   [
+    18,
+    4.5
+   ],
+   [
+    18,
+    7
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 6.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 10.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 5.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     6.5
+    ],
+    "b": [
+     10,
+     3
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     10,
+     3
+    ],
+    "b": [
+     7,
+     10.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     7,
+     10.5
+    ],
+    "b": [
+     24,
+     9
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     12.5
+    ],
+    "b": [
+     24,
+     9
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     24,
+     9
+    ],
+    "b": [
+     30,
+     7
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": 1,
+    "s0": 5,
+    "s1": 4,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    18,
+    -1,
+    "LÍNEA DE MUÑECOS",
+    "middle"
+   ]
+  ],
+  "field": [
+   30,
+   13
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -1.8,
+   "ymax": 14.8
+  },
+  "tag": "30 × 24 m (esquema)"
+ }
+}

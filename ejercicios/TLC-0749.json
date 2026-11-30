@@ -1,0 +1,189 @@
+{
+ "id": "TLC-0749",
+ "bloque": "Finalización",
+ "titulo": "Franja central y banda",
+ "formato": "3 centrales + 2 bandas",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. + portero",
+ "espacio": "36 × 28 m",
+ "duracion": "14 min",
+ "series": "6 rondas de 2 min rotando puestos; 30 s de pausa (propuesta).",
+ "objetivo": "Combinar por el centro, abrir a la banda, centrar y llegar desde segunda línea a los puntos de remate.",
+ "montaje": "Medio campo con portería y portero. Tres jugadores en el carril central, uno por banda y tres muñecos para marcar la zona.",
+ "juego": "Los 3 centrales combinan con pases cortos y tercer hombre. Cuando se abre línea limpia, el balón sale a la banda. El de banda controla, acelera y centra. Dos centrales llegan y rematan: uno al punto de penalti, otro al segundo palo. Todos rotan.",
+ "punto": "Gol 3 puntos; remate entre palos 1; centro sin llegada −1 (propuesta).",
+ "consigna": "Combina, abre y llega desde atrás.",
+ "variantes": {
+  "facil": "Sin muñecos y con una sola combinación antes de abrir (propuesta).",
+  "dificil": "Máximo 2 toques en el centro y 4 segundos para centrar (propuesta)."
+ },
+ "adaptacion": "En 12–13 años banda a 10 m del área y 2 llegadores; en 14–15 el planteamiento completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (liverpool)",
+  "titulo_original": "KLOPP FINALIZACIÓN FRANJA CENTRAL",
+  "ref": "toplidercoach.com/klopp-finalizacion-franja-central/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da combinaciones centrales, apertura a banda, centro y llegada desde segunda línea con rotación centro-banda-remate; medidas, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "porterias": [
+   {
+    "x": 36,
+    "y": 8.0,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    22,
+    5.14
+   ],
+   [
+    22,
+    8.0
+   ],
+   [
+    22,
+    10.86
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 1.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 14.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     3
+    ],
+    "b": [
+     12,
+     7.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     7.5
+    ],
+    "b": [
+     4,
+     12
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     4,
+     12
+    ],
+    "b": [
+     22,
+     14.5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     22,
+     14.5
+    ],
+    "b": [
+     31,
+     8.5
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 12,
+    "s1": 6,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     7.5
+    ],
+    "b": [
+     30,
+     10
+    ],
+    "k": "run",
+    "n": 4,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    22,
+    -0.9,
+    "BANDA",
+    "middle"
+   ]
+  ],
+  "field": [
+   36,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -1.8,
+   "ymax": 17.8
+  },
+  "tag": "36 × 28 m (esquema)"
+ }
+}

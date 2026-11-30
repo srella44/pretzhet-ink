@@ -1,0 +1,174 @@
+{
+ "id": "TLC-0739",
+ "bloque": "Finalización",
+ "titulo": "Centros de tres equipos",
+ "formato": "3 equipos de 4",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug. + portero",
+ "espacio": "40 × 34 m",
+ "duracion": "16 min",
+ "series": "3 rondas de 4 min, una por función (propuesta).",
+ "objetivo": "Atacar y defender centros laterales con continuidad: timing del centro, ocupación de zonas de remate y defensa del área.",
+ "montaje": "Medio campo con portería y portero. Tres equipos de 4: A ataca el área, D defiende, B centra desde las dos bandas, con balones en cada banda.",
+ "juego": "Un centrador de B envía al área; A y D disputan remate, despeje y segunda jugada hasta que el balón sale o es gol. Entonces centra el otro costado. Cada 4 minutos rotan: A pasa a defender, D a centrar y B a atacar.",
+ "punto": "Gol de A: 2 puntos; despeje fuera del área de D: 1; centro sin llegar al área: −1 (propuesta).",
+ "consigna": "Ataca primer palo, penalti y segundo palo.",
+ "variantes": {
+  "facil": "Centros rasos al primer palo y defensores a 3 (propuesta).",
+  "dificil": "Un solo toque al centro y 5 defensores contra 4 atacantes (propuesta)."
+ },
+ "adaptacion": "En 12–13 años equipos de 3 y centros desde la línea de fondo; en 14–15 el planteamiento completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester city)",
+  "titulo_original": "GUARDIOLA CENTROS LATERALES",
+  "ref": "toplidercoach.com/guardiola-centros-laterales/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da tres equipos de 4 (ataque, defensa y centradores), continuidad tras el remate y rotación por tiempo o acciones; medidas, puntuación y zonas son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "porterias": [
+   {
+    "x": 40,
+    "y": 8.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "B",
+    "x": 18,
+    "y": 1.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 1.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 18,
+    "y": 15.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 15.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 8.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     18,
+     1.5
+    ],
+    "b": [
+     31,
+     6.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     24,
+     12
+    ],
+    "b": [
+     31,
+     10.5
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     31,
+     6.5
+    ],
+    "b": [
+     40,
+     8.5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 5,
+    "s1": 4,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    20,
+    -1,
+    "CENTRADORES EN LAS DOS BANDAS",
+    "middle"
+   ]
+  ],
+  "field": [
+   40,
+   17
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -1.8,
+   "ymax": 18.8
+  },
+  "tag": "40 × 34 m (esquema)"
+ }
+}

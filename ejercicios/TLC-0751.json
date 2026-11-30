@@ -1,0 +1,196 @@
+{
+ "id": "TLC-0751",
+ "bloque": "Finalización",
+ "titulo": "Rueda con pared y tiro",
+ "formato": "Rueda de 9 jug.",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug. + 2 porteros",
+ "espacio": "30 × 20 m",
+ "duracion": "12 min",
+ "series": "4 vueltas de 3 min; 30 s de pausa (propuesta).",
+ "objetivo": "Controlar perfilado, pasar con precisión, hacer pared y rematar sin perder velocidad en la circulación.",
+ "montaje": "Campo de 30 × 20 m con una portería con portero a cada lado. En el centro, un grupo de 4 jugadores con balones; a un lado, dos jugadores de pared; en cada portería, un tirador.",
+ "juego": "El primero pasa al segundo, que controla perfilado y juega al tercero. Este abre la pared con el compañero exterior, recibe y filtra al tirador, que remata de primeras. Todos rotan tras cada acción.",
+ "punto": "Gol 2 puntos; entre palos 1; pase fuera de ritmo o a más de 2 toques −1 (propuesta).",
+ "consigna": "Perfila el cuerpo y no pares el balón.",
+ "variantes": {
+  "facil": "Una sola pared y tiro sin prisa (propuesta).",
+  "dificil": "Todo a un toque y tiro de primeras en 3 segundos (propuesta)."
+ },
+ "adaptacion": "En 12–13 años porterías de 5 × 2 m y pase a 8 m; en 14–15 el planteamiento completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real madrid)",
+  "titulo_original": "ZIDANE, RUEDA DE FINALIZACIÓN",
+  "ref": "toplidercoach.com/real-madrid-rueda-de-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da una rueda de pases con dos controles perfilados, pared, pase de precisión y tiro con rotación en cada acción; número de jugadores por puesto, medidas, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "porterias": [
+   {
+    "x": 30,
+    "y": 6.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 0,
+    "y": 6.5,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    8,
+    6.5
+   ],
+   [
+    16,
+    6.5
+   ],
+   [
+    22,
+    10.4
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 6.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 3.25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 9.75,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 3.25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 9.75,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     6.5
+    ],
+    "b": [
+     12,
+     3.25
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     3.25
+    ],
+    "b": [
+     12,
+     9.75
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     9.75
+    ],
+    "b": [
+     21,
+     3.25
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 12,
+    "s1": 14,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     21,
+     3.25
+    ],
+    "b": [
+     24,
+     8.45
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     24,
+     9.75
+    ],
+    "b": [
+     30,
+     7.15
+    ],
+    "k": "pass",
+    "n": 5,
+    "side": 1,
+    "s0": 5,
+    "s1": 4,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    15,
+    12.55,
+    "GRUPO CENTRAL EN FILA",
+    "middle"
+   ]
+  ],
+  "field": [
+   30,
+   13
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -1.8,
+   "ymax": 14.8
+  },
+  "tag": "30 × 20 m (esquema)"
+ }
+}

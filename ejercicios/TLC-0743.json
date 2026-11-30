@@ -1,0 +1,167 @@
+{
+ "id": "TLC-0743",
+ "bloque": "Finalización",
+ "titulo": "Tres delanteros y un apoyo",
+ "formato": "3 delanteros + 1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "4 jug. + portero",
+ "espacio": "30 × 24 m",
+ "duracion": "12 min",
+ "series": "4 rondas de 3 min, rotando puestos; 30 s de pausa (propuesta).",
+ "objetivo": "Automatizar la asociación corta entre extremos y delantero centro: apoyos, paredes, ruptura diagonal y remate a pocos toques.",
+ "montaje": "Frente a una portería con portero, a 30 m. Tres delanteros: extremo derecho, delantero centro y extremo izquierdo, cerca del área. Centrocampista con balón 10 m detrás.",
+ "juego": "El centrocampista pasa al delantero centro. Un extremo rompe en diagonal por el hueco entre muñecos y el delantero le juega a un toque. El extremo remata al primer palo. Cambio de puestos tras cada tiro.",
+ "punto": "Gol 2 puntos; tiro entre palos 1; remate a más de 2 toques 0 (propuesta).",
+ "consigna": "Un toque de apoyo y remate rápido.",
+ "variantes": {
+  "facil": "Sin muñecos y con remate libre a portería (propuesta).",
+  "dificil": "El extremo que rompe solo puede rematar de primeras (propuesta)."
+ },
+ "adaptacion": "En 12–13 años portería de 5 × 2 m y tiro a 15 m; en 14–15 la portería reglamentaria (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (liverpool)",
+  "titulo_original": "KLOPP FINALIZACIÓN DELANTEROS",
+  "ref": "toplidercoach.com/klopp-finalizacion-delanteros/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da combinación 1-4-3-3 de tres delanteros con un centrocampista de apoyo y remates rápidos; muñecos, medidas, puntuación y rotación son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "porterias": [
+   {
+    "x": 30,
+    "y": 6.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    20,
+    9.21
+   ],
+   [
+    26,
+    8.12
+   ],
+   [
+    26,
+    3.79
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 6.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 6.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 2.17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 10.83,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     6.5
+    ],
+    "b": [
+     15,
+     6.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     14,
+     2.17
+    ],
+    "b": [
+     24,
+     5.42
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     15,
+     6.5
+    ],
+    "b": [
+     24,
+     5.42
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     24,
+     5.42
+    ],
+    "b": [
+     30,
+     5.96
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": 1,
+    "s0": 5,
+    "s1": 4,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    22,
+    12.73,
+    "MUÑECOS (DEFENSA PASIVA)",
+    "middle"
+   ]
+  ],
+  "field": [
+   30,
+   13
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -1.8,
+   "ymax": 14.8
+  },
+  "tag": "30 × 24 m (esquema)"
+ }
+}

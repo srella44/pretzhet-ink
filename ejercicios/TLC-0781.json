@@ -1,0 +1,152 @@
+{
+ "id": "TLC-0781",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Rueda de tres hombres",
+ "formato": "Rueda de 8 jug.",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "8 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; 30 s de pausa (propuesta).",
+ "objetivo": "Encontrar al tercer hombre apoyándose en el segundo y activar al jugador lejano con ventaja, con rotaciones interiores limpias.",
+ "montaje": "Campo de 30 × 30 m. Cuatro jugadores exteriores en los vértices y cuatro interiores a 8 m entre sí. Un balón en un exterior y un segundo balón en el opuesto.",
+ "juego": "El exterior pasa al interior más cercano, que devuelve a otro interior (apoyo en el segundo hombre). Este activa al jugador lejano, que recibe con ventaja y entrega al siguiente exterior. Tras jugar, cada uno ocupa la posición a la que pasó.",
+ "punto": "1 punto por rueda completa de 3 pases; pase fuera de orden −1; 12 puntos ganan la serie (propuesta).",
+ "consigna": "Rota primero los interiores, sin dudar.",
+ "variantes": {
+  "facil": "Un solo balón y 3 toques (propuesta).",
+  "dificil": "Un toque y balón nuevo cada 60 s (propuesta)."
+ },
+ "adaptacion": "En 12–13 años 25 × 25 m y 6 jugadores; en 14–15 el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (germany national team)",
+  "titulo_original": "JOACHIM LOW,RUEDA DE PASES ALEMANIA",
+  "ref": "toplidercoach.com/rueda-de-pases-low-alemania/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da una rueda de mínimo 8 jugadores con posiciones exteriores e interiores, primer pase cercano, apoyo en el segundo hombre, activación del tercero y rotación cuidada de los interiores; medidas, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 1.73,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 1.73,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 11.27,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 11.27,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 11,
+    "y": 4.77,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 19,
+    "y": 4.77,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 19,
+    "y": 8.23,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 11,
+    "y": 8.23,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     1.73
+    ],
+    "b": [
+     11,
+     4.77
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     11,
+     4.77
+    ],
+    "b": [
+     19,
+     4.77
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     19,
+     4.77
+    ],
+    "b": [
+     26,
+     11.27
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    15,
+    -0.9,
+    "EXTERIORES E INTERIORES",
+    "middle"
+   ]
+  ],
+  "field": [
+   30,
+   13
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -1.8,
+   "ymax": 14.8
+  },
+  "tag": "30 × 30 m (esquema)"
+ }
+}

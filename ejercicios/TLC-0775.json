@@ -1,0 +1,195 @@
+{
+ "id": "TLC-0775",
+ "bloque": "Finalización",
+ "titulo": "Banda y llegada al área",
+ "formato": "6 jug. + muñecos",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. + portero",
+ "espacio": "40 × 30 m",
+ "duracion": "12 min",
+ "series": "4 rondas de 3 min rotando puestos; 30 s de pausa (propuesta).",
+ "objetivo": "Automatizar apoyos y rupturas entre el carril central y la banda para llegar al área con jugadores a pocos toques.",
+ "montaje": "Campo de 40 × 30 m con portería y portero. Mediocentro con balón, mediapunta, dos extremos y dos llegadores. 3 muñecos a 12 m.",
+ "juego": "El mediocentro pasa al mediapunta y este descarga al llegador. Un extremo rompe por fuera, recibe el pase largo y busca centro o remate. El otro extremo y el llegador atacan el área desde los lados. Todo a dos toques, saliendo en tiempos distintos.",
+ "punto": "Gol 3 puntos; tiro entre palos 1; más de 2 toques −1 (propuesta).",
+ "consigna": "Velocidad de balón antes que de carrera.",
+ "variantes": {
+  "facil": "Sin muñecos y con un toque libre (propuesta).",
+  "dificil": "Un toque y tercer atacante llegando (propuesta)."
+ },
+ "adaptacion": "En 12–13 años portería de 5 × 2 m y 2 llegadores; en 14–15 el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern munich)",
+  "titulo_original": "NAGELSMANN, FINALIZACIÓN",
+  "ref": "toplidercoach.com/nagelsmann-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da secuencias de pase entre carril central y banda con apoyos, descargas, rupturas, muñecos móviles y llegada al área a pocos contactos; reparto, medidas, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "porterias": [
+   {
+    "x": 40,
+    "y": 8.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    22,
+    3.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    8.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 8.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 4.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 12.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     8.5
+    ],
+    "b": [
+     14,
+     8.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     14,
+     8.5
+    ],
+    "b": [
+     9,
+     12.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     16,
+     15
+    ],
+    "b": [
+     30,
+     12.5
+    ],
+    "k": "run",
+    "n": 3,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     9,
+     12.5
+    ],
+    "b": [
+     30,
+     12.5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     30,
+     12.5
+    ],
+    "b": [
+     40,
+     9.5
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": 1,
+    "s0": 5,
+    "s1": 4,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    22,
+    -1,
+    "MUÑECOS MÓVILES",
+    "middle"
+   ]
+  ],
+  "field": [
+   40,
+   17
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -1.8,
+   "ymax": 18.8
+  },
+  "tag": "40 × 30 m (esquema)"
+ }
+}

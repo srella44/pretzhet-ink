@@ -1,0 +1,233 @@
+{
+ "id": "TLC-0741",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Cambio al lado débil",
+ "formato": "4v3 + ataque",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "16 jug. + 2 porteros",
+ "espacio": "50 × 36 m",
+ "duracion": "18 min",
+ "series": "4 series de 4 min; 1 min de pausa (propuesta).",
+ "objetivo": "Atraer la presión al lado fuerte, cambiar de orientación al lado débil y llegar al área con varios jugadores.",
+ "montaje": "Campo de 50 × 36 m con dos líneas que lo parten en sector izquierdo (18 m), zona central (14 m) y sector derecho (18 m). Portería con portero a la derecha. 4v3 en el sector izquierdo, más 2 jugadores en el centro y 2 llegadores de A.",
+ "juego": "A circula en el lado fuerte hasta atraer a los 3 defensores. Entonces cambia el juego, directo o por el centro, hacia el lado débil. Los llegadores entran al área desde segunda línea y rematan.",
+ "punto": "Gol: 3 puntos; cambio de lado completado: 1; pérdida en el sector fuerte: −1 (propuesta).",
+ "consigna": "Atrae, cambia de lado y llega al área.",
+ "variantes": {
+  "facil": "Sector fuerte con 5v3 y sin oposición en el lado débil (propuesta).",
+  "dificil": "Cambio permitido solo con 8 pases y 2 toques en el centro (propuesta)."
+ },
+ "adaptacion": "En 12–13 años sectores de 15 m y 3 llegadores; en 14–15 el campo completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (psg)",
+  "titulo_original": "POCHETINO JUEGO DE POSICIÓN",
+  "ref": "toplidercoach.com/pochetino-juego-de-posicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da sectores laterales con 4v3, zona central, cambio al lado débil y llegada con jugadores de segunda línea; medidas, reparto de 16 jugadores, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "porterias": [
+   {
+    "x": 50,
+    "y": 11.0,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     18,
+     0.0
+    ],
+    [
+     18,
+     22.0
+    ],
+    "6 5"
+   ],
+   [
+    [
+     32,
+     0.0
+    ],
+    [
+     32,
+     22.0
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 16.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 15.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 10.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 17.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 42,
+    "y": 8.5,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 44,
+    "y": 14.5,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11,
+     15.5
+    ],
+    "b": [
+     25,
+     11
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     25,
+     11
+    ],
+    "b": [
+     37,
+     17.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     30,
+     4
+    ],
+    "b": [
+     43,
+     10
+    ],
+    "k": "run",
+    "n": 3,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     37,
+     17.5
+    ],
+    "b": [
+     43,
+     10
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": 1,
+    "s0": 10,
+    "s1": 12,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    9,
+    -0.9,
+    "LADO FUERTE",
+    "middle"
+   ],
+   [
+    41,
+    -0.9,
+    "LADO DÉBIL",
+    "middle"
+   ]
+  ],
+  "field": [
+   50,
+   22
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 52,
+   "ymin": -1.8,
+   "ymax": 23.8
+  },
+  "tag": "50 × 36 m (esquema)"
+ }
+}

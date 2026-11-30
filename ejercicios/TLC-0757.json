@@ -1,0 +1,195 @@
+{
+ "id": "TLC-0757",
+ "bloque": "Finalización",
+ "titulo": "Tríos: carrera y remate",
+ "formato": "3 en cadena, 3 remates",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "6 jug. + portero",
+ "espacio": "36 × 26 m",
+ "duracion": "12 min",
+ "series": "4 vueltas de 3 min por trío; 60 s de pausa (propuesta).",
+ "objetivo": "Encadenar tres remates con carreras de distinta distancia y mantener la técnica de tiro con fatiga.",
+ "montaje": "Frente a una portería con portero, a 25 m del punto de partida. Dos tríos con 3 balones: uno trabaja y otro descansa. Cada trío tiene iniciador, apoyo y finalizador.",
+ "juego": "El iniciador pasa al apoyo y corre 10 m. El apoyo devuelve al finalizador, que ya ha corrido 20 m, y este remata a puerta. El trío vuelve a la salida y repite 2 veces más, cambiando de rol. Después descansa y el otro trío trabaja.",
+ "punto": "Gol 2 puntos; tiro entre palos 1; remate fuera −1 (propuesta).",
+ "consigna": "Corre fuerte y remata sereno.",
+ "variantes": {
+  "facil": "Carreras de 6, 12 y 18 m y descanso de 90 s (propuesta).",
+  "dificil": "Una sola recepción y carrera de 35 m en la tercera acción (propuesta)."
+ },
+ "adaptacion": "En 12–13 años carreras cortas y 2 remates por serie; en 14–15 las tres (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (psg)",
+  "titulo_original": "POCHETINO FÍSICO Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/pochetino-fisico-y-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da tríos con tres acciones de finalización encadenadas, carreras de distancia distinta y rotación de roles; distancias, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "porterias": [
+   {
+    "x": 36,
+    "y": 8.0,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    20,
+    14
+   ],
+   [
+    24,
+    14
+   ],
+   [
+    28,
+    14
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 3.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 3,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 6,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 9,
+    "y": 15,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     8
+    ],
+    "b": [
+     14,
+     3.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     4,
+     8
+    ],
+    "b": [
+     16,
+     8
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     14,
+     3.5
+    ],
+    "b": [
+     26,
+     9
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     14,
+     12.5
+    ],
+    "b": [
+     26,
+     9
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     26,
+     9
+    ],
+    "b": [
+     36,
+     8
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": 1,
+    "s0": 5,
+    "s1": 4,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    6,
+    17.1,
+    "TRÍO QUE DESCANSA",
+    "middle"
+   ]
+  ],
+  "field": [
+   36,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -1.8,
+   "ymax": 17.8
+  },
+  "tag": "36 × 26 m (esquema)"
+ }
+}

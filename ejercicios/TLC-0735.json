@@ -1,0 +1,208 @@
+{
+ "id": "TLC-0735",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Desmarques por puertas",
+ "formato": "4 atacantes + portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–10 jug. + 2 porteros",
+ "espacio": "40 × 30 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min por lado (propuesta); 1 min de pausa y cambio de portería.",
+ "objetivo": "Sincronizar los desmarques de los interiores con el pase del delantero para llegar a rematar por el carril exterior.",
+ "montaje": "Campo de 40 × 30 m con una portería y portero en cada fondo. Puertas de conos (2 m) a 20 m de meta. Salen 4 atacantes: pivote con balón, delantero y dos interiores.",
+ "juego": "El pivote pasa al delantero. Cuando este toca, los dos interiores se desmarcan a la vez por sus puertas. El delantero juega a uno en carrera, que controla y remata desde fuera del área.",
+ "punto": "Gol 2 puntos; tiro entre palos 1; romper antes del pase −1 (propuesta).",
+ "consigna": "Rompe cuando el delantero toque, no antes.",
+ "variantes": {
+  "facil": "Sin defensores y con puertas de 3 m; 4 repeticiones por lado (propuesta).",
+  "dificil": "Con 4 defensores y 2 toques para rematar (propuesta)."
+ },
+ "adaptacion": "En 12–13 años puertas de 3 m y portería de 5 × 2 m; en 14–15 como está (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester city)",
+  "titulo_original": "GUARDIOLA FINALIZACIÓN POSICIONAL",
+  "ref": "toplidercoach.com/guardiola-finalizacion-posicional/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da solo la idea (desmarques coordinados por puertas y remate por carril exterior, con o sin oposición); medidas, reparto, puntuación, series y rotación son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "porterias": [
+   {
+    "x": 40,
+    "y": 8.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    20,
+    3.97
+   ],
+   [
+    20,
+    6.23
+   ],
+   [
+    20,
+    10.77
+   ],
+   [
+    20,
+    13.03
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 8.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 4.53,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 12.47,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 6.23,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 10.77,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 8.5,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     8.5
+    ],
+    "b": [
+     14,
+     8.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     4.53
+    ],
+    "b": [
+     27,
+     5.1
+    ],
+    "k": "run",
+    "n": 2,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     12.47
+    ],
+    "b": [
+     27,
+     11.9
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     14,
+     8.5
+    ],
+    "b": [
+     27,
+     5.1
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     27,
+     5.1
+    ],
+    "b": [
+     40,
+     7.37
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 6,
+    "s1": 4,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    20,
+    1.7,
+    "PUERTAS DE 2 M",
+    "middle"
+   ]
+  ],
+  "field": [
+   40,
+   17
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -1.8,
+   "ymax": 18.8
+  },
+  "tag": "40 × 30 m (esquema)"
+ }
+}
