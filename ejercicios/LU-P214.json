@@ -1,0 +1,192 @@
+{
+ "id": "LU-P214",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Cuatro cuadrados y rombo",
+ "formato": "4v2 en 4 cuadrados",
+ "edad": "12–13 años",
+ "nivel": "Normal",
+ "jugadores": "20 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "16 min",
+ "series": "4 × 4 min con 1 min de pausa; relevo de los defensores en cada serie (propuesta).",
+ "objetivo": "Circular por los 4 cuadrados con un rombo central que da los cambios de espacio, mientras los defensores neutralizan el 4v2 y evitan la progresión. Cómo explicarlo: «el rombo mueve el balón de cuadrado a cuadrado; el defensor cierra el cuadrado». Errores típicos: pases largos sin apoyo, rombo parado, defensores que no se mueven. Qué observar: la posición del rombo y los pases de cambio.",
+ "montaje": "Campo de 30 × 30 m con 4 cuadrados de 15 m. En cada uno, 2 amarillos y 2 azules. 4 amarillos en rombo en el centro, uno en cada línea entre cuadrados.",
+ "juego": "Los amarillos circulan con el rombo entre cuadrados a 2 toques; los azules defienden solo en el suyo. Si roban, el que perdió cambia el sitio con quien robó.",
+ "punto": "Pasar por los 4 cuadrados = 1 punto. Gana el primero en 5.",
+ "consigna": "El rombo mueve y el cuadrado se cierra.",
+ "variantes": {
+  "facil": "Un solo defensor por cuadrado y 3 toques.",
+  "dificil": "Cada pase de cambio debe hacerse a 1 toque y 3 defensores en 2 cuadrados."
+ },
+ "adaptacion": "Alevín (10–11): cuadrados de 18 × 18 m y 3 toques. Infantil (12–13): como en la ficha. Cadete: añadir 1 defensor en 2 cuadrados.",
+ "fuente": {
+  "autor": "Level Up Coach",
+  "titulo_original": "JUEGO DE POSESIÓN (4x2 cada cuadrado) - 4-4-2 (Rombo) Juanlu Toledo @JuanluAxel",
+  "ref": "300-Ejercicios-base-de-datos-Level-Up-Coach.pdf · p.214"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Level Up Coach): 20 jugadores en los 4 cuadrados conjuntos, circulación por los 4 cuadrados con 4 interiores en rombo que dan los cambios, defensores que neutralizan el 4v2 y relevos por tiempo; 30 × 30 m. (propuesta): reparto (2 exteriores + 2 del rombo + 2 defensores por cuadrado), puntuación, series, variantes, adaptación y edad; no se dibuja la salida de los defensores del cuadrado.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -1.4,
+   "ymax": 31.4
+  },
+  "tag": "30 × 30 m",
+  "lines": [
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     30
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     15
+    ],
+    [
+     30,
+     15
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 15,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 4,
+    "f": 45
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 4,
+    "f": 135
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 26,
+    "f": -45
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 26,
+    "f": -135
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 22,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15.8,
+     7.7
+    ],
+    "b": [
+     25.2,
+     4.3
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     25.8,
+     4.8
+    ],
+    "b": [
+     22.4,
+     14.2
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     21.4,
+     15.8
+    ],
+    "b": [
+     15.8,
+     21.4
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

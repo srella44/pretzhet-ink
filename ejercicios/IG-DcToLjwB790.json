@@ -1,0 +1,167 @@
+{
+ "id": "IG-DcToLjwB790",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Pase al punta y laterales",
+ "formato": "6v4 con línea",
+ "edad": "12–13 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "16 min",
+ "series": "4 × 4 min con 1 min de pausa; la línea de 4 y el punta rotan en cada serie (propuesta).",
+ "objetivo": "Circular ante una línea defensiva que se desplaza y, cuando el punta recibe entre líneas, activar la progresión y la subida de los laterales. Cómo explicarlo: «mueve la línea de lado a lado; en cuanto el punta recibe, el lateral sube». Errores típicos: pase al punta sin que se haya movido la línea, laterales que suben tarde, punta de espaldas sin apoyo. Qué observar: el momento del pase al punta y la distancia de los laterales.",
+ "montaje": "Campo de 40 × 30 m con 2 miniportas arriba y línea de 4 azules a 12 m. Abajo, 3 amarillos, 1 punta entre líneas y 2 laterales en banda.",
+ "juego": "Los amarillos mueven el balón de lado a lado y la línea azul se desplaza como bloque. Al abrirse hueco, pasan al punta, que descarga a un lateral que sube y chuta.",
+ "punto": "Gol = 2; pase al punta entre líneas = 1. Si roban, reinicio.",
+ "consigna": "Mueve la línea y busca al punta.",
+ "variantes": {
+  "facil": "La línea azul se mueve a media velocidad y 3 toques en la salida.",
+  "dificil": "Línea de 4 azules más un medio que cubre al punta y 2 toques."
+ },
+ "adaptacion": "Alevín (10–11): línea de 3 azules y 36 × 28 m. Infantil (12–13): como en la ficha. Cadete: añadir un portero.",
+ "fuente": {
+  "autor": "@edf.futebol · Instagram",
+  "titulo_original": "El pase al punta libera a los laterales",
+  "ref": "https://www.instagram.com/edf.futebol/reel/DcToLjwB790/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (reel): circular ante el desplazamiento de una línea defensiva; la recepción del punta entre líneas activa la progresión y la incorporación lateral; reiniciar en el espacio de salida. (propuesta): medidas, número de jugadores, finalización, puntuación, series, variantes, adaptación y edad.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -1.4,
+   "xmax": 41.4,
+   "ymin": -3,
+   "ymax": 31.4
+  },
+  "tag": "40 × 30 m",
+  "goals": [],
+  "porterias": [
+   {
+    "x": 12,
+    "y": 0,
+    "lado": "T",
+    "ancho": 3,
+    "portero": false
+   },
+   {
+    "x": 28,
+    "y": 0,
+    "lado": "T",
+    "ancho": 3,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 11,
+    "y": 26,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 26,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 25,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 17,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 22,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 11,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 11,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 11,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 11,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     20.3,
+     24.2
+    ],
+    "b": [
+     20.3,
+     17.9
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     19.2,
+     17.2
+    ],
+    "b": [
+     5,
+     21
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     4,
+     21
+    ],
+    "b": [
+     4,
+     8
+    ],
+    "k": "cond",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

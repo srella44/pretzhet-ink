@@ -1,0 +1,177 @@
+{
+ "id": "LU-P233",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "6v6+2 en dos zonas",
+ "formato": "6v6+2",
+ "edad": "14–15 años",
+ "nivel": "Medio",
+ "jugadores": "14 jug.",
+ "espacio": "24 × 20 m",
+ "duracion": "15 min",
+ "series": "4 × 3 min con 1 min de pausa; los 6 defensores y los comodines rotan cada serie (propuesta).",
+ "objetivo": "Mantener el balón el mayor tiempo posible usando pases cortos y conducciones para atraer, y recuperar y asegurar el balón en inferioridad con ayuda del comodín. Cómo explicarlo: «atrae con pases cortos; si pierdes, los cuatro más cercanos presionan». Errores típicos: pases largos sin apoyo, no presionar tras pérdida, comodín olvidado. Qué observar: la distancia a la que se acercan los cuatro de fuera.",
+ "montaje": "Campo de 24 × 20 m en 2 zonas de 12 m. En cada una, 3 amarillos contra 3 azules y 1 comodín fuera.",
+ "juego": "Los amarillos y los 2 comodines conservan a 2 toques entre las 2 zonas. Si los azules recuperan, dan 3 pases en su zona con su comodín y los 4 amarillos más cercanos presionan.",
+ "punto": "10 pases = 1 punto; cambio de zona = 1. 3 pases azules seguros = 1. Gana el primero en 5.",
+ "consigna": "Pases cortos, atrae y presiona tras perder.",
+ "variantes": {
+  "facil": "Los azules defienden 2 por zona y los amarillos pueden jugar a 3 toques.",
+  "dificil": "Azules con 3 por zona y 4 amarillos presionando y solo 1 toque en el cambio."
+ },
+ "adaptacion": "Infantil (12–13): campo de 26 × 22 m y 3 toques. Cadete (14–15): como en la ficha. Con 10 jugadores: 4v4+2 en 20 × 18 m.",
+ "fuente": {
+  "autor": "Level Up Coach",
+  "titulo_original": "JUEGO DE POSICIÓN 6vs6 + 2C - Raymond Kroon - @RaymondKroon",
+  "ref": "300-Ejercicios-base-de-datos-Level-Up-Coach.pdf · p.233"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Level Up Coach): 2 equipos de 6 + 2 comodines en un rectángulo con 2 subespacios; el equipo defensor se divide en 3 por zona; al recuperar posee en su zona con ayuda del comodín y los 4 amarillos más cercanos de fuera presionan; 14 jugadores, 24 × 20 m. (propuesta): puntuación, series, variantes, adaptación y edad 14–15 años.",
+ "diagrama": {
+  "field": [
+   24,
+   20
+  ],
+  "extent": {
+   "xmin": -1.4,
+   "xmax": 25.4,
+   "ymin": -3.6,
+   "ymax": 23.6
+  },
+  "tag": "24 × 20 m",
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8.5,
+    "y": 5.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 13.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 17.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15.5,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 13.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 17.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": -1.8,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 18,
+    "y": 21.8,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3.7,
+     4.8
+    ],
+    "b": [
+     8.4,
+     11.2
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     9.9,
+     12
+    ],
+    "b": [
+     14.1,
+     12
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

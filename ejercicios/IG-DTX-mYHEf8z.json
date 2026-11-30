@@ -1,0 +1,189 @@
+{
+ "id": "IG-DTX-mYHEf8z",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Cinco pases y cuadrante",
+ "formato": "4v3 + portero",
+ "edad": "12–13 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug.",
+ "espacio": "30 × 40 m",
+ "duracion": "15 min",
+ "series": "5 × 3 min con 1 min de pausa; cambian los 3 defensores y el portero en cada serie (propuesta).",
+ "objetivo": "Salir jugando desde el portero, circular con paciencia y elegir, tras cinco pases, el cuadrante donde la presión ha dejado más espacio para el 2v1 final. Cómo explicarlo: «mira dónde ha saltado la presión y ve al lado contrario». Errores típicos: salir antes de los cinco pases, ir siempre al mismo lado, el portero juega largo. Qué observar: cómo se orienta el poseedor y qué lado elige.",
+ "montaje": "Campo de 30 × 40 m con línea a 20 m y 2 cuadrantes arriba. Abajo, portería de 6 m con portero, 4 amarillos y 3 azules; 1 amarillo en cada cuadrante.",
+ "juego": "El portero inicia y 4 amarillos juegan contra 3 azules. Tras 5 pases cruzan a un cuadrante; solo les sigue el azul más lejano: 2v1 hasta llegar al fondo.",
+ "punto": "Llegar al fondo con balón = 1 punto. Si roban, saca el portero.",
+ "consigna": "Cinco pases, mira la presión y elige el lado.",
+ "variantes": {
+  "facil": "Tres azules sin poder presionar el primer pase y solo 4 pases para avanzar.",
+  "dificil": "Cinco pases, un azul extra que defiende cada cuadrante y la salida solo por el lado libre."
+ },
+ "adaptacion": "Alevín (10–11): 4 pases y 28 × 36 m. Infantil (12–13): como en la ficha. Cadete: añadir un delantero azul en cada cuadrante.",
+ "fuente": {
+  "autor": "@edf.futebol · Instagram",
+  "titulo_original": "Cinco pases para elegir el sector de salida",
+  "ref": "https://www.instagram.com/edf.futebol/reel/DTX-mYHEf8z/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (reel): iniciar con el portero en 4v3, tras 5 pases avanzar a un cuadrante y buscar el 2v1 final, eligiendo por dónde saltó la presión. (propuesta): medidas, quién puede seguir, puntuación, series, variantes, edad y número de jugadores.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -1.4,
+   "xmax": 43.4,
+   "ymin": -1.4,
+   "ymax": 31.4
+  },
+  "tag": "30 × 40 m",
+  "porterias": [
+   {
+    "x": 40,
+    "y": 15,
+    "lado": "R",
+    "ancho": 6,
+    "portero": false
+   }
+  ],
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     30
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     15
+    ],
+    [
+     20,
+     15
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "G",
+    "x": 38.6,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 8,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 22,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 22.5,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 23,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     33.4,
+     8.7
+    ],
+    "b": [
+     27.9,
+     10.4
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     26.8,
+     11.9
+    ],
+    "b": [
+     26.2,
+     18.1
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     25,
+     19.6
+    ],
+    "b": [
+     13.5,
+     21.5
+    ],
+    "k": "cond",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

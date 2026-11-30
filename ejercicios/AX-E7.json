@@ -1,0 +1,178 @@
+{
+ "id": "AX-E7",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Atraer para mover",
+ "formato": "8v8+4",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "20 jug.",
+ "espacio": "36 × 36 m",
+ "duracion": "18 min",
+ "series": "4 × 4 min con 1 min de pausa; los comodines cambian cada serie (propuesta).",
+ "objetivo": "Entender que los pases de un lado atraen al rival y abren el lado contrario: se atrae para mover el balón al espacio libre. Cómo explicarlo: «cuatro pases de un lado y cambio rápido al comodín contrario». Errores típicos: cambiar de lado demasiado pronto, no atraer a nadie, pase de cambio lento. Qué observar: cuántos rivales se desplazan hacia el balón antes del cambio.",
+ "montaje": "Cuadrado de 36 × 36 m con 1 comodín fuera en cada lado. 8 amarillos contra 8 azules por el campo. Balón en un amarillo.",
+ "juego": "Los amarillos circulan a 2 toques. Tras 4 pases en un lado cambian a un comodín del lado contrario, que devuelve a 1 toque. Los comodines juegan solo con amarillos. Si roban, cambian los papeles.",
+ "punto": "Cambio de lado completo = 1 punto. Gana el primero en 5.",
+ "consigna": "Cuatro pases atraen y el cambio libera.",
+ "variantes": {
+  "facil": "Solo 3 pases antes del cambio y 3 toques.",
+  "dificil": "Cambio con 5 pases y a 1 toque; el comodín no puede devolver al mismo jugador."
+ },
+ "adaptacion": "Infantil (12–13): campo de 32 × 32 m y 3 pases. Cadete (14–15): como en la ficha. Con 16 jugadores: 6v6+4 en 30 × 30 m.",
+ "fuente": {
+  "autor": "Alex Ortiz · Base de datos xlsm",
+  "titulo_original": "JPO Líneas de pase - Atraer para mover",
+  "ref": "BASE-DATOS-EJERCICIOS-@ALEXORTIZ1987.xlsm · BASE DE DATOS!12"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (base de Alex Ortiz): solo título, objetivos (posesión y atraer-mover), 20 jugadores y espacio de 36 × 36 m (14–18 años). (propuesta): reparto 8v8+4, regla de los 4 pases y el cambio, puntuación, series, variantes, edad 12–15 años y dibujo esquemático.",
+ "diagrama": {
+  "field": [
+   36,
+   36
+  ],
+  "extent": {
+   "xmin": -3.6,
+   "xmax": 39.6,
+   "ymin": -3.6,
+   "ymax": 39.6
+  },
+  "tag": "36 × 36 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 26,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 30,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 18,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 25,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 18,
+    "y": -1.8,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 18,
+    "y": 37.8,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": -1.8,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 37.8,
+    "y": 18,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7.6,
+     12.9
+    ],
+    "b": [
+     11.6,
+     25.2
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     12.9,
+     26.3
+    ],
+    "b": [
+     21.2,
+     29.7
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     22.9,
+     29.6
+    ],
+    "b": [
+     27.4,
+     20.9
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     28.9,
+     20
+    ],
+    "b": [
+     36.8,
+     18.3
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

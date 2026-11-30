@@ -1,0 +1,197 @@
+{
+ "id": "LU-P159",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Filtrar pases con cuadros",
+ "formato": "3v3+3+2",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "11 jug.",
+ "espacio": "16 × 26 m",
+ "duracion": "15 min",
+ "series": "4 × 3 min con 1 min de pausa; cambian los 3 defensores en cada serie (propuesta).",
+ "objetivo": "Circular rápido con ayuda de los comodines y filtrar pases entre los cuadros, mientras los defensores aprenden a cerrar líneas y orientar la presión. Cómo explicarlo: «un jugador en cada cuadro, pases tensos y al comodín si no hay línea». Errores típicos: dos jugadores en el mismo cuadro, pases flojos, defensores que no cierran. Qué observar: cada jugador en su cuadro y la rapidez del pase.",
+ "montaje": "Rectángulo de 16 × 26 m con 6 cuadros. 3 amarillos y 3 rojos, uno por cuadro; 3 azules libres y 2 comodines en los fondos.",
+ "juego": "Amarillos y rojos se pasan el balón a 2 toques con los comodines, uno por cuadro; los azules roban. Si roban, los 3 que perdieron pasan a defender y los azules ocupan sus cuadros.",
+ "punto": "10 pases seguidos = 1 punto. Pase filtrado entre dos azules = 1 extra. Gana el primero en 4.",
+ "consigna": "Un jugador por cuadro y pase tenso.",
+ "variantes": {
+  "facil": "Defensores solo con 2 toques y 8 pases por punto.",
+  "dificil": "Un azul más (4) y 1 toque en los pases por el centro."
+ },
+ "adaptacion": "Infantil (12–13): campo de 18 × 28 m y 3 toques. Cadete (14–15): como en la ficha. Con 8 jugadores: 2v2+2+2 en 14 × 22 m.",
+ "fuente": {
+  "autor": "Level Up Coach",
+  "titulo_original": "JUEGO POSESIÓN 3vs3+3+2c - POSESIÓN - FILTRAR PASES",
+  "ref": "300-Ejercicios-base-de-datos-Level-Up-Coach.pdf · p.159"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Level Up Coach): 3 equipos de 3 + 2 comodines ofensivos; dos equipos en posesión (uno por cuadro) y el otro defiende; tras robo se intercambian las posiciones; 11 jugadores, 16 × 26 m. (propuesta): puntuación, 6 cuadros, series, variantes, adaptación y edad 12–15 años.",
+ "diagrama": {
+  "field": [
+   26,
+   16
+  ],
+  "extent": {
+   "xmin": -3.6,
+   "xmax": 29.6,
+   "ymin": -1.4,
+   "ymax": 17.4
+  },
+  "tag": "16 × 26 m",
+  "lines": [
+   [
+    [
+     0,
+     8
+    ],
+    [
+     26,
+     8
+    ],
+    "6 5"
+   ],
+   [
+    [
+     8.67,
+     0
+    ],
+    [
+     8.67,
+     16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     17.33,
+     0
+    ],
+    [
+     17.33,
+     16
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4.3,
+    "y": 4,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 4.3,
+    "y": 12,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 12,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 4,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 21.7,
+    "y": 4,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": 21.7,
+    "y": 12,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 8.7,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17.3,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": -1.8,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 27.8,
+    "y": 8,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4.3,
+     4.8
+    ],
+    "b": [
+     4.3,
+     11.2
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     5.1,
+     12
+    ],
+    "b": [
+     12.2,
+     12
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     13.8,
+     12
+    ],
+    "b": [
+     20.9,
+     12
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

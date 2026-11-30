@@ -1,0 +1,186 @@
+{
+ "id": "AX-E38",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Cambio de chip a lo ancho",
+ "formato": "5v5+1",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "11 jug.",
+ "espacio": "22 × 26 m",
+ "duracion": "15 min",
+ "series": "4 × 3 min con 1 min de pausa; el comodín cambia en cada serie (propuesta).",
+ "objetivo": "Mantener la amplitud con el balón y cambiar de chip en cuanto se pierde: de atacar a presionar sin dudar. Cómo explicarlo: «un jugador abierto en cada banda; si pierdes, los dos más cercanos presionan y los demás cierran». Errores típicos: bandas vacías, presionar todos a la vez, quedarse mirando la pérdida. Qué observar: la ocupación de las dos bandas y los 3 primeros segundos tras perder.",
+ "montaje": "Campo de 22 × 26 m con una banda de 4 m a cada lado. 5 amarillos contra 5 azules y 1 comodín en el fondo. Balón en un amarillo.",
+ "juego": "Los amarillos conservan con un jugador en cada banda. Al perder, los 2 más cercanos presionan 4 s y los demás se cierran. El comodín juega con quien tenga el balón.",
+ "punto": "5 pases con las 2 bandas ocupadas = 1 punto. Recuperar en 4 s = 1. Gana el primero en 6.",
+ "consigna": "Abiertos y, al perder, a presionar.",
+ "variantes": {
+  "facil": "Campo de 26 × 30 m y 6 segundos para recuperar.",
+  "dificil": "Campo de 20 × 24 m, 3 segundos para recuperar y el pase debe cambiar de banda."
+ },
+ "adaptacion": "Infantil (12–13): campo de 24 × 28 m y 6 segundos. Cadete (14–15): como en la ficha. Con 9 jugadores: 4v4+1.",
+ "fuente": {
+  "autor": "Alex Ortiz · Base de datos xlsm",
+  "titulo_original": "JDP Posesión Cambio Chip Amplitud",
+  "ref": "BASE-DATOS-EJERCICIOS-@ALEXORTIZ1987.xlsm · BASE DE DATOS!43"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (base de Alex Ortiz): solo título, objetivos (posesión y cambio de chip), 11 jugadores y espacio de 22 × 26 m. (propuesta): 5v5+1, bandas, reglas, puntuación, series, variantes, edad y dibujo esquemático.",
+ "diagrama": {
+  "field": [
+   26,
+   22
+  ],
+  "extent": {
+   "xmin": -3.6,
+   "xmax": 27.4,
+   "ymin": -1.4,
+   "ymax": 23.4
+  },
+  "tag": "22 × 26 m",
+  "lines": [
+   [
+    [
+     0,
+     4
+    ],
+    [
+     26,
+     4
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     18
+    ],
+    [
+     26,
+     18
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 3,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 19,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 11,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 14,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 6,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 10,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 16,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 17,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": -1.8,
+    "y": 11,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     20.8,
+     11.8
+    ],
+    "b": [
+     18.3,
+     18.3
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     17.2,
+     18.5
+    ],
+    "b": [
+     8.8,
+     14.7
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     7.8,
+     13.2
+    ],
+    "b": [
+     6.3,
+     3.9
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

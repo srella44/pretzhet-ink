@@ -1,0 +1,203 @@
+{
+ "id": "LU-P102",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "6v6+4, cuatro espacios",
+ "formato": "6v6+4",
+ "edad": "14–15 años",
+ "nivel": "Medio",
+ "jugadores": "16 jug.",
+ "espacio": "26 × 30 m",
+ "duracion": "16 min",
+ "series": "4 × 3 min con 1 min de pausa; los 4 comodines cambian en cada serie (propuesta).",
+ "objetivo": "Conectar zonas y ocupar bien el espacio: mantener la posesión con la superioridad que dan los comodines y usar a los laterales para moverse entre las zonas laterales. Cómo explicarlo: «los comodines no hablan entre sí; los laterales abren la salida». Errores típicos: laterales pegados a la línea, todos en una zona, comodín que sale de su zona. Qué observar: la amplitud y la profundidad tras recuperar.",
+ "montaje": "Campo de 26 × 30 m: centro de 14 m en 2 mitades y 2 carriles de 6 m. 6v6 (2 por mitad, 1 por carril) y 4 comodines fuera.",
+ "juego": "El equipo con balón conserva con los comodines, que no juegan entre sí ni salen de su zona. Solo los laterales pasan de un carril a otro. Tras robo, cambian.",
+ "punto": "14 pases o conectar las 4 zonas = 1 punto. Gana el primero en 3.",
+ "consigna": "Comodines fijos; laterales abiertos.",
+ "variantes": {
+  "facil": "Comodines a 3 contactos y 12 pases.",
+  "dificil": "Comodines a 1 contacto y 16 pases; conectar las 4 zonas en orden."
+ },
+ "adaptacion": "Cadete (14–15): como en la ficha. Infantil (12–13): campo de 28 × 32 m y 12 pases. Con 12 jugadores: 4v4+4 en 22 × 26 m.",
+ "fuente": {
+  "autor": "Level Up Coach",
+  "titulo_original": "JUEGO DE POSICIÓN 6vs6+4 - Cuatro Espacios (DFC - LAT / EXT - DLC)",
+  "ref": "300-Ejercicios-base-de-datos-Level-Up-Coach.pdf · p.102"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Level Up Coach): reglas completas (comodines no juegan entre sí ni salen de su zona, laterales/extremos se mueven entre zonas laterales, 14 pases o 4 zonas = 1 punto, cambio de roles tras robo; 16 jugadores, 26 × 30 m). (propuesta): reparto de las 4 zonas, puntuación a 3, series, variantes, adaptación y edad.",
+ "diagrama": {
+  "field": [
+   30,
+   26
+  ],
+  "extent": {
+   "xmin": -3.6,
+   "xmax": 33.6,
+   "ymin": -3.6,
+   "ymax": 29.6
+  },
+  "tag": "26 × 30 m",
+  "lines": [
+   [
+    [
+     0,
+     6
+    ],
+    [
+     30,
+     6
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     20
+    ],
+    [
+     30,
+     20
+    ],
+    "6 5"
+   ],
+   [
+    [
+     15,
+     6
+    ],
+    [
+     15,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 9,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 17,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 9,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 17,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 23,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 4.5,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 3,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": -1.8,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 31.8,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": -1.8,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": 27.8,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6.4,
+     9.8
+    ],
+    "b": [
+     9.6,
+     16.2
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     10.9,
+     17
+    ],
+    "b": [
+     24.1,
+     17
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     24.7,
+     17.9
+    ],
+    "b": [
+     20.3,
+     22.2
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

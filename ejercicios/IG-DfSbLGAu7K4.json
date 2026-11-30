@@ -1,0 +1,192 @@
+{
+ "id": "IG-DfSbLGAu7K4",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Rondo de seis sectores",
+ "formato": "6v3 por sectores",
+ "edad": "12–13 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug.",
+ "espacio": "24 × 16 m",
+ "duracion": "14 min",
+ "series": "4 × 3 min con 1 min de pausa; los 3 defensores cambian en cada serie (propuesta).",
+ "objetivo": "Circular con calidad en un rondo posicional (cada jugador ocupa su sector) y, tras un robo, defender en inferioridad: el ocupante del sector debe recuperar el balón y sacarlo. Cómo explicarlo: «cada uno en su sector, pases tensos; si roban, el dueño del sector recupera». Errores típicos: pases flojos, salir del sector, no ayudar al compañero. Qué observar: la fuerza del pase y la ayuda al compañero tras el robo.",
+ "montaje": "Rejilla de 24 × 16 m con 6 sectores de 8 m y miniportería de 3 m al lado. 1 amarillo por sector (no sale) y 3 azules libres.",
+ "juego": "Los amarillos se pasan el balón a 2 toques sin salir de su sector. 10 pases seguidos abren el tiro a la miniportería. Si un azul roba, los 3 juegan contra el amarillo de ese sector, que debe recuperarlo.",
+ "punto": "Gol tras 10 pases = 1 punto. 5 pases azules tras robo = 1. Gana el primero en 3.",
+ "consigna": "Cada uno en su sector y pases tensos.",
+ "variantes": {
+  "facil": "Seis amarillos a 3 toques y tiro tras 8 pases.",
+  "dificil": "1 toque en dos sectores y tiro tras 12 pases."
+ },
+ "adaptacion": "Alevín (10–11): sectores de 9 × 9 m y 3 toques. Infantil (12–13): como en la ficha. Cadete: 4 azules y 1 toque.",
+ "fuente": {
+  "autor": "@coachesviewsfootball · Instagram",
+  "titulo_original": "El robo encierra al poseedor en su sector",
+  "ref": "https://www.instagram.com/coachesviewsfootball/reel/DfSbLGAu7K4/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (reel): seis sectores, un poseedor en cada uno y tres defensores libres; 10 pases abren el tiro a minipuerta; tras robo, los tres juegan contra el ocupante del sector, que debe recuperar para sacar el balón. (propuesta): medidas, toques, puntuación, series, variantes, adaptación y edad.",
+ "diagrama": {
+  "field": [
+   24,
+   16
+  ],
+  "extent": {
+   "xmin": -1.4,
+   "xmax": 26.4,
+   "ymin": -1.4,
+   "ymax": 17.4
+  },
+  "tag": "24 × 16 m",
+  "goals": [
+   [
+    24,
+    8,
+    "R"
+   ]
+  ],
+  "lines": [
+   [
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     8
+    ],
+    [
+     24,
+     8
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 15.5,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 21.5,
+    "y": 8,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4.7,
+     4
+    ],
+    "b": [
+     11.3,
+     4
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     12,
+     4.7
+    ],
+    "b": [
+     12,
+     11.3
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     12.7,
+     12
+    ],
+    "b": [
+     19.3,
+     12
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

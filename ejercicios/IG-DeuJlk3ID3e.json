@@ -1,0 +1,184 @@
+{
+ "id": "IG-DeuJlk3ID3e",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Cuatro metas tras conservar",
+ "formato": "4v4+2",
+ "edad": "10–11 años",
+ "nivel": "Normal",
+ "jugadores": "10 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "14 min",
+ "series": "4 × 3 min con 1 min de pausa; los comodines cambian en cada serie (propuesta).",
+ "objetivo": "Conservar el balón con un objetivo (llegar al número de pases) y, al habilitarse las cuatro metas, atacar rápido la que quede libre. Cómo explicarlo: «cinco pases y se abren las cuatro porterías; mira cuál está libre». Errores típicos: pasar sin ritmo, disparar con prisa a la meta cerrada, comodines sin moverse. Qué observar: la velocidad del juego al abrirse las metas y la mirada antes del tiro.",
+ "montaje": "Cuadrado de 30 × 30 m con miniportería de 3 m en cada lado. 4 amarillos contra 4 azules y 2 comodines, uno por banda.",
+ "juego": "Amarillos y comodines juegan a 2 toques. Hasta 5 pases seguidos las metas están cerradas; al 5.º se abren las 4 y pueden tirar a cualquiera. Si pierden, la cuenta vuelve a 0.",
+ "punto": "Gol = 1 punto; 3 pases azules tras robo = 1. Gana el primero en 5.",
+ "consigna": "Cinco pases y se abren las cuatro metas.",
+ "variantes": {
+  "facil": "Solo 4 pases y comodines sin límite de toques.",
+  "dificil": "6 pases, comodines a 1 toque y gol válido solo tras cambio de lado."
+ },
+ "adaptacion": "Benjamín (8–9): 3v3+2 en 24 × 24 m y 4 pases. Alevín (10–11): como en la ficha. Infantil: 5v5+2 en 34 × 34 m.",
+ "fuente": {
+  "autor": "@misterelite_coach · Instagram",
+  "titulo_original": "Cuatro metas tras conservar",
+  "ref": "https://www.instagram.com/misterelite_coach/reel/DeuJlk3ID3e/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (reel): cuadrado de 30 × 30 m con una miniportería por lado; los comodines apoyan al poseedor; al llegar al número de pases se habilitan las cuatro metas; la pérdida reinicia la cuenta. (propuesta): 5 pases, puntuación, series, variantes, adaptación y edad.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -3.2,
+   "xmax": 33.2,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "30 × 30 m",
+  "goals": [
+   [
+    0,
+    15,
+    "L"
+   ],
+   [
+    30,
+    15,
+    "R"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 15,
+    "y": 0,
+    "lado": "T",
+    "ancho": 3,
+    "portero": false
+   },
+   {
+    "x": 15,
+    "y": 30,
+    "lado": "B",
+    "ancho": 3,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": 5,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": 25,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6.8,
+     7.1
+    ],
+    "b": [
+     23.2,
+     7.9
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     24,
+     8.9
+    ],
+    "b": [
+     24,
+     21.1
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     23.2,
+     22.1
+    ],
+    "b": [
+     6.8,
+     22.9
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}
