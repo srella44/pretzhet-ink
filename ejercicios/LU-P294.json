@@ -1,0 +1,193 @@
+{
+ "id": "LU-P294",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Salida con 4 comodines",
+ "formato": "5v5 + 4 comodines",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "14 jug.",
+ "espacio": "30 × 45 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min con 1 min de pausa; cambian los comodines y quién empieza con balón (propuesta).",
+ "objetivo": "Progresar con pases entre líneas hasta el comodín del fondo contrario y, al perder, reaccionar rápido para robar y volver a conectar. Cómo explicarlo: «sal limpio, mira al comodín lejano y apoya al que pasa». Errores típicos: pasar siempre al mismo compañero, quedarse todos en una línea, no cerrar el pase al comodín tras perder. Qué observar: pase entre líneas, apoyos y reacción tras pérdida.",
+ "montaje": "Campo de 45 × 30 m. 5 azules y 5 amarillos dentro. 4 comodines fuera: 1 en cada fondo y 1 en cada banda. Un comodín de fondo empieza con balón y juega con los azules.",
+ "juego": "Los azules progresan hasta conectar con el comodín del fondo contrario. Si pierden, los amarillos buscan al comodín inicial o al de su fondo. Los de banda no se pasan entre sí.",
+ "punto": "Conectar con el comodín lejano = 1 punto. Robar y conectar con el inicial = 1.",
+ "consigna": "Sal limpio y conecta con el comodín lejano.",
+ "variantes": {
+  "facil": "Comodines de banda sin límite de toques y 6 azules contra 4 amarillos al empezar.",
+  "dificil": "Máximo 2 toques y un solo comodín de banda por jugada."
+ },
+ "adaptacion": "Infantil (12–13): campo de 40 × 28 m. Cadete (14–15): 45 × 30 m y presión de los amarillos desde el inicio. Con 12 jugadores: 4v4 y 4 comodines.",
+ "fuente": {
+  "autor": "Level Up Coach",
+  "titulo_original": "JUEGO DE POSICIÓN - INICIO - PROGRESIÓN",
+  "ref": "300-Ejercicios-base-de-datos-Level-Up-Coach.pdf · p.294"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (Level Up Coach): 5v5 + 4 comodines exteriores, el comodín inicial se asocia con azul y busca el comodín lejano, tras la pérdida amarillo busca al comodín inicial o al de su vértice, los comodines laterales no conectan entre sí; 14 jugadores. (propuesta): medida 30 × 45 m leída de la tabla, colocación, puntuación, series, variantes, adaptación y edad 12–15 años.",
+ "diagrama": {
+  "field": [
+   45,
+   30
+  ],
+  "extent": {
+   "xmin": -3.2,
+   "xmax": 48.2,
+   "ymin": -2.92,
+   "ymax": 32.92
+  },
+  "tag": "45 × 30 m · 5v5 + 4 comodines",
+  "players": [
+   {
+    "r": "C",
+    "x": -1.8,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 46.8,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": -1.8,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": 31.8,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 24,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 22,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     -0.6,
+     15
+    ],
+    "b": [
+     5,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     6.6,
+     14.2
+    ],
+    "b": [
+     18.2,
+     10.4
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     19.8,
+     10
+    ],
+    "b": [
+     45.2,
+     15
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.62,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "lines": [
+   [
+    [
+     22.5,
+     0
+    ],
+    [
+     22.5,
+     30
+    ],
+    "6 5"
+   ]
+  ]
+ }
+}

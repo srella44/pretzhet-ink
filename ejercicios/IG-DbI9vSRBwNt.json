@@ -1,0 +1,160 @@
+{
+ "id": "IG-DbI9vSRBwNt",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Enlace por dentro y 4v2",
+ "formato": "2v1 → 4v2",
+ "edad": "12–13 años",
+ "nivel": "Medio",
+ "jugadores": "7 jug. + portero",
+ "espacio": "46 × 30 m",
+ "duracion": "14 min",
+ "series": "6 jugadas por grupo y 1 min de pausa; los grupos rotan (propuesta).",
+ "objetivo": "Salir de un 2 contra 1 enlazando con los atacantes adelantados y convertir la jugada en un 4 contra 2 hacia portería. Cómo explicarlo: «atrae al presionador y pasa por dentro; luego sube a apoyar». Errores típicos: pase sin ángulo, defensas que no suben, adelantados que se pegan a los rivales. Qué observar: pase de enlace y subida de los defensas.",
+ "montaje": "Campo de 46 × 30 m. Salida (16 m): 2 defensas azules con balón y 1 rojo presionador. Ataque: 2 azules adelantados, 2 rojos y portería con portero.",
+ "juego": "Los defensas azules eluden al presionador y enlazan con un adelantado. Tras el pase suben y atacan 4 contra 2 en 10 s como máximo. Si el presionador roba, tira a portería en 6 s.",
+ "punto": "Enlace con pase = 1 punto. Gol del 4v2 = 2. Gol rojo tras robo = 2.",
+ "consigna": "Enlaza por dentro y sube a apoyar.",
+ "variantes": {
+  "facil": "El presionador solo entra tras el primer pase.",
+  "dificil": "Un tercer rojo sale al medio al enlazar."
+ },
+ "adaptacion": "Alevín: 40 × 26 m. Infantil: 46 × 30 m. Cadete: añade un rojo y un azul.",
+ "fuente": {
+  "autor": "@edf.futebol (Instagram)",
+  "titulo_original": "Conectar al mediocampo bajo doble amenaza",
+  "ref": "https://www.instagram.com/edf.futebol/reel/DbI9vSRBwNt/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (descripción pública del autor): en el 2 contra 1 inicial la defensa busca enlazar con sus atacantes adelantados; si no roba, entra un segundo defensor con balón; el enlace da paso a un 4 contra 2 hacia portería. (propuesta): reparto de jugadores y zonas, tiempos, puntuación, series, variantes, adaptación y edad (la base decía 6–10 jugadores).",
+ "diagrama": {
+  "field": [
+   46,
+   30
+  ],
+  "extent": {
+   "xmin": -3.2,
+   "xmax": 49.2,
+   "ymin": -2.92,
+   "ymax": 32.92
+  },
+  "tag": "46 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 11,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 11,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 36,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 36,
+    "y": 23,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5.7,
+     10.4
+    ],
+    "b": [
+     23.4,
+     8.4
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     5.7,
+     20.4
+    ],
+    "b": [
+     18,
+     20.4
+    ],
+    "k": "run",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     24.6,
+     22
+    ],
+    "b": [
+     46,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.55,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "porterias": [
+   {
+    "x": 46,
+    "y": 15,
+    "lado": "R",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     30
+    ],
+    "6 5"
+   ]
+  ]
+ }
+}

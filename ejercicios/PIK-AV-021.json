@@ -1,0 +1,161 @@
+{
+ "id": "PIK-AV-021",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "3v2 y dos 1v1 de banda",
+ "formato": "3v2 → 2 × 1v1",
+ "edad": "12–13 años",
+ "nivel": "Normal",
+ "jugadores": "7 jug. + portero",
+ "espacio": "50 × 34 m",
+ "duracion": "14 min",
+ "series": "5 rondas por grupo y 1 min de pausa; rotan los papeles (propuesta).",
+ "objetivo": "Finalizar un 3 contra 2 y replegar al momento para defender dos 1 contra 1 simultáneos por las bandas. Cómo explicarlo: «tras tirar, vuelve a por el que te toca; cada uno tiene su carril». Errores típicos: dos defensores a por el mismo rival, balones sin controlar a la vez. Qué observar: reparto de marcas y seguridad con dos balones.",
+ "montaje": "Campo de 50 × 34 m. Derecha: portería con portero. Izquierda: 2 miniporterías de 3 m. 3 amarillos (centro y 2 exteriores) atacan a 2 azules. 2 rojos esperan con balón en las bandas.",
+ "juego": "Los amarillos atacan 3v2. Tras finalizar, los 2 rojos salen con balones hacia las miniporterías y los dos amarillos exteriores vuelven a defender su banda (1v1).",
+ "punto": "Gol del 3v2 = 1 punto. Gol rojo en miniportería = 1. Parada del 1v1 = 1.",
+ "consigna": "Tira, vuelve y cierra tu banda.",
+ "variantes": {
+  "facil": "Los rojos salen 2 s después.",
+  "dificil": "Los rojos salen de inmediato y 6 s para marcar."
+ },
+ "adaptacion": "Alevín (10–11): 44 × 30 m. Infantil (12–13): como en la ficha. Con 5 jugadores: un solo 1v1.",
+ "fuente": {
+  "autor": "Roger Crusells (YouTube)",
+  "titulo_original": "Oleada 3v2 y dos duelos 1v1 en banda",
+  "ref": "https://www.youtube.com/watch?v=hez774dKS_o"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (vídeo analizado, animación de 58 s): primero tres atacantes contra dos defensores y portero; tras la finalización, dos rivales de banda salen con sendos balones y los dos atacantes exteriores repliegan para defender 1v1 simultáneos; tres miniporterías al fondo. (propuesta): medidas, ubicación de las miniporterías y de la portería (dudas con la tercera), señal de salida, puntuación, series, variantes, adaptación y edad.",
+ "diagrama": {
+  "field": [
+   50,
+   34
+  ],
+  "extent": {
+   "xmin": -3.2,
+   "xmax": 53.2,
+   "ymin": -2.92,
+   "ymax": 36.92
+  },
+  "tag": "50 × 34 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 22,
+    "y": 17,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 38,
+    "y": 2,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 38,
+    "y": 32,
+    "f": 180,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     22,
+     17.8
+    ],
+    "b": [
+     22,
+     27.2
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     22.8,
+     28.4
+    ],
+    "b": [
+     50,
+     18.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.6,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     37.4,
+     2.4
+    ],
+    "b": [
+     6,
+     7
+    ],
+    "k": "cond",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "porterias": [
+   {
+    "x": 50,
+    "y": 17,
+    "lado": "R",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "goals": [
+   [
+    0,
+    7,
+    "L"
+   ],
+   [
+    0,
+    27,
+    "L"
+   ]
+  ]
+ }
+}

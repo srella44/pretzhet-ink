@@ -1,0 +1,167 @@
+{
+ "id": "PIK-AV-011",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "3v2 y tres duelos a la vez",
+ "formato": "3v2 → 2v1 + 1v1",
+ "edad": "12–13 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. + portero",
+ "espacio": "50 × 34 m",
+ "duracion": "16 min",
+ "series": "4 rondas por grupo y 1 min de pausa; rotan los papeles (propuesta).",
+ "objetivo": "Finalizar un 3v2 y reaccionar al instante a tres transiciones simultáneas: un 2v1 y un 1v1. Cómo explicarlo: «tras tu tiro, mira quién ataca y cierra la línea a la portería». Errores típicos: quedarse en el tiro, no repartir quién defiende. Qué observar: lectura rápida de roles y seguridad con varios balones.",
+ "montaje": "Campo de 50 × 34 m. Derecha: portería con portero. Izquierda: 2 miniporterías de 3 m. 3 amarillos atacan a 2 azules. 2 rojos con balón en las bandas y 1 amarillo extra en el centro.",
+ "juego": "Al acabar el 3v2, los 2 rojos atacan las miniporterías contra el amarillo que tiró (2v1). A la vez, el amarillo extra recibe del entrenador y juega 1v1 contra el portero.",
+ "punto": "Gol del 3v2 = 1 punto. Gol del 2v1 o del 1v1 = 1 cada uno.",
+ "consigna": "Tira, mira y cierra la línea.",
+ "variantes": {
+  "facil": "Los rojos salen 2 s después del tiro.",
+  "dificil": "Los rojos salen de inmediato y 8 s para marcar."
+ },
+ "adaptacion": "Infantil (12–13): como en la ficha. Cadete (14–15): 55 × 36 m. Con 6 jugadores: sin el amarillo extra.",
+ "fuente": {
+  "autor": "Precision Play Coaching (YouTube)",
+  "titulo_original": "3v2 y tres transiciones simultáneas",
+  "ref": "https://www.youtube.com/watch?v=qKuREEimM9E"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (descripción del creador; vídeo no observado en detalle): tras el 3v2 hacia portería, dos rivales de bandas inician 2v1 en minigoles mientras otro atacante recibe para 1v1 con el portero. (propuesta): medidas, colocación, quién defiende cada duelo, señal de salida, puntuación, series, variantes, adaptación y edad; complejidad alta, hay que explicarlo antes con un ensayo en lento.",
+ "diagrama": {
+  "field": [
+   50,
+   34
+  ],
+  "extent": {
+   "xmin": -3.2,
+   "xmax": 53.2,
+   "ymin": -2.92,
+   "ymax": 36.92
+  },
+  "tag": "50 × 34 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 20,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 24,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 30,
+    "y": 2,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 30,
+    "y": 32,
+    "f": 180,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     20.6,
+     9.6
+    ],
+    "b": [
+     26.4,
+     16.4
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     27.8,
+     17
+    ],
+    "b": [
+     50,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.55,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     29.4,
+     2.4
+    ],
+    "b": [
+     2,
+     8
+    ],
+    "k": "cond",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "porterias": [
+   {
+    "x": 50,
+    "y": 17,
+    "lado": "R",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "goals": [
+   [
+    0,
+    8,
+    "L"
+   ],
+   [
+    0,
+    26,
+    "L"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "id": "PIK-AV-013",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Salida en 3 zonas",
+ "formato": "5v4 · 3 zonas",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug.",
+ "espacio": "30 × 50 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min con 1 min de pausa; ataque y defensa se turnan (propuesta).",
+ "objetivo": "Atraer a los rivales en la primera zona para conectar con un receptor libre en la última, usando al pivote y al tercer hombre. Cómo explicarlo: «llama a la presión, suelta al libre y avanza». Errores típicos: pasar antes de que salga el rival, no mover al tercer hombre, receptor que se pega a su defensor. Qué observar: pase de atracción y tercer hombre.",
+ "montaje": "Campo de 50 × 30 m en 3 zonas. Inicio: 2 centrales y 1 pivote azules, 2 rojos presionan. Final: 2 receptores azules, 2 rojos y 2 miniporterías.",
+ "juego": "Un central saca. Los rojos de inicio presionan sin pasar a la zona media. Al atraerlos, el azul conecta con el pivote o con un receptor y sube un tercero. Si roban, los rojos tienen 8 s para tirar.",
+ "punto": "Llegar al receptor en 3 pases = 1 punto; gol azul = 2. Gol rojo en 8 s = 2.",
+ "consigna": "Atrae, suelta al libre y sube un tercero.",
+ "variantes": {
+  "facil": "Solo 1 rojo en la zona de inicio.",
+  "dificil": "Los rojos de inicio pueden pasar a la zona intermedia tras el primer pase."
+ },
+ "adaptacion": "Infantil (12–13): campo de 40 × 28 m. Cadete (14–15): 50 × 30 m. La propuesta original habla de fútbol 11: aquí está reducida a 9 jugadores.",
+ "fuente": {
+  "autor": "Coach Corner Tactics (YouTube)",
+  "titulo_original": "Salida de balón: atraer, progresar y conectar",
+  "ref": "https://www.youtube.com/watch?v=KU5Sl5ytXU4"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (descripción del creador; vídeo no observado en detalle): juego en tres zonas para atraer al rival en inicio e intermedia y conectar con receptores de la zona final, con amplitud y tercer hombre. (propuesta): medidas, nº de jugadores (reducido de fútbol 11 a 9), reglas de zona, puntuación, series, variantes, adaptación y edad.",
+ "diagrama": {
+  "field": [
+   50,
+   30
+  ],
+  "extent": {
+   "xmin": -3.2,
+   "xmax": 53.2,
+   "ymin": -2.92,
+   "ymax": 32.92
+  },
+  "tag": "50 × 30 m · 3 zonas",
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 44,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 44,
+    "y": 23,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 25,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 39,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 39,
+    "y": 19,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4.4,
+     10
+    ],
+    "b": [
+     4.4,
+     20
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     4.8,
+     20.4
+    ],
+    "b": [
+     20,
+     15.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     21.8,
+     14.6
+    ],
+    "b": [
+     43.2,
+     7.6
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.55,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "lines": [
+   [
+    [
+     17,
+     0
+    ],
+    [
+     17,
+     30
+    ],
+    "6 5"
+   ],
+   [
+    [
+     33,
+     0
+    ],
+    [
+     33,
+     30
+    ],
+    "6 5"
+   ]
+  ]
+ }
+}

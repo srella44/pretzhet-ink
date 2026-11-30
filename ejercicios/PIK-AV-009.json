@@ -1,0 +1,142 @@
+{
+ "id": "PIK-AV-009",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Oleadas 1v1, 2v1 y 3v2",
+ "formato": "1v1 → 2v1 → 3v2",
+ "edad": "10–13 años",
+ "nivel": "Fácil",
+ "jugadores": "6 jug. + 2 porteros",
+ "espacio": "50 × 28 m",
+ "duracion": "14 min",
+ "series": "5 rondas completas por grupo y 1 min de pausa; rotan los papeles (propuesta).",
+ "objetivo": "Pasar sin pausa de atacar a defender con un jugador más cada vez: 1v1, 2v1 y 3v2. Cómo explicarlo: «cuando acabas, vuelves; a cada oleada llega uno más». Errores típicos: no replegar tras tirar, defender al balón y no a la portería. Qué observar: velocidad al volver y comunicación entre los defensores.",
+ "montaje": "Campo de 50 × 28 m con portería y portero en cada fondo. 1 amarillo con balón en el medio izquierdo; 2 rojos en el medio derecho; 3 amarillos más, tras la portería izquierda.",
+ "juego": "El amarillo ataca la portería derecha (1v1 con portero). Al acabar, vuelve y defiende contra 2 rojos hacia la izquierda. Cuando acaban, estos defienden contra los 3 amarillos que salen: 3v2.",
+ "punto": "Gol = 1 punto. Defensor que roba y pasa el medio = 1.",
+ "consigna": "Acaba, vuelve y defiende la oleada.",
+ "variantes": {
+  "facil": "Los atacantes de cada oleada salen 2 s después.",
+  "dificil": "Cada oleada tiene 8 s para tirar."
+ },
+ "adaptacion": "Alevín: 40 × 24 m. Infantil: 50 × 28 m. Con 4 jugadores: solo 1v1 y 2v1.",
+ "fuente": {
+  "autor": "m777ax (YouTube)",
+  "titulo_original": "Oleadas continuas 1v1 → 2v1 → 3v2",
+  "ref": "https://www.youtube.com/watch?v=XcGsJzM8Yjo"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (vídeo analizado, 16 s): dos porterías enfrentadas; un jugador ataca al portero; luego defiende ante 2 rivales; estos defienden ante 3 nuevos atacantes. (propuesta): medidas, colocación, tiempos, puntuación, rotaciones, series, variantes, adaptación y edad (la continuidad posterior al 3v2 no se ve).",
+ "diagrama": {
+  "field": [
+   50,
+   28
+  ],
+  "extent": {
+   "xmin": -3.2,
+   "xmax": 53.2,
+   "ymin": -2.92,
+   "ymax": 30.92
+  },
+  "tag": "50 × 28 m · 2 porterías",
+  "players": [
+   {
+    "r": "A",
+    "x": 16,
+    "y": 14,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 32,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 32,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": -1.8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": -1.8,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     16.6,
+     14
+    ],
+    "b": [
+     32,
+     14
+    ],
+    "k": "cond",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     32.6,
+     14
+    ],
+    "b": [
+     50,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     12.6,
+     -1.2
+    ],
+    "b": [
+     20,
+     5
+    ],
+    "k": "run",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 14,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 50,
+    "y": 14,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}

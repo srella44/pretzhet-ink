@@ -1,0 +1,147 @@
+{
+ "id": "IG-De1H45ht9LA",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Remata y defiende dos metas",
+ "formato": "1v2 → 3v2",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "5 jug. + portero",
+ "espacio": "44 × 30 m",
+ "duracion": "15 min",
+ "series": "5 rondas por grupo y 1 min de pausa; rotan los papeles (propuesta).",
+ "objetivo": "Tras rematar, volver al instante a defender dos miniporterías en 1 contra 2, y después atacar en 3 contra 2 con los que entran. Cómo explicarlo: «tras tu remate, defiende primero la línea hacia la miniportería amenazada». Errores típicos: mirar el tiro, defender al balón y no a la portería. Qué observar: cierre de la línea y velocidad de reacción.",
+ "montaje": "Campo de 44 × 30 m. Izquierda: 2 miniporterías de 3 m separadas 10 m. Derecha: portería con portero. 1 atacante con balón, 2 rojos a 8 m de ella y 2 atacantes en la banda.",
+ "juego": "El atacante conduce y remata. Luego los 2 rojos reciben balón y atacan las miniporterías contra él. Al acabar, entran los 2 atacantes y atacan 3 contra 2 a la portería grande.",
+ "punto": "Gol azul = 1 punto. Gol rojo en miniportería = 1. Gol del 3v2 = 2.",
+ "consigna": "Remata y cierra la línea a la miniportería.",
+ "variantes": {
+  "facil": "Los rojos entran 2 s después.",
+  "dificil": "Máximo 6 s en el 1v2 y la entrada de los 3 es inmediata."
+ },
+ "adaptacion": "Alevín: 36 × 26 m. Infantil: 44 × 30 m. Con 4 jugadores: 1v1 y 2v1.",
+ "fuente": {
+  "autor": "@labofsoms (Instagram)",
+  "titulo_original": "El rematador defiende dos miniporterías",
+  "ref": "https://www.instagram.com/labofsoms/reel/De1H45ht9LA/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (descripción pública del autor): tras una conducción y un remate a portería grande, el primer atacante pasa a defender dos miniporterías frente a dos rivales; la siguiente incorporación genera un 3 contra 2 en dirección contraria; consigna: tras el remate, defender primero la línea a la miniportería amenazada. (propuesta): medidas, colocación, tiempos, puntuación, series, variantes, adaptación y edad.",
+ "diagrama": {
+  "field": [
+   44,
+   30
+  ],
+  "extent": {
+   "xmin": -3.2,
+   "xmax": 47.2,
+   "ymin": -2.92,
+   "ymax": 32.92
+  },
+  "tag": "44 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 34,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 34,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 27,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9.6,
+     15
+    ],
+    "b": [
+     24,
+     15
+    ],
+    "k": "cond",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     24.2,
+     15.4
+    ],
+    "b": [
+     44,
+     15
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.6,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     33.4,
+     8.6
+    ],
+    "b": [
+     5,
+     10
+    ],
+    "k": "cond",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "porterias": [
+   {
+    "x": 44,
+    "y": 15,
+    "lado": "R",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "goals": [
+   [
+    0,
+    10,
+    "L"
+   ],
+   [
+    0,
+    20,
+    "L"
+   ]
+  ]
+ }
+}

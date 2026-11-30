@@ -1,0 +1,148 @@
+{
+ "id": "PIK-AV-014",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "2v2 y defender la oleada",
+ "formato": "2v2 → 2v2",
+ "edad": "10–13 años",
+ "nivel": "Fácil",
+ "jugadores": "6 jug. + 2 porteros",
+ "espacio": "44 × 28 m",
+ "duracion": "12 min",
+ "series": "6 oleadas por pareja y 1 min de pausa; las parejas cambian cada serie (propuesta).",
+ "objetivo": "Atacar en 2 contra 2 y, nada más acabar, volver a defender la entrada de una pareja nueva. Cómo explicarlo: «cuando termines, tu portería ya está en peligro». Errores típicos: quedarse mirando el tiro, defender separados. Qué observar: rapidez del repliegue y ayuda entre los dos defensores.",
+ "montaje": "Campo de 44 × 28 m con portería y portero en cada fondo. Pareja amarilla con balón en el medio, pareja azul que defiende y pareja roja junto a la portería izquierda.",
+ "juego": "Los amarillos atacan 2v2 hacia la derecha. Al acabar, vuelven y defienden a los rojos, que entran con balón del portero. Los azules esperan su turno como nueva pareja.",
+ "punto": "Gol = 1 punto. Defender sin recibir gol = 1. Gana la pareja con más puntos.",
+ "consigna": "Acaba y vuelve a defender ya.",
+ "variantes": {
+  "facil": "La pareja nueva entra 2 s después.",
+  "dificil": "La pareja nueva entra a la vez y tiene 8 s."
+ },
+ "adaptacion": "Alevín: 36 × 24 m. Infantil: 44 × 28 m. Con 4 jugadores: sin la pareja de espera.",
+ "fuente": {
+  "autor": "Precision Play Coaching (YouTube)",
+  "titulo_original": "2v2: atacar, replegar y defender oleada nueva",
+  "ref": "https://www.youtube.com/watch?v=uBrNR51u3ec"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (descripción del creador; vídeo no observado): una pareja ataca en 2v2 y al finalizar debe defender una oleada de una nueva pareja contra la portería opuesta. (propuesta): medidas, rotación de parejas, tiempos, puntuación, series, variantes, adaptación y edad; comprobar que no esperen demasiados jugadores. Se parece a PIK-AV-009 (1v1 → 3v2).",
+ "diagrama": {
+  "field": [
+   44,
+   28
+  ],
+  "extent": {
+   "xmin": -3.2,
+   "xmax": 47.2,
+   "ymin": -2.92,
+   "ymax": 30.92
+  },
+  "tag": "44 × 28 m · 2 porterías",
+  "players": [
+   {
+    "r": "A",
+    "x": 13,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 4,
+    "y": -1.8,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 11,
+    "y": -1.8,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     13.6,
+     9.6
+    ],
+    "b": [
+     13.4,
+     18.4
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     19
+    ],
+    "b": [
+     44,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.6,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     11.6,
+     -1.2
+    ],
+    "b": [
+     16,
+     3
+    ],
+    "k": "run",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 14,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 44,
+    "y": 14,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}

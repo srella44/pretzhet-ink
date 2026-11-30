@@ -1,0 +1,208 @@
+{
+ "id": "AF20-012",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Pase largo y 5v3 en zona",
+ "formato": "4v1 → 5v3",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "13 jug. + 2 porteros",
+ "espacio": "60 × 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min con 1 min de pausa (propuesta).",
+ "objetivo": "Salir bajo presión con un pase largo al delantero y, desde ahí, atacar en superioridad 5 contra 3 con los comodines cercanos. Cómo explicarlo: «juega con el central, aguanta la presión y busca al punta». Errores típicos: pase flotado sin ángulo, comodines que no llegan, delantero sin controlar de espaldas. Qué observar: calidad del pase y salto de los comodines.",
+ "montaje": "Campo de 60 × 30 m con portería y portero en cada fondo. Izquierda: 3 defensas azules y 1 rojo presionador. Derecha: el delantero azul, 4 comodines y 3 defensores rojos.",
+ "juego": "El portero saca a un defensa, que bajo presión pasa al delantero de la otra zona. Si lo controla, atacan 5 contra 3 con los comodines en 12 s como máximo. Si no llega, se repite.",
+ "punto": "Pase al delantero controlado = 1 punto. Gol del 5v3 = 2. Gol rojo tras robo = 2.",
+ "consigna": "Aguanta la presión y busca al punta.",
+ "variantes": {
+  "facil": "El rojo presionador entra tras el primer pase.",
+  "dificil": "Los 3 defensores rojos pueden salir a presionar al delantero."
+ },
+ "adaptacion": "Infantil (12–13): campo de 50 × 28 m. Cadete (14–15): 60 × 30 m. Con 10 jugadores: 3 comodines y 2 defensores.",
+ "fuente": {
+  "autor": "AFOPRO · 20 ejercicios de contraataque en espacio reducido",
+  "titulo_original": "JUEGO INTERIOR Y TRANSICIÓN 5x3",
+  "ref": "20-ejercicios-de-contraataque-en-espacio-reducido.pdf · p. 14"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado a unos 300 caracteres, sin ver el dibujo): el portero inicia con uno de sus 3 defensas, que bajo la presión de 1 atacante deben enviar un pase al delantero de la otra zona; si lo recibe, junto a los 4 comodines cercanos hace una transición ofensiva contra 3 defensores. (propuesta): medidas, tiempo máximo, puntuación, series, variantes, adaptación, edad y nº de jugadores (la base proponía 8).",
+ "diagrama": {
+  "field": [
+   60,
+   30
+  ],
+  "extent": {
+   "xmin": -3.2,
+   "xmax": 63.2,
+   "ymin": -2.92,
+   "ymax": 32.92
+  },
+  "tag": "60 × 30 m · 2 zonas",
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 15,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 39,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 39,
+    "y": 26,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 46,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 46,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 55,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 55,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 52,
+    "y": 15,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7.7,
+     9.7
+    ],
+    "b": [
+     35.2,
+     14.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.45,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     36.6,
+     14
+    ],
+    "b": [
+     38.6,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     39.8,
+     4.4
+    ],
+    "b": [
+     59,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.6,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 15,
+    "lado": "L",
+    "ancho": 8,
+    "portero": true
+   },
+   {
+    "x": 60,
+    "y": 15,
+    "lado": "R",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     27,
+     0
+    ],
+    [
+     27,
+     30
+    ],
+    "6 5"
+   ],
+   [
+    [
+     33,
+     0
+    ],
+    [
+     33,
+     30
+    ],
+    "6 5"
+   ]
+  ]
+ }
+}

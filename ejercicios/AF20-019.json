@@ -1,0 +1,173 @@
+{
+ "id": "AF20-019",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Salida bajo presión y 3v2",
+ "formato": "2v1 → 3v2",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug. + 2 porteros",
+ "espacio": "56 × 30 m",
+ "duracion": "14 min",
+ "series": "5 salidas por equipo y 1 min de pausa; se rotan las posiciones (propuesta).",
+ "objetivo": "Salir con 2 defensas ante 1 presionador, buscar al delantero de la otra zona y, cuando contacta con el balón, atacar 3 contra 2 con los dos laterales. Cómo explicarlo: «sal y juega al punta; los laterales arrancan cuando toca». Errores típicos: laterales que salen antes, pase sin que el punta se ofrezca. Qué observar: sincronía del pase y la salida.",
+ "montaje": "Campo de 56 × 30 m con portería y portero en cada fondo. Izquierda: 2 defensas amarillos y 1 presionador azul. Derecha: el punta amarillo y 2 centrales azules. 2 laterales amarillos, uno por banda.",
+ "juego": "El portero saca a un defensa, que busca al punta. Cuando el punta toca el balón, los 2 laterales entran y atacan 3 contra 2 a los centrales, en 10 s como máximo.",
+ "punto": "Pase al punta = 1 punto. Gol del 3v2 = 2. Robo azul y cruce del medio = 1.",
+ "consigna": "Sal, busca al punta y arranca cuando toque.",
+ "variantes": {
+  "facil": "Sin presionador en la salida.",
+  "dificil": "Los centrales pueden salir a presionar al punta."
+ },
+ "adaptacion": "Alevín: 46 × 26 m. Infantil: 56 × 30 m. Con 6 jugadores: un solo central y 2v1 final.",
+ "fuente": {
+  "autor": "AFOPRO · 20 ejercicios de contraataque en espacio reducido",
+  "titulo_original": "SALIDA DE PRESIÓN 2x1 Y TRANSICIÓN 3x2",
+  "ref": "20-ejercicios-de-contraataque-en-espacio-reducido.pdf · p. 21"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado a unos 300 caracteres, sin ver el dibujo): el portero inicia con uno de sus 2 defensores, que busca al delantero de la otra zona; 2 compañeros de banda salen al ataque cuando el punta toca el balón y empieza un 3x2 contra los 2 centrales. (propuesta): medidas, presionador, tiempo máximo, puntuación, series, variantes, adaptación, edad y nº de jugadores (la base proponía 3).",
+ "diagrama": {
+  "field": [
+   56,
+   30
+  ],
+  "extent": {
+   "xmin": -3.2,
+   "xmax": 59.2,
+   "ymin": -2.92,
+   "ymax": 32.92
+  },
+  "tag": "56 × 30 m · 2 zonas",
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 38,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 46,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 46,
+    "y": 20,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7.6,
+     9.8
+    ],
+    "b": [
+     37.4,
+     14.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.45,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     30.4,
+     2.6
+    ],
+    "b": [
+     41,
+     8
+    ],
+    "k": "run",
+    "side": 1,
+    "nt": 0.55,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     38.8,
+     15.4
+    ],
+    "b": [
+     44,
+     19
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 15,
+    "lado": "L",
+    "ancho": 8,
+    "portero": true
+   },
+   {
+    "x": 56,
+    "y": 15,
+    "lado": "R",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     30
+    ],
+    "6 5"
+   ]
+  ]
+ }
+}
