@@ -1,0 +1,166 @@
+{
+ "id": "TLC-0700",
+ "bloque": "Técnica y duelos",
+ "titulo": "Comodines y pase interior",
+ "formato": "5v5 + 2 comodines",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug. + 2 comodines",
+ "espacio": "25 × 25 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min, 1 min de pausa (propuesta).",
+ "objetivo": "Tomar decisiones con posesión: usar a los comodines de apoyo, jugar por dentro y llegar a puerta con paciencia.",
+ "montaje": "Cuadrado de 25 × 25 m con 4 miniporterías en las esquinas y un comodín fijo (el «portero») en cada fondo. Dos equipos de 5.",
+ "juego": "El equipo con balón conecta con un comodín, hace al menos un pase interior y conecta con el otro. Solo entonces marca en cualquier miniportería. Los comodines tocan máximo 2 veces. Si pierde el balón, ataca el rival.",
+ "punto": "Gol tras ambos comodines = 2. Meta: 8.",
+ "consigna": "Conecta los dos apoyos y juega por dentro.",
+ "variantes": {
+  "facil": "Un solo comodín y sin condición de pase interior (propuesta).",
+  "dificil": "Comodines a un toque y gol solo tras 2 pases interiores (propuesta)."
+ },
+ "adaptacion": "Fuente: 18+ (los comodines son porteros). En 12–13 años, 4v4 y 20 × 20 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (england national team)",
+  "titulo_original": "GARETH SOUTHGATE ALCANZAR ZONAS INTERIORES",
+  "ref": "toplidercoach.com/gareth-southgate-alcanzar-zonas-interiores/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 5v5/6v6 con 2 porteros de apoyo, 4 miniporterías y pase interior obligatorio; medidas de los cuadrados, límite de toques y puntos son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   14
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 33.5,
+   "ymin": -1.8,
+   "ymax": 15.8
+  },
+  "tag": "25 × 25 m (esquema)",
+  "goals": [
+   [
+    0,
+    2.5,
+    "L"
+   ],
+   [
+    0,
+    11.5,
+    "L"
+   ],
+   [
+    30,
+    2.5,
+    "R"
+   ],
+   [
+    30,
+    11.5,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 2.5,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 27.5,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 3.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 10.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 3.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 11,
+    "y": 6.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 11.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     3.5
+    ],
+    "b": [
+     2.5,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     2.5,
+     7
+    ],
+    "b": [
+     14,
+     10.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     10.5
+    ],
+    "b": [
+     27.5,
+     7
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

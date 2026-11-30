@@ -1,0 +1,171 @@
+{
+ "id": "TLC-0696",
+ "bloque": "Finalización",
+ "titulo": "Tres grupos de finalización",
+ "formato": "3 grupos + portero",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "9 jug. + 1 portero",
+ "espacio": "34 × 26 m",
+ "duracion": "14 min",
+ "series": "5 vueltas completas por grupo, 1 min de pausa (propuesta).",
+ "objetivo": "Automatizar tres formas de llegar a rematar: pared interior, giro circular del delantero y centro lateral con cruce de rematadores.",
+ "montaje": "Medio campo de 34 × 26 m con portería y portero. Tres grupos de 3: uno en el centro, uno arriba y uno en banda abajo, cada uno con balones.",
+ "juego": "Grupo 1: el delantero devuelve de cara, gira en círculo y remata. El rematador pasa al grupo 2 (pared y tiro). Luego al grupo 3: abre a banda y recibe un centro con otro compañero; ambos cruzan. Rotan tras cada tiro.",
+ "punto": "Gol = 2; tiro entre palos = 1. Gol con centro cruzado = 3.",
+ "consigna": "Cruza el recorrido y llega con ritmo.",
+ "variantes": {
+  "facil": "Centros rasos y sin portero en los dos primeros grupos (propuesta).",
+  "dificil": "Todo a un toque y 6 s para completar los tres grupos (propuesta)."
+ },
+ "adaptacion": "Fuente: 16+. En 12–13 años, un solo grupo por serie (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester city)",
+  "titulo_original": "GUARDIOLA FINALIZACIÓN 3 GRUPOS",
+  "ref": "toplidercoach.com/guardiola-finalizacion-3-grupos/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da los tres tipos de acción y la rotación grupo a grupo; medidas, puntuación y series son propuesta (propuesta). Diagrama del grupo 1 con los otros dos esbozados.",
+ "diagrama": {
+  "field": [
+   36,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -2.2,
+   "ymax": 18.2
+  },
+  "tag": "34 × 26 m (esquema)",
+  "porterias": [
+   {
+    "x": 36,
+    "y": 8,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 11,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 11,
+    "y": 14.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": 14.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     8
+    ],
+    "b": [
+     17,
+     8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     17,
+     8
+    ],
+    "b": [
+     8,
+     11.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     17,
+     8
+    ],
+    "b": [
+     27,
+     12
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 12,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     8,
+     11.5
+    ],
+    "b": [
+     27,
+     12.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    16.5,
+    -1.1,
+    "GRUPO 2 · PARED",
+    "middle"
+   ],
+   [
+    16.5,
+    17.2,
+    "GRUPO 3 · CENTRO",
+    "middle"
+   ]
+  ]
+ }
+}

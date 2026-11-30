@@ -1,0 +1,153 @@
+{
+ "id": "TLC-0715",
+ "bloque": "Finalización",
+ "titulo": "Tres balones y remate",
+ "formato": "3 balones y portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. + 1 portero",
+ "espacio": "28 × 22 m",
+ "duracion": "12 min",
+ "series": "5 series de 2 min, 1 min de pausa (propuesta).",
+ "objetivo": "Concentrarse en el orden de cada acción: tiro tras pase, remate de centro y balones que se activan uno tras otro.",
+ "montaje": "Medio campo reducido con portería y portero. Posiciones: pasador, tirador, lateral y rematador, más una reserva. Tres balones.",
+ "juego": "El pasador da pase raso al tirador, que chuta a un toque. Al salir el balón, el lateral centra al rematador, que llega a un toque. El de reserva sirve el tercer balón al siguiente tirador. Rotan en cadena.",
+ "punto": "Gol de tiro = 2; gol de centro = 3.",
+ "consigna": "Mira el orden y remata colocado.",
+ "variantes": {
+  "facil": "Un solo balón por secuencia (propuesta).",
+  "dificil": "Tiro y remate a un toque y un balón extra a los 30 s (propuesta)."
+ },
+ "adaptacion": "Fuente: 18+. En 12–13 años, solo dos balones y centros desde 10 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (valencia cf)",
+  "titulo_original": "GATTUSO FINALIZACIÓN",
+  "ref": "toplidercoach.com/gattuso-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da tres balones, tiro directo tras pase y remate tras centro con rotación; reparto de roles, puntuación y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   32,
+   14
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 34,
+   "ymin": -1.8,
+   "ymax": 15.8
+  },
+  "tag": "28 × 22 m (esquema)",
+  "porterias": [
+   {
+    "x": 32,
+    "y": 7,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 11.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     11.5
+    ],
+    "b": [
+     14,
+     11
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     10.5
+    ],
+    "b": [
+     32,
+     8.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 4,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     8,
+     2
+    ],
+    "b": [
+     22,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     23,
+     6
+    ],
+    "b": [
+     32,
+     6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 4,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

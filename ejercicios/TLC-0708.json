@@ -1,0 +1,160 @@
+{
+ "id": "TLC-0708",
+ "bloque": "Finalización",
+ "titulo": "Circuito físico-técnico",
+ "formato": "6 postas + portero",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug. + 1 portero",
+ "espacio": "40 × 30 m",
+ "duracion": "14 min",
+ "series": "4 vueltas por perfil, 1 min de pausa (propuesta).",
+ "objetivo": "Encadenar un esfuerzo físico, un control con pase, un centro y un remate a puerta, con ambos perfiles.",
+ "montaje": "Circuito de 40 × 30 m con portería y portero: tres postas por perfil (slalom de picas, control y pase, centro y remate). Balones en cada posta.",
+ "juego": "El jugador hace el slalom a tope, pasa al compañero de la posta 2 y sigue a banda. Allí recibe y centra para el rematador de la posta 3. Todos rotan una posta por pasada; los dos perfiles trabajan a la vez.",
+ "punto": "Gol = 2; entre palos = 1. Meta: 10 por perfil.",
+ "consigna": "Sprint, controla orientado y centra tenso.",
+ "variantes": {
+  "facil": "Slalom de 3 picas y centro raso (propuesta).",
+  "dificil": "Pase a un toque y remate de primeras tras centro (propuesta)."
+ },
+ "adaptacion": "Fuente: 18+. En 12–13 años, slalom corto y balón ligero en el centro (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern munich)",
+  "titulo_original": "NAGELSMANN FINALIZACIÓN FÍSICO TÉCNICO",
+  "ref": "toplidercoach.com/nagelsmann-finalizacion-fisico-tecnico/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 6 postas (3 por perfil), esfuerzo previo, control, pase, centro y remate con rotación; medidas, nº de picas, puntuación y series son propuesta (propuesta). Diagrama de un solo perfil.",
+ "diagrama": {
+  "field": [
+   40,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -1.8,
+   "ymax": 17.8
+  },
+  "tag": "40 × 30 m (esquema)",
+  "porterias": [
+   {
+    "x": 40,
+    "y": 8,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    6,
+    14
+   ],
+   [
+    9,
+    11.5
+   ],
+   [
+    12,
+    14
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 14,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     13
+    ],
+    "b": [
+     15,
+     13
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 12,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     15,
+     12.5
+    ],
+    "b": [
+     19,
+     9
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     19,
+     9
+    ],
+    "b": [
+     28,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     29,
+     14
+    ],
+    "b": [
+     33,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

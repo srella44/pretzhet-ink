@@ -1,0 +1,138 @@
+{
+ "id": "TLC-0686",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Paredes con conducción",
+ "formato": "4 jug. en cuadrado",
+ "edad": "10–14 años",
+ "nivel": "Fácil",
+ "jugadores": "4 jug.",
+ "espacio": "14 × 14 m",
+ "duracion": "10 min",
+ "series": "4 series de 2 min, 30 s de pausa (propuesta).",
+ "objetivo": "Afinar el momento exacto de la pared (ni antes ni después de la devolución) y conducir con la cabeza levantada.",
+ "montaje": "Cuadrado de 14 m con un jugador y un cono en cada esquina. El jugador 1 tiene el balón; hay otro de reserva.",
+ "juego": "El 1 conduce 5 m hacia el 2, le pasa y sigue corriendo: el 2 le devuelve de primeras (pared) y el 1 acelera hasta la esquina del 2. Cada uno avanza a la esquina siguiente, en sentido horario. Si falla, empieza el siguiente.",
+ "punto": "Sin puntos: reto de 12 paredes seguidas sin fallo.",
+ "consigna": "Pasa, corre y recibe en carrera.",
+ "variantes": {
+  "facil": "Paredes a dos toques y esquinas a 10 m (propuesta).",
+  "dificil": "Pared a un toque y cambio de ritmo tras recibir; alterna interior y exterior (propuesta)."
+ },
+ "adaptacion": "Fuente: 18+. Se propone 10–14 años; en 10–11 años, distancias de 10 m y sin límite de toques (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real sociedad)",
+  "titulo_original": "IMANOL ALGUACIL, RUEDA DE PASES CON PAREDES",
+  "ref": "toplidercoach.com/imanol-alguacil-rueda-de-pases-con-paredes/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da triángulo con conducción previa, paredes de varios tipos y rotación; el cuadrado de 4, medidas, series y reto de 12 paredes son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   24,
+   13
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 26,
+   "ymin": -1.8,
+   "ymax": 14.8
+  },
+  "tag": "cuadrado 14 m",
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    24,
+    0
+   ],
+   [
+    24,
+    13
+   ],
+   [
+    0,
+    13
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 2,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 11,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     2
+    ],
+    "b": [
+     10,
+     2
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 12,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     2.2
+    ],
+    "b": [
+     22,
+     2.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 14,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     3.4
+    ],
+    "b": [
+     14,
+     4.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 14,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

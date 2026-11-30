@@ -1,0 +1,180 @@
+{
+ "id": "TLC-0733",
+ "bloque": "Superioridades",
+ "titulo": "Presión de 5v2 a 5v5",
+ "formato": "5v5 en espacios crecientes",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug.",
+ "espacio": "40 × 16 m",
+ "duracion": "14 min",
+ "series": "4 series (2 de ida y 2 de vuelta), 1 min de pausa (propuesta).",
+ "objetivo": "Jugar bien la superioridad que cambia: aprovechar 5v2, ajustarse a 5v3 y 5v4 y competir en 5v5.",
+ "montaje": "Dos zonas: 14 × 16 m para el 5v2 y 26 × 16 m para el resto. Dos equipos de 5. Empieza el A con 5 contra 2 del B; los otros 3 del B esperan en la zona grande.",
+ "juego": "Si el B roba o el balón sale, A pasa a la zona grande y entra un defensor más: 5v3, 5v4, 5v5. Con el 5v5 cambian los roles y el B ataca el camino inverso: 5v4, 5v3, 5v2. Sin pausa entre zonas.",
+ "punto": "8 pases seguidos = 1 punto; robo = 1 punto.",
+ "consigna": "Entiende el contexto y ajusta distancias.",
+ "variantes": {
+  "facil": "Empieza en 5v3 y avanza hasta 5v5 (propuesta).",
+  "dificil": "Máximo 2 toques y pase por detrás de la línea defensiva (propuesta)."
+ },
+ "adaptacion": "Fuente: 18+. En 12–13 años, 4 jugadores por equipo y 30 × 14 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (celta de vigo)",
+  "titulo_original": "COUDET PRESIÓN de 5X5 a 5×2",
+  "ref": "toplidercoach.com/coudet-presion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da progresión 5v2, 5v3, 5v4 y 5v5 en espacios mayores con cambio de roles y vuelta; medidas de las dos zonas, puntuación y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -1.8,
+   "ymax": 17.8
+  },
+  "tag": "40 × 16 m",
+  "lines": [
+   [
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     16
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 5.2,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 3,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 13,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 8,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7,
+     8
+    ],
+    "b": [
+     12,
+     2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     2
+    ],
+    "b": [
+     12,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     8
+    ],
+    "b": [
+     28,
+     8
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    27,
+    -1,
+    "5v3 → 5v4 → 5v5",
+    "middle"
+   ]
+  ]
+ }
+}

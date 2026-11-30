@@ -1,0 +1,162 @@
+{
+ "id": "TLC-0723",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Juego de posición 4v4+3",
+ "formato": "4v4 + 3 comodines",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "11 jug. + 2 porteros",
+ "espacio": "40 × 33 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min, 1 min de pausa (propuesta).",
+ "objetivo": "Aprovechar la superioridad interior con movilidad, pocos toques y finalización, y defender a la contra de forma organizada.",
+ "montaje": "Campo de 40 × 33 m con portería y portero en cada fondo. Dos equipos de 4 y 3 comodines que siempre juegan con quien tiene el balón: dos en bandas y uno junto a la portería.",
+ "juego": "El equipo con balón juega 7v4: mantiene la posesión y busca el tiro. Los comodines tocan máximo 2 veces. Los defensores cierran líneas y temporizan. Al robar, pasan a atacar y los comodines cambian de bando.",
+ "punto": "Gol = 2; gol en menos de 10 s tras robar = 3.",
+ "consigna": "Moviliza la superioridad y remata rápido.",
+ "variantes": {
+  "facil": "Un comodín menos y sin límite de toques (propuesta).",
+  "dificil": "Comodines a un toque y defensores con 1 jugador más (propuesta)."
+ },
+ "adaptacion": "Fuente: 18+. En 12–13 años, 5v5 + 2 comodines en 35 × 28 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester united)",
+  "titulo_original": "ERIK TEN HAG JUEGO DE POSICIÓN 4X4+3",
+  "ref": "toplidercoach.com/erik-ten-hag-juego-de-posicion-4x43/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 4v4 + 3 comodines con superioridad interior y finalización continua; medidas, puntuación, series y cambio de comodines son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   18
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -1.8,
+   "ymax": 19.8
+  },
+  "tag": "40 × 33 m (esquema)",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 9,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 40,
+    "y": 9,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 13,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 15.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 1.2,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 16.8,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 36,
+    "y": 9,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     22,
+     6
+    ],
+    "b": [
+     36,
+     9
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     36,
+     9
+    ],
+    "b": [
+     22,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

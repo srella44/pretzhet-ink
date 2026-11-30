@@ -1,0 +1,145 @@
+{
+ "id": "TLC-0694",
+ "bloque": "Finalización",
+ "titulo": "Rueda de pases y remate",
+ "formato": "5 + 1 y portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. + 1 portero",
+ "espacio": "30 × 24 m",
+ "duracion": "12 min",
+ "series": "4 series de 2 min por posición, 1 min de pausa (propuesta).",
+ "objetivo": "Combinar pases rápidos y control orientado para llegar a un remate limpio, cambiando el tipo de pase de activación.",
+ "montaje": "Medio campo reducido de 30 × 24 m con portería grande y portero. Rematador en la frontal, cuatro jugadores formando la cadena de pases y balones en reserva.",
+ "juego": "El 1 pasa al 2, que toca para el 3. El 3 activa al rematador (pase al pie, al espacio o descarga corta) y este remata a un toque o tras controlar. Tras cada remate rotan una posición en sentido horario; el sexto espera y entra.",
+ "punto": "Gol = 2; remate entre palos = 1. Meta: 10 puntos en total.",
+ "consigna": "Pase fuerte y raso, y remata orientado.",
+ "variantes": {
+  "facil": "Remate tras control y sin límite de toques (propuesta).",
+  "dificil": "Pase de activación solo al espacio y remate a un toque (propuesta)."
+ },
+ "adaptacion": "Fuente: 16+. En 12–13 años, pases a 8 m y remate desde 14 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real madrid)",
+  "titulo_original": "ANCELOTTI RUEDA DE PASES CON FINALIZACIÓN",
+  "ref": "toplidercoach.com/ancelotti-rueda-de-pases-con-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da cadena de pases, remate frontal sin oposición y rotación; la posición exacta de cada jugador, puntuación y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   14
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -1.8,
+   "ymax": 15.8
+  },
+  "tag": "30 × 24 m (esquema)",
+  "porterias": [
+   {
+    "x": 36,
+    "y": 7,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 10,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     2
+    ],
+    "b": [
+     3,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     3,
+     12
+    ],
+    "b": [
+     13,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     13,
+     7
+    ],
+    "b": [
+     24,
+     9.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     25,
+     10
+    ],
+    "b": [
+     36,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 4,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "TLC-0698",
+ "bloque": "Finalización",
+ "titulo": "Tríos con desdoble y centro",
+ "formato": "2 tríos y portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6–8 jug. + 1 portero",
+ "espacio": "32 × 24 m",
+ "duracion": "12 min",
+ "series": "6 series de 1 min 30 s por perfil, 45 s de pausa (propuesta).",
+ "objetivo": "Sincronizar desdoblamiento, centro y llegada al primer y segundo palo en ataques por banda.",
+ "montaje": "Medio campo reducido de 32 × 24 m con portería y portero. Un trío en cada banda (derecha e izquierda) con balones y conos que marcan el carril.",
+ "juego": "Trabajan por una banda y luego por la otra. El 1 toca con el 2 y este pasa al espacio. El 2 desdobla por fuera y recibe en carrera; los otros dos cruzan: uno ataca el primer palo y otro el punto de penalti. El 2 centra tenso. Rotan roles.",
+ "punto": "Gol = 2; remate entre palos = 1. Gol de primeras = 3.",
+ "consigna": "Desdobla, centra tenso y llega cruzado.",
+ "variantes": {
+  "facil": "Sin portero y centro raso (propuesta).",
+  "dificil": "Con un defensa pasivo y máximo 6 s por ataque (propuesta)."
+ },
+ "adaptacion": "Fuente: 18+. En 12–13 años, sin desdoble y centro desde 12 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (cardiff city)",
+  "titulo_original": "STEVE MORISON FINALIZACIÓN TRIOS",
+  "ref": "toplidercoach.com/steve-morison-finalizacion-trios/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da combinación, desdoblamiento, giro cruzado y centro; reparto, medidas, puntos y series son propuesta (propuesta). Diagrama de un trío; el otro trío espera en la banda contraria.",
+ "diagrama": {
+  "field": [
+   36,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -1.8,
+   "ymax": 17.8
+  },
+  "tag": "32 × 24 m (esquema)",
+  "porterias": [
+   {
+    "x": 36,
+    "y": 8,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 3.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     9
+    ],
+    "b": [
+     19,
+     13
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     11,
+     14
+    ],
+    "b": [
+     19,
+     14.5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 12,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     13,
+     3.5
+    ],
+    "b": [
+     30,
+     4.5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     5,
+     9
+    ],
+    "b": [
+     27,
+     9
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 12,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     14
+    ],
+    "b": [
+     30,
+     9
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

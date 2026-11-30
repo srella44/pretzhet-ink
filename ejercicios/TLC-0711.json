@@ -1,0 +1,116 @@
+{
+ "id": "TLC-0711",
+ "bloque": "Técnica y duelos",
+ "titulo": "Regate en dos direcciones",
+ "formato": "1v1 con 2 porterías",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "25 × 25 m",
+ "duracion": "12 min",
+ "series": "6 rondas de 2 min por duelo, 1 min de pausa (propuesta).",
+ "objetivo": "Elegir el momento del regate, cambiar de ritmo tras superar al rival y definir sin precipitarse; defender el duelo sin ser superado por el lado fuerte.",
+ "montaje": "Campo de 25 × 25 m con dos miniporterías de 3 m en el fondo. Dos equipos de 4 en esquinas opuestas: atacantes con balones, defensores enfrente.",
+ "juego": "El primer atacante sale con balón hacia un defensor (a 8 m), le regatea y tira a cualquier miniportería. El defensor temporiza, orienta y trata de robar. Si roba, intenta marcar en la salida. Después cambian de fila.",
+ "punto": "Gol = 1; gol tras regate en 2 toques = 2; robo = 1.",
+ "consigna": "Decide, regatea y acelera antes de tirar.",
+ "variantes": {
+  "facil": "Defensor a medio ritmo y una sola portería (propuesta).",
+  "dificil": "Máximo 6 s para finalizar y gol doble con pierna no dominante (propuesta)."
+ },
+ "adaptacion": "Fuente: 16+. En 12–13 años, 20 × 20 m y miniporterías de 4 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (crystal palace)",
+  "titulo_original": "PATRIK VIEIRA REGATE DOS DIRECCIONES",
+  "ref": "toplidercoach.com/patrik-vieira-regate-dos-direcciones/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 1v1 con dos equipos en diagonal y finalización en varias porterías con rotación; distancias de salida, puntuación y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   14
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -1.8,
+   "ymax": 15.8
+  },
+  "tag": "25 × 25 m (esquema)",
+  "goals": [
+   [
+    30,
+    3.5,
+    "R"
+   ],
+   [
+    30,
+    10.5,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 5.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 12.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     7
+    ],
+    "b": [
+     18,
+     10.5
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 12,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     10.5
+    ],
+    "b": [
+     30,
+     10.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 4,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

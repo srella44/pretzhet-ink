@@ -1,0 +1,161 @@
+{
+ "id": "TLC-0727",
+ "bloque": "Finalización",
+ "titulo": "Cuadrado de tiro",
+ "formato": "3 + delantero y portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "4 jug. + 1 portero",
+ "espacio": "26 × 20 m",
+ "duracion": "12 min",
+ "series": "5 series de 2 min, 1 min de pausa (propuesta).",
+ "objetivo": "Llevar el balón al delantero en ventaja, con desmarques de apoyo y ruptura bien temporizados.",
+ "montaje": "Pasador en el fondo, dos apoyos a los lados (a 8 m) y el delantero en la frontal. Portería con portero a 10 m del delantero. Balones en el pasador.",
+ "juego": "El pasador juega a un apoyo, que da pase de cara al delantero. El delantero se la devuelve al otro apoyo (pared) y rompe a la espalda. El apoyo le da pase profundo y remata. Tras cada tiro rotan en sentido horario.",
+ "punto": "Gol = 2; entre palos = 1; gol a un toque = 3.",
+ "consigna": "Apoya, dejas de cara y ruptura al espacio.",
+ "variantes": {
+  "facil": "Paredes a dos toques y desmarque de 8 m (propuesta).",
+  "dificil": "Todo a un toque y remate de primeras (propuesta)."
+ },
+ "adaptacion": "Fuente: 16+. En 12–13 años, desmarque de 6 m y sin portero (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester united)",
+  "titulo_original": "ERIK TEN HAG CUADRADO DE TIRO",
+  "ref": "toplidercoach.com/erik-ten-hag-cuadrado-de-tiro/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da cuatro posiciones, llevar el balón al delantero, dejar de cara, pared y ruptura; distancias, puntuación y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   14
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -1.8,
+   "ymax": 15.8
+  },
+  "tag": "26 × 20 m (esquema)",
+  "porterias": [
+   {
+    "x": 30,
+    "y": 7,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 7,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     7
+    ],
+    "b": [
+     10,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     12
+    ],
+    "b": [
+     20,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     7
+    ],
+    "b": [
+     10,
+     2
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     10,
+     2
+    ],
+    "b": [
+     26,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 4
+   },
+   {
+    "a": [
+     20,
+     7
+    ],
+    "b": [
+     26,
+     5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 12,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

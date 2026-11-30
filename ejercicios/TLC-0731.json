@@ -1,0 +1,126 @@
+{
+ "id": "TLC-0731",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Aparece ante el poseedor",
+ "formato": "5 + 2 rivales",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "7 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "12 min",
+ "series": "5 series de 2 min, 1 min de pausa (propuesta).",
+ "objetivo": "Salir del «oscurecimiento» del rival y ofrecer una línea de pase útil con un movimiento corto y explosivo en el momento justo.",
+ "montaje": "Zona de 40 × 30 m con 5 atacantes y 2 muñecos o rivales pasivos como referencia. Un balón. Los atacantes parten tras los rivales, fuera de la línea de pase.",
+ "juego": "El poseedor fija a un rival. El compañero oculto aparece con un movimiento corto a su espalda y ofrece línea de pase. Tras recibir, juega a otro que sale del escondite igual. Cambian de puesto cada 6 pases.",
+ "punto": "Cada aparición con pase limpio = 1. Meta: 12.",
+ "consigna": "Aparece corto y ofrece línea de pase.",
+ "variantes": {
+  "facil": "Rivales totalmente pasivos y dos toques (propuesta).",
+  "dificil": "Rivales activos 2 s y recepción a un toque (propuesta)."
+ },
+ "adaptacion": "Fuente: 18+. En 12–13 años, 30 × 25 m y rivales pasivos (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern munich)",
+  "titulo_original": "NAGELSMANN RUEDA DE PASES MOSTRARSE AL POSEEDOR",
+  "ref": "toplidercoach.com/nagelsmann-rueda-de-pases-mostrarse-al-poseedor/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da jugadores oscurecidos por rivales que aparecen a la espalda con el tempo correcto, con progresión continua; reparto, rotación, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   32,
+   14
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 34,
+   "ymin": -1.8,
+   "ymax": 15.8
+  },
+  "tag": "40 × 30 m (esquema)",
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     20,
+     6
+    ],
+    "b": [
+     19,
+     12.5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 12,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     3,
+     7
+    ],
+    "b": [
+     19,
+     12.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     19,
+     12.5
+    ],
+    "b": [
+     28,
+     3
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

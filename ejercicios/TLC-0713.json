@@ -1,0 +1,152 @@
+{
+ "id": "TLC-0713",
+ "bloque": "Finalización",
+ "titulo": "Dentro y fuera al remate",
+ "formato": "4 + 1 y portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "5 jug. + 1 portero",
+ "espacio": "28 × 22 m",
+ "duracion": "12 min",
+ "series": "5 series de 2 min, 1 min de pausa (propuesta).",
+ "objetivo": "Combinar con pocos toques por zonas interiores y sacar un remate limpio desde la frontal.",
+ "montaje": "Medio campo reducido con portería y portero. Un pasador en el centro, dos apoyos interiores a 9 m y un rematador en la frontal. Un muñeco de referencia.",
+ "juego": "El 1 pasa al apoyo derecho, que descarga al apoyo contrario. Este abre al rematador de cara y este chuta a un toque. Cambia el lado de inicio cada serie. Tras cada tiro rotan: tirador a apoyo y apoyo a pasador.",
+ "punto": "Gol = 2; entre palos = 1; gol a un toque = 3.",
+ "consigna": "Pocos toques y remata de cara.",
+ "variantes": {
+  "facil": "Sin portero y con tiro tras control (propuesta).",
+  "dificil": "A un toque y con un defensor pasivo en la frontal (propuesta)."
+ },
+ "adaptacion": "Fuente: 16+. En 12–13 años, tiro desde 14 m con balón nº 4 (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real madrid)",
+  "titulo_original": "ZIDANE FINALIZACIÓN DENTRO – FUERA",
+  "ref": "toplidercoach.com/zidane-finalizacion-dentro-fuera/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da zonas interiores con combinaciones variadas y remate con o sin portero; el reparto de jugadores, puntuación y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   14
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -1.8,
+   "ymax": 15.8
+  },
+  "tag": "28 × 22 m (esquema)",
+  "porterias": [
+   {
+    "x": 30,
+    "y": 7,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 12.5,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     7
+    ],
+    "b": [
+     12,
+     11
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     11
+    ],
+    "b": [
+     12,
+     3
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     12,
+     3
+    ],
+    "b": [
+     20,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     21,
+     7
+    ],
+    "b": [
+     30,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 4,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

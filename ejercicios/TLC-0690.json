@@ -1,0 +1,156 @@
+{
+ "id": "TLC-0690",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Descarga y ruptura 4-3-3",
+ "formato": "8v6 en medio campo",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "15 jug. + 1 portero",
+ "espacio": "40 × 35 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min, 1 min de pausa (propuesta).",
+ "objetivo": "Automatizar el ataque 1-4-3-3: fijar con un delantero, descargar al interior y romper a la espalda con los delanteros del lado contrario.",
+ "montaje": "Zona de 40 × 35 m. Atacantes en 1-4-3-3 con extremos cerrados; defiende un bloque de 6 con portero.",
+ "juego": "El atacante mantiene la posesión y busca a un delantero. Este descarga a un interior, que busca la ruptura de los otros dos delanteros, sobre todo del lado contrario. El bloque cierra pases interiores, bascula y salta. Tras gol o pérdida, 10 s y se repite.",
+ "punto": "Ruptura con tiro = 2; gol = 3; robo y pase largo = 1.",
+ "consigna": "Fija, descarga y rompe.",
+ "variantes": {
+  "facil": "Defensa pasiva (solo cierra líneas) y 8v4 (propuesta).",
+  "dificil": "Máximo 3 toques y bloque rival sin límite de salto (propuesta)."
+ },
+ "adaptacion": "Fuente: 18+. Se propone 13–15 años con 9v9 en 1-3-3 / bloque 3-2 (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayer leverkusen)",
+  "titulo_original": "XABI ALONSO JUEGO POSICIONAL Y DESMARQUE EN RUPTURA",
+  "ref": "toplidercoach.com/xabi-alonso-juego-posicional-y-desmarque-en-ruptura/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 1-4-3-3 contra bloque, conexión con delanteros, descarga y ruptura; medidas, puntuación, series y reparto 8v6 son propuesta (propuesta). Diagrama simplificado: 7 atacantes y 3 defensas de los reales.",
+ "diagrama": {
+  "field": [
+   40,
+   18
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -1.8,
+   "ymax": 19.8
+  },
+  "tag": "40 × 35 m (esquema)",
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 17,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     4
+    ],
+    "b": [
+     32,
+     3
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     32,
+     3
+    ],
+    "b": [
+     20,
+     9
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     32,
+     15
+    ],
+    "b": [
+     38,
+     10
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}
