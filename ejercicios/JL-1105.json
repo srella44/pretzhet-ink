@@ -1,0 +1,200 @@
+{
+ "id": "JL-1105",
+ "bloque": "Defensa y presión",
+ "titulo": "4v4+1 con 2 bandas de apoyo",
+ "formato": "4v4 + 1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug.",
+ "espacio": "30 × 24 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min con 1 min de pausa; en cada pausa los de las bandas pasan al centro (propuesta).",
+ "objetivo": "Defender con ayuda de un comodín cuando el rival tiene apoyos fijos en las bandas. Se trabaja cerrar el pase a la banda, saltar a presionar al receptor y cubrir la devolución. Cómo explicarlo: «tapa la línea al apoyo y, si llega, sal a por él». Errores típicos: mirar solo el balón, salir sin cobertura del comodín, perseguir en vez de orientar. Qué observar: distancia entre defensores (3–4 m) y comunicación con el comodín.",
+ "montaje": "Campo de 30 × 24 m con bandas de 5 m (conos), 1 amarillo y 1 rojo en cada una. Centro: 2 amarillos contra 2 rojos y 1 comodín blanco con los rojos.",
+ "juego": "Amarillos combinan centro y bandas a 2 toques; en banda no se sale ni se presiona. Rojos y comodín roban.",
+ "punto": "Amarillos: 1 punto cada 5 pases con uno por banda. Rojos: 1 por robo. Rotan cada 3 min.",
+ "consigna": "Cierra el pase a la banda.",
+ "variantes": {
+  "facil": "Quitar el comodín a los rojos 1 min y dar 3 toques libres a los amarillos (propuesta).",
+  "dificil": "Los apoyos de banda juegan a 1 toque y los amarillos cuentan 7 pases para sumar (propuesta)."
+ },
+ "adaptacion": "Infantil (12–13): campo de 26 × 20 m. Cadete (14–15): medidas de la ficha. Con 7 jugadores: 3v3 + 1 y bandas de 1 amarillo y 1 rojo (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:4 + 1 | entrada 1105",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 239 | bloque 1"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto de la base cortado a ~140 caracteres; no hay PDF ni gráfico): juego 4:4 + 1 comodín que va con el jugador que defiende; dos zonas laterales con un jugador de cada equipo en cada una. (propuesta): medidas, reglas de banda, puntuación, series, variantes y adaptación. Diagrama: los 9 jugadores; la colocación exacta es (propuesta).",
+ "diagrama": {
+  "field": [
+   30,
+   24
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 31.5,
+   "ymin": -1.5,
+   "ymax": 25.5
+  },
+  "tag": "30 × 24 m · 2 bandas de 5 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     5,
+     24
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     25,
+     0,
+     30,
+     24
+    ]
+   }
+  ],
+  "cones": [
+   [
+    5,
+    0
+   ],
+   [
+    5,
+    24
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    25,
+    24
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 11,
+    "y": 11,
+    "f": [
+     2.5,
+     6
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 2.5,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27.5,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 27.5,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 12,
+    "y": 19,
+    "f": [
+     11,
+     11
+    ]
+   },
+   {
+    "r": "B",
+    "x": 18,
+    "y": 8,
+    "f": [
+     11,
+     11
+    ]
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": 11,
+    "f": [
+     11,
+     11
+    ]
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11,
+     11
+    ],
+    "b": [
+     2.5,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     2.5,
+     6
+    ],
+    "b": [
+     18,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     18,
+     17
+    ],
+    "b": [
+     27.5,
+     18
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

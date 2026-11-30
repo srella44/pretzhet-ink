@@ -1,0 +1,197 @@
+{
+ "id": "JL-1119",
+ "bloque": "Defensa y presión",
+ "titulo": "6v6 con zona central 3v3",
+ "formato": "6v6",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug.",
+ "espacio": "32 × 32 m",
+ "duracion": "18 min",
+ "series": "5 series de 3 min con 45 s de pausa; en cada pausa cambian los de dentro por los de fuera (propuesta).",
+ "objetivo": "Presionar un 3v3 central con tres apoyos exteriores por equipo: se trabaja leer si el rival juega dentro o hacia fuera, cerrar el pase exterior y llegar a la presión con ayuda. Cómo explicarlo: «si el balón sale, sal con él; si va a un lado, el compañero cierra el contrario». Errores típicos: dejar el pase exterior libre, presionar sin cobertura. Qué observar: distancias entre defensores y recuperación tras el salto.",
+ "montaje": "Campo de 32 × 32 m con zona central de 14 × 14 m: dentro, 3 amarillos y 3 rojos. Fuera, rodeándola, otros 3 y 3 que no entran ni se presionan.",
+ "juego": "Se combina entre la zona y los apoyos de fuera a 2 toques. Los 3 rivales de dentro presionan.",
+ "punto": "Pase exterior y devolución dentro = 1 punto. Robo = 1 punto y ataca.",
+ "consigna": "Cierra fuera y roba dentro.",
+ "variantes": {
+  "facil": "Zona central de 16 × 16 m y 3 toques en las bandas (propuesta).",
+  "dificil": "Zona de 12 × 12 m y exteriores a 1 toque (propuesta)."
+ },
+ "adaptacion": "Infantil (12–13): 28 × 28 m. Cadete (14–15): medidas de la ficha. Con 8 jugadores: 4v4 con 2 apoyos exteriores y zona de 10 × 10 m (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 6:6 | entrada 1119",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 242 | bloque 4"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto de la base cortado a ~140 caracteres; no hay PDF ni gráfico): juego 6:6; zona central en la que cada equipo sitúa a tres jugadores y los otros tres fuera de la misma. (propuesta): medidas, reglas, puntuación, series, variantes y adaptación; se parece a JL-1104 pero sin comodines. Diagrama: se dibujan 2 amarillos + 2 rojos dentro y los 6 apoyos de fuera; la colocación exacta es (propuesta).",
+ "diagrama": {
+  "field": [
+   32,
+   32
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 35.5,
+   "ymin": -3.5,
+   "ymax": 35.5
+  },
+  "tag": "32 × 32 m · zona central de 14 × 14 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     9,
+     9,
+     23,
+     23
+    ]
+   }
+  ],
+  "cones": [
+   [
+    9,
+    9
+   ],
+   [
+    23,
+    9
+   ],
+   [
+    9,
+    23
+   ],
+   [
+    23,
+    23
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 12.5,
+    "f": [
+     9,
+     3
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 19.5,
+    "y": 15,
+    "f": [
+     12.5,
+     12.5
+    ]
+   },
+   {
+    "r": "B",
+    "x": 18,
+    "y": 11,
+    "f": [
+     12.5,
+     12.5
+    ]
+   },
+   {
+    "r": "B",
+    "x": 11.5,
+    "y": 17,
+    "f": [
+     12.5,
+     12.5
+    ]
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": -1.9,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 33.9,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 33.9,
+    "f": -90
+   },
+   {
+    "r": "B",
+    "x": 23,
+    "y": -1.9,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": -1.9,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 33.9,
+    "y": 26,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12.5,
+     12.5
+    ],
+    "b": [
+     9,
+     -1.9
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     -1.9
+    ],
+    "b": [
+     19.5,
+     15
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     19.5,
+     15
+    ],
+    "b": [
+     33.9,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

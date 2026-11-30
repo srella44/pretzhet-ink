@@ -1,0 +1,194 @@
+{
+ "id": "JL-1113",
+ "bloque": "Defensa y presión",
+ "titulo": "4v4 con 4 cuadrados de apoyo",
+ "formato": "4v4",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "22 × 22 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min con 1 min de pausa; en cada pausa cambian los jugadores de los cuadrados por los de dentro (propuesta).",
+ "objetivo": "Defender el espacio interior cuando el rival tiene cuatro apoyos fijos repartidos por las esquinas. Se trabaja decidir a qué apoyo se cierra el pase y cuándo se ayuda al compañero. Cómo explicarlo: «cierra el pase más fácil y obliga a jugar al lado contrario». Errores típicos: salir los dos a la vez, dejar el pase al cuadrado sin vigilar. Qué observar: coordinación del par defensivo y reacción tras el pase al cuadrado.",
+ "montaje": "Campo de 22 × 22 m con un cuadrado de 4 × 4 m en cada esquina, 1 jugador en cada uno (amarillos en una diagonal, rojos en la otra). Dentro, 2 amarillos contra 2 rojos.",
+ "juego": "Los de cuadrado no salen ni se presionan: reciben de su equipo y devuelven a un interior, a 2 toques. El que roba ataca.",
+ "punto": "Pase al cuadrado propio y devolución = 1 punto. Robo = 1 punto.",
+ "consigna": "Cierra el cuadrado y roba.",
+ "variantes": {
+  "facil": "Cuadrados de 5 × 5 m y los de los cuadrados pueden pasarse entre sí (propuesta).",
+  "dificil": "Cuadrados de 3 × 3 m y los de los cuadrados juegan a 1 toque (propuesta)."
+ },
+ "adaptacion": "Benjamín–alevín (9–11): 18 × 18 m. Infantil (12–13) y cadete (14–15): medidas de la ficha. Con 6 jugadores: 3v3 con 2 cuadrados activos (propuesta).",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 4:4 | entrada 1113",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 241 | bloque 3"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto de la base cortado a ~140 caracteres; no hay PDF ni gráfico): juego 4:4; cuatro cuadrados en el campo en los que cada equipo sitúa a dos jugadores y otros dos en el interior. (propuesta): tamaño de los cuadrados, reglas de apoyo, puntuación, series, variantes y adaptación. Diagrama: los 8 jugadores; la colocación exacta es (propuesta).",
+ "diagrama": {
+  "field": [
+   22,
+   22
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 24.5,
+   "ymin": -2.5,
+   "ymax": 24.5
+  },
+  "tag": "22 × 22 m · 4 cuadrados de apoyo",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     4,
+     4
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     18,
+     0,
+     22,
+     4
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     18,
+     4,
+     22
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     18,
+     18,
+     22,
+     22
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 7,
+    "f": [
+     2,
+     2
+    ],
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 15,
+    "f": [
+     9,
+     7
+    ]
+   },
+   {
+    "r": "B",
+    "x": 15,
+    "y": 8,
+    "f": [
+     9,
+     7
+    ]
+   },
+   {
+    "r": "B",
+    "x": 15,
+    "y": 14,
+    "f": [
+     10,
+     15
+    ]
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 2,
+    "f": 45
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 20,
+    "f": -135
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 2,
+    "f": 135
+   },
+   {
+    "r": "B",
+    "x": 2,
+    "y": 20,
+    "f": -45
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     7
+    ],
+    "b": [
+     2,
+     2
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     2,
+     2
+    ],
+    "b": [
+     10,
+     15
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     15
+    ],
+    "b": [
+     20,
+     20
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}
