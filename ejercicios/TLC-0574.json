@@ -1,0 +1,170 @@
+{
+ "id": "TLC-0574",
+ "bloque": "Finalización",
+ "titulo": "Centro y tres rematadores",
+ "formato": "10 jug. + portero",
+ "edad": "14–18 años",
+ "nivel": "Normal",
+ "jugadores": "10 jug. + portero",
+ "espacio": "48 × 40 m",
+ "duracion": "14 min",
+ "series": "4 series de 2,5 min, alternando banda cada serie (propuesta).",
+ "objetivo": "Centrar rápido y atacar el área desde tres trayectorias distintas: primer palo, punto de penalti y segundo palo.",
+ "montaje": "Medio campo de 48 × 40 m con portería y portero. Un centrador por banda, 3 rematadores en la frontal y 5 en cola. 5 muñecos marcan palos y penalti.",
+ "juego": "El centrador conduce 10 m y centra. Los rematadores salen a la vez: primer palo, penalti y segundo palo. Quien no remata queda para el rechace. Luego cambian de banda y rotan los puestos.",
+ "punto": "Gol de cabeza o volea, 3 puntos; otro gol, 2; remate a puerta, 1.",
+ "consigna": "Centra rápido y llega con tiempo.",
+ "variantes": {
+  "facil": "Centro raso a la frontal y sin carrera previa (propuesta).",
+  "dificil": "Defensor pasivo en el área y segundo balón inmediato (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, portería de 6 m, centro raso y solo 2 rematadores (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (inter_milan)",
+  "titulo_original": "INZAGHI CENTROS LATERALES",
+  "ref": "toplidercoach.com/inzaghi-centros-laterales/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 10 jugadores y portero, medio campo, centros desde ambas bandas con 3 rematadores por primer palo, segundo palo y penalti, y rotación de perfiles; reparto, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   48,
+   40
+  ],
+  "tag": "medio campo (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 51,
+   "ymin": -2,
+   "ymax": 42
+  },
+  "porterias": [
+   {
+    "x": 48,
+    "y": 20,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    44,
+    15
+   ],
+   [
+    38,
+    20
+   ],
+   [
+    44,
+    25
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 18,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 30,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     18,
+     4
+    ],
+    "b": [
+     30,
+     4
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     30,
+     4
+    ],
+    "b": [
+     41,
+     17
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     10
+    ],
+    "b": [
+     43,
+     14
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     20
+    ],
+    "b": [
+     37,
+     20
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     30
+    ],
+    "b": [
+     43,
+     26
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 10,
+    "n": 2
+   }
+  ]
+ }
+}

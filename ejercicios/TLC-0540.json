@@ -1,0 +1,204 @@
+{
+ "id": "TLC-0540",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Fijar, girar y centrar",
+ "formato": "7 jug. + portero",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "7 jug. + portero",
+ "espacio": "50 × 40 m",
+ "duracion": "14 min",
+ "series": "2 turnos por lado, 6 secuencias cada uno, 1 min de descanso (propuesta).",
+ "objetivo": "Fijar al rival en una banda, girar el juego y llegar al área con tiempos de desmarque correctos.",
+ "montaje": "Medio campo de 50 × 40 m con portería y portero. 7 atacantes sin oposición en 1-4-3-3: lateral, interior y extremo derechos, pivote, interior y extremo izquierdos y 9. Balones en el lateral.",
+ "juego": "El lateral fija la banda con el interior y el extremo y devuelve al pivote, que gira al lado débil. El interior izquierdo abre al extremo, que centra. El 9 ataca el primer palo y los demás el segundo.",
+ "punto": "Gol, 2 puntos; remate a puerta, 1. 3 llegadas al área, +1.",
+ "consigna": "Fija, gira y llega al área.",
+ "variantes": {
+  "facil": "Con 1 toque libre y sin límite de tiempo hasta dominar el patrón (propuesta).",
+  "dificil": "Con 2 defensores pasivos que se activan al centro (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, 7 jugadores en 40 × 32 m, portería de 6 m y centro raso (propuesta) (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (psg)",
+  "titulo_original": "LUIS ENRIQUE, ATAQUES POSICIONALES",
+  "ref": "toplidercoach.com/luis-enrique-ataques-posicionales/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 7 jugadores + portero, medio campo, 1-4-3-3, fijar en banda, girar, combinar y centro con llegada del lado débil; medidas, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   40
+  ],
+  "tag": "medio campo (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 53,
+   "ymin": -2,
+   "ymax": 42
+  },
+  "porterias": [
+   {
+    "x": 50,
+    "y": 20,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 35,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 37,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 39,
+    "y": 22,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     35
+    ],
+    "b": [
+     22,
+     28
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     22,
+     28
+    ],
+    "b": [
+     16,
+     19
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     16,
+     19
+    ],
+    "b": [
+     26,
+     11
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     26,
+     11
+    ],
+    "b": [
+     36,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   },
+   {
+    "a": [
+     36,
+     4
+    ],
+    "b": [
+     45,
+     16
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 5
+   },
+   {
+    "a": [
+     39,
+     22
+    ],
+    "b": [
+     46,
+     19
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 6
+   },
+   {
+    "a": [
+     30,
+     37
+    ],
+    "b": [
+     42,
+     26
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 6
+   }
+  ]
+ }
+}

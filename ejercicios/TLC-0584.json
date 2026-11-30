@@ -1,0 +1,194 @@
+{
+ "id": "TLC-0584",
+ "bloque": "Finalización",
+ "titulo": "3v3, apoyo del 9 y 4v2",
+ "formato": "11 jug. + portero",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "11 jug. + portero",
+ "espacio": "52 × 38 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min, 1 min de descanso; se alternan los equipos (propuesta).",
+ "objetivo": "Transitar de un juego reducido a un ataque rápido en superioridad tras recuperar.",
+ "montaje": "Medio campo de 52 × 38 m. A la izquierda, zona de 20 × 26 m con 2 miniporterías para el 3v3. A la derecha, portería con portero y 2 centrales. 1 delantero azul a 30 m.",
+ "juego": "Juegan 3v3 y marcan en miniportería. Si los azules recuperan, pasan al delantero que baja a apoyar. Los 3 azules y el delantero atacan 4v2 y finalizan en 8 s.",
+ "punto": "Gol en miniportería, 1; gol en el 4v2, 3 puntos; recuperar y llegar al delantero, 1.",
+ "consigna": "Recupera, apoya y ataca rápido.",
+ "variantes": {
+  "facil": "Zona de 3v3 más grande y un centrales pasivo (propuesta).",
+  "dificil": "3v3 con 2 toques máximo y 6 s para finalizar el 4v2 (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, 3v3 en 15 × 20 m, 4v2 con portería de 6 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (chelsea)",
+  "titulo_original": "MARESCA, JUEGO INTERIOR Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/maresca-juego-interior-y-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 11 jugadores y portero, medio campo, 3v3 con porterías pequeñas, apoyo del delantero y ataque 4v2 contra dos centrales; medidas, reparto de relevos, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   52,
+   38
+  ],
+  "tag": "medio campo (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 55,
+   "ymin": -2,
+   "ymax": 40
+  },
+  "porterias": [
+   {
+    "x": 52,
+    "y": 19,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     6,
+     20,
+     32
+    ]
+   }
+  ],
+  "goals": [
+   [
+    0,
+    19,
+    "L"
+   ],
+   [
+    20,
+    19,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 22,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 29,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 44,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 44,
+    "y": 25,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     22
+    ],
+    "b": [
+     29,
+     19
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     7,
+     12
+    ],
+    "b": [
+     38,
+     8
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     30,
+     19
+    ],
+    "b": [
+     38,
+     8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     38,
+     8
+    ],
+    "b": [
+     52,
+     19
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "n": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "TLC-0554",
+ "bloque": "Finalización",
+ "titulo": "Apoyo del 9 y diagonal",
+ "formato": "6 jug. + portero",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. + portero",
+ "espacio": "50 × 38 m",
+ "duracion": "12 min",
+ "series": "3 turnos de 3 min por lado, rotando posiciones (propuesta).",
+ "objetivo": "Automatizar el apoyo del delantero, la diagonal del extremo y la llegada de segunda línea.",
+ "montaje": "Medio campo de 50 × 38 m con portería y portero. 6 atacantes: medio ofensivo, 9, 2 extremos y 2 interiores. 3 muñecos a 34 m marcan la defensa rival. Balones en el medio ofensivo.",
+ "juego": "El medio da al 9, que baja a apoyar y deja de cara al extremo derecho. Este corta en diagonal y remata. El extremo izquierdo ataca el segundo palo y el interior llega a la frontal. Todo en 8 s.",
+ "punto": "Gol, 2 puntos; remate a puerta, 1. Si llegan 3 al área, +1.",
+ "consigna": "Apoya, diagonal y llega.",
+ "variantes": {
+  "facil": "Sin muñecos, sin tiempo y 9 que deja al pie (propuesta).",
+  "dificil": "Muñecos pasivos que se mueven y 6 s de límite (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, 5 jugadores, 8 contra el portero de 6 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (chelsea)",
+  "titulo_original": "MARESCA,FINALIZACIÓN",
+  "ref": "toplidercoach.com/marescafinalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 6 jugadores y portero, 3 conos y 3 muñecos, sistema con extremos y 9 y las acciones (apoyo, paredes, diagonales y llegada de segunda línea); la secuencia exacta, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   38
+  ],
+  "tag": "medio campo (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 53,
+   "ymin": -2,
+   "ymax": 40
+  },
+  "porterias": [
+   {
+    "x": 50,
+    "y": 19,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    36,
+    10
+   ],
+   [
+    36,
+    19
+   ],
+   [
+    36,
+    28
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 19,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 34,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 10,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     19
+    ],
+    "b": [
+     28,
+     19
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     28,
+     19
+    ],
+    "b": [
+     31,
+     27
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     34
+    ],
+    "b": [
+     31,
+     28
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     31,
+     28
+    ],
+    "b": [
+     50,
+     19
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 3
+   },
+   {
+    "a": [
+     22,
+     4
+    ],
+    "b": [
+     40,
+     12
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     6,
+     28
+    ],
+    "b": [
+     26,
+     24
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

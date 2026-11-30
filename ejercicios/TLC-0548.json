@@ -1,0 +1,192 @@
+{
+ "id": "TLC-0548",
+ "bloque": "Finalización",
+ "titulo": "Ruptura de interiores",
+ "formato": "7 jug. + portero",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "7 jug. + portero",
+ "espacio": "50 × 40 m",
+ "duracion": "12 min",
+ "series": "4 turnos de 2 min por lado; al cambiar, los interiores pasan a pivote (propuesta).",
+ "objetivo": "Sincronizar el pase filtrado con el desmarque de ruptura del interior y acabar en gol.",
+ "montaje": "Medio campo de 50 × 40 m con portería y portero. 7 jugadores sin oposición: central, 2 pivotes, 2 interiores, extremo y punta. 4 muñecos a 34 m hacen de defensa. Balones en el central.",
+ "juego": "El central inicia y los pivotes giran el juego. Cuando el pasador levanta la cabeza, el interior arranca, rompe entre dos muñecos, recibe el filtrado y remata en 5 s.",
+ "punto": "Gol, 2 puntos; remate a puerta, 1.",
+ "consigna": "Arranca cuando el pasador mira.",
+ "variantes": {
+  "facil": "Sin muñecos, con pase al pie del interior y 8 s para rematar (propuesta).",
+  "dificil": "Línea de muñecos a 30 m y pase de primeras del pivote (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, portería de 6 m, 5 jugadores y pase raso (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayer_leverkusen)",
+  "titulo_original": "XABI ALONSO, FINALIZACIÓN DE VOLANTES",
+  "ref": "toplidercoach.com/xabi-alonso-finalizacion-de-volantes/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 7 jugadores, medio campo, sistema 1-3-2-4-1 sin oposición, combinaciones desde la base y desmarque vertical de interiores con finalización; medidas, puntos y rotación son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   40
+  ],
+  "tag": "medio campo (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 53,
+   "ymin": -2,
+   "ymax": 42
+  },
+  "porterias": [
+   {
+    "x": 50,
+    "y": 20,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    34,
+    8
+   ],
+   [
+    34,
+    16
+   ],
+   [
+    34,
+    24
+   ],
+   [
+    34,
+    32
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 20,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 32,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 38,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 20,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     20
+    ],
+    "b": [
+     16,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     12
+    ],
+    "b": [
+     16,
+     28
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     16,
+     28
+    ],
+    "b": [
+     38,
+     26
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     26,
+     32
+    ],
+    "b": [
+     38,
+     27
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     38,
+     26
+    ],
+    "b": [
+     50,
+     20
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

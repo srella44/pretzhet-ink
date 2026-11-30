@@ -1,0 +1,178 @@
+{
+ "id": "TLC-0566",
+ "bloque": "Finalización",
+ "titulo": "Triángulo y tercer hombre",
+ "formato": "6 jug. + portero",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. + portero",
+ "espacio": "40 × 34 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min por lado; cada serie cambia el vértice del triángulo (propuesta).",
+ "objetivo": "Crear ventaja con una combinación en triángulo y decidir el momento exacto de rematar.",
+ "montaje": "Zona de 40 × 34 m en la frontal con portería y portero. Triángulo de 3 atacantes a 8 m y 3 defensores pasivos a 28 m. 2 conos marcan la salida. Balones en el vértice bajo.",
+ "juego": "El atacante con balón juega al compañero y se desmarca de apoyo. El segundo toca al tercero, que llega en ruptura. Este le deja de cara y el primero remata en 6 s.",
+ "punto": "Gol, 2 puntos; tiro a puerta, 1.",
+ "consigna": "Pasa, apoya y gira el triángulo.",
+ "variantes": {
+  "facil": "Sin defensores y con 2 toques mínimos (propuesta).",
+  "dificil": "Defensores activos y finalización de primeras (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, triángulo de 6 m, un defensor y portería de 6 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (milan)",
+  "titulo_original": "PAULO FONSECA, FINALIZACIÓN EN TRIANGULO",
+  "ref": "toplidercoach.com/paulo-fonseca-finalizacion-en-triangulo/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 6 jugadores y portero, 2 conos, 3 muñecos y 2 colores de petos, triángulo ofensivo con pared, tercer hombre y finalización con o sin oposición; medidas, secuencia exacta, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   34
+  ],
+  "tag": "zona frontal (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -2,
+   "ymax": 36
+  },
+  "porterias": [
+   {
+    "x": 40,
+    "y": 17,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    6,
+    28
+   ],
+   [
+    22,
+    28
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 26,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 29,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     26
+    ],
+    "b": [
+     18,
+     18
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     18
+    ],
+    "b": [
+     10,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     8,
+     26
+    ],
+    "b": [
+     24,
+     22
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     10,
+     10
+    ],
+    "b": [
+     24,
+     22
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     24,
+     22
+    ],
+    "b": [
+     40,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "n": 4
+   }
+  ]
+ }
+}

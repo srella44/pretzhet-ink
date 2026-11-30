@@ -1,0 +1,154 @@
+{
+ "id": "TLC-0556",
+ "bloque": "Finalización",
+ "titulo": "Sprint, pared y remate",
+ "formato": "5 jug. + 2 porteros",
+ "edad": "14–18 años",
+ "nivel": "Normal",
+ "jugadores": "5 jug. + 2 porteros",
+ "espacio": "40 × 33 m",
+ "duracion": "12 min",
+ "series": "3 series de 3 min con 1 min de descanso; se cambia de rol cada acción (propuesta).",
+ "objetivo": "Rematar con precisión tras un esfuerzo corto e intenso, alternando los dos lados.",
+ "montaje": "Campo de 40 × 33 m con portería y portero en cada banda corta. 5 jugadores: 2 exteriores (uno por lado), 1 apoyo central y 2 en espera. 4 muñecos marcan el pasillo central. Balones en los exteriores.",
+ "juego": "El exterior izquierdo arranca en sprint con balón, hace pared con el apoyo central y remata. Al tocar la red, arranca el exterior derecho hacia la otra portería. Rotan: exterior, apoyo y espera.",
+ "punto": "Gol, 2 puntos; tiro a puerta, 1. 10 acciones por serie.",
+ "consigna": "Sprint, pared y remata.",
+ "variantes": {
+  "facil": "Trote suave de 10 m y sin cronometrar (propuesta).",
+  "dificil": "Cronometrar cada acción (máximo 8 s) y un defensor pasivo (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, distancia de sprint de 10 m y portería de 6 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real_madrid)",
+  "titulo_original": "ANCELOTTI,FINALIZACIÓN FÍSICO TÉCNICA",
+  "ref": "toplidercoach.com/ancelottifinalizacion-fisico-tecnica/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 5 jugadores y 2 porteros, doble área 40×33, sprint con pared y finalización alternando sectores; medidas del recorrido, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   33
+  ],
+  "tag": "doble área (recorte)",
+  "extent": {
+   "xmin": -4,
+   "xmax": 44,
+   "ymin": -2,
+   "ymax": 35
+  },
+  "porterias": [
+   {
+    "x": 0,
+    "y": 16.5,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 40,
+    "y": 16.5,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    18,
+    8
+   ],
+   [
+    22,
+    8
+   ],
+   [
+    18,
+    25
+   ],
+   [
+    22,
+    25
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 5,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 16,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     5
+    ],
+    "b": [
+     11,
+     9
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 10,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     11,
+     9
+    ],
+    "b": [
+     19,
+     16
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     19,
+     16
+    ],
+    "b": [
+     12,
+     17
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     12,
+     17
+    ],
+    "b": [
+     1,
+     16.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "n": 4
+   }
+  ]
+ }
+}

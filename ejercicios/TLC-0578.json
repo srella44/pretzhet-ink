@@ -1,0 +1,162 @@
+{
+ "id": "TLC-0578",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Apoyo y ruptura por banda",
+ "formato": "5 jug.",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "5 jug.",
+ "espacio": "40 × 34 m",
+ "duracion": "12 min",
+ "series": "3 patrones de 4 min (apoyo, tercer hombre y ruptura), rotando puestos (propuesta).",
+ "objetivo": "Automatizar los movimientos del carril exterior: apoyo, descarga, ruptura y fijar-liberar.",
+ "montaje": "Zona de 40 × 34 m cargada a un lado, con portería y 3 muñecos pasivos. 5 jugadores: lateral, interior, extremo, mediocentro y punta. Balones en el lateral.",
+ "juego": "El lateral juega al interior, que descarga al mediocentro. El lateral rompe por fuera y el extremo fija hacia dentro. El mediocentro filtra al lateral, que centra al punta. 4 repeticiones y cambio de roles.",
+ "punto": "Patrón sin error, 1 punto; remate del punta, +1. Gana el grupo con 6.",
+ "consigna": "Apoya, descarga y rompe fuera.",
+ "variantes": {
+  "facil": "Con 2 muñecos y sin límite de tiempo (propuesta).",
+  "dificil": "Defensores activos y 2 toques máximo (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, 3 jugadores por sector y portería de 6 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (atletico_madrid)",
+  "titulo_original": "SIMEONE, INTERACCIÓN DE PASES CARRIL EXTERIOR",
+  "ref": "toplidercoach.com/simeone-interaccion-de-pases-carril-exterior/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 5 jugadores, medio campo, 2 conos, 3 muñecos y portería, jugadores del mismo sector cargados a un lado y patrones de apoyo, descarga, ruptura y fijar-liberar; secuencia exacta, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   34
+  ],
+  "tag": "sector de banda (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -2,
+   "ymax": 36
+  },
+  "porterias": [
+   {
+    "x": 40,
+    "y": 17,
+    "lado": "R",
+    "ancho": 7,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 28,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 12,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     28
+    ],
+    "b": [
+     16,
+     21
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     20
+    ],
+    "b": [
+     9,
+     11
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     6,
+     28
+    ],
+    "b": [
+     24,
+     33
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     8,
+     10
+    ],
+    "b": [
+     24,
+     32
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     24,
+     33
+    ],
+    "b": [
+     34,
+     13
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

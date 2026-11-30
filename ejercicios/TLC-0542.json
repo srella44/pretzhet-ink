@@ -1,0 +1,150 @@
+{
+ "id": "TLC-0542",
+ "bloque": "Técnica y duelos",
+ "titulo": "Control aéreo y volea",
+ "formato": "8 jug. (2 grupos de 4)",
+ "edad": "13–16 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. (2 grupos de 4)",
+ "espacio": "35 × 30 m",
+ "duracion": "12 min",
+ "series": "Cada grupo hace 4 turnos de 2 min; mientras uno trabaja, el otro recoge balones (propuesta).",
+ "objetivo": "Coordinar tres contactos en el aire sin bote: control, asistencia y remate de volea.",
+ "montaje": "Campo de 35 × 30 m con un cuadrado de 12 × 12 m y una portería de 3 m a 14 m. Grupo de 4: un servidor con balones y 3 jugadores en el cuadrado.",
+ "juego": "El servidor lanza un pase alto al cuadrado. El 1.º controla sin bote, el 2.º acomoda en el aire con un toque y el 3.º remata de primeras. Un contacto por jugador. Rotan servidor, 1.º, 2.º y 3.º.",
+ "punto": "Gol sin bote, 3 puntos; secuencia sin gol, 1. Gana el grupo con más puntos.",
+ "consigna": "Sin bote y a un toque.",
+ "variantes": {
+  "facil": "Pase alto más corto (8 m) y un bote permitido tras el control (propuesta).",
+  "dificil": "Superficie obligada (solo muslo o cabeza) y tiempo límite de 6 s (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 13–16 años (propuesta). En 12–13 años, pase lanzado con la mano, cuadrado de 6 × 6 m y un bote permitido (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (west_ham)",
+  "titulo_original": "LOPETEGUI JUEGO DE HABILIDAD",
+  "ref": "toplidercoach.com/lopetegui-juego-de-habilidad/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 2 equipos de 4, un pase elevado a un cuadrado con 3 jugadores, control, acomodo y remate a un toque sin bote en portería pequeña; medidas, puntos y rotación son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   35,
+   30
+  ],
+  "tag": "zona técnica",
+  "extent": {
+   "xmin": -3,
+   "xmax": 39,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     8,
+     8,
+     20,
+     20
+    ]
+   }
+  ],
+  "goals": [
+   [
+    35,
+    15,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 18,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     15
+    ],
+    "b": [
+     10,
+     11
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     11
+    ],
+    "b": [
+     18,
+     11
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     18,
+     11
+    ],
+    "b": [
+     14,
+     18
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     14,
+     18
+    ],
+    "b": [
+     34,
+     15
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "n": 4
+   }
+  ]
+ }
+}

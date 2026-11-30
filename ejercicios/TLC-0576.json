@@ -1,0 +1,159 @@
+{
+ "id": "TLC-0576",
+ "bloque": "Calentamiento",
+ "titulo": "Pases y acciones muertas",
+ "formato": "12 jug.",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug.",
+ "espacio": "40 × 40 m",
+ "duracion": "10 min",
+ "series": "3 bloques de 3 min con 1 min de pausa; ritmo suave, medio y alto (propuesta).",
+ "objetivo": "Activar el cuerpo y la cabeza uniendo una secuencia fija de pases con acciones físicas cortas.",
+ "montaje": "Cuadrado de 40 × 40 m. 2 grupos de 5 jugadores en lados opuestos y 2 centrales distribuidores. 4 conos en las esquinas marcan las zonas muertas. Un balón por grupo.",
+ "juego": "El primero de un grupo pasa al central, este juega al lado contrario y el primero de ese grupo devuelve. Tras pasar, cada uno hace una acción en su zona muerta: salto, valla o sprint de 5 m.",
+ "punto": "Cada secuencia sin error, 1 punto. Al llegar a 10, suben el ritmo.",
+ "consigna": "Pasa y activa el cuerpo.",
+ "variantes": {
+  "facil": "Pase en parado y una sola acción física (propuesta).",
+  "dificil": "Colores o señales que cambien la acción y pase de primeras (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, pases a 15 m, acciones de 3 m y ritmo suave (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (atletico_madrid)",
+  "titulo_original": "SIMEONE,ACTIVACIÓN FÍSICO TÉCNICO",
+  "ref": "toplidercoach.com/simeoneactivacion-fisico-tecnico/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 12 jugadores, 40×40, dos grupos enfrentados con 2 apoyos centrales, secuencia fija de pases y acción física en zonas libres con ritmo creciente; tamaño de los grupos, tiempos y puntos son propuesta (propuesta). Diagrama dibujado de cero. Dibujo simplificado: 3 jugadores por grupo en lugar de 5.",
+ "diagrama": {
+  "field": [
+   40,
+   40
+  ],
+  "tag": "cuadrado de activación",
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -2,
+   "ymax": 42
+  },
+  "cones": [
+   [
+    12,
+    8
+   ],
+   [
+    28,
+    8
+   ],
+   [
+    12,
+    32
+   ],
+   [
+    28,
+    32
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 20,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 28,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 23,
+    "y": 28,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     20
+    ],
+    "b": [
+     17,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     17,
+     14
+    ],
+    "b": [
+     37,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     3,
+     20
+    ],
+    "b": [
+     11,
+     28
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "id": "TLC-0544",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Salida, filtro y ruptura",
+ "formato": "16 jug. + 2 porteros",
+ "edad": "15–18 años",
+ "nivel": "Alto",
+ "jugadores": "16 jug. + 2 porteros",
+ "espacio": "70 × 48 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min, 6 salidas por serie y cambio de roles entre series (propuesta).",
+ "objetivo": "Salir desde atrás superando la presión, filtrar un pase raso entre líneas y romper a la espalda.",
+ "montaje": "Campo de 70 × 48 m en 3 sectores con portería y portero en cada extremo. Sector 1: 4 defensas y portero contra 2 presionantes. Sector 2: 4 medios contra 2. Sector 3: 2 delanteros contra 2 centrales y portero.",
+ "juego": "Sale el portero. Los defensas fijan a los presionantes y filtran un pase raso a un medio, que abre de primeras al delantero. Este rompe y finaliza en 8 s.",
+ "punto": "Gol, 3 puntos; pase al sector 3, 1; pérdida en el sector 1, −1.",
+ "consigna": "Fija, filtra y rompe.",
+ "variantes": {
+  "facil": "Un solo presionante en el sector 1 y sin límite de tiempo (propuesta).",
+  "dificil": "3 presionantes y obligación de 3 pases antes de filtrar (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 15–18 años (propuesta). En 12–13 años, campo de 56 × 40 m, portería de 6 m y 3 presionantes menos activos (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (brentford)",
+  "titulo_original": "THOMAS FRANK,SALIDA DE BALÓN Y PROGRESIÓN",
+  "ref": "toplidercoach.com/thomas-franksalida-de-balon-y-progresion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 16 jugadores y 2 porteros, campo entero, 4v2 en zona 1, línea de 4 medios y delantero final; reparto de jugadores, medidas, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   70,
+   48
+  ],
+  "tag": "campo en 3 sectores (recorte)",
+  "extent": {
+   "xmin": -4,
+   "xmax": 74,
+   "ymin": -2,
+   "ymax": 50
+  },
+  "porterias": [
+   {
+    "x": 70,
+    "y": 24,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     24,
+     0
+    ],
+    [
+     24,
+     48
+    ],
+    "6 5"
+   ],
+   [
+    [
+     46,
+     0
+    ],
+    [
+     46,
+     48
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "G",
+    "x": 3,
+    "y": 24,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 29,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 40,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 28,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 29,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 40,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 30,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 56,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 56,
+    "y": 34,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 63,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 63,
+    "y": 29,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     24
+    ],
+    "b": [
+     12,
+     19
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     19
+    ],
+    "b": [
+     32,
+     19
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     32,
+     19
+    ],
+    "b": [
+     56,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     56,
+     34
+    ],
+    "b": [
+     62,
+     24
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

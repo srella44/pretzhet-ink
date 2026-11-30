@@ -1,0 +1,161 @@
+{
+ "id": "TLC-0568",
+ "bloque": "Calentamiento",
+ "titulo": "Carrera al color",
+ "formato": "12 jug.",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "12 jug. (6 parejas)",
+ "espacio": "30 × 26 m",
+ "duracion": "10 min",
+ "series": "6 parejas, 3 turnos cada una; mientras una pareja corre, otra cuenta los puntos (propuesta).",
+ "objetivo": "Reaccionar a un estímulo de color, acelerar hacia el balón y finalizar con presión del rival.",
+ "montaje": "Zona de 30 × 26 m con miniportería. Dos jugadores enfrentados, 2 conos de color (amarillo y azul) a su lado y 2 balones a 10 m.",
+ "juego": "El entrenador dice dos colores y tocan los conos con desplazamientos laterales. Después dice un color: ambos corren al balón de ese color. El primero controla y remata; el otro le persigue y defiende.",
+ "punto": "Gol, 2 puntos; ganar la carrera, 1. Primero a 5 puntos.",
+ "consigna": "Escucha, reacciona y acelera.",
+ "variantes": {
+  "facil": "Una sola orden de color y 8 m de carrera (propuesta).",
+  "dificil": "Segunda orden con 1 s de retraso y portero real (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 12–15 años (propuesta). En 12–13 años, una sola orden, carrera de 8 m y sin perseguidor (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (liverpool)",
+  "titulo_original": "ARNE SLOT, VELOCIDAD",
+  "ref": "toplidercoach.com/arne-slot-velocidad/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 12 jugadores, medio campo, conos de colores, 2 balones, dos órdenes del entrenador, carrera al balón y finalización con perseguidor; medidas, puntos y reparto en parejas son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   26
+  ],
+  "tag": "estación (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 34,
+   "ymin": -2,
+   "ymax": 28
+  },
+  "goals": [
+   [
+    30,
+    13,
+    "R"
+   ]
+  ],
+  "cones": [
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    23
+   ]
+  ],
+  "balls": [
+   [
+    16,
+    8
+   ],
+   [
+    16,
+    18
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 17,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     9
+    ],
+    "b": [
+     3,
+     5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     17
+    ],
+    "b": [
+     3,
+     21
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     9
+    ],
+    "b": [
+     15,
+     8
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     6,
+     17
+    ],
+    "b": [
+     15,
+     18
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     17,
+     8
+    ],
+    "b": [
+     30,
+     13
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 3
+   }
+  ]
+ }
+}

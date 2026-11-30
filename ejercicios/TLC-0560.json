@@ -1,0 +1,189 @@
+{
+ "id": "TLC-0560",
+ "bloque": "Finalización",
+ "titulo": "Cadena, profundidad y centro",
+ "formato": "6 jug. + portero",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. + portero",
+ "espacio": "50 × 38 m",
+ "duracion": "12 min",
+ "series": "4 turnos de 3 min, rotando los 3 puestos y cambiando de banda (propuesta).",
+ "objetivo": "Enlazar pases en progresión hasta un centro lateral y llegar al remate coordinado.",
+ "montaje": "Medio campo de 50 × 38 m con portería y portero. 6 jugadores: central, interior, lateral, extremo contrario, delantero y 1 relevo. Balones en el central.",
+ "juego": "El central da al interior, que filtra en profundidad al lateral. El lateral centra. El delantero ataca el primer palo, el extremo contrario el segundo y el interior llega desde segunda línea. Remate en 6 s.",
+ "punto": "Gol, 2 puntos; remate a puerta, 1. 2 llegadas al área, +1.",
+ "consigna": "Pasa, filtra y llega al centro.",
+ "variantes": {
+  "facil": "Sin tiempo límite y centro raso a la frontal (propuesta).",
+  "dificil": "Defensor pasivo en el área y centro de primeras (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, portería de 6 m, centro raso y cadena de 3 pases (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (as_monaco)",
+  "titulo_original": "ADDI HUTTER FINALIZACIÓN",
+  "ref": "toplidercoach.com/addi-hutter-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 6 jugadores, 3 posiciones de inicio, cadena de pases, profundidad al lateral, centro y rematador desde segunda línea con rotación; medidas, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   38
+  ],
+  "tag": "medio campo (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 53,
+   "ymin": -2,
+   "ymax": 40
+  },
+  "porterias": [
+   {
+    "x": 50,
+    "y": 19,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    4,
+    30
+   ],
+   [
+    18,
+    36
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 28,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 35,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 38,
+    "y": 19,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     28
+    ],
+    "b": [
+     20,
+     21
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     20
+    ],
+    "b": [
+     34,
+     35
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     34,
+     35
+    ],
+    "b": [
+     43,
+     18
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     38,
+     19
+    ],
+    "b": [
+     46,
+     17
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 4
+   },
+   {
+    "a": [
+     30,
+     5
+    ],
+    "b": [
+     44,
+     23
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4,
+    "nt": 0.3
+   },
+   {
+    "a": [
+     20,
+     20
+    ],
+    "b": [
+     38,
+     26
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4,
+    "nt": 0.6
+   }
+  ]
+ }
+}

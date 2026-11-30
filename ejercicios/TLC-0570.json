@@ -1,0 +1,167 @@
+{
+ "id": "TLC-0570",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Tercer hombre entre líneas",
+ "formato": "4 + 2 defensores",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "4 + 2 defensores",
+ "espacio": "24 × 16 m",
+ "duracion": "12 min",
+ "series": "4 series de 2 min con 1 min de pausa; cambian los roles cada serie (propuesta).",
+ "objetivo": "Superar una línea de presión con pase al tercer hombre y devolución para atacar la profundidad.",
+ "montaje": "Campo de 24 × 16 m con franja central de 6 m para 2 defensores y 2 miniporterías al fondo. 4 atacantes: pasador, segundo hombre, tercer hombre y suplente. Balones en el pasador.",
+ "juego": "El pasador juega al tercer hombre, a 15 m, a la espalda de los defensores. Este devuelve de primera al segundo hombre, que arranca de apoyo, y finaliza en una miniportería. Rotan roles.",
+ "punto": "Gol, 2 puntos; devolución a un toque, 1. Si un defensor toca el balón, 0.",
+ "consigna": "Pasa lejos y devuelve a uno.",
+ "variantes": {
+  "facil": "Defensores con una mano atrás y 2 toques al tercer hombre (propuesta).",
+  "dificil": "Defensor en la zona de finalización y 8 s para acabar (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, distancias de 10 m y un defensor (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester_city)",
+  "titulo_original": "GUARDIOLA TERCER HOMBRE",
+  "ref": "toplidercoach.com/guardiola-tercer-hombre/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 4 jugadores, 20×15, pasador, tercer hombre a 12–15 m, 2 defensores en franja intermedia y finalización en porterías pequeñas; reparto del cuarto jugador, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   24,
+   16
+  ],
+  "tag": "campo de tercer hombre",
+  "extent": {
+   "xmin": -3,
+   "xmax": 28,
+   "ymin": -2,
+   "ymax": 18
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     9,
+     0,
+     15,
+     16
+    ]
+   }
+  ],
+  "goals": [
+   [
+    24,
+    5,
+    "R"
+   ],
+   [
+    24,
+    11,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 8,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     8
+    ],
+    "b": [
+     20,
+     8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     5,
+     14
+    ],
+    "b": [
+     15,
+     14
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     8
+    ],
+    "b": [
+     15,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     15,
+     14
+    ],
+    "b": [
+     24,
+     11
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 3
+   }
+  ]
+ }
+}

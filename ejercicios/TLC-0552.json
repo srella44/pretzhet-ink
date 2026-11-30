@@ -1,0 +1,151 @@
+{
+ "id": "TLC-0552",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Tercer hombre",
+ "formato": "8 jug.",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "12 min",
+ "series": "4 bloques de 3 min alternando secuencia vertical y horizontal (propuesta).",
+ "objetivo": "Automatizar el tercer hombre: pase al lejano, devolución de primeras y progresión.",
+ "montaje": "Cuadrado de 30 × 30 m. Dos filas de 2 jugadores en los lados (a 4 y 26 m), 2 receptores a 22 m al fondo, 2 de relevo y una miniportería lateral. Balones en la fila izquierda.",
+ "juego": "El primero de la fila izquierda pasa al receptor lejano. El de la derecha se desmarca de apoyo y recibe su devolución de primera. Este pasa a la miniportería. Cada uno va al final de la otra fila.",
+ "punto": "Gol a un toque, 2 puntos; con más toques, 1.",
+ "consigna": "Pasa lejos y devuelve de primeras.",
+ "variantes": {
+  "facil": "Receptor lejano con 2 toques y 15 m de distancia (propuesta).",
+  "dificil": "Defensor pasivo que se activa tras la devolución y 2 toques máximo para todos (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, distancias de 12 m y dos toques (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (fc_barcelona)",
+  "titulo_original": "HANSI FLICK, TERCER HOMBRE",
+  "ref": "toplidercoach.com/hansi-flick-tercer-hombre/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 8 jugadores, 30×30, dos filas de apoyo y dos receptores avanzados, y la secuencia pase al lejano, devolución al segundo hombre y progresión; número por fila, rotación y puntos son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "tag": "cuadrado de tercer hombre",
+  "extent": {
+   "xmin": -3,
+   "xmax": 34,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "goals": [
+   [
+    30,
+    16,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 27,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 27,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 21,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 5,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 5,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     27
+    ],
+    "b": [
+     8,
+     6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     8,
+     5
+    ],
+    "b": [
+     16,
+     18
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     27
+    ],
+    "b": [
+     17,
+     20
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     16,
+     18
+    ],
+    "b": [
+     29,
+     16
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "n": 3
+   }
+  ]
+ }
+}

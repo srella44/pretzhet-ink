@@ -1,0 +1,213 @@
+{
+ "id": "TLC-0550",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "4v4+4 hasta el centro",
+ "formato": "12 jug. + portero",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug. + portero",
+ "espacio": "56 × 44 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min, cambio de equipo defensor cada serie (propuesta).",
+ "objetivo": "Mantener la posesión en el centro, activar la banda en el momento justo y llegar a centrar y rematar.",
+ "montaje": "Campo de 56 × 44 m con portería y portero. Pasillo central: 4 amarillos contra 4 azules. Dos neutrales por banda (4), que juegan con el equipo con balón.",
+ "juego": "Los amarillos hacen 6 pases en el centro y juegan a un neutral de banda, que centra. Los 4 llegan a rematar en 8 s. Si los azules roban, contraatacan a una miniportería.",
+ "punto": "Gol tras centro, 3 puntos; remate, 1; pérdida, 0.",
+ "consigna": "Pasa, abre y llega.",
+ "variantes": {
+  "facil": "3 pases mínimos y 1 defensor menos (propuesta).",
+  "dificil": "Máximo 2 toques en el centro y banda cerrada a 2 toques (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, 2 neutrales de banda, 3 pases mínimos y portería de 6 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester_city)",
+  "titulo_original": "GUARDIOLA, JUEGO POSICIONAL 4 VS 4 +4",
+  "ref": "toplidercoach.com/guardiola-juego-posicional-4-vs-4-4/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 3 equipos de 4, uno neutral en banda y 4 interiores, sistema 1-3-1-4-2, posesión y finalización con centro; reparto concreto, pases mínimos, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   56,
+   44
+  ],
+  "tag": "campo con bandas (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 59,
+   "ymin": -2,
+   "ymax": 46
+  },
+  "porterias": [
+   {
+    "x": 56,
+    "y": 22,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     9
+    ],
+    [
+     56,
+     9
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     35
+    ],
+    [
+     56,
+     35
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 10,
+    "y": 16,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 38,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 26,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 30,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 40,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": 40,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 40,
+    "y": 40,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10,
+     16
+    ],
+    "b": [
+     24,
+     22
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     24,
+     22
+    ],
+    "b": [
+     40,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     40,
+     4
+    ],
+    "b": [
+     48,
+     19
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     38,
+     22
+    ],
+    "b": [
+     46,
+     25
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 4
+   }
+  ]
+ }
+}

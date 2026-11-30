@@ -1,0 +1,156 @@
+{
+ "id": "TLC-0562",
+ "bloque": "Finalización",
+ "titulo": "Pared y remate de tres",
+ "formato": "4 jug. + portero",
+ "edad": "14–18 años",
+ "nivel": "Normal",
+ "jugadores": "4 jug. + portero",
+ "espacio": "40 × 34 m",
+ "duracion": "12 min",
+ "series": "4 turnos de 3 min por lado; al terminar cada uno cambia de puesto (propuesta).",
+ "objetivo": "Automatizar combinaciones de tres atacantes en la frontal y rematar tras ruptura o centro.",
+ "montaje": "Zona de 40 × 34 m junto al área con portería y portero. 3 atacantes (extremo, mediapunta y delantero) y 1 pasador. 3 muñecos pasivos a 28 m. Balones en el pasador.",
+ "juego": "El pasador da al extremo, que hace pared con el mediapunta y gira hacia dentro. Centra al delantero, que ataca el primer palo y remata; el mediapunta llega al segundo. Todo en 8 s desde el primer pase.",
+ "punto": "Gol, 2 puntos; remate a puerta, 1. 3 atacantes al área, +1.",
+ "consigna": "Pared, giro y llega al área.",
+ "variantes": {
+  "facil": "Sin muñecos y con tiempo libre para rematar (propuesta).",
+  "dificil": "Defensor activo en el área y finalización de primeras (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, portería de 6 m y combinación de una sola pared (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (atalanta)",
+  "titulo_original": "GASPERINI, FINALIZACIÓN",
+  "ref": "toplidercoach.com/gasperini-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 4 jugadores y portero, zona cerca del área, 3 atacantes y combinaciones preestablecidas (paredes, cambios de orientación y pases al espacio); medidas, secuencia exacta, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   34
+  ],
+  "tag": "zona del área (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -2,
+   "ymax": 36
+  },
+  "porterias": [
+   {
+    "x": 40,
+    "y": 17,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 27,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 31,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 7,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     27
+    ],
+    "b": [
+     15,
+     31
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     15,
+     31
+    ],
+    "b": [
+     24,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     24,
+     16
+    ],
+    "b": [
+     27,
+     28
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "n": 3
+   },
+   {
+    "a": [
+     15,
+     31
+    ],
+    "b": [
+     27,
+     29
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     27,
+     28
+    ],
+    "b": [
+     33,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

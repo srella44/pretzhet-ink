@@ -1,0 +1,183 @@
+{
+ "id": "TLC-0564",
+ "bloque": "Finalización",
+ "titulo": "Decide: tiro o pase",
+ "formato": "11 jug. + 2 porteros",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "11 jug. + 2 porteros",
+ "espacio": "40 × 36 m",
+ "duracion": "14 min",
+ "series": "4 vueltas por jugador, 1 min de descanso entre rondas; 2 porterías alternas (propuesta).",
+ "objetivo": "Decidir tiro o pase según el servicio y finalizar con intensidad en cada contacto.",
+ "montaje": "Zona de 40 × 36 m frente al área con portería y portero. Un jugador activo en la frontal y 4 grupos de servicio: frontal, 2 laterales y de espaldas.",
+ "juego": "El activo recibe 4 balones seguidos, cada uno de un grupo. El entrenador dice antes cuáles finalizar y cuáles pasar (2 tiros y 2 pases). Controla orientado, decide y repone al instante. Rota el siguiente.",
+ "punto": "Gol, 2 puntos; pase correcto, 1. Se suman los 4 servicios.",
+ "consigna": "Mira, decide y finaliza.",
+ "variantes": {
+  "facil": "2 servicios con 8 s de pausa y sin decidir; siempre tiro (propuesta).",
+  "dificil": "Servicios cada 3 s y un defensor pasivo en la frontal (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, servicios cada 6 s, portería de 6 m y solo 3 balones (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real_sociedad)",
+  "titulo_original": "IMANOL ALGUACIL, FINALIZACIÓN+FÍSICO TÉCNICO",
+  "ref": "toplidercoach.com/imanol-alguacil-finalizacionfisico-tecnico/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 11 jugadores y 2 porteros, medio campo, 4 grupos de servicio, 4 balones desde posiciones distintas con decisión tiro o pase y rotación; medidas, puntos y descansos son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   36
+  ],
+  "tag": "zona frontal (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -2,
+   "ymax": 38
+  },
+  "porterias": [
+   {
+    "x": 40,
+    "y": 18,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    20,
+    12
+   ],
+   [
+    34,
+    12
+   ],
+   [
+    20,
+    24
+   ],
+   [
+    34,
+    24
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 27,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 18,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 3,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 33,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 35,
+    "y": 32,
+    "f": -135,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10,
+     18
+    ],
+    "b": [
+     26,
+     18
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     22,
+     3
+    ],
+    "b": [
+     27,
+     18
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     33
+    ],
+    "b": [
+     26,
+     19
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     35,
+     32
+    ],
+    "b": [
+     28,
+     19
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   },
+   {
+    "a": [
+     27,
+     18
+    ],
+    "b": [
+     40,
+     18
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "n": 5
+   }
+  ]
+ }
+}

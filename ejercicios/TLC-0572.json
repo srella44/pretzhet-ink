@@ -1,0 +1,184 @@
+{
+ "id": "TLC-0572",
+ "bloque": "Finalización",
+ "titulo": "Conducir, pared y rematar",
+ "formato": "8 jug. + portero",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "4–8 jug. + portero",
+ "espacio": "50 × 38 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min por lado, con 90 s de descanso (propuesta).",
+ "objetivo": "Pasar de un esfuerzo a ritmo alto a una decisión técnica precisa y rematar.",
+ "montaje": "Medio campo de 50 × 38 m con portería y portero. 5 conos marcan la salida y una zona central de 8 × 12 m. Fila de salida con 4 a 8 jugadores, un apoyo para la pared y 3 atacantes en el centro.",
+ "juego": "El primero hace pared con el apoyo y conduce a alto ritmo hasta la zona central. Allí juega a un atacante y siguen 2 o 3 pases que acaban en remate. Después rota al final de la fila.",
+ "punto": "Gol, 2 puntos; remate a puerta, 1. 6 acciones por serie.",
+ "consigna": "Conduce rápido y decide limpio.",
+ "variantes": {
+  "facil": "Conducción a trote y pared de 5 m (propuesta).",
+  "dificil": "Zigzag entre conos en la conducción y 8 s para rematar (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, conducción de 12 m, 2 pases y portería de 6 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester_city)",
+  "titulo_original": "GUARDIOLA, FINALIZACIÓN FÍSICO TÉCNICA",
+  "ref": "toplidercoach.com/guardiola-finalizacion-fisico-tecnica/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 1 jugador por turno y 1 portero, medio campo, 5 conos, 4 muñecos, pared y conducción a alto ritmo, secuencia con 2–3 jugadores y rotación fluida; fila, medidas, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   38
+  ],
+  "tag": "medio campo (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 53,
+   "ymin": -2,
+   "ymax": 40
+  },
+  "porterias": [
+   {
+    "x": 50,
+    "y": 19,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    2,
+    34
+   ],
+   [
+    22,
+    12
+   ],
+   [
+    34,
+    12
+   ],
+   [
+    22,
+    26
+   ],
+   [
+    34,
+    26
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 34,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 34,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 38,
+    "y": 28,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     34
+    ],
+    "b": [
+     15,
+     34
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     34
+    ],
+    "b": [
+     18,
+     31
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     18,
+     31
+    ],
+    "b": [
+     25,
+     22
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     26,
+     19
+    ],
+    "b": [
+     34,
+     9
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   },
+   {
+    "a": [
+     34,
+     8
+    ],
+    "b": [
+     50,
+     19
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "n": 5
+   }
+  ]
+ }
+}

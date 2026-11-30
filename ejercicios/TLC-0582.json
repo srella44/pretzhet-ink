@@ -1,0 +1,181 @@
+{
+ "id": "TLC-0582",
+ "bloque": "Finalización",
+ "titulo": "2v1 tras pared lateral",
+ "formato": "9 jug. + portero",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug. + portero",
+ "espacio": "40 × 34 m",
+ "duracion": "12 min",
+ "series": "4 series de 2 min por lado, 8 acciones por serie (propuesta).",
+ "objetivo": "Finalizar rápido en inferioridad defensiva y temporizar en el defensor.",
+ "montaje": "Zona de 40 × 34 m junto al área con portería y portero. Dos colas de atacantes, 1 jugador de pared fijo en la banda y 1 defensor en el área. 4 conos y 2 muñecos. Balones en la cola.",
+ "juego": "El atacante da al jugador de pared y recibe su devolución. Entra al área y juega 2v1 con su compañero. El defensor orienta y retrasa. Rematan en 6 s. Rotan: atacante, defensor, cola.",
+ "punto": "Gol, 2 puntos; remate a puerta, 1. Defensor que retrasa 6 s, 1.",
+ "consigna": "Pared, 2v1 y remata rápido.",
+ "variantes": {
+  "facil": "Defensor pasivo y 8 s para rematar (propuesta).",
+  "dificil": "Segundo defensor que sale desde fuera del área y finalización de primera (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, portería de 6 m y 8 s para acabar (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (west_ham)",
+  "titulo_original": "LOPETEGUI, FINALIZACIÓN",
+  "ref": "toplidercoach.com/lopetegui-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 9 jugadores y portero, medio campo, 4 conos, 2 muñecos, pared lateral que lleva a un 2v1 en el área; reparto en colas, tiempos, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   34
+  ],
+  "tag": "zona del área (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -2,
+   "ymax": 36
+  },
+  "porterias": [
+   {
+    "x": 40,
+    "y": 17,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    2,
+    22
+   ],
+   [
+    2,
+    31
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 24,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 32,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 18,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     24
+    ],
+    "b": [
+     14,
+     31
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     32
+    ],
+    "b": [
+     21,
+     25
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     6,
+     24
+    ],
+    "b": [
+     21,
+     25
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     21,
+     25
+    ],
+    "b": [
+     29,
+     11
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     18,
+     10
+    ],
+    "b": [
+     29,
+     11
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     29,
+     11
+    ],
+    "b": [
+     40,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 4
+   }
+  ]
+ }
+}
