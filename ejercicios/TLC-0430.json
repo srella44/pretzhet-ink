@@ -1,0 +1,190 @@
+{
+ "id": "TLC-0430",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Salida con pase filtrado",
+ "formato": "4v4 + 1 + transición",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "9 jug. + portero",
+ "espacio": "50 × 34 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; cambian los defensores cada serie.",
+ "objetivo": "Filtrar pases verticales entre líneas de presión y contraatacar tras robar. Cómo explicarlo: «espera el momento y filtra entre líneas». Errores típicos: precipitarse, pase sin ángulo, línea defensiva sin basculación. Qué observar: lectura de la presión y rapidez de la transición.",
+ "montaje": "Campo de 50 × 34 m. 4 amarillos (2 centrales, 1 pivote y 1 organizador) contra 4 azules en línea y 1 azul delantero libre. 4 puertas de 2 m con conos detrás de la línea. Portería con portero amarilla.",
+ "juego": "Los amarillos salen y buscan pasar el balón raso por una de las 4 puertas. Los azules cierran líneas. Si roban, atacan en 5v4 hacia la portería amarilla.",
+ "punto": "Pase por puerta = 1 punto. Robo azul = 1. Gol azul = 2.",
+ "consigna": "Espera, filtra y encuentra al libre.",
+ "variantes": {
+  "facil": "3 azules en la línea y 6 puertas.",
+  "dificil": "5 azules y 8 s para finalizar tras robo."
+ },
+ "adaptacion": "Infantil: 45 × 30 m. Cadete: tal cual.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Paulo Fonseca)",
+  "titulo_original": "PAULO FONSECA, ATAQUE Y TRANSICIÓN",
+  "ref": "toplidercoach.com/paulo-fonseca-ataque-y-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): reparto 4+5, medidas, puertas de 2 m en lugar de porterías pequeñas, puntuación y rotación (la fuente: 3+1 en salida, línea defensiva rival, 4 porterías pequeñas que representan a los medios).",
+ "diagrama": {
+  "field": [
+   50,
+   22
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 53,
+   "ymin": -3,
+   "ymax": 25
+  },
+  "tag": "campo 50 × 34 m (esquema)",
+  "cones": [
+   [
+    34,
+    2
+   ],
+   [
+    34,
+    4
+   ],
+   [
+    34,
+    8
+   ],
+   [
+    34,
+    10
+   ],
+   [
+    34,
+    13
+   ],
+   [
+    34,
+    15
+   ],
+   [
+    34,
+    18
+   ],
+   [
+    34,
+    20
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 11,
+    "lado": "L",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 44,
+    "y": 11,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     5
+    ],
+    "b": [
+     13,
+     11
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     13,
+     11
+    ],
+    "b": [
+     20,
+     11
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     11
+    ],
+    "b": [
+     34,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

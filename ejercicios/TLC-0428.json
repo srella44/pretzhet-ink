@@ -1,0 +1,146 @@
+{
+ "id": "TLC-0428",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Posesión 4v4+1 y transición",
+ "formato": "4v4 + 1",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug.",
+ "espacio": "32 × 24 m",
+ "duracion": "14 min",
+ "series": "5 series de 3 min con 1 min de pausa. Cambia el jugador neutral cada serie.",
+ "objetivo": "Conservar con un comodín y reaccionar al instante tras perder o ganar. Cómo explicarlo: «pierdes, aprietas; robas, sales en 6 segundos». Errores típicos: reaccionar tarde, no comunicarse, comodín quieto. Qué observar: reacción inmediata tras pérdida y uso del comodín para dar líneas de pase.",
+ "montaje": "Campo de 32 × 24 m. 4 amarillos contra 4 azules y 1 comodín blanco que juega con quien tiene el balón (5v4). Sin porterías.",
+ "juego": "Los amarillos mantienen el balón. Si los azules roban, deben dar 3 pases o llegar al fondo contrario en 6 s; luego se invierten los roles.",
+ "punto": "Transición completada = 1 punto. 8 pases seguidos = 1 punto.",
+ "consigna": "Pierdes, aprietas; robas, sales.",
+ "variantes": {
+  "facil": "5v4 + 1 y 8 s para la transición.",
+  "dificil": "2 toques y solo 5 s para completar la transición."
+ },
+ "adaptacion": "Infantil: 8 s. Cadete: tal cual. Juvenil: 5 s.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Jürgen Klopp)",
+  "titulo_original": "KLOPP, 4 vs 4 +1 Y TRANSICIÓN",
+  "ref": "toplidercoach.com/klopp-4-vs-4-1-y-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 9 jugadores en vez de 11, 3 pases o 6 s, llegar al fondo contrario y puntuación (la fuente: 4×4+1 sin portería; transición por pases o tiempo).",
+ "diagrama": {
+  "field": [
+   32,
+   24
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 36,
+   "ymin": -4,
+   "ymax": 28
+  },
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": 12,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     20
+    ],
+    "b": [
+     14,
+     19
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     19
+    ],
+    "b": [
+     17,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     17,
+     12
+    ],
+    "b": [
+     26,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

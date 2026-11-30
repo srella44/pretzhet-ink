@@ -1,0 +1,158 @@
+{
+ "id": "TLC-0390",
+ "bloque": "Rondos",
+ "titulo": "Rondo 4v4+3 tercer hombre",
+ "formato": "7v4",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "11 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "15 min",
+ "series": "5 series de 3 min; descanso 1 min. Los comodines rotan entre series.",
+ "objetivo": "Alternar juego exterior e interior, usar al tercer hombre y «dejar de cara» al compañero. Cómo explicarlo: «fuera–dentro–fuera, y el tercero recibe de cara». Errores típicos: jugar siempre por el mismo lado, pase sin ángulo, recibir de espaldas. Qué observar: perfil abierto y continuidad tras el pase.",
+ "montaje": "Rectángulo de 30 × 20 m. 4 amarillos y 4 azules, más 3 comodines blancos: 1 en el centro y 1 en cada fondo. Los comodines juegan con quien tiene el balón (7v4).",
+ "juego": "Se juega 7v4 alternando fuera y dentro. Quien roba pasa a atacar y el otro equipo a defender.",
+ "punto": "8 pases = 1 punto. Combinación de tercer hombre = 2 puntos.",
+ "consigna": "Fuera, dentro y deja de cara al tercero.",
+ "variantes": {
+  "facil": "2 comodines (solo fondos) y 3 toques.",
+  "dificil": "2 toques; para puntuar, tocar los dos comodines de fondo."
+ },
+ "adaptacion": "Alevín: 25 × 18 m, 3 toques. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Pep Guardiola)",
+  "titulo_original": "GUARDIOLA RONDO 4X4+3",
+  "ref": "toplidercoach.com/guardiola-rondo-4x43/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, comodines siempre con el que posee, puntuación y series (la fuente: dos equipos de 4 + 3 comodines, cambio de rol al perder, 7×4).",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -5,
+   "xmax": 35,
+   "ymin": -5,
+   "ymax": 25
+  },
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": -2.5,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 32.5,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7,
+     3
+    ],
+    "b": [
+     -2.5,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     -2.5,
+     10
+    ],
+    "b": [
+     15,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     15,
+     10
+    ],
+    "b": [
+     32.5,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

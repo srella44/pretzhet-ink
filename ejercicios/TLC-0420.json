@@ -1,0 +1,162 @@
+{
+ "id": "TLC-0420",
+ "bloque": "Defensa y presión",
+ "titulo": "Defensa de área, línea de 4",
+ "formato": "4v6 + portero",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "11 jug.",
+ "espacio": "32 × 36 m (área)",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; entre series, cambian los atacantes. Cada defensa debe haber hecho al menos 6 acciones.",
+ "objetivo": "Defender centros y duelos con la línea de 4 y el portero. Cómo explicarlo: «cierra primer y segundo palo, sin agarrar». Errores típicos: no bascular, perder la espalda al mirar el balón, dejar solo el palo corto. Qué observar: comunicación con el portero y agresividad en los duelos.",
+ "montaje": "Área grande con portero. 4 defensas amarillos en línea. 6 azules: 2 extremos en las bandas con balones y 4 interiores en la frontal.",
+ "juego": "Un extremo avanza y centra; los 4 interiores atacan el área y la línea defiende. Luego el entrenador da balones a la frontal para 1v1 o 2v2.",
+ "punto": "Remate a puerta = 1. Gol = 2. Despeje amarillo = 1.",
+ "consigna": "Comunica, bascula y gana el primer balón.",
+ "variantes": {
+  "facil": "Solo 4 atacantes y centros solo desde un lado.",
+  "dificil": "7 atacantes y gol de cabeza = 3 puntos."
+ },
+ "adaptacion": "Infantil: línea de 4, 3 atacantes. Cadete: tal cual. Con portería de 6 m.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Diego Simeone)",
+  "titulo_original": "SIMEONE, DUELOS DEFENSA DE ÁREA",
+  "ref": "toplidercoach.com/simeone-duelos-defensa-de-area/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 4 series, puntuación y rotación (la fuente: línea de 4 contra 6 atacantes, centros laterales y balones a la frontal).",
+ "diagrama": {
+  "field": [
+   44,
+   22
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 47,
+   "ymin": -3,
+   "ymax": 25
+  },
+  "tag": "área grande (esquema)",
+  "porterias": [
+   {
+    "x": 44,
+    "y": 11,
+    "lado": "R",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "D",
+    "x": 34,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 8.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 14.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 1,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 11,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     24,
+     1
+    ],
+    "b": [
+     35,
+     1.5
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     35,
+     1.5
+    ],
+    "b": [
+     40,
+     17
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     16,
+     11
+    ],
+    "b": [
+     30,
+     11.5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

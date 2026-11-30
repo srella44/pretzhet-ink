@@ -1,0 +1,139 @@
+{
+ "id": "TLC-0416",
+ "bloque": "Técnica y duelos",
+ "titulo": "Duelos 1v1 en franjas",
+ "formato": "1v1 + apoyos",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug.",
+ "espacio": "10 × 18 m",
+ "duracion": "12 min",
+ "series": "4 series de 2 min con 1 min de pausa. Cada serie los interiores salen y entran los apoyos.",
+ "objetivo": "Desequilibrar, defender con el cuerpo y decidir cuándo apoyarse. Cómo explicarlo: «ataca el 1v1 y usa al apoyo solo si te cierran». Errores típicos: devolver siempre al apoyo, defensor lanzado, apoyo sin perfil. Qué observar: fintas, cambios de ritmo y distancia del defensor. Esfuerzo corto e intenso con pausas activas.",
+ "montaje": "2 franjas de 5 × 18 m con conos. En cada una: 1 atacante con balón y 1 defensor dentro, y 2 apoyos en cada fondo (6 por franja).",
+ "juego": "El atacante busca superar al defensor. Puede apoyarse en un fondo (máx. 2 veces seguidas) y vuelve al duelo. Si el defensor roba, ataca con sus apoyos.",
+ "punto": "1 punto por cada 10 s de posesión o por pasar la línea de fondo con el balón.",
+ "consigna": "Ataca el duelo; el apoyo es el seguro.",
+ "variantes": {
+  "facil": "Franjas de 5 m y 3 apoyos permitidos.",
+  "dificil": "Apoyo a 1 toque y máximo 8 s de posesión antes de cambiar de rol."
+ },
+ "adaptacion": "Alevín: franjas de 6 × 15 m. Infantil: tal cual. Cadete: apoyos a 1 toque.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Enzo Maresca)",
+  "titulo_original": "MARESCA, DUELOS 1X1 CONTINUOS",
+  "ref": "toplidercoach.com/maresca-duelos-1x1-continuos/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): se reduce a 2 franjas con 12 jugadores, medidas 5 × 18 m, máx. 2 apoyos seguidos, rotación y puntuación (la fuente: franjas de 3–4 m, 1v1 interior y 4 apoyos exteriores, 20 jugadores).",
+ "diagrama": {
+  "field": [
+   10,
+   18
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 14,
+   "ymin": -4,
+   "ymax": 22
+  },
+  "tag": "10 × 18 m (2 franjas)",
+  "lines": [
+   [
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     18
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 13,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 3,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 2.5,
+    "y": -2.5,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 2.5,
+    "y": 20.5,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 7.5,
+    "y": 13,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 7.5,
+    "y": -2.5,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 7.5,
+    "y": 20.5,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.5,
+     13
+    ],
+    "b": [
+     4,
+     5
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     4,
+     5
+    ],
+    "b": [
+     2.5,
+     -2.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   }
+  ]
+ }
+}

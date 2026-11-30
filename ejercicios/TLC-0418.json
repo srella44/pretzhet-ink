@@ -1,0 +1,157 @@
+{
+ "id": "TLC-0418",
+ "bloque": "Técnica y duelos",
+ "titulo": "Estímulo físico y 1v1",
+ "formato": "1v1 + portero",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. + portero",
+ "espacio": "30 × 24 m",
+ "duracion": "14 min",
+ "series": "3 rondas de 5 turnos; pausa 1 min. Se recuperan 20–30 s entre turnos.",
+ "objetivo": "Reaccionar tras un esfuerzo corto y resolver un 1v1 con rapidez. Cómo explicarlo: «salto, rodea la pica y compite». Errores típicos: bajar la intensidad en el estímulo, atacar sin cabeza arriba, defensor lanzado. Qué observar: explosividad, verticalidad del atacante, temporización del defensor y rapidez del remate.",
+ "montaje": "Portería con portero y una pica a 15 m. Atacantes en fila en el borde del área; defensores junto a la portería. Entrenador con balones junto a la pica.",
+ "juego": "A la señal salen un atacante y un defensor: 3 saltos de vallas bajas y rodean la pica. El entrenador entra un balón y juegan 1v1 a portería.",
+ "punto": "Gol = 1 punto. Robo y gol del defensor = 2.",
+ "consigna": "A tope en el salto y listo en el duelo.",
+ "variantes": {
+  "facil": "Sin vallas, solo sprint de 5 m, y portería sin portero.",
+  "dificil": "Vallas a 40 cm + 1v1 con límite de 6 s."
+ },
+ "adaptacion": "Alevín: sin saltos, solo slalom. Infantil: vallas bajas. Cadete: tal cual.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Kjetil Knutsen)",
+  "titulo_original": "KJETIL KNUTSEN, DUELOS CON ACCIÓN FÍSICA",
+  "ref": "toplidercoach.com/kjetil-knutsen-duelos-con-accion-fisica/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 3 saltos, vallas bajas, 5 turnos y puntuación (la fuente: acción física a elegir, rodear pica y 1v1 con balón del entrenador).",
+ "diagrama": {
+  "field": [
+   30,
+   24
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -3,
+   "ymax": 27
+  },
+  "tag": "30 × 24 m",
+  "cones": [
+   [
+    15,
+    12
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 30,
+    "y": 12,
+    "lado": "R",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 32.5,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": 21,
+    "f": -90
+   }
+  ],
+  "balls": [
+   [
+    17,
+    22
+   ]
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     4
+    ],
+    "b": [
+     13,
+     10
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     32,
+     19
+    ],
+    "b": [
+     17,
+     14
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     15,
+     21
+    ],
+    "b": [
+     15,
+     13.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    8,
+    8.2,
+    "3 SALTOS",
+    "middle"
+   ],
+   [
+    15,
+    9.5,
+    "PICA",
+    "middle"
+   ]
+  ]
+ }
+}

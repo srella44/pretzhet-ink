@@ -1,0 +1,179 @@
+{
+ "id": "TLC-0413",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Combinación y 2v1 en área",
+ "formato": "2v1 + transición",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. + 2 porteros",
+ "espacio": "40 × 28 m",
+ "duracion": "15 min",
+ "series": "4 rondas de 3 min. Rota el defensor y el pasador cada 2 acciones.",
+ "objetivo": "Unir una acción técnica con un 2v1 de finalización y reaccionar tras pérdida. Cómo explicarlo: «combina fuera, entra a 2v1 y finaliza». Errores típicos: desmarque tarde, no atacar al defensor, no replegar tras perder. Qué observar: calidad de las paredes y sincronía de la salida a la zona 2.",
+ "montaje": "Zona 1 de 14 × 28 m con 3 conos; zona 2: área con portería. 3 amarillos (2 atacantes, 1 pasador) y 3 azules (1 defiende, 2 esperan).",
+ "juego": "El pasador da a un atacante; hacen 2 paredes con él. Al 3.º pase, los 2 atacantes entran al área y juegan 2v1. Si el defensor roba, contraataca a la miniportería.",
+ "punto": "Gol = 2 puntos. Tiro = 1. Gol del defensor = 3.",
+ "consigna": "Combina fuera, rompe y define.",
+ "variantes": {
+  "facil": "Solo 1 pared y 2v1 con portero sin gol anulado.",
+  "dificil": "2v2 en el área y pases a 1 toque en zona 1."
+ },
+ "adaptacion": "Infantil: 12 × 25 m y 2v1. Cadete: 1 toque y 2v2.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Roberto De Zerbi)",
+  "titulo_original": "DE ZERBI, TRANSICIONES",
+  "ref": "toplidercoach.com/de-zerbi-transiciones/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): reparto 3+3 con rotaciones, medidas, 2 paredes, miniportería de contraataque y puntuación (la fuente: acciones técnicas fuera del área y 2v1 dentro).",
+ "diagrama": {
+  "field": [
+   40,
+   28
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 44,
+   "ymin": -4,
+   "ymax": 32
+  },
+  "lines": [
+   [
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     28
+    ],
+    "6 5"
+   ]
+  ],
+  "cones": [
+   [
+    9,
+    13
+   ],
+   [
+    9,
+    15
+   ],
+   [
+    3,
+    19
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 14,
+    "lado": "R",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 26,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 26,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     9
+    ],
+    "b": [
+     9,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     17
+    ],
+    "b": [
+     18,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     4,
+     21
+    ],
+    "b": [
+     26,
+     19
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     26,
+     19
+    ],
+    "b": [
+     40,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

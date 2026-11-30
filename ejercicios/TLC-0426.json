@@ -1,0 +1,162 @@
+{
+ "id": "TLC-0426",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Cerrar el interior y salir",
+ "formato": "4v4 + 1 + transición",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug. + portero",
+ "espacio": "50 × 34 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; se rotan los azules y los amarillos entre series.",
+ "objetivo": "Bascular juntos para cerrar pases interiores y salir rápido tras robar. Cómo explicarlo: «cierra dentro, empuja fuera y, al robar, ataca». Errores típicos: línea desordenada, salto sin cobertura, no mirar al jugador de la espalda. Qué observar: coordinación de la línea y control de la intensidad del salto.",
+ "montaje": "Campo de 50 × 34 m con portería y portero. 4 amarillos en línea de presión y 2 apoyos de transición. 3 azules circulan y 1 azul libre a la espalda de la línea.",
+ "juego": "Los azules buscan al libre. Los 4 amarillos basculan juntos, cierran pases interiores y saltan al receptor. Si roban, atacan con los 2 apoyos (6v4).",
+ "punto": "Robo = 1 punto. Gol amarillo = 2. Pase al libre = 1 punto azul.",
+ "consigna": "Cierra dentro, salta junto y sal.",
+ "variantes": {
+  "facil": "3 azules en el medio y 2 libres a la espalda.",
+  "dificil": "Presión alta y 8 s para finalizar tras robo."
+ },
+ "adaptacion": "Infantil: 45 × 30 m. Cadete: tal cual. Juvenil: 8 s tras robo.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Diego Simeone)",
+  "titulo_original": "SIMEONE, CERRAR ESPACIO INTERIOR Y TRANSICIÓN",
+  "ref": "toplidercoach.com/simeone-cerrar-espacio-interior-y-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): reparto de jugadores (en la fuente solo: línea de 4 contra circulación rival y un jugador a la espalda), medidas, 2 apoyos, puntuación y rotación.",
+ "diagrama": {
+  "field": [
+   50,
+   22
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 53,
+   "ymin": -3,
+   "ymax": 25
+  },
+  "tag": "campo 50 × 34 m (esquema)",
+  "porterias": [
+   {
+    "x": 50,
+    "y": 11,
+    "lado": "R",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "D",
+    "x": 6,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 11,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 19.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 17,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     11
+    ],
+    "b": [
+     6,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     8.5
+    ],
+    "b": [
+     10,
+     6
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     5
+    ],
+    "b": [
+     42,
+     9
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

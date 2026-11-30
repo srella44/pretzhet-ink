@@ -1,0 +1,207 @@
+{
+ "id": "TLC-0374",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión y centro lateral",
+ "formato": "7v4 + remate",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "13 jug. + portero",
+ "espacio": "30 × 25 m",
+ "duracion": "18 min",
+ "series": "4 series de 4 min (2 por cada banda). Cada serie cambian los 4 defensores y los extremos.",
+ "objetivo": "Mantener con superioridad, saber cuándo abrir a la banda y llegar bien al área. Cómo explicarlo: «paciencia dentro, velocidad al abrir». Errores típicos: pase al extremo sin atraer antes, llegar tarde al área, centrar sin mirar. Qué observar: sincronía entre la salida del extremo y la llegada de los delanteros.",
+ "montaje": "Zona de 30 × 25 m: 4 amarillos y 3 comodines contra 4 azules. 2 extremos amarillos, uno por banda. Portería con portero.",
+ "juego": "Tras 8 pases, pasan a un extremo. Entonces 2 amarillos corren al área, llega el otro extremo y 2 azules se repliegan. Centro y remate.",
+ "punto": "Gol = 2. Remate sin gol = 1. Despeje azul = 1.",
+ "consigna": "Atrae, abre y llega a rematar.",
+ "variantes": {
+  "facil": "Solo 6 pases antes de abrir y 1 defensor menos en el área.",
+  "dificil": "Máximo 2 toques en la posesión y 3 atacantes contra 3 defensores en el área."
+ },
+ "adaptacion": "Infantil: 6 pases y zona de 25 × 20 m. Cadete: 8 pases y 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Mikel Arteta)",
+  "titulo_original": "ARTETA POSESIÓN Y CENTRO LATERAL",
+  "ref": "toplidercoach.com/mikel-arteta-posesion-y-centro-lateral/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 8 pases, número de incorporados, puntuación y rotaciones (la fuente dice «6 u 8 pases, ajustable»; 4+3 comodines vs 4 y 2 extremos).",
+ "diagrama": {
+  "field": [
+   44,
+   28
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 48,
+   "ymin": -4,
+   "ymax": 32
+  },
+  "dashed": true,
+  "tag": "posesión 30 × 25 m + área",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     30,
+     28
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 44,
+    "y": 14,
+    "lado": "R",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 20,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 3,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 14,
+    "y": 1,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 14,
+    "y": 27,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 1.5,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 26.5,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     20
+    ],
+    "b": [
+     18,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     14
+    ],
+    "b": [
+     33,
+     1.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     24,
+     5
+    ],
+    "b": [
+     38,
+     10
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     33,
+     1.5
+    ],
+    "b": [
+     39,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "id": "TLC-0424",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Salida, remate y línea de 4",
+ "formato": "7v3 + 4v6",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "13 jug. + 2 porteros",
+ "espacio": "60 × 36 m",
+ "duracion": "18 min",
+ "series": "4 series de 4 min; cada una cambia las funciones de los equipos.",
+ "objetivo": "Sacar el balón jugando, acabar el ataque y reorganizar la línea de 4 en bloque bajo. Cómo explicarlo: «sal, finaliza y, al perder, todos a su sitio». Errores típicos: pases sin perfil en la salida, línea de 4 desordenada, no replegar. Qué observar: calidad de la salida y comunicación de la línea defensiva.",
+ "montaje": "Campo de 60 × 36 m, 2 porterías con porteros. 7 amarillos (con portero) y 6 azules: 3 presionan la salida y 3 esperan en la otra portería.",
+ "juego": "Fase 1: los amarillos salen jugando ante 3 presionantes y finalizan sin oposición. Fase 2: los 4 defensas amarillos defienden en bloque bajo ante los 6 azules.",
+ "punto": "Gol en fase 1 = 1. Fase 2: robo = 1; gol azul = 2.",
+ "consigna": "Sal limpio y defiende juntos.",
+ "variantes": {
+  "facil": "Un defensor azul real en la zona de ataque y 3 contra 4 al inicio.",
+  "dificil": "1–2 toques en el ataque y obligar a una pared antes de finalizar."
+ },
+ "adaptacion": "Infantil: campo de 50 × 30 m. Cadete: tal cual.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Niko Kovac)",
+  "titulo_original": "NIKO KOVAC, SALIDA DE BALÓN, FINALIZACIÓN + TRANSICIÓN",
+  "ref": "toplidercoach.com/niko-kovac-salida-de-balon-finalizacion-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): casi todo; la fuente solo describe «salida en superioridad, finalización sin oposición y línea de 4 contra 6 atacantes». Medidas, reparto de jugadores, puntuación y rotación son propuesta.",
+ "diagrama": {
+  "field": [
+   60,
+   22
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 63,
+   "ymin": -3,
+   "ymax": 25
+  },
+  "tag": "campo 60 × 36 m (esquema)",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 11,
+    "lado": "L",
+    "ancho": 8,
+    "portero": true
+   },
+   {
+    "x": 60,
+    "y": 11,
+    "lado": "R",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 50,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 50,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 50,
+    "y": 17,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     9
+    ],
+    "b": [
+     17,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     17,
+     5
+    ],
+    "b": [
+     38,
+     5
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     38,
+     5
+    ],
+    "b": [
+     60,
+     11
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

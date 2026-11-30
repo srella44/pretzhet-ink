@@ -1,0 +1,205 @@
+{
+ "id": "TLC-0436",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Posesión 10v5 y presión",
+ "formato": "10v5",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "16 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; cada serie cambian los 5 defensores.",
+ "objetivo": "Conservar en superioridad y presionar al instante tras perder. Cómo explicarlo: «pierdes, presionas; robas, sales a una mini». Errores típicos: reacción lenta tras pérdida, no abrir líneas de pase, mirar el balón sin moverse. Qué observar: presión inmediata y cobertura cercana.",
+ "montaje": "Campo de 40 × 30 m con 4 miniporterías de 2 m (2 por fondo). 10 amarillos repartidos y 5 azules dentro; portero amarillo. 1 balón y reservas.",
+ "juego": "Los amarillos mantienen a 2 toques y buscan 8 pases para finalizar en una miniportería. Si pierden, los 10 presionan para recuperar en 5 s. Si los azules roban, atacan cualquier miniportería.",
+ "punto": "8 pases + gol = 2 puntos. Robo en 5 s = 1. Gol azul = 2.",
+ "consigna": "Pierdes, presionas; robas, sales.",
+ "variantes": {
+  "facil": "10v6 y 3 toques.",
+  "dificil": "1 toque y 6 pases para finalizar."
+ },
+ "adaptacion": "Infantil: 3 toques. Cadete: tal cual.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Francesco Farioli)",
+  "titulo_original": "FRANCESCO FARIOLI, 11X5 CON TRANSICIÓN",
+  "ref": "toplidercoach.com/francisco-farioli-11x5-con-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): se reduce de 11v5 a 10v5 con 16 jugadores, medidas, 8 pases, 5 s para presionar y puntuación (la fuente: posesión en superioridad, presión tras pérdida y finalización en porterías).",
+ "diagrama": {
+  "field": [
+   40,
+   22
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -3,
+   "ymax": 25
+  },
+  "tag": "campo 40 × 30 m (esquema)",
+  "goals": [
+   [
+    0,
+    5,
+    "L"
+   ],
+   [
+    0,
+    17,
+    "L"
+   ],
+   [
+    40,
+    5,
+    "R"
+   ],
+   [
+    40,
+    17,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 11,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 19.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 19.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 14,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     11
+    ],
+    "b": [
+     12,
+     19.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     19.5
+    ],
+    "b": [
+     28,
+     19.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     28,
+     19.5
+    ],
+    "b": [
+     37,
+     11
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

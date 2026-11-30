@@ -1,0 +1,150 @@
+{
+ "id": "TLC-0434",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Defensa del centro lateral",
+ "formato": "1v1 + portero",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. + portero",
+ "espacio": "30 × 34 m",
+ "duracion": "14 min",
+ "series": "5 centros por lado; luego cambian los roles. 3 rondas.",
+ "objetivo": "Marcar sin perder la posición en un centro lateral y despejar con intención. Cómo explicarlo: «marca con el cuerpo, mira balón y rival, despeja fuera». Errores típicos: mirar solo el balón, agarrar, despeje corto. Qué observar: lectura de la trayectoria y perfil corporal para anticipar.",
+ "montaje": "Portería con portero. 1 delantero amarillo contra 1 defensa azul en el área; 1 extremo con balones por banda. 2 miniporterías de 2 m como destino de despeje.",
+ "juego": "Un pasador da al extremo, que centra. El defensor evita el remate y, si gana el balón, despeja a una miniportería. Luego se juega el otro lado.",
+ "punto": "Despeje a miniportería = 2. Remate a puerta = 1. Gol = 2.",
+ "consigna": "Marca sin agarrar y despeja con intención.",
+ "variantes": {
+  "facil": "Centros rasos y sin portero.",
+  "dificil": "2v2 en el área y centros al segundo palo."
+ },
+ "adaptacion": "Alevín: centros rasos. Infantil: tal cual. Cadete: 2v2.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Andoni Iraola)",
+  "titulo_original": "IRAOLA, DEFENSA DE CENTRO LATERAL Y TRANSICIÓN",
+  "ref": "toplidercoach.com/iraola-defensa-de-centro-lateral-y-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, reparto de 6 jugadores, miniporterías de 2 m, 5 centros por lado y puntuación (la fuente: apertura a banda, centro, 1v1 en el área y despeje orientado).",
+ "diagrama": {
+  "field": [
+   30,
+   34
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -3,
+   "ymax": 37
+  },
+  "tag": "30 × 34 m",
+  "goals": [
+   [
+    0,
+    6,
+    "L"
+   ],
+   [
+    0,
+    28,
+    "L"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 30,
+    "y": 17,
+    "lado": "R",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 17,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 1.5,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 31,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 31,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     17
+    ],
+    "b": [
+     20,
+     1.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     1.5
+    ],
+    "b": [
+     27,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     25,
+     19
+    ],
+    "b": [
+     0,
+     6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

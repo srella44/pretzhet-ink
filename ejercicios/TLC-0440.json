@@ -1,0 +1,171 @@
+{
+ "id": "TLC-0440",
+ "bloque": "Técnica y duelos",
+ "titulo": "Estímulo físico y 2v1",
+ "formato": "2v1 + 1v2",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. + 2 porteros",
+ "espacio": "32 × 22 m",
+ "duracion": "14 min",
+ "series": "4 rondas de 3 min; pausa 1 min. Rotan los 3 grupos de 2 atacantes + 1 defensor.",
+ "objetivo": "Decidir y finalizar en 2v1 tras un esfuerzo físico y reaccionar si el defensor roba. Cómo explicarlo: «salta, esprinta y gana el 2v1». Errores típicos: atacar a la misma altura, no temporizar, no replegar. Qué observar: decisión rápida bajo fatiga y uso del espacio.",
+ "montaje": "Campo de 32 × 22 m con una portería y portero en cada fondo. Zona de salida: 4 conos para saltos. 2 atacantes amarillos y 1 defensor azul en juego; los otros 3 esperan.",
+ "juego": "Los atacantes hacen 4 saltos y un esprín de 8 m. Entra un balón y juegan 2v1 a la portería derecha. Si el defensor roba, contraataca en 1v2 a la portería izquierda.",
+ "punto": "Gol atacante = 1. Gol del defensor en contraataque = 2.",
+ "consigna": "Salta, esprinta y decide.",
+ "variantes": {
+  "facil": "Sin estímulo físico y portería sin portero.",
+  "dificil": "3v2 y límite de 8 s por acción."
+ },
+ "adaptacion": "Alevín: solo esprín. Infantil: tal cual. Cadete: 8 s.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Imanol Alguacil)",
+  "titulo_original": "ALGUACIL,FÍSICO TÉCNICO DUELOS",
+  "ref": "toplidercoach.com/alguacilfisico-tecnico-duelos/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, estímulo de 4 saltos y esprín, rotación y puntuación (la fuente: tarea física inicial y 2v1 con contraataque 1v2).",
+ "diagrama": {
+  "field": [
+   32,
+   22
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 36,
+   "ymin": -4,
+   "ymax": 26
+  },
+  "tag": "32 × 22 m",
+  "cones": [
+   [
+    3,
+    19
+   ],
+   [
+    6,
+    19
+   ],
+   [
+    9,
+    19
+   ],
+   [
+    12,
+    19
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 11,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 32,
+    "y": 11,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": -3,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": 23,
+    "y": -3,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": 29,
+    "y": -3,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     5
+    ],
+    "b": [
+     26,
+     4
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     15
+    ],
+    "b": [
+     26,
+     4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     4
+    ],
+    "b": [
+     32,
+     11
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    7.5,
+    21.5,
+    "ESTÍMULO FÍSICO",
+    "middle"
+   ]
+  ]
+ }
+}

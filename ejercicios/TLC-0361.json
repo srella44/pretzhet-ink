@@ -1,0 +1,230 @@
+{
+ "id": "TLC-0361",
+ "bloque": "Rondos",
+ "titulo": "Rondo en tres zonas",
+ "formato": "8v4",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "39 × 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; cada serie cambia el lado de inicio y los equipos intercambian roles.",
+ "objetivo": "Conservar en una zona, cambiar de lado pasando por el centro y atacar con dirección al robar. Cómo explicarlo: «8 pases, pase por el centro, cambio de lado». Errores típicos: cambiar de zona sin las 8 pases, perder el balón en la zona central. Qué observar: ritmo de circulación y comunicación al cambiar de zona.",
+ "montaje": "Campo de 39 × 30 m en 3 franjas y 2 miniporterías por fondo. Izquierda: 5 amarillos y 3 azules; derecha: 3 amarillos y 1 azul; centro vacío.",
+ "juego": "Los 5 amarillos hacen 8 pases y pasan por el centro a la otra zona: 2 amarillos y 2 azules corren allí (5v3) y repiten. Si los azules roban, atacan una miniportería.",
+ "punto": "Secuencia completa = 1 punto amarillo. Gol azul = 1.",
+ "consigna": "Ocho pases, centro y cambio de lado.",
+ "variantes": {
+  "facil": "Solo 6 pases por secuencia y 4v3 en la zona activa.",
+  "dificil": "Máximo 2 toques y 10 pases; en la última serie, 8v4 libre en todo el campo y 4 miniporterías."
+ },
+ "adaptacion": "Alevín: 6v3 en 33 × 24 m. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Luciano Spalletti)",
+  "titulo_original": "SPALLETTI RONDO 8X4 EN TRES ZONAS",
+  "ref": "toplidercoach.com/spalletti-rondo-8x4-en-tres-zonas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 8 pases, reparto 5v3 + 3v1, quiénes pasan al otro lado (2 amarillos y 2 azules), puntuación y rotación.",
+ "diagrama": {
+  "field": [
+   39,
+   30
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 43,
+   "ymin": -4,
+   "ymax": 34
+  },
+  "lines": [
+   [
+    [
+     13,
+     0
+    ],
+    [
+     13,
+     30
+    ],
+    "6 5"
+   ],
+   [
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     30
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    8,
+    "L"
+   ],
+   [
+    0,
+    22,
+    "L"
+   ],
+   [
+    39,
+    8,
+    "R"
+   ],
+   [
+    39,
+    22,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 24,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 18,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     5
+    ],
+    "b": [
+     11,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     11,
+     4
+    ],
+    "b": [
+     12,
+     18
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     12,
+     18
+    ],
+    "b": [
+     29,
+     6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    6.5,
+    -1.8,
+    "5v3",
+    "middle"
+   ],
+   [
+    19.5,
+    -1.8,
+    "CENTRO",
+    "middle"
+   ],
+   [
+    32.5,
+    -1.8,
+    "3v1 → 5v3",
+    "middle"
+   ]
+  ]
+ }
+}

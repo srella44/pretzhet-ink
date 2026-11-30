@@ -1,0 +1,135 @@
+{
+ "id": "TLC-0407",
+ "bloque": "Técnica y duelos",
+ "titulo": "Duelos 1v1 con dos balones",
+ "formato": "1v1 + portero",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. + portero",
+ "espacio": "30 × 26 m",
+ "duracion": "14 min",
+ "series": "Cada atacante hace 2 balones seguidos y 4 turnos. Pausa de 1 min entre rondas; 3 rondas.",
+ "objetivo": "Atacar directo y rápido y defender con temporización. Cómo explicarlo: «dos balones seguidos: no temporices, ataca». Errores típicos: pedir tiempo, conducir de más, defensor que entra pronto. Qué observar: verticalidad, elección del momento de entrada y transición inmediata tras robar. El entrenador mete el 2.º balón sin pausa.",
+ "montaje": "Portería con portero; entrenador con 10 balones a 20 m. Una pareja (atacante y defensor) en juego; las demás esperan en fila fuera.",
+ "juego": "El entrenador pasa al atacante: 1v1 hasta gol, fuera o parada. Sin pausa, 2.º balón al mismo atacante. Si el defensor roba y marca, cambian los roles.",
+ "punto": "Gol atacante = 1. Gol del defensor tras robo = 2.",
+ "consigna": "Ataca directo, el defensor temporiza.",
+ "variantes": {
+  "facil": "Un solo balón por turno y sin portero.",
+  "dificil": "Atacante con 8 s por acción y el 2.º balón a la espalda."
+ },
+ "adaptacion": "Infantil: área de 25 × 20 m. Cadete: 8 s por acción. Con portería de 5 m en alevín.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Paul Simonis)",
+  "titulo_original": "PAUL SIMONIS DUELOS",
+  "ref": "toplidercoach.com/paul-simonis-duelos/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 4 turnos, puntuación 1/2 y cola de parejas (la fuente: doble área, dos balones seguidos, cambio de rol si el defensor marca).",
+ "diagrama": {
+  "field": [
+   30,
+   26
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 34,
+   "ymin": -4,
+   "ymax": 30
+  },
+  "tag": "30 × 26 m",
+  "porterias": [
+   {
+    "x": 30,
+    "y": 13,
+    "lado": "R",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 13,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 4,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": -3,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": -3,
+    "y": 9,
+    "f": 0
+   }
+  ],
+  "balls": [
+   [
+    7,
+    22
+   ],
+   [
+    8,
+    24.5
+   ]
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     13
+    ],
+    "b": [
+     22,
+     8
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     22,
+     8
+    ],
+    "b": [
+     30,
+     13
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    -3,
+    13,
+    "ESPERAN",
+    "middle"
+   ]
+  ]
+ }
+}

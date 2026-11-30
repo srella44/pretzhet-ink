@@ -1,0 +1,223 @@
+{
+ "id": "TLC-0432",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Salida 6v2 y ataque lateral",
+ "formato": "6v2 + ataque",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "16 jug. + portero",
+ "espacio": "62 × 40 m",
+ "duracion": "18 min",
+ "series": "4 series de 4 min. Cada serie cambian los 2 presionantes y los extremos.",
+ "objetivo": "Superar la primera presión, conectar con los medios y atacar rápido por el lado débil. Cómo explicarlo: «sal, juega al medio y ataca el lado libre». Errores típicos: pase sin perfil, medio de espaldas, extremo que no se ofrece. Qué observar: vertical tras superar la presión y coordinación medio–extremo.",
+ "montaje": "Campo de 62 × 40 m. Salida de 18 m: 4 amarillos en el fondo y 2 medios contra 2 azules, con 2 miniporterías. Ataque: 2 extremos y 2 delanteros contra 4 defensas y portero.",
+ "juego": "Los 6 amarillos juegan 6v2. Si los azules roban, atacan las miniporterías. Si el fondo conecta con un medio, este lanza un ataque rápido al lado débil con extremos y delanteros.",
+ "punto": "Conectar con el medio = 1. Gol = 2. Gol azul tras robo = 2.",
+ "consigna": "Sal limpio, ataca el lado débil.",
+ "variantes": {
+  "facil": "6v3 en la salida y 4 atacantes contra 3 defensas.",
+  "dificil": "2 toques en la salida y centro con un solo toque."
+ },
+ "adaptacion": "Infantil: 52 × 36 m. Cadete: tal cual.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Roberto De Zerbi)",
+  "titulo_original": "DE ZERBI,JUEGO INTERIOR, ATAQUE Y TRANSICIÓN",
+  "ref": "toplidercoach.com/de-zerbijuego-interior-ataque-y-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): reparto 10 amarillos + 6 azules, medidas y puntuación (la fuente: 6v2 inicial, 4 del fondo y 2 mediocentros, 2 miniporterías, ataque rápido por banda con centro).",
+ "diagrama": {
+  "field": [
+   62,
+   22
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 65,
+   "ymin": -3,
+   "ymax": 25
+  },
+  "tag": "campo 62 × 40 m (esquema)",
+  "lines": [
+   [
+    [
+     22,
+     0
+    ],
+    [
+     22,
+     22
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    5,
+    "L"
+   ],
+   [
+    0,
+    17,
+    "L"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 62,
+    "y": 11,
+    "lado": "R",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 44,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 44,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 49,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 49,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 56,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 56,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 56,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 56,
+    "y": 19,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     15
+    ],
+    "b": [
+     17,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     17,
+     17
+    ],
+    "b": [
+     44,
+     19
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     44,
+     19
+    ],
+    "b": [
+     52,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

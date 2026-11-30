@@ -1,0 +1,237 @@
+{
+ "id": "TLC-0410",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Pase al delantero y 3v2",
+ "formato": "3v3 + 3v2",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "14 jug. + 2 porteros",
+ "espacio": "36 × 26 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min, alternando el equipo que empieza. Cambian los delanteros cada serie.",
+ "objetivo": "Filtrar entre líneas, conectar con los delanteros y finalizar rápido en 3v2. Cómo explicarlo: «pase al delantero, uno se suma y a rematar». Errores típicos: pase sin perfil, incorporarse tarde, temporizar en superioridad. Qué observar: movimiento coordinado de los delanteros (uno fija, otro se ofrece).",
+ "montaje": "Campo de 36 × 26 m en 3 franjas. Centro: 3 naranjas contra 3 azules. Cada lateral: 2 delanteros, 2 defensas rivales y portería con portero.",
+ "juego": "El entrenador da balón en el centro. El que lo recibe conecta con sus 2 delanteros del lateral; un compañero del centro se suma (3v2) y rematan rápido.",
+ "punto": "Gol = 2 puntos. Tiro = 1. Robo o parada = 1 al defensor.",
+ "consigna": "Pasa, suma uno y remata.",
+ "variantes": {
+  "facil": "Pase al delantero a cualquier altura y 3v1 en el lateral.",
+  "dificil": "1–2 toques en el centro y doble punto si el gol llega en 2 contactos."
+ },
+ "adaptacion": "Infantil: 30 × 22 m. Cadete: tal cual. Juvenil: pase raso entre líneas.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Luciano Spalletti)",
+  "titulo_original": "SPALLETTI TRANSICIONES",
+  "ref": "toplidercoach.com/spalletti-transiciones/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, ancho de las franjas, 12 s por acción y puntuación (la fuente: 3 rectángulos verticales, 3v3 central, 2v2 lateral con portería, 1 se incorpora).",
+ "diagrama": {
+  "field": [
+   48,
+   22
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 51,
+   "ymin": -3,
+   "ymax": 25
+  },
+  "tag": "campo 36 × 26 m (esquema)",
+  "lines": [
+   [
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     22
+    ],
+    "6 5"
+   ],
+   [
+    [
+     32,
+     0
+    ],
+    [
+     32,
+     22
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 11,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 48,
+    "y": 11,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 11,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 43,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 43,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     21,
+     11
+    ],
+    "b": [
+     12,
+     18
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     18
+    ],
+    "b": [
+     15,
+     13
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     12,
+     18
+    ],
+    "b": [
+     0,
+     11
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    8,
+    24.2,
+    "3v2",
+    "middle"
+   ],
+   [
+    24,
+    24.2,
+    "3v3",
+    "middle"
+   ],
+   [
+    40,
+    24.2,
+    "3v2",
+    "middle"
+   ]
+  ]
+ }
+}

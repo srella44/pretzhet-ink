@@ -1,0 +1,196 @@
+{
+ "id": "TLC-0379",
+ "bloque": "Rondos",
+ "titulo": "Rondo posicional 9v3",
+ "formato": "9v3",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min. Cada 5 robos cambian los 3 azules; todos pasan por los dos roles.",
+ "objetivo": "Salir de la presión alta con rigor posicional: alturas, carriles y distancias del sistema. Cómo explicarlo: «cada uno en su altura; quien fija, atrae; el otro se ofrece». Errores típicos: bajar todos al balón, perder la altura, conducir de más. Qué observar: quién fija y quién ofrece línea de pase.",
+ "montaje": "Campo de 40 × 30 m con una miniportería de 2 m en cada fondo. 9 amarillos en 3 líneas de 3 (defensas, medios, delanteros) contra 3 azules que presionan. 1 balón.",
+ "juego": "Los amarillos juegan a 2 toques como máximo, respetando la altura de su línea. Los azules presionan y, si roban, atacan una miniportería en 6 s.",
+ "punto": "5 robos azules cierran la serie. Gol azul = 2 robos.",
+ "consigna": "Cada uno en su altura, pase rápido.",
+ "variantes": {
+  "facil": "9v2 y 3 toques libres.",
+  "dificil": "10v4 y pase obligatorio por el mediocentro antes de pasar la línea."
+ },
+ "adaptacion": "Infantil: 8v3 y 3 toques. Cadete: tal cual. Juvenil: 1 toque en el medio.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Javi Calleja)",
+  "titulo_original": "JAVI CALLEJA RONDO POSICIONAL",
+  "ref": "toplidercoach.com/javi-calleja-rondo-posicional/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas, 40 × 30 m en vez de campo entero, miniporterías en lugar de porterías, 6 s de transición, puntuación y descanso (la fuente: 9×3 o 10×4, 2 contactos, 5 robos).",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 44,
+   "ymin": -4,
+   "ymax": 34
+  },
+  "goals": [
+   [
+    0,
+    15,
+    "L"
+   ],
+   [
+    40,
+    15,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 24,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 9,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     24
+    ],
+    "b": [
+     5,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     5,
+     15
+    ],
+    "b": [
+     20,
+     15
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     15
+    ],
+    "b": [
+     34,
+     24
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    5,
+    33.5,
+    "DEFENSAS",
+    "middle"
+   ],
+   [
+    20,
+    33.5,
+    "MEDIOS",
+    "middle"
+   ],
+   [
+    34,
+    33.5,
+    "DELANTEROS",
+    "middle"
+   ]
+  ]
+ }
+}

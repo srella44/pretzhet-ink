@@ -1,0 +1,178 @@
+{
+ "id": "TLC-0359",
+ "bloque": "Rondos",
+ "titulo": "Rondo de presión creciente",
+ "formato": "8v2 → 8v4",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "14 min",
+ "series": "3 series de 4 min con 1 min de pausa. Al acabar cada serie, 4 amarillos pasan a presionar y 4 azules a jugar.",
+ "objetivo": "Mantener la posesión bajo una presión que crece y castigar con ataque directo tras robar. Cómo explicarlo: «cada 8 pases entra uno más, juega más rápido». Errores típicos: apoyos parados, recibir de frente a la presión, conducir sin necesidad. Qué observar: perfiles corporales abiertos y cuándo se asegura o se arriesga.",
+ "montaje": "Cuadrado de 30 × 30 m con miniportería de 2 m en cada fondo. 8 amarillos por el borde y 2 azules dentro; 2 azules más esperan fuera. 1 balón.",
+ "juego": "Los amarillos juegan a 2 toques. Cada 8 pases seguidos entra un azul más (8v3, 8v4). Si un azul roba, ataca cualquier miniportería.",
+ "punto": "Cada robo = 1 punto azul, salvo si ese equipo marca. Gana quien llegue a 6.",
+ "consigna": "Más presión, más rápido el balón.",
+ "variantes": {
+  "facil": "4v2 en 20 × 20 m y 3 toques; entra un azul cada 6 pases.",
+  "dificil": "8v4 desde el inicio, 1 toque en los laterales y 12 pases para marcar en las miniporterías del centro."
+ },
+ "adaptacion": "Alevín: 6v2 en 20 × 20 m. Infantil: 8v2 en 25 × 25 m. Cadete: tal cual, con 1 toque.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Javi Calleja)",
+  "titulo_original": "JAVI CALLEJA RONDO PRESIÓN",
+  "ref": "toplidercoach.com/javi-calleja-rondo-presion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 8 pases para sumar un presionante, 2 miniporterías, puntuación y gol que anula el robo (la fuente dice «robo descontado salvo si finaliza en portería»), rotación y descanso.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 34,
+   "ymin": -4,
+   "ymax": 34
+  },
+  "goals": [
+   [
+    0,
+    15,
+    "L"
+   ],
+   [
+    30,
+    15,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 2,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 21,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 28,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 1,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 1,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": -3,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     2
+    ],
+    "b": [
+     25,
+     2
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     25,
+     2
+    ],
+    "b": [
+     29,
+     9
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     13,
+     11
+    ],
+    "b": [
+     0,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    15,
+    33.5,
+    "ENTRA UN 3.º AZUL CADA 8 PASES",
+    "middle"
+   ]
+  ]
+ }
+}

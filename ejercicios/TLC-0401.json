@@ -1,0 +1,223 @@
+{
+ "id": "TLC-0401",
+ "bloque": "Rondos",
+ "titulo": "Rondo Nápoles",
+ "formato": "3v3 + 4 en doble cuadrado",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "16 jug.",
+ "espacio": "40 × 20 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min. Cada serie cambian los equipos de cuadrado y los comodines.",
+ "objetivo": "Llevar el balón al otro cuadrado con apoyos exteriores y finalizar tras una secuencia obligatoria. Cómo explicarlo: «sal por el comodín, entra por el otro cuadro y remata». Errores típicos: forzar por dentro, no usar los comodines, olvidar el orden. Qué observar: pase al comodín y perfil corporal pensando en el otro cuadro.",
+ "montaje": "Rectángulo de 40 × 20 m en 2 cuadrados. En cada uno, 3 amarillos y 3 azules. 1 comodín por lado y 2 miniporterías en cada fondo corto.",
+ "juego": "Para pasar al otro cuadro hay que usar el comodín de fondo, el lateral y el del fondo de llegada. Luego se marca en cualquier miniportería de ese cuadro.",
+ "punto": "Gol tras la secuencia = 2 puntos. Llegar al otro cuadro = 1.",
+ "consigna": "Mira al otro cuadrado desde el primer pase.",
+ "variantes": {
+  "facil": "Solo 2 comodines (fondo y lateral).",
+  "dificil": "1–2 toques a los comodines y 2 puntos si usan los 4."
+ },
+ "adaptacion": "Alevín: 4 comodines y 3 toques. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Luciano Spalletti)",
+  "titulo_original": "SPALLETTI RONDO NAPOLES",
+  "ref": "toplidercoach.com/rondo-napoles/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): 16 jugadores en vez de 17, medidas, puntuación y rotaciones; los jugadores no cambian de cuadrado (la fuente: 3v3 en cada cuadrado, 4 comodines, 2 porterías por fondo).",
+ "diagrama": {
+  "field": [
+   40,
+   20
+  ],
+  "extent": {
+   "xmin": -5,
+   "xmax": 45,
+   "ymin": -5,
+   "ymax": 25
+  },
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    6,
+    "L"
+   ],
+   [
+    0,
+    14,
+    "L"
+   ],
+   [
+    40,
+    6,
+    "R"
+   ],
+   [
+    40,
+    14,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": -3,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 23,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": -3.5,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 43.5,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15,
+     5
+    ],
+    "b": [
+     20,
+     -3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     -3
+    ],
+    "b": [
+     43.5,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     43.5,
+     10
+    ],
+    "b": [
+     36,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

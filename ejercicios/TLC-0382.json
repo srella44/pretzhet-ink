@@ -1,0 +1,145 @@
+{
+ "id": "TLC-0382",
+ "bloque": "Rondos",
+ "titulo": "Rondo 3v3 con comodín",
+ "formato": "3v3 + 1",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug.",
+ "espacio": "25 × 20 m",
+ "duracion": "15 min",
+ "series": "5 series de 3 min. El equipo de fuera sustituye al que más robos haya recibido.",
+ "objetivo": "Buscar al hombre libre, saltar líneas de presión y atacar rápido tras robar. Cómo explicarlo: «roba, busca al comodín y cambias de rol». Errores típicos: comodín parado, pasar sin perfil, robar y conducir sin pasar. Qué observar: movilidad del comodín (interior, exterior, diagonal) y perfil corporal al recibir.",
+ "montaje": "Campo de 25 × 20 m. 3 amarillos contra 3 azules y 1 comodín blanco con quien tiene el balón (4v3). Otros 3 esperan.",
+ "juego": "Los amarillos hacen 6 pases y conectan con el comodín. Si los azules roban, pasan al comodín para validar el robo y cambiar de rol.",
+ "punto": "6 pases y comodín = 1 punto. Robo validado = 1 punto. A los 3 min, entra el equipo de fuera.",
+ "consigna": "Libre el comodín, libre el equipo.",
+ "variantes": {
+  "facil": "Comodín solo interior y 4 pases para puntuar.",
+  "dificil": "2 toques y cambio de orientación obligatorio antes de pasar al comodín."
+ },
+ "adaptacion": "Infantil: 25 × 20 m y 3 toques. Cadete: 2 toques y 8 pases.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Luis Enrique)",
+  "titulo_original": "LUIS ENRIQUE RONDO 3X3X3 +1",
+  "ref": "toplidercoach.com/luis-enrique-rondo-3x3x3-1/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): 25 × 20 m en vez de campo entero, 6 pases, tercer equipo que espera, puntuación y rotación (la fuente: 3 equipos de 3, comodín siempre con el que posee, robo se valida pasando al comodín).",
+ "diagrama": {
+  "field": [
+   25,
+   20
+  ],
+  "extent": {
+   "xmin": -7,
+   "xmax": 28,
+   "ymin": -3,
+   "ymax": 23
+  },
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 14,
+    "y": 3,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": -4,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": -4,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": -4,
+    "y": 15,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     6
+    ],
+    "b": [
+     14,
+     3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     3
+    ],
+    "b": [
+     21,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    -4,
+    19.5,
+    "ESPERAN",
+    "middle"
+   ]
+  ]
+ }
+}
