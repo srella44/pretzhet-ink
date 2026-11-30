@@ -1,0 +1,246 @@
+{
+ "id": "TLC-0357",
+ "bloque": "Rondos",
+ "titulo": "Rondo doble y finalización",
+ "formato": "5v2 + 8v5",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "13 jug.",
+ "espacio": "rondo 10 × 10 m + campo 40 × 28 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; se intercambian los equipos tras cada serie.",
+ "objetivo": "Mantener la posesión en superioridad, presionar tras la pérdida y atacar con ventaja tras robar. Cómo explicarlo: «roba hacia fuera, pasa y ataca». Errores típicos: pausas tras el robo, pase a un apoyo sin ángulo, jugar lento en el 8v5. Qué observar: rapidez en la decisión tras el robo y presión coordinada.",
+ "montaje": "Rondo de 10 × 10 m en el centro de un campo de 40 × 28 m con 6 puertas de 2 m en el perímetro. 5 amarillos contra 2 azules; otros 6 azules fuera del rondo. 1 balón.",
+ "juego": "5v2 a 2 toques. Si los azules roban, pasan a un compañero exterior y el juego se abre: 8 azules contra 5 amarillos. Si los amarillos pierden, atacan las 6 puertas.",
+ "punto": "Robo y pase fuera: 1 punto. Gol por puerta: 2.",
+ "consigna": "Roba hacia fuera, pasa y ataca.",
+ "variantes": {
+  "facil": "2 puertas y 4v1 en el rondo.",
+  "dificil": "1 toque en el rondo y 8 s para finalizar en el campo grande."
+ },
+ "adaptacion": "Alevín: 4v1 y campo de 32 × 24 m. Infantil: tal cual. Cadete: 1 toque y 8 s.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Erik ten Hag)",
+  "titulo_original": "ERIK TEN HAG RONDO DOBLE Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/erik-ten-hag-rondo-doble-y-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, puertas de 2 m en lugar de porterías, 2 toques en el rondo y puntuación (la fuente solo dice «6 porterías en el perímetro»).",
+ "diagrama": {
+  "field": [
+   40,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -2,
+   "ymax": 18
+  },
+  "nofield": true,
+  "tag": "rondo 10 × 10 m · campo 40 × 28 m (esquema)",
+  "cones": [
+   [
+    15,
+    3
+   ],
+   [
+    25,
+    3
+   ],
+   [
+    15,
+    13
+   ],
+   [
+    25,
+    13
+   ],
+   [
+    0,
+    7
+   ],
+   [
+    0,
+    9
+   ],
+   [
+    40,
+    7
+   ],
+   [
+    40,
+    9
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    28,
+    0
+   ],
+   [
+    30,
+    0
+   ],
+   [
+    10,
+    16
+   ],
+   [
+    12,
+    16
+   ],
+   [
+    28,
+    16
+   ],
+   [
+    30,
+    16
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     15,
+     3,
+     25,
+     13
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 17,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 24.2,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 12,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 15.8,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 7.4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 21.8,
+    "y": 9.6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 1.2,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     17,
+     4
+    ],
+    "b": [
+     23,
+     4
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     23,
+     4
+    ],
+    "b": [
+     24.2,
+     9
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     19,
+     7.4
+    ],
+    "b": [
+     6,
+     3
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ]
+ }
+}

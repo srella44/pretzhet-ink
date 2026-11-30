@@ -1,0 +1,194 @@
+{
+ "id": "TLC-0303",
+ "bloque": "Rondos",
+ "titulo": "Rondo tres franjas 4v2+2",
+ "formato": "4v2 + 2v2",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "10–12 jug.",
+ "espacio": "34 × 16 m en 3 franjas",
+ "duracion": "14 min",
+ "series": "4 series de 3 min; los defensores cambian con los atacantes tras cada serie.",
+ "objetivo": "Rondo direccional: mantener en 4v2 y progresar a una franja central en 2v2, con un cambio directo a la otra zona tras 6 pases. Cómo explicarlo: «juega por dentro y, si no hay, cambia». Errores típicos: pases sin intención, atacantes en línea, defensores que solo marcan hombre. Qué observar: perfiles corporales y lectura de las líneas de pase.",
+ "montaje": "Campo de 34 × 16 m: zonas de 12 m y franja de 10 m. Zona izquierda: 4 amarillos contra 2 azules; franja: 2 contra 2. 1 balón.",
+ "juego": "Los 4 amarillos mantienen y buscan conectar con los 2 de la franja. Tras 6 pases pueden cambiar el balón directo a la otra zona. Si el azul roba, cambia de rol con quien perdió.",
+ "punto": "Pase a la franja y devolución: 1 punto. Cambio directo tras 6 pases: 2.",
+ "consigna": "Por dentro, y si no hay, cambia.",
+ "variantes": {
+  "facil": "Toque libre y 4 pases para el cambio directo.",
+  "dificil": "2 toques y el 2v2 central sin pasar el balón atrás."
+ },
+ "adaptacion": "Alevín: 8 pases y 14 m de franja. Infantil: tal cual. Cadete: 2 toques y 6 pases.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Pellegrini)",
+  "titulo_original": "PELLEGRINI RONDO TRES FRANJAS 4X2+2",
+  "ref": "toplidercoach.com/rondo-tres-franjas-4x22/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 6 pases, puntuación, series y rotación (la fuente solo da el ejemplo «por ejemplo, 6» y el reparto numérico).",
+ "diagrama": {
+  "field": [
+   34,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 36,
+   "ymin": -2,
+   "ymax": 18
+  },
+  "tag": "3 franjas · 12 + 10 + 12 m",
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     22,
+     0
+    ],
+    [
+     22,
+     16
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 2.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10.5,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 13.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10.5,
+    "y": 13.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 6.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 9.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14.5,
+    "y": 6.3,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19.5,
+    "y": 6.8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 25.5,
+    "y": 13.5,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 8,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.5,
+     2.5
+    ],
+    "b": [
+     10.5,
+     2.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     10.5,
+     2.5
+    ],
+    "b": [
+     17,
+     3
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     10.5,
+     13.5
+    ],
+    "b": [
+     25.5,
+     13.5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   }
+  ]
+ }
+}

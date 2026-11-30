@@ -1,0 +1,197 @@
+{
+ "id": "TLC-0287",
+ "bloque": "Rondos",
+ "titulo": "Rondo velocidad 4x2",
+ "formato": "4v2 ×2",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "16 jug.",
+ "espacio": "2 cuadrados de 8 × 8 m",
+ "duracion": "14 min",
+ "series": "3 rondas: cada pareja presiona en los 2 rondos y se cronometra; 1 min de pausa entre rondas.",
+ "objetivo": "Presión explosiva y conservación rápida del balón en rondo, con un reto de tiempo entre equipos. Cómo explicarlo: «entra a por el balón y sprint al segundo rondo». Errores típicos: entrar sin coordinarse los dos defensores, atacantes que pierden el perfil con la presión, pausas largas entre turnos. Qué observar: calidad del pase del equipo atacante con el defensor encima.",
+ "montaje": "2 cuadrados de 8 × 8 m a 10 m. En cada uno, 4 amarillos con 1 balón. 2 equipos de 4 defensores (azul y rojo) esperan en parejas fuera. 1 cronómetro.",
+ "juego": "A la señal, una pareja entra al primer rondo y toca el balón; sprint al segundo y repite. Vuelve y da relevo. Suman los tiempos de las 2 parejas.",
+ "punto": "Gana el menor tiempo total. 2 pases seguidos de los amarillos: −2 s.",
+ "consigna": "Entra fuerte y sprint al otro rondo.",
+ "variantes": {
+  "facil": "Cuadrados de 10 × 10 m para que los defensores lleguen antes.",
+  "dificil": "Cuadrados de 7 × 7 m y 6 pases mínimos antes de poder tocar el balón; 3 rondos seguidos."
+ },
+ "adaptacion": "Alevín: 2 defensores por rondo con 1 min de pausa. Infantil: tal cual. Cadete: 3 rondos y pausa de 30 s.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Michel Sánchez)",
+  "titulo_original": "MICHEL SANCHEZ RONDO VELOCIDAD 4X2",
+  "ref": "toplidercoach.com/michel-sanchez-rondo-velocidad-4x2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas (8 × 8 m en lugar de 7 × 7 y 10 m de separación), reparto de 2 equipos de defensores, rondas, pausas y bonificación de 2 s (la fuente solo dice «tiempo acumulado»).",
+ "diagrama": {
+  "field": [
+   26,
+   9
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 28.5,
+   "ymin": -2,
+   "ymax": 11
+  },
+  "nofield": true,
+  "tag": "2 cuadrados de 8 × 8 m · 10 m entre ellos",
+  "cones": [
+   [
+    0,
+    0.5
+   ],
+   [
+    8,
+    0.5
+   ],
+   [
+    0,
+    8.5
+   ],
+   [
+    8,
+    8.5
+   ],
+   [
+    18,
+    0.5
+   ],
+   [
+    26,
+    0.5
+   ],
+   [
+    18,
+    8.5
+   ],
+   [
+    26,
+    8.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 1.2,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 7.2,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 7.8,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 0.8,
+    "y": 4.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 3.2,
+    "y": 3.2,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5.2,
+    "y": 5.6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 1.2,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 25.2,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 7.8,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 18.8,
+    "y": 4.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": -1.5,
+    "y": 9.5,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "B",
+    "x": 0.5,
+    "y": 10.3,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     1.2
+    ],
+    "b": [
+     7.2,
+     4.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     5.2,
+     5.6
+    ],
+    "b": [
+     21,
+     5
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 7,
+    "s1": 3,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    13,
+    9.9,
+    "SPRINT",
+    "middle"
+   ]
+  ]
+ }
+}

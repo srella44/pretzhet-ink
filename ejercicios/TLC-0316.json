@@ -1,0 +1,229 @@
+{
+ "id": "TLC-0316",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión y ataque exterior",
+ "formato": "6v6 + 4",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "16 jug.",
+ "espacio": "40 × 34 m con portería",
+ "duracion": "18 min",
+ "series": "4 series de 4 min; se alternan los equipos que atacan.",
+ "objetivo": "Generar juego interior para liberar a los extremos y finalizar con llegada del lado débil. Cómo explicarlo: «atrae por dentro y suelta a la banda cuando se abra». Errores típicos: soltar a banda con prisa, nadie ataca el segundo palo, llegar tarde al área. Qué observar: timing del extremo contrario y ocupación de primer y segundo palo.",
+ "montaje": "Campo de 40 × 34 m con portería de 7 m y portero. Zona central de 28 × 20 m: 6 amarillos contra 6 azules. 2 extremos amarillos fijos en las bandas, orientados al ataque. 1 balón.",
+ "juego": "6 pases en el centro y se suelta a un extremo, que centra. 2 amarillos atacan el área (primer palo y lado débil) y 2 azules defienden. Tras el remate, se reinicia.",
+ "punto": "Gol tras centro: 2 puntos. Remate a un toque: 1 extra.",
+ "consigna": "Atrae por dentro y suelta a banda.",
+ "variantes": {
+  "facil": "4 pases para soltar y defensores pasivos en el área.",
+  "dificil": "2 toques en el centro y solo remates de primeras."
+ },
+ "adaptacion": "Alevín: 5v5 y centros desde 8 m. Infantil: tal cual. Cadete: 2 toques en el centro.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Edin Terzić)",
+  "titulo_original": "EDIN TERZIC,POSESIÓN ATAQUE EXTERIOR",
+  "ref": "toplidercoach.com/posesion-ataque-exterior/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas, portería y portero, 6 pases, quién ataca el área y puntuación (la fuente solo dice «número determinado de pases» y «dos atacantes y dos defensores»).",
+ "diagrama": {
+  "field": [
+   44,
+   20
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 49,
+   "ymin": -1.5,
+   "ymax": 21.5
+  },
+  "tag": "40 × 34 m (esquema)",
+  "lines": [
+   [
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     30,
+     4
+    ],
+    [
+     30,
+     16
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 44,
+    "y": 10,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 8,
+    "y": 7.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 8,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 14,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 14,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 1.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 18.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 35,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 35,
+    "y": 14.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 39,
+    "y": 8.3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 39,
+    "y": 11.7,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     10
+    ],
+    "b": [
+     10,
+     5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     10,
+     5
+    ],
+    "b": [
+     28,
+     1.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     28,
+     1.5
+    ],
+    "b": [
+     35,
+     5.5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     35,
+     14.5
+    ],
+    "b": [
+     38,
+     11.2
+    ],
+    "k": "run",
+    "n": 4,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ]
+ }
+}

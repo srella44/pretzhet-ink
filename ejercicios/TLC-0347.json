@@ -1,0 +1,224 @@
+{
+ "id": "TLC-0347",
+ "bloque": "Rondos",
+ "titulo": "Doble rondo y contraataque",
+ "formato": "5v2 ×2 + 2v1",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "14 jug.",
+ "espacio": "2 rondos de 10 × 10 m + portería",
+ "duracion": "15 min",
+ "series": "4 series de 4 min; se intercambian los delanteros y los defensores.",
+ "objetivo": "Interceptar y contraatacar rápido: tras robar, conectar con el delantero y finalizar en 2v1 antes de que el rival se reorganice. Cómo explicarlo: «roba, mira al delantero y corre». Errores típicos: pase al delantero sin mirar, pasador que no se incorpora, finalizar sin velocidad. Qué observar: lectura del robo y precisión del pase largo.",
+ "montaje": "2 rondos de 10 × 10 m en un campo de 40 × 22 m con portería de 8 m. Izquierda: 4 amarillos + comodín contra 2 rojos; derecha: al revés. Un delantero de cada color junto a la portería.",
+ "juego": "Los rondos van a la vez. Quien roba pasa a su delantero y el pasador corre a apoyarle: 2v1 contra el delantero rival y el portero. Se resuelve en 8 s.",
+ "punto": "Gol: 2 puntos. Robo y pase al delantero: 1. Se juega a 6.",
+ "consigna": "Roba, mira al delantero y corre.",
+ "variantes": {
+  "facil": "Delantero rival pasivo y 10 s para finalizar.",
+  "dificil": "3v2 con otro compañero y 6 s para finalizar."
+ },
+ "adaptacion": "Alevín: rondos de 8 × 8 m y 10 s. Infantil: tal cual. Cadete: 6 s y 3v2.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Graham Potter)",
+  "titulo_original": "GRAHAM POTTER CONTRAATAQUE DOBLE RONDO",
+  "ref": "toplidercoach.com/contraataque-doble-rondo-simultaneo/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, portería, delantero rival como defensor del 2v1, tiempo para finalizar y puntuación (la fuente solo dice «2×1 rápido y vertical»).",
+ "diagrama": {
+  "field": [
+   40,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -4,
+   "ymax": 17.5
+  },
+  "nofield": true,
+  "tag": "2 rondos de 10 × 10 m + portería (esquema)",
+  "cones": [
+   [
+    0,
+    3
+   ],
+   [
+    10,
+    3
+   ],
+   [
+    0,
+    13
+   ],
+   [
+    10,
+    13
+   ],
+   [
+    30,
+    3
+   ],
+   [
+    40,
+    3
+   ],
+   [
+    30,
+    13
+   ],
+   [
+    40,
+    13
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 8,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 4.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 11.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 11.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 4,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 6.5,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 32,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 38,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 32,
+    "y": 11.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 38,
+    "y": 11.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 36.5,
+    "y": 9.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 2.5,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": 25,
+    "y": 2.5,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     32,
+     4.5
+    ],
+    "b": [
+     38,
+     4.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     34,
+     8
+    ],
+    "b": [
+     15,
+     2.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     34,
+     8
+    ],
+    "b": [
+     24,
+     8
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ]
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "id": "TLC-0299",
+ "bloque": "Rondos",
+ "titulo": "Rondo doble 5v1 + 8v5",
+ "formato": "5v1 + 8v5",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "13 jug.",
+ "espacio": "10 × 10 m + campo de 30 × 26 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; 1 min de pausa y rotación de roles entre equipos.",
+ "objetivo": "Cambio de rol continuo: atacar en superioridad en espacio pequeño y defender en inferioridad en espacio grande tras el robo. Cómo explicarlo: «roba y pasa ya; pierde y corre atrás». Errores típicos: pausa tras el robo, 8 jugadores amontonados, defensores que no temporizan. Qué observar: primer pase tras el robo y reacción tras pérdida.",
+ "montaje": "Rondo de 10 × 10 m con 5 amarillos y 1 azul; a 6 m, campo de 30 × 26 m con portería de 6 m. Otros 7 azules esperan en el campo grande. 1 balón.",
+ "juego": "5v1 a 2 toques. Si el azul roba, pasa a un compañero del campo grande: 8 azules atacan a 5 amarillos, que corren a defender. Se juega hasta gol o robo.",
+ "punto": "Robo y pase: 1 punto. Gol: 2. Parar el ataque: 1.",
+ "consigna": "Roba y pasa; pierde y corre.",
+ "variantes": {
+  "facil": "Rondo de 12 × 12 m a toque libre; campo grande de 26 × 22 m.",
+  "dificil": "5v1 a 1 toque y 8 s para finalizar en el campo grande."
+ },
+ "adaptacion": "Alevín: 4v1 y 6v4. Infantil: tal cual. Cadete: 1 toque y 8 s.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Sergio Conceição)",
+  "titulo_original": "SERGIO CONCEIÇAO RONDO DOBLE 8X5",
+  "ref": "toplidercoach.com/rondo-doble-8x5/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, portería, puntuación, series y la regla de finalización (la fuente solo habla de «finalizar la acción» en el espacio amplio).",
+ "diagrama": {
+  "field": [
+   46,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 48,
+   "ymin": -2,
+   "ymax": 18
+  },
+  "nofield": true,
+  "tag": "esquema: rondo 10 m + campo 30 × 26 m",
+  "cones": [
+   [
+    1,
+    3
+   ],
+   [
+    11,
+    3
+   ],
+   [
+    1,
+    13
+   ],
+   [
+    11,
+    13
+   ]
+  ],
+  "lines": [
+   [
+    [
+     16,
+     0
+    ],
+    [
+     46,
+     0
+    ],
+    "6 5"
+   ],
+   [
+    [
+     16,
+     16
+    ],
+    [
+     46,
+     16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     16
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 46,
+    "y": 8,
+    "lado": "R",
+    "ancho": 5,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 11.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 11.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 3.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 12,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     4.5
+    ],
+    "b": [
+     9,
+     4.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     6,
+     8
+    ],
+    "b": [
+     22,
+     3.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     22,
+     3.5
+    ],
+    "b": [
+     30,
+     8
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ]
+ }
+}

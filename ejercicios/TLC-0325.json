@@ -1,0 +1,238 @@
+{
+ "id": "TLC-0325",
+ "bloque": "Rondos",
+ "titulo": "Rondo progresivo 4v2, 6v4, 8v6",
+ "formato": "4v2 → 8v6",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "14 jug.",
+ "espacio": "3 espacios crecientes",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; se cambia de roles cada serie.",
+ "objetivo": "Aprender a jugar cada superioridad y a reaccionar tras la pérdida. Cómo explicarlo: «cada espacio se juega distinto: junto en el pequeño, ancho en el grande». Errores típicos: estirarse en el espacio grande, reacción lenta tras la pérdida, perder el orden al pasar de espacio. Qué observar: ocupación de espacios y comunicación en los cambios de fase.",
+ "montaje": "3 espacios seguidos: 10 × 10 m (4 amarillos contra 2 azules), 14 × 14 m (6 contra 4) y 18 × 20 m (8 contra 6). Los jugadores de las siguientes fases esperan fuera. 1 balón.",
+ "juego": "4v2: 6 pases y se pasa al 6v4, luego al 8v6. Si pierden el balón, siguen directamente en la fase siguiente; si es en la 3, cambian de rol y vuelven a la 1.",
+ "punto": "Fase completada: 1 punto. Las 3 seguidas: 3 extra.",
+ "consigna": "Cada espacio, un juego distinto.",
+ "variantes": {
+  "facil": "4 pases por fase y toque libre en todos.",
+  "dificil": "2 toques en la fase 1 y porterías pequeñas en la fase 3."
+ },
+ "adaptacion": "Alevín: 3v1, 5v3 y 7v5. Infantil: tal cual. Cadete: 2 toques y finalizar en la fase 3.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Chris Wilder)",
+  "titulo_original": "CHRIS WILDER RONDO PROGRESIVO",
+  "ref": "toplidercoach.com/chris-wilder-rondo-progresivo/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 6 pases por fase, qué pasa al perder en la fase 3, series y puntuación (la fuente solo dice que tras pérdida «se comienza en la siguiente fase»).",
+ "diagrama": {
+  "field": [
+   46,
+   14
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 47.5,
+   "ymin": -2.5,
+   "ymax": 15.5
+  },
+  "nofield": true,
+  "tag": "3 espacios crecientes (esquema)",
+  "cones": [
+   [
+    0,
+    2
+   ],
+   [
+    10,
+    2
+   ],
+   [
+    0,
+    12
+   ],
+   [
+    10,
+    12
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    26,
+    1
+   ],
+   [
+    12,
+    13
+   ],
+   [
+    26,
+    13
+   ],
+   [
+    28,
+    0
+   ],
+   [
+    46,
+    0
+   ],
+   [
+    28,
+    14
+   ],
+   [
+    46,
+    14
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 3.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8.5,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 10.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8.5,
+    "y": 10.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 4,
+    "y": 6.3,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 8.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 3,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 3,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 11,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 11,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 7,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.5,
+     3.5
+    ],
+    "b": [
+     8.5,
+     3.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     8.5,
+     3.5
+    ],
+    "b": [
+     8.5,
+     10.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     8.5,
+     10.5
+    ],
+    "b": [
+     19,
+     7
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    5,
+    0.7,
+    "FASE 1 · 4v2",
+    "middle"
+   ],
+   [
+    19,
+    -0.3,
+    "FASE 2 · 6v4",
+    "middle"
+   ],
+   [
+    37,
+    7,
+    "FASE 3 · 8v6",
+    "middle"
+   ]
+  ]
+ }
+}

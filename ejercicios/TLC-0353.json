@@ -1,0 +1,198 @@
+{
+ "id": "TLC-0353",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 3 equipos y porterías",
+ "formato": "6v3 + 3",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "40 × 20 m en 2 mitades",
+ "duracion": "16 min",
+ "series": "3 series de 5 min; los 3 equipos rotan al ganar los azules 3 balones.",
+ "objetivo": "Posesión en superioridad con cambio de orientación y transición inmediata al recuperar. Cómo explicarlo: «ocho pases, cambia de lado y, si pierdes, vuelve». Errores típicos: cambiar antes de los ocho pases, defensores sin reacción tras la pérdida, perder estructura al cambiar. Qué observar: rapidez al activar el lado débil.",
+ "montaje": "Campo de 40 × 20 m en 2 mitades, con 2 miniporterías de 2 m al fondo de cada una. 6 amarillos contra 3 azules a la izquierda; 3 rojos esperan a la derecha. 1 balón.",
+ "juego": "Con 8 pases seguidos, los amarillos cambian a la otra mitad y juegan allí contra los 3 rojos. Si los azules recuperan, atacan una de las 2 miniporterías y los amarillos corren a defender.",
+ "punto": "8 pases y cambio: 1 punto. Gol de los defensores: 2.",
+ "consigna": "Ocho pases, cambia de lado y vuelve.",
+ "variantes": {
+  "facil": "6 pases para cambiar y toque libre.",
+  "dificil": "10 pases, 2 toques y los defensores contraatacan al perder."
+ },
+ "adaptacion": "Alevín: 5v2, 6 pases y mitades de 16 × 16 m. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Xavi Hernández)",
+  "titulo_original": "XAVI HERNÁNDEZ POSESIÓN 3 EQUIPOS",
+  "ref": "toplidercoach.com/xavi-hernandez-posesion-3-equipos/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, miniporterías de 2 m, reparto de los 3 equipos, rotación y puntuación (la fuente solo da «8 pases» y «dos porterías laterales por mitad»).",
+ "diagrama": {
+  "field": [
+   40,
+   16
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 42.5,
+   "ymin": -2,
+   "ymax": 18
+  },
+  "tag": "40 × 20 m · 2 mitades (esquema)",
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     16
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    5,
+    "L"
+   ],
+   [
+    0,
+    11,
+    "L"
+   ],
+   [
+    40,
+    5,
+    "R"
+   ],
+   [
+    40,
+    11,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 3.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 8.5,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10.5,
+    "y": 5.2,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 10.5,
+    "y": 10.8,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 28,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 32,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 28,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 25.5,
+    "y": 8,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     3.5
+    ],
+    "b": [
+     13,
+     3.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     13,
+     3.5
+    ],
+    "b": [
+     13,
+     12.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     13,
+     12.5
+    ],
+    "b": [
+     25.5,
+     8
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ]
+ }
+}

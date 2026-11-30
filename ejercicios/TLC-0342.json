@@ -1,0 +1,239 @@
+{
+ "id": "TLC-0342",
+ "bloque": "Rondos",
+ "titulo": "Rondo gigante por franja",
+ "formato": "6v3 alterno",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "18 jug.",
+ "espacio": "2 cuadrados de 13 m",
+ "duracion": "16 min",
+ "series": "3 series de 5 min; cada equipo pasa por la franja central.",
+ "objetivo": "Posesión en 6v3 con cambio de orientación y coordinación del equipo que presiona, que entra y sale de cada cuadrado. Cómo explicarlo: «diez pases y a la otra banda, y los presionantes cambian de lado». Errores típicos: presionar desordenados, cambio sin diez pases, ritmo bajo. Qué observar: rotaciones del equipo central y control de tiempos.",
+ "montaje": "2 cuadrados de 13 × 14 m con un pasillo central de 14 m. 3 equipos de 6: amarillos a la izquierda, azules a la derecha y rojos en el pasillo. 1 balón.",
+ "juego": "El balón empieza en un cuadrado: 6v3 contra 3 rojos que entran a presionar mientras 3 esperan. Tras 10 pases se cambia al otro cuadrado: los presionantes vuelven al pasillo y los otros 3 entran.",
+ "punto": "Cambio con 10 pases: 1 punto. Robo de los rojos: 1 para ellos.",
+ "consigna": "Diez pases y a la otra banda.",
+ "variantes": {
+  "facil": "8 pases y el pase puede ir raso.",
+  "dificil": "2 toques y el cambio de banda a un toque."
+ },
+ "adaptacion": "Alevín: 5v2 en cuadrados de 11 × 12 m. Infantil: tal cual. Cadete: cambio a un toque.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Javi Calleja)",
+  "titulo_original": "JAVI CALLEJA RONDO GIGANTE",
+  "ref": "toplidercoach.com/rondo-asesino/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, alternancia de equipos en los cuadrados, series y puntuación (la fuente dice «sumar un punto o penalizar con un robo» y «por ejemplo 10 pases»).",
+ "diagrama": {
+  "field": [
+   40,
+   14
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -2,
+   "ymax": 16
+  },
+  "nofield": true,
+  "tag": "2 cuadrados de 13 × 14 m (esquema)",
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    13,
+    0
+   ],
+   [
+    0,
+    14
+   ],
+   [
+    13,
+    14
+   ],
+   [
+    27,
+    0
+   ],
+   [
+    40,
+    0
+   ],
+   [
+    27,
+    14
+   ],
+   [
+    40,
+    14
+   ]
+  ],
+  "lines": [
+   [
+    [
+     13,
+     0
+    ],
+    [
+     13,
+     14
+    ],
+    "6 5"
+   ],
+   [
+    [
+     27,
+     0
+    ],
+    [
+     27,
+     14
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 11.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6.5,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 11.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 5,
+    "y": 6.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 8.5,
+    "y": 8.7,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 18,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 20.5,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 23,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 11.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 11.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     11.5
+    ],
+    "b": [
+     6.5,
+     12.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     6.5,
+     12.5
+    ],
+    "b": [
+     11,
+     11.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     11,
+     11.5
+    ],
+    "b": [
+     29,
+     11.5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ]
+ }
+}

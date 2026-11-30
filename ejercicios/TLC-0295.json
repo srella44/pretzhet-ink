@@ -1,0 +1,204 @@
+{
+ "id": "TLC-0295",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión franja central",
+ "formato": "7v7",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "14 jug.",
+ "espacio": "40 × 24 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; a mitad de serie intercambian roles interior y fondo.",
+ "objetivo": "Juego de posición con superioridad interior frente a profundidad: unos buscan combinar en el centro, otros romper líneas y usar el fondo. Cómo explicarlo: «dentro, fondo y dentro». Errores típicos: jugar siempre fuera, los de fondo salen de su franja, no se mira antes de recibir. Qué observar: apoyos cercanos, tercer hombre y momento de la profundidad.",
+ "montaje": "Campo de 40 × 24 m: franja central de 26 m y 2 fondos de 7 m. Amarillos: 5 en la franja y 1 por fondo. Azules: 3 en la franja y 2 por fondo. Los de fondo no salen.",
+ "juego": "Se juega por la franja y se puede pasar al fondo propio, que devuelve al interior. Quien recupera ataca. Cada 4 min se intercambian los roles.",
+ "punto": "6 pases y pase al fondo con devolución: 1 punto. Romper 2 rivales: +1.",
+ "consigna": "Dentro, fondo y dentro.",
+ "variantes": {
+  "facil": "Fondos con 1 jugador de cada equipo y toque libre.",
+  "dificil": "2 toques interiores y fondo a 1 toque."
+ },
+ "adaptacion": "Alevín: 5v5 en 30 × 20 m. Infantil: 6v6. Cadete: tal cual con 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Guardiola)",
+  "titulo_original": "GUARDIOLA POSESIÓN FRANJA CENTRAL",
+  "ref": "toplidercoach.com/guardiola-posesion-franja-central/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): formato 7v7 (la fuente dice 10v10), medidas, reparto interior/fondo, puntuación y rotación (la fuente solo describe la idea general).",
+ "diagrama": {
+  "field": [
+   40,
+   24
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -2,
+   "ymax": 26
+  },
+  "tag": "40 × 24 m · franja central 26 m",
+  "lines": [
+   [
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     24
+    ],
+    "6 5"
+   ],
+   [
+    [
+     33,
+     0
+    ],
+    [
+     33,
+     24
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 3,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 3,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 37,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 37,
+    "y": 19,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     6
+    ],
+    "b": [
+     20,
+     12
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     20,
+     12
+    ],
+    "b": [
+     3,
+     12
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     3,
+     12
+    ],
+    "b": [
+     12,
+     18
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   }
+  ]
+ }
+}

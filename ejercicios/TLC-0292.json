@@ -1,0 +1,192 @@
+{
+ "id": "TLC-0292",
+ "bloque": "Superioridades",
+ "titulo": "Posesión 5v2 con cambio de zona",
+ "formato": "5v2+2",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "9–10 jug.",
+ "espacio": "30 × 16 m",
+ "duracion": "15 min",
+ "series": "3 series de 4 min; los que pierden el balón cambian con los 2 defensores.",
+ "objetivo": "Circular en superioridad 5v2 y reaccionar tras la pérdida para recuperar rápido y conectar con el apoyo. Cómo explicarlo: «paciencia, y cuando se abra la otra zona, cambia». Errores típicos: pases al pie sin movimiento, alinearse en el 5v2, atacar la otra zona sin esperar los 7 pases. Qué observar: el tercer hombre y la reacción inmediata tras perder.",
+ "montaje": "Campo de 30 × 16 m: zonas de 12 m y franja central de 6 m. 5 amarillos contra 2 azules a la izquierda; 2 apoyos blancos en la franja. 1 balón.",
+ "juego": "Con 7 pases, cambian a la zona derecha y los azules corren a defender. Si los azules recuperan, pasan a un apoyo central y el 5v2 se reinicia en la otra zona.",
+ "punto": "Cambio de zona tras 7 pases: 1 punto. Robo y pase al apoyo: 1 azul.",
+ "consigna": "Paciencia, cambia y presiona ya.",
+ "variantes": {
+  "facil": "5 pases para cambiar y a toque libre.",
+  "dificil": "3 defensores en el 5v2 y 2 toques máximo."
+ },
+ "adaptacion": "Alevín: 6 pases, zona de 14 × 14 m. Infantil: tal cual. Cadete: 2 toques y 3 defensores.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Xabi Alonso)",
+  "titulo_original": "XABI ALONSO POSESIÓN 5X2",
+  "ref": "toplidercoach.com/xabi-alonso-posesion-5x2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 7 pases (la fuente da «6–8»), puntuación, rotación de roles y qué hacen los defensores tras el cambio (la fuente solo dice «se reinicia en la otra zona»).",
+ "diagrama": {
+  "field": [
+   30,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -2,
+   "ymax": 18
+  },
+  "tag": "3 franjas · 12 + 6 + 12 m",
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     16
+    ],
+    "6 5"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     12,
+     0,
+     18,
+     16
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 2.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10.5,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 13.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10.5,
+    "y": 13.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 4,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 8,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.5,
+     2.5
+    ],
+    "b": [
+     6,
+     8
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     6,
+     8
+    ],
+    "b": [
+     10.5,
+     13.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     10.5,
+     2.5
+    ],
+    "b": [
+     24,
+     8
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 7,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ]
+ }
+}

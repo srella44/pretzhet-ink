@@ -1,0 +1,227 @@
+{
+ "id": "TLC-0327",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión heptágono y 3 porterías",
+ "formato": "4v4+4+3P",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "15 jug.",
+ "espacio": "heptágono de 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; se turnan los 3 porteros y los comodines.",
+ "objetivo": "Posesión con finalización en 3 porterías: decidir rápido, orientar el cuerpo y buscar al comodín exterior. Cómo explicarlo: «pasa por fuera y busca la portería libre». Errores típicos: mirar solo una portería, no usar al comodín, tirar sin pase previo. Qué observar: lectura del portero y velocidad en la circulación.",
+ "montaje": "Heptágono de 30 m con 3 porterías de 4 m y 1 portero en cada una. 4 amarillos contra 4 azules dentro; cada equipo tiene 2 comodines fuera, sin presión. 1 balón.",
+ "juego": "Cada equipo hace 6 pases seguidos para poder tirar a cualquier portería. Si el tiro se para o sale, balón al otro equipo. Tras cada gol cambia la portería atacada.",
+ "punto": "Gol: 1 punto. Gol tras pasar por los 2 comodines: 2.",
+ "consigna": "Pasa por fuera y busca la libre.",
+ "variantes": {
+  "facil": "4 pases y los comodines juegan a toque libre.",
+  "dificil": "2 toques y los porteros juegan también con el pie."
+ },
+ "adaptacion": "Alevín: 3v3+2 en heptágono de 24 m. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Pellegrino Matarazzo)",
+  "titulo_original": "PELLEGRINO MATARAZZO POSESIÓN HEPTAGONAL",
+  "ref": "toplidercoach.com/pellegrino-matarazzo-posesion-heptagonal/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (14–15 años). (propuesta): medidas, 4v4 y 2 comodines por equipo, 6 pases, puntuación y series (la fuente deja el número de jugadores «a adaptar según el grupo» y remite al gráfico para los porteros).",
+ "diagrama": {
+  "field": [
+   44,
+   18
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 46,
+   "ymin": -2,
+   "ymax": 20
+  },
+  "nofield": true,
+  "tag": "heptágono · 3 porterías (esquema)",
+  "zones": [
+   {
+    "t": "poly",
+    "pts": [
+     [
+      22,
+      1
+     ],
+     [
+      35,
+      4
+     ],
+     [
+      38,
+      10
+     ],
+     [
+      30,
+      16
+     ],
+     [
+      14,
+      16
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      9,
+      4
+     ]
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 6.5,
+    "y": 8.5,
+    "lado": "L",
+    "ancho": 4,
+    "portero": true
+   },
+   {
+    "x": 37.5,
+    "y": 8.5,
+    "lado": "R",
+    "ancho": 4,
+    "portero": true
+   },
+   {
+    "x": 22,
+    "y": 16.3,
+    "lado": "B",
+    "ancho": 4,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 9.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 12.5,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 6.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 41,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 41,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 3,
+    "y": 14,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     9.5
+    ],
+    "b": [
+     19,
+     5.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     19,
+     5.5
+    ],
+    "b": [
+     30,
+     10
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     30,
+     10
+    ],
+    "b": [
+     37.2,
+     8.8
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 8,
+    "s1": 3,
+    "nt": 0.5
+   }
+  ]
+ }
+}

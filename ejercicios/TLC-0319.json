@@ -1,0 +1,237 @@
+{
+ "id": "TLC-0319",
+ "bloque": "Rondos",
+ "titulo": "Rondo 3 equipos de 5",
+ "formato": "5v2 por sectores",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "10–15 jug.",
+ "espacio": "4 sectores de 10 × 10 m",
+ "duracion": "15 min",
+ "series": "3 series de 5 min; roles rotan entre los 3 equipos cuando hay 3 robos.",
+ "objetivo": "Concentración en cambios de sector, reajuste de posiciones y presión inmediata tras pérdida. Cómo explicarlo: «cinco pases y cambio al sector libre». Errores típicos: quedarse en el sector anterior, pasar sin mirar, defensores que corren sin orden. Qué observar: rapidez al reagruparse y perfil para recibir tras el cambio.",
+ "montaje": "4 sectores de 10 × 10 m en un campo de 26 × 26 m con un cuadrado central de 6 × 6 m. 5 amarillos contra 2 azules en un sector; otros 3 azules esperan en el centro. 1 balón.",
+ "juego": "Tras 5 pases, los amarillos cambian a un sector libre y corren allí; 2 azules salen y 2 del centro entran a defender. Si roban, se para y entra otro equipo a defender.",
+ "punto": "Cambio de sector: 1 punto. Robo de los azules: 1.",
+ "consigna": "Cinco pases y cambia de sector.",
+ "variantes": {
+  "facil": "4 pases para cambiar y 1 comodín por sector.",
+  "dificil": "2 toques y cambio por diagonal o pase al tercer hombre."
+ },
+ "adaptacion": "Alevín: sectores de 8 × 8 m y 4v2. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Xavi Hernández)",
+  "titulo_original": "XAVI HERNÁNDEZ RONDO 3 EQUIPOS",
+  "ref": "toplidercoach.com/xavi-hernandez-rondo-3-equipos/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 5 pases, reparto de los 3 equipos (la fuente solo habla de «defensores y jugadores del sector central») y puntuación.",
+ "diagrama": {
+  "field": [
+   32,
+   12
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 33.5,
+   "ymin": -1.5,
+   "ymax": 13.5
+  },
+  "nofield": true,
+  "tag": "4 sectores de 10 × 10 m (esquema)",
+  "cones": [
+   [
+    0,
+    1
+   ],
+   [
+    10,
+    1
+   ],
+   [
+    0,
+    11
+   ],
+   [
+    10,
+    11
+   ],
+   [
+    22,
+    1
+   ],
+   [
+    32,
+    1
+   ],
+   [
+    22,
+    11
+   ],
+   [
+    32,
+    11
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     13,
+     3,
+     19,
+     9
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 2.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8.5,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8.5,
+    "y": 9.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 10,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 4,
+    "y": 5.2,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6.8,
+    "y": 7.6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 14.2,
+    "y": 4.2,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17.8,
+    "y": 4.2,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 6.6,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 23.5,
+    "y": 2.5,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 30.5,
+    "y": 2.5,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 23.5,
+    "y": 9.5,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 30.5,
+    "y": 9.5,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 6,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.5,
+     2.5
+    ],
+    "b": [
+     8.5,
+     2.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     8.5,
+     2.5
+    ],
+    "b": [
+     8.5,
+     9.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     8.5,
+     9.5
+    ],
+    "b": [
+     23.5,
+     9.5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ]
+ }
+}

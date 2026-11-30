@@ -1,0 +1,170 @@
+{
+ "id": "TLC-0308",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión con 5 puertas",
+ "formato": "4v4",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "36 × 28 m con 5 puertas",
+ "duracion": "16 min",
+ "series": "4 series de 3 min con 1 min de pausa.",
+ "objetivo": "Juego combinativo con varias direcciones de ataque: pasar por dentro antes de finalizar, leer el espacio y reorganizarse al perder. Cómo explicarlo: «un pase por dentro, y busca la puerta libre». Errores típicos: mirar solo una puerta, defensores alineados, finalizar sin pase interior. Qué observar: basculación defensiva y apoyos en diagonal.",
+ "montaje": "Campo de 36 × 28 m con 5 puertas de 2 m (2 conos) repartidas. 4 amarillos contra 4 azules. Si el balón sale, el entrenador saca uno nuevo.",
+ "juego": "Se anota pasando por una puerta a un compañero que recibe al otro lado. Antes hay que dar un pase interior. No se repite la misma puerta dos veces seguidas.",
+ "punto": "Pase por puerta: 1 punto. Sin pase interior previo, no cuenta.",
+ "consigna": "Pase dentro y busca la puerta libre.",
+ "variantes": {
+  "facil": "6 puertas de 3 m y sin pase previo obligatorio.",
+  "dificil": "4 puertas de 1,5 m, 2 toques y 6 s para finalizar tras el pase interior."
+ },
+ "adaptacion": "Alevín: 3v3 con 4 puertas en 28 × 22 m. Infantil: tal cual. Cadete: 2 toques y 6 s.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Spalletti)",
+  "titulo_original": "SPALLETTI POSESIÓN MULTIPORTERIAS + JUEGO ALTERNO",
+  "ref": "toplidercoach.com/posesion-multiporterias-2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, puertas de 2 m (la fuente dice «porterías pequeñas, una más que jugadores por equipo»: aquí 5 para 4v4), no repetir puerta y puntuación.",
+ "diagrama": {
+  "field": [
+   40,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -2,
+   "ymax": 18
+  },
+  "tag": "36 × 28 m · 5 puertas de 2 m (esquema)",
+  "cones": [
+   [
+    19,
+    5
+   ],
+   [
+    21,
+    5
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    32,
+    8
+   ],
+   [
+    34,
+    8
+   ],
+   [
+    12,
+    14
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    26,
+    14
+   ],
+   [
+    28,
+    14
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 11,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 9.5,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 1.8,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 11.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 3.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 3.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11,
+     7
+    ],
+    "b": [
+     20,
+     9.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     20,
+     9.5
+    ],
+    "b": [
+     20,
+     1.8
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ]
+ }
+}

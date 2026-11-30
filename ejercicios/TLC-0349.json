@@ -1,0 +1,168 @@
+{
+ "id": "TLC-0349",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión porterías laterales",
+ "formato": "6v6 + 2",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "14 jug.",
+ "espacio": "36 × 24 m con 2 miniporterías",
+ "duracion": "15 min",
+ "series": "4 series de 4 min con 1 min de pausa.",
+ "objetivo": "Mantener la posesión con intención y coordinar pase y desmarque cuando se juega con el apoyo lateral. Cómo explicarlo: «pasa al lateral, cambia de sitio y ataca el espacio». Errores típicos: pasar al apoyo sin desmarque posterior, no mirar antes de pasar, quedarse parado tras el pase. Qué observar: movilidad tras el intercambio de posiciones.",
+ "montaje": "Campo de 36 × 24 m con miniportería de 2 m en cada banda corta y 1 apoyo (comodín) junto a cada una. 6v6. 1 balón.",
+ "juego": "Cada equipo busca pasar al apoyo lateral. Quien pasó cambia su sitio con el apoyo, que entra al juego interior. Si pierden, el rival ataca la portería contraria.",
+ "punto": "Pase al apoyo e intercambio: 1 punto. Siguiente pase al espacio libre: +1.",
+ "consigna": "Pasa, cambia de sitio y ataca el espacio.",
+ "variantes": {
+  "facil": "Sin límite de toques y 3 pases mínimos.",
+  "dificil": "2 toques, 6 pases mínimos y finalizar a un toque."
+ },
+ "adaptacion": "Alevín: 5v5 y miniporterías de 3 m. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Real Sociedad)",
+  "titulo_original": "POSESIÓN PORTERÍAS LATERALES",
+  "ref": "toplidercoach.com/posesion-porterias-laterales/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 6v6 con 1 apoyo por banda, puntuación y la regla de pérdida (la fuente da «igualdad numérica y 2 apoyos laterales»).",
+ "diagrama": {
+  "field": [
+   40,
+   16
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 42.5,
+   "ymin": -2,
+   "ymax": 18
+  },
+  "tag": "36 × 24 m (esquema)",
+  "goals": [
+   [
+    0,
+    8,
+    "L"
+   ],
+   [
+    40,
+    8,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 3.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 10.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 13.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 5.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 3.5,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 36.5,
+    "y": 8,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     3.5
+    ],
+    "b": [
+     16,
+     10.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     16,
+     10.5
+    ],
+    "b": [
+     10,
+     13.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     10,
+     13.5
+    ],
+    "b": [
+     3.5,
+     8.3
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ]
+ }
+}

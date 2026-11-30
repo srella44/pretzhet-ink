@@ -1,0 +1,215 @@
+{
+ "id": "TLC-0331",
+ "bloque": "Rondos",
+ "titulo": "Rondo tricolor 5v2",
+ "formato": "5v2 + franja",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "14 jug.",
+ "espacio": "36 × 14 m con 3 franjas",
+ "duracion": "15 min",
+ "series": "3 series de 5 min; los 3 equipos pasan por los 3 roles.",
+ "objetivo": "Circulación en 5v2, cambio de orientación con intención y anticipación defensiva en la franja central. Cómo explicarlo: «espera el momento y cambia por encima o por el suelo con tensión». Errores típicos: cambiar con prisa, perfil cerrado, defensores de la franja que no se mueven. Qué observar: lectura del momento del cambio.",
+ "montaje": "Sectores de 12 m y franja central de 12 m (36 × 14 m). 3 equipos de 4 y 2 comodines. Izquierda: 4 amarillos + comodín contra 2 azules. Derecha: 2 azules y el otro comodín. Franja: 4 rojos.",
+ "juego": "Tras 5 pases, cambian al otro sector con un pase limpio por la franja; los rojos intentan interceptar. Si interceptan, pasan a atacar. El comodín juega con quien ataca.",
+ "punto": "Cambio limpio: 1 punto. Intercepción: 1 para los rojos.",
+ "consigna": "Espera el momento y cambia de lado.",
+ "variantes": {
+  "facil": "4 pases y pase raso para el cambio.",
+  "dificil": "2 toques y los rojos pueden desplazarse lateralmente."
+ },
+ "adaptacion": "Alevín: franja de 8 m y pase raso. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Mikel Arteta)",
+  "titulo_original": "ARTETA RONDO TRICOLOR",
+  "ref": "toplidercoach.com/arteta-rondo-tricolor/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, reparto de los 3 equipos y de los 2 comodines, 5 pases (la fuente dice «por ejemplo, 5») y puntuación.",
+ "diagrama": {
+  "field": [
+   36,
+   14
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -2,
+   "ymax": 16
+  },
+  "tag": "36 × 14 m · sectores 12 m + franja 12 m",
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     14
+    ],
+    "6 5"
+   ],
+   [
+    [
+     24,
+     0
+    ],
+    [
+     24,
+     14
+    ],
+    "6 5"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     12,
+     0,
+     24,
+     14
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10.5,
+    "y": 2,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10.5,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 4,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 14.5,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 21.5,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 16,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 29,
+    "y": 11,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.5,
+     2
+    ],
+    "b": [
+     6,
+     7
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     6,
+     7
+    ],
+    "b": [
+     10.5,
+     12
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     10.5,
+     12
+    ],
+    "b": [
+     29,
+     11
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 7,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ]
+ }
+}

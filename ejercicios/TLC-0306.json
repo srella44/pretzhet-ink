@@ -1,0 +1,222 @@
+{
+ "id": "TLC-0306",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión cuatro esquinas",
+ "formato": "4v4+4",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug.",
+ "espacio": "30 × 22 m",
+ "duracion": "15 min",
+ "series": "3 series de 5 min; los 3 equipos pasan por apoyos, posesión y defensa.",
+ "objetivo": "Circular entre interior y esquinas, cambiar de orientación y progresar al lado contrario con criterio. Cómo explicarlo: «atrae por dentro y suelta a la esquina». Errores típicos: pasar de esquina a esquina sin mover el balón dentro, interiores parados, cambio precipitado. Qué observar: perfil abierto, tercer hombre y ritmo de pases.",
+ "montaje": "Rectángulo de 30 × 22 m con una esquina de 4 × 4 m en cada vértice y 1 comodín en cada una (1–2 toques, sin presión). Dentro, 4 amarillos contra 4 azules. 1 balón.",
+ "juego": "Los amarillos conectan una esquina con la opuesta y esta devuelve a un amarillo interior. Tras recibir de una esquina hay que dar un pase interior antes de ir a otra. Si roban los azules, atacan.",
+ "punto": "Esquina opuesta y devolución: 1 punto.",
+ "consigna": "Atrae por dentro y suelta a la esquina.",
+ "variantes": {
+  "facil": "Se permite pasar directo a la esquina contigua.",
+  "dificil": "2 toques interiores y las esquinas cambian de sitio cada 4 pases."
+ },
+ "adaptacion": "Alevín: 3v3+4 en 24 × 18 m. Infantil: tal cual. Cadete: 2 toques y esquinas móviles.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Klopp)",
+  "titulo_original": "KLOPP POSESIÓN CUATRO ESQUINAS",
+  "ref": "toplidercoach.com/posesion-cuatro-esquinas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 4v4 como formato base (la fuente dice 4v4, 5v5 o 6v6), puntuación y rotación de equipos (la fuente solo habla de «cada cierto tiempo»).",
+ "diagrama": {
+  "field": [
+   30,
+   22
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -2,
+   "ymax": 24
+  },
+  "tag": "30 × 22 m · esquinas 4 × 4 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     4,
+     4
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     26,
+     0,
+     30,
+     4
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     18,
+     4,
+     22
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     26,
+     18,
+     30,
+     22
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 2,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 28,
+    "y": 2,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 2,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 28,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 11,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     5
+    ],
+    "b": [
+     2,
+     2
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     2,
+     2
+    ],
+    "b": [
+     14,
+     16
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     14,
+     16
+    ],
+    "b": [
+     21,
+     15
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     21,
+     15
+    ],
+    "b": [
+     28,
+     20
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   }
+  ]
+ }
+}

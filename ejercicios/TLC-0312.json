@@ -1,0 +1,249 @@
+{
+ "id": "TLC-0312",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 4 cuadrados 6v3",
+ "formato": "6v3",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "9–12 jug.",
+ "espacio": "4 cuadrados de 10 × 10 m",
+ "duracion": "15 min",
+ "series": "3 series de 5 min; cada equipo defiende hasta 8 robos antes de relevo.",
+ "objetivo": "Mantener la posesión en superioridad 6v3, cambiar de cuadrado con criterio y reorganizarse rápido tras el cambio. Cómo explicarlo: «ocho pases y cambio». Errores típicos: pase forzado de cambio, atacantes que tardan en reagruparse, defensores que no cierran líneas. Qué observar: perfiles abiertos y ritmo de circulación.",
+ "montaje": "Cuadrado central de 10 × 10 m y 3 exteriores de 9 × 10 m a 2 m (arriba, izquierda y derecha). 6 amarillos contra 3 azules en el central. 1 balón.",
+ "juego": "Los amarillos hacen 8 pases y envían el balón a un cuadrado exterior; los 6 corren allí y los 3 azules con ellos para defender otro 6v3. Si roban, se anota un robo y se reinicia.",
+ "punto": "Cambio sin pérdida: 1 punto. Los azules rotan tras 8 robos.",
+ "consigna": "Ocho pases y cambia de cuadrado.",
+ "variantes": {
+  "facil": "6 pases para cambiar y toque libre.",
+  "dificil": "2 toques y 10 s para cambiar de cuadrado."
+ },
+ "adaptacion": "Alevín: 5v2 en cuadrados de 8 × 8 m. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Luis Enrique)",
+  "titulo_original": "LUIS ENRIQUE POSESIÓN 4 CUADRADOS",
+  "ref": "toplidercoach.com/rondo-4-cuadrados-3-equipos/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 9 jugadores base (la fuente trae 12 con receptores en los cuadrados exteriores), reparto de roles tras el cambio y puntuación.",
+ "diagrama": {
+  "field": [
+   32,
+   12
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 33.5,
+   "ymin": -1.5,
+   "ymax": 13.5
+  },
+  "nofield": true,
+  "tag": "cuadrados de 10 × 10 m (esquema: falta el de arriba)",
+  "cones": [
+   [
+    11,
+    1
+   ],
+   [
+    21,
+    1
+   ],
+   [
+    11,
+    11
+   ],
+   [
+    21,
+    11
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    0,
+    11
+   ],
+   [
+    9,
+    11
+   ],
+   [
+    23,
+    1
+   ],
+   [
+    32,
+    1
+   ],
+   [
+    23,
+    11
+   ],
+   [
+    32,
+    11
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     1,
+     9,
+     11
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     23,
+     1,
+     32,
+     11
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 2.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 1.8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19.5,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 10.4,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 19.5,
+    "y": 9.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 14.2,
+    "y": 5.3,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17.8,
+    "y": 5.3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 7.4,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 8,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 4,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 8,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12.5,
+     2.5
+    ],
+    "b": [
+     16,
+     1.8
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     16,
+     1.8
+    ],
+    "b": [
+     19.5,
+     2.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     19.5,
+     9.5
+    ],
+    "b": [
+     29,
+     8
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ]
+ }
+}

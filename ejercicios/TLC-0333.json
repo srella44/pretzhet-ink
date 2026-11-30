@@ -1,0 +1,225 @@
+{
+ "id": "TLC-0333",
+ "bloque": "Rondos",
+ "titulo": "Rondo gigante 6v3",
+ "formato": "6v3 ×2",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "15–18 jug.",
+ "espacio": "2 cuadrados de 14 × 14 m",
+ "duracion": "16 min",
+ "series": "3 series de 5 min; rota el equipo defensor cada serie.",
+ "objetivo": "Mantener la posesión en 6v3, decidir cuándo cambiar de sector y activar la presión tras la pérdida con una carrera previa. Cómo explicarlo: «diez pases y cambia; si pierdes, rodea el cono». Errores típicos: no mover al poseedor, cambiar sin 10 pases, salir a presionar sin orden. Qué observar: activación rápida y perfil corporal.",
+ "montaje": "2 cuadrados de 14 × 14 m a 8 m con un cono tras cada grupo defensivo. 6 amarillos contra 3 azules en el primero; otros 3 azules esperan junto al cono del segundo. 1 balón.",
+ "juego": "Tras 10 pases, los amarillos pueden cambiar de cuadrado. Si los azules interceptan, pasan el balón al otro cuadrado: sus 3 compañeros giran el cono y salen a presionar.",
+ "punto": "10 pases: 1 punto; cambio: 1 más. Intercepción: 1 azul.",
+ "consigna": "Diez pases, cambia; pierdes, cono.",
+ "variantes": {
+  "facil": "8 pases y toque libre.",
+  "dificil": "2 toques, 3 defensores sin carrera previa y 8 s por posesión."
+ },
+ "adaptacion": "Alevín: 5v2 en cuadrados de 12 × 12 m. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Antonio Conte)",
+  "titulo_original": "CONTE RONDO GIGANTE",
+  "ref": "toplidercoach.com/conte-rondo-gigante/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 8 m entre cuadrados, rotación del equipo defensor, series y puntuación (la fuente solo da «10 pases» y el giro al cono).",
+ "diagrama": {
+  "field": [
+   36,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -2,
+   "ymax": 18
+  },
+  "nofield": true,
+  "tag": "2 cuadrados de 14 × 14 m",
+  "cones": [
+   [
+    0,
+    1
+   ],
+   [
+    14,
+    1
+   ],
+   [
+    0,
+    15
+   ],
+   [
+    14,
+    15
+   ],
+   [
+    22,
+    1
+   ],
+   [
+    36,
+    1
+   ],
+   [
+    22,
+    15
+   ],
+   [
+    36,
+    15
+   ],
+   [
+    34,
+    0
+   ],
+   [
+    34,
+    16
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 3.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 5.5,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9.5,
+    "y": 9.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 4.5,
+    "y": 10.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 24.5,
+    "y": 3,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 24.5,
+    "y": 13,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     3.5
+    ],
+    "b": [
+     7,
+     2
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     7,
+     2
+    ],
+    "b": [
+     12,
+     3.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     12.5
+    ],
+    "b": [
+     24.5,
+     13
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 7,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ]
+ }
+}
