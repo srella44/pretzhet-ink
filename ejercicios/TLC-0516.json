@@ -1,0 +1,208 @@
+{
+ "id": "TLC-0516",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Salida y segunda jugada",
+ "formato": "10 contra 5 pasivos",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug. + portero",
+ "espacio": "56 × 40 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min, alternando salida por derecha e izquierda (propuesta).",
+ "objetivo": "Atraer con circulación corta, golpear largo y ganar la segunda jugada.",
+ "montaje": "Medio campo de 56 × 40 m con portería y portero. 9 amarillos más portero propio. 5 muñecos azules simulan la presión: 3 en el centro y 2 cerca de la última línea.",
+ "juego": "El portero o un central inicia con 4–5 pases cortos para atraer. Con la orden del entrenador, golpeo largo al delantero. Los mediapuntas atacan el rechace y finalizan.",
+ "punto": "Gol tras segunda jugada, 2 puntos; recuperar el rechace, 1. Golpeo sin orden o sin 4 pases, 0.",
+ "consigna": "Paciencia abajo, rechace arriba.",
+ "variantes": {
+  "facil": "Sin portería: se puntúa al ganar el rechace (propuesta).",
+  "dificil": "Sustituir 2 muñecos por rivales activos que presionan (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, campo de 46 × 34 m y golpeo largo con bote (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (leipzig)",
+  "titulo_original": "OLE WERNER SALIDA DE BALÓN, SEGUNDA JUGADA",
+  "ref": "toplidercoach.com/ole-werner-salida-de-balon-segunda-jugada/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 10 jugadores, campo entero, 2 porteros y 10 muñecos; la dinámica es salida, golpeo largo y segunda jugada; pases requeridos, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   56,
+   40
+  ],
+  "tag": "media cancha (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 59,
+   "ymin": -2,
+   "ymax": 42
+  },
+  "porterias": [
+   {
+    "x": 0,
+    "y": 20,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 56,
+    "y": 20,
+    "lado": "R",
+    "ancho": 7,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 26,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 35,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 46,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 50,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 30,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 42,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 42,
+    "y": 26,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     26
+    ],
+    "b": [
+     17,
+     20
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     17,
+     20
+    ],
+    "b": [
+     9,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     9,
+     14
+    ],
+    "b": [
+     50,
+     20
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 10,
+    "n": 3
+   },
+   {
+    "a": [
+     37,
+     28
+    ],
+    "b": [
+     46,
+     26
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

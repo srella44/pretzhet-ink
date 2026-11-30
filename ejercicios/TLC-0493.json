@@ -1,0 +1,186 @@
+{
+ "id": "TLC-0493",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Doble rueda en L",
+ "formato": "5+5 jugadores, 2 balones",
+ "edad": "12–18 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug.",
+ "espacio": "40 × 40 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; cambio de sentido de giro cada serie (propuesta).",
+ "objetivo": "Combinar a pocos toques con dos balones y romper tras el pase.",
+ "montaje": "Cuadro de 40 × 40 m con dos «L» simétricas de 5 jugadores: 3 en vertical y 2 en la base. Una L en cada mitad; un balón por L. Conos en las 4 esquinas.",
+ "juego": "Cada balón sale del primer jugador de su L: pared, tercer hombre y descarga de cara, y pase en ruptura. Quien rompe conduce 3 m y juega al inicio de la otra L. Cada uno ocupa el puesto siguiente.",
+ "punto": "Sin fallos: 12 vueltas completas de ambos balones. Si cae uno, se empieza de cero. Récord por serie.",
+ "consigna": "Pasa, rompe y cruza el balón.",
+ "variantes": {
+  "facil": "Un solo balón y una L cada vez (propuesta).",
+  "dificil": "Un toque en pared y descarga, y orden del entrenador para invertir el giro (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, cuadro de 30 × 30 m y pase libre en la ruptura (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (lazio)",
+  "titulo_original": "SARRI RUEDA DE PASES EN «L»",
+  "ref": "toplidercoach.com/sarri-rueda-de-pases-en-l/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 10 jugadores, 40 × 40 m, 8 conos y la lógica de las dos L; posiciones exactas, número de vueltas y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   40
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -2,
+   "ymax": 42
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    40,
+    0
+   ],
+   [
+    0,
+    40
+   ],
+   [
+    40,
+    40
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 7,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 17,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 27,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 35,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 35,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 33,
+    "y": 33,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 33,
+    "y": 23,
+    "f": -90
+   },
+   {
+    "r": "B",
+    "x": 33,
+    "y": 13,
+    "f": -90
+   },
+   {
+    "r": "B",
+    "x": 25,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7,
+     7
+    ],
+    "b": [
+     7,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     7,
+     17
+    ],
+    "b": [
+     7,
+     27
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     7,
+     27
+    ],
+    "b": [
+     15,
+     35
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     15,
+     35
+    ],
+    "b": [
+     23,
+     35
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

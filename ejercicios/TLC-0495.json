@@ -1,0 +1,177 @@
+{
+ "id": "TLC-0495",
+ "bloque": "Técnica y duelos",
+ "titulo": "Fijar, cambiar y centrar",
+ "formato": "1-4-3-3 sin oposición",
+ "edad": "14–18 años",
+ "nivel": "Normal",
+ "jugadores": "10 jug. + portero",
+ "espacio": "44 × 36 m",
+ "duracion": "14 min",
+ "series": "3 series de 3 min por cada lado, repitiendo la secuencia; descanso 1 min (propuesta).",
+ "objetivo": "Apoyo y ruptura de volantes, cambio de orientación y centro con llegada al área.",
+ "montaje": "Media cancha de 44 × 36 m con portería. 10 jugadores en 1-4-3-3 parcial: 2 centrales, pivote, 2 interiores, 2 laterales, 2 extremos y delantero. Muñecos opcionales como rivales.",
+ "juego": "Central pasa al pivote y este al interior del lado fuerte. Los interiores alternan apoyo y ruptura para fijar. Cambio al extremo del lado débil, que centra; llegan delantero, interior y extremo contrario.",
+ "punto": "Centro con remate, 1 punto; gol, 2. Cada lado se repite 6 veces y se cambia de perfil.",
+ "consigna": "Fija dentro y ataca el lado débil.",
+ "variantes": {
+  "facil": "Sin cambio de orientación: se juega siempre por el lado fuerte (propuesta).",
+  "dificil": "Pase a dos toques máximo en la zona interior y 8 s para completar la jugada (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, medio campo reducido a 36 × 30 m y centro raso (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (germany_national_team)",
+  "titulo_original": "NAGELSMANN ATAQUE EN 1-4-3-3",
+  "ref": "toplidercoach.com/nagelsmann-ataque-en-1-4-3-3/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 10 jugadores, medio campo, 6–10 balones y la secuencia; posiciones, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   44,
+   36
+  ],
+  "tag": "media cancha (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 47,
+   "ymin": -2,
+   "ymax": 38
+  },
+  "porterias": [
+   {
+    "x": 44,
+    "y": 18,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 13,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 32,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 32,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 17,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     13
+    ],
+    "b": [
+     16,
+     18
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     18
+    ],
+    "b": [
+     25,
+     11
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     25,
+     11
+    ],
+    "b": [
+     33,
+     31
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     33,
+     32
+    ],
+    "b": [
+     40,
+     28
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

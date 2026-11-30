@@ -1,0 +1,183 @@
+{
+ "id": "TLC-0518",
+ "bloque": "Finalización",
+ "titulo": "Circuito de remate",
+ "formato": "2×4 jugadores + portero",
+ "edad": "14–18 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug. + portero",
+ "espacio": "40 × 34 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min, alternando bandas; 1 min de descanso (propuesta).",
+ "objetivo": "Combinar rápido por banda y rematar tras tiro o centro.",
+ "montaje": "Medio campo de 40 × 34 m con portería y portero. 8 jugadores en dos grupos de 4, uno por banda, con 8 conos de salida y balones en cada grupo. Sale un grupo cuando el otro termina.",
+ "juego": "El grupo hace una combinación pactada (pared, apoyo y desmarque) y acaba en tiro o en centro con 1–2 llegadores. Se recoge el balón, se vuelve a la cola y sale el otro grupo.",
+ "punto": "Gol, 2 puntos; tiro a portería, 1. Centro rematado de primeras, +1. 10 puntos en total, serie cerrada.",
+ "consigna": "Combina rápido y llega a rematar.",
+ "variantes": {
+  "facil": "Combinación fija y sin presión de tiempo (propuesta).",
+  "dificil": "Un defensa pasivo en el área y finalización de primeras (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, portería de 6 m y combinaciones de 3 pases (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (liverpool)",
+  "titulo_original": "ARNE SLOT, CIRCUITO DE FINALIZACIÓN",
+  "ref": "toplidercoach.com/arne-slot-circuito-de-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 8 jugadores, medio campo, 8 conos y la dinámica (4 por grupo, tiro o centro); la combinación exacta, los puntos y las series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   34
+  ],
+  "tag": "media cancha (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -2,
+   "ymax": 36
+  },
+  "porterias": [
+   {
+    "x": 40,
+    "y": 17,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    3,
+    29
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    14,
+    26
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 29,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 31,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 6,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 16,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 28,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 23,
+    "y": 13,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     29
+    ],
+    "b": [
+     16,
+     24
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     24
+    ],
+    "b": [
+     28,
+     31
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     28,
+     31
+    ],
+    "b": [
+     35,
+     21
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     23,
+     22
+    ],
+    "b": [
+     33,
+     16
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

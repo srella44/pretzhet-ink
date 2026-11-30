@@ -1,0 +1,158 @@
+{
+ "id": "TLC-0507",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Rueda de pases con giro",
+ "formato": "8 jugadores en circuito",
+ "edad": "12–18 años",
+ "nivel": "Normal",
+ "jugadores": "8 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "10 min",
+ "series": "4 series de 2 min; 1 min de descanso y cambio de sentido (propuesta).",
+ "objetivo": "Recibir de espaldas, girar y cambiar de sentido el juego.",
+ "montaje": "Cuadro de 30 × 30 m con 8 estaciones en el perímetro (cuatro esquinas y cuatro mitades); un jugador por estación y conos en las esquinas. Un balón.",
+ "juego": "El balón llega a un jugador de espaldas al campo. Él perfila el cuerpo, controla y gira con un toque y juega al lado contrario. Tras pasar, se corre a la estación siguiente.",
+ "punto": "10 giros seguidos con control y pase limpios, 1 punto. Pase fallido: cuenta desde 0.",
+ "consigna": "Mira antes de recibir y gira.",
+ "variantes": {
+  "facil": "Un oponente pasivo y sin límite de toques (propuesta).",
+  "dificil": "Giro a un toque y pase largo de cambio de lado (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, cuadro de 24 × 24 m y control libre (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (sporting_braga)",
+  "titulo_original": "CARLOS VICENS, RUEDA DE PASES",
+  "ref": "toplidercoach.com/carlos-vicens-rueda-de-pases/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 8 jugadores, 30 × 30 m y 6 conos y el giro en estaciones; número de giros, series y puntuación son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    30,
+    0
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    30,
+    30
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 25,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 25,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     25
+    ],
+    "b": [
+     5,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     5,
+     15
+    ],
+    "b": [
+     9,
+     13
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 4,
+    "s1": 4,
+    "n": 2
+   },
+   {
+    "a": [
+     9,
+     13
+    ],
+    "b": [
+     25,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 4,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

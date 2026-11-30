@@ -1,0 +1,197 @@
+{
+ "id": "TLC-0509",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Doble balón cruzado",
+ "formato": "5+5 jugadores, 2 balones",
+ "edad": "12–18 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; cambio de sentido de giro cada serie (propuesta).",
+ "objetivo": "Sincronizar dos balones que se cruzan por una zona central.",
+ "montaje": "Cuadro de 30 × 30 m en dos sectores con 5 jugadores cada uno. 4 picas marcan el cruce de 4 × 4 m en el centro. Un balón arranca en cada sector, en lados opuestos.",
+ "juego": "En cada sector hay pared, y el balón sale en diagonal por el cuadro central. Los dos balones cruzan a la vez, sin chocar, y siguen en el sector contrario. Quien pasa rota hasta la siguiente posición.",
+ "punto": "10 cruces seguidos sin tocar picas ni chocar balones, 1 punto. Fallo: se vuelve a 0.",
+ "consigna": "Pared, cruza y ocupa tu puesto.",
+ "variantes": {
+  "facil": "Un balón a la vez, y el segundo entra tras 3 pases (propuesta).",
+  "dificil": "Un tercer balón y un toque en pared (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, cruce de 5 × 5 m y sin límite de toques (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (ecuador)",
+  "titulo_original": "BECCACECE, RUEDA DE PASES",
+  "ref": "toplidercoach.com/beccacece-rueda-de-pases/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 10 jugadores, 30 × 30 m, 4 picas y la dinámica de doble balón; posiciones exactas, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     13,
+     13,
+     17,
+     17
+    ]
+   }
+  ],
+  "cones": [
+   [
+    13,
+    13
+   ],
+   [
+    17,
+    13
+   ],
+   [
+    13,
+    17
+   ],
+   [
+    17,
+    17
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 26,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 26,
+    "y": 15,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 26,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 20,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     15
+    ],
+    "b": [
+     10,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     10
+    ],
+    "b": [
+     20,
+     20
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     15
+    ],
+    "b": [
+     20,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     20,
+     10
+    ],
+    "b": [
+     10,
+     20
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 10,
+    "n": 4
+   }
+  ]
+ }
+}

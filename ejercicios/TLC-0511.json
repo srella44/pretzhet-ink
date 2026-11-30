@@ -1,0 +1,168 @@
+{
+ "id": "TLC-0511",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Rueda con gol de pase",
+ "formato": "4+4 jugadores",
+ "edad": "12–18 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "12 min",
+ "series": "4 series de 2 min por lado y 1 min de descanso (propuesta).",
+ "objetivo": "Combinar con pared a uno o dos toques y cerrar con pase de precisión.",
+ "montaje": "Zona de 30 × 30 m con una miniportería de 2,4 m a cada lado. 4 jugadores por lado en cadena y un balón por lado. Conos marcan los puestos.",
+ "juego": "Los dos lados salen a la vez. El primero pasa al segundo; este hace pared y busca al tercero, que abre al cuarto. Cierra con un pase raso a la miniportería (gol de pase). Todos rotan al puesto siguiente.",
+ "punto": "Gol de pase, 1 punto. Si los dos lados marcan a la vez, +1. Primer equipo que llega a 10 gana.",
+ "consigna": "Pared rápida y pase raso a portería.",
+ "variantes": {
+  "facil": "Un lado cada vez y sin límite de toques (propuesta).",
+  "dificil": "Un toque en pared y 8 m de distancia en el pase final (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, miniportería de 3 m y 6 m de pase final (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (milan)",
+  "titulo_original": "ALLEGRI, RUEDA DE PASE EXTERIOR",
+  "ref": "toplidercoach.com/allegri-rueda-de-pase-exterior/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 8 jugadores, 30 × 30 m, 4 conos y 2 miniporterías y la mecánica de pared + pase final; posiciones, marcador y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "goals": [
+   [
+    0,
+    5,
+    "L"
+   ],
+   [
+    30,
+    5,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 28,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 28,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 18,
+    "y": 21,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 19,
+    "y": 8,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     28
+    ],
+    "b": [
+     12,
+     21
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     21
+    ],
+    "b": [
+     6,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     6,
+     14
+    ],
+    "b": [
+     11,
+     8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     11,
+     8
+    ],
+    "b": [
+     0.4,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

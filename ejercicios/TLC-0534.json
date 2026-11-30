@@ -1,0 +1,147 @@
+{
+ "id": "TLC-0534",
+ "bloque": "Técnica y duelos",
+ "titulo": "Rotaciones del sector",
+ "formato": "5 jugadores + portero",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "5 jug. + portero",
+ "espacio": "44 × 34 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min, cambiando de perfil (propuesta).",
+ "objetivo": "Automatizar rotaciones entre lateral, mediocentros y delantero escorado.",
+ "montaje": "Medio campo de 44 × 34 m con portería y portero. 5 jugadores del sector: lateral (3), central (5), mediocentros (6 y 8) y delantero escorado (10). 5 muñecos de referencia.",
+ "juego": "El 5 inicia al 6, que juega al 8. El lateral entra por dentro y el 8 sale a la banda. El 10 baja a apoyar. Cada rotación acaba en centro o pase interior a portería.",
+ "punto": "Rotación completa y pase al delantero, 1 punto. Gol, 2 puntos. 10 repeticiones por serie.",
+ "consigna": "Gira y ocupa el espacio libre.",
+ "variantes": {
+  "facil": "Rotaciones pactadas sin finalizar (propuesta).",
+  "dificil": "Se añaden 2 defensas pasivos y limitación a 2 toques (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, solo 4 jugadores y rotación lateral–mediocentro (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (olimpic_marsella)",
+  "titulo_original": "DE ZERBI, ROTACIONES SECTOR EXTERIOR",
+  "ref": "toplidercoach.com/de-zerbi-rotaciones-sector-exterior/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 5 jugadores, medio campo y la lista de puestos y principios; secuencia exacta, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   44,
+   34
+  ],
+  "tag": "medio campo (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 47,
+   "ymin": -2,
+   "ymax": 36
+  },
+  "porterias": [
+   {
+    "x": 44,
+    "y": 17,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 22,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 10,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     22
+    ],
+    "b": [
+     16,
+     20
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     20
+    ],
+    "b": [
+     26,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     24,
+     3
+    ],
+    "b": [
+     20,
+     11
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     26,
+     14
+    ],
+    "b": [
+     33,
+     4
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

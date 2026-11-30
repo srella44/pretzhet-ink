@@ -1,0 +1,173 @@
+{
+ "id": "TLC-0526",
+ "bloque": "Superioridades",
+ "titulo": "3v1 en banda y centro",
+ "formato": "3v1 + 3v3 en el área",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "18 jug. + 2 porteros",
+ "espacio": "50 × 38 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min, alternando banda cada acción (propuesta).",
+ "objetivo": "Crear superioridad en banda para centrar a un área igualada.",
+ "montaje": "Medio campo de 50 × 38 m con portería y portero. En la banda, 3 amarillos contra 1 azul. En el área, 3 amarillos contra 3 azules. El resto de ambos equipos espera fuera con balones de reposición.",
+ "juego": "Los 3 amarillos combinan hasta liberar al extremo, que centra tras 5 pases como máximo. En el área se juega 3v3: primer palo, penalti y segundo palo. Cada acción acaba en gol, despeje o salida del balón.",
+ "punto": "Gol, 2 puntos; remate a portería, 1. Despeje o robo del área azul que sale del área, 1 para ellos.",
+ "consigna": "Fija al defensa y centra.",
+ "variantes": {
+  "facil": "Sin defensa en la banda (3v0) y sin presión en el área (propuesta).",
+  "dificil": "Máximo 3 pases en banda y portero rival activo (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, banda de 12 m de ancho y centro raso o de bote (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (portugal_national_team)",
+  "titulo_original": "ROBERTO MARTÍNEZ, 3X1 Y CENTRO LATERAL",
+  "ref": "toplidercoach.com/roberto-martinez-3x1-y-centro-lateral/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 18 jugadores, 2 porteros, medio campo, 3v1 en banda y 3v3 en el área; límites de pases, puntos y series son propuesta (propuesta). La oposición en banda contraria no se dibuja (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   38
+  ],
+  "tag": "medio campo (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 53,
+   "ymin": -2,
+   "ymax": 40
+  },
+  "porterias": [
+   {
+    "x": 50,
+    "y": 19,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     18,
+     0,
+     48,
+     12
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 22,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 35,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 41,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 35,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 40,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 45,
+    "y": 21,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 40,
+    "y": 26,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     22,
+     4
+    ],
+    "b": [
+     29,
+     9
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     29,
+     9
+    ],
+    "b": [
+     37,
+     3
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     37,
+     3
+    ],
+    "b": [
+     41,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 10,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "id": "TLC-0538",
+ "bloque": "Finalización",
+ "titulo": "Combinar y definir 1v1",
+ "formato": "3–4 jugadores + portero",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug. + portero",
+ "espacio": "40 × 34 m",
+ "duracion": "14 min",
+ "series": "5 series de 2 min, rotando pasador, receptor y finalizador (propuesta).",
+ "objetivo": "Pasar con tensión cerca del área y definir en el 1 contra 1 con el portero.",
+ "montaje": "Zona de 40 × 34 m junto al área con portería y portero. Grupos de 3–4 combinan pase-control-devolución a 15 m. 4 conos marcan la salida y 2 muñecos el límite de la ruptura.",
+ "juego": "El grupo hace 3 pases cortos y filtra un pase vertical al que rompe. Este controla en carrera y define en 1 contra 1 en 5 s. Rotan: pasador, receptor, finalizador.",
+ "punto": "Gol, 2 puntos; pase vertical no interceptado, +1. Sin tiro en 5 s, 0.",
+ "consigna": "Pasa tenso y define rápido.",
+ "variantes": {
+  "facil": "La ruptura sin tiempo límite y portero pasivo (propuesta).",
+  "dificil": "Un defensa activo en el 1v1 y pase de primeras (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, distancia de 12 m y portería de 6 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayer_leverkusen)",
+  "titulo_original": "XABI ALONSO, COMBINACIÓN Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/xabi-alonso-combinacion-y-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 10 jugadores, medio campo, 4 conos y 2 muñecos y la secuencia (pases cortos, filtrado y 1v1); tiempo límite, puntos y series figuran como variante o son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   34
+  ],
+  "tag": "zona del área (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -2,
+   "ymax": 36
+  },
+  "porterias": [
+   {
+    "x": 40,
+    "y": 17,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    2,
+    19
+   ],
+   [
+    2,
+    31
+   ],
+   [
+    14,
+    19
+   ],
+   [
+    14,
+    31
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 22,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 26,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     22
+    ],
+    "b": [
+     13,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     13,
+     14
+    ],
+    "b": [
+     13,
+     27
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     13,
+     28
+    ],
+    "b": [
+     27,
+     13
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 10,
+    "n": 3
+   },
+   {
+    "a": [
+     19,
+     6
+    ],
+    "b": [
+     28,
+     13
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

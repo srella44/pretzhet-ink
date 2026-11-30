@@ -1,0 +1,216 @@
+{
+ "id": "TLC-0524",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Centro, amplitud y llegada",
+ "formato": "4v4 + 2 por zona",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug. + 2 porteros",
+ "espacio": "50 × 40 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; se cambian los exteriores cada serie (propuesta).",
+ "objetivo": "Atraer por el centro y abrir a los exteriores para rematar.",
+ "montaje": "Medio campo de 50 × 40 m con dos porterías y porteros. Franja central de 26 m con 4v4; en cada zona de ataque extrema esperan 2 exteriores del equipo que ataca.",
+ "juego": "El equipo con balón hace 6 pases en la franja para atraer. Luego juega al exterior, que centra o pasa atrás. Uno o dos centrales acompañan para el remate; el resto equilibra.",
+ "punto": "Gol, 3 puntos; remate a portería, 1. Pérdida: contraataque del rival, que puntúa igual. Se juega a 10 puntos.",
+ "consigna": "Atrae al centro y abre.",
+ "variantes": {
+  "facil": "Se permiten 2 comodines en la franja central y 4 pases antes del exterior (propuesta).",
+  "dificil": "Un solo central acompaña y se limitan los toques a 2 en la franja (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, campo de 44 × 34 m y 3v3 en la franja (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (napoles)",
+  "titulo_original": "CONTE, JUEGO DE POSICIÓN Y AMPLITUD",
+  "ref": "toplidercoach.com/conte-juego-de-posicion-y-amplitud/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 12 jugadores, 2 porteros, medio campo, 4v4 central y 2 exteriores por equipo; cantidad de pases, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   40
+  ],
+  "tag": "medio campo (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 53,
+   "ymin": -2,
+   "ymax": 42
+  },
+  "porterias": [
+   {
+    "x": 0,
+    "y": 20,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 50,
+    "y": 20,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     12,
+     40
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     38,
+     0,
+     50,
+     40
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 16,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 30,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 31,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 25,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 29,
+    "y": 27,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 35,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 44,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 44,
+    "y": 34,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 6,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 6,
+    "y": 34,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     22,
+     30
+    ],
+    "b": [
+     27,
+     19
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     27,
+     19
+    ],
+    "b": [
+     33,
+     31
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     33,
+     31
+    ],
+    "b": [
+     44,
+     34
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     16,
+     10
+    ],
+    "b": [
+     34,
+     7
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

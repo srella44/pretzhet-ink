@@ -1,0 +1,227 @@
+{
+ "id": "TLC-0522",
+ "bloque": "Defensa y presión",
+ "titulo": "Bloque bajo 4-4 y salida",
+ "formato": "8 defensas contra 10",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "18 jug. + portero",
+ "espacio": "52 × 40 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; se cambian defensas y atacantes (propuesta).",
+ "objetivo": "Defender compacto en dos líneas de 4 y salir rápido tras robar.",
+ "montaje": "Mitad de campo de 52 × 40 m con portería y portero. Azules en dos líneas de 4; amarillos en 1-4-3-3. 3 miniporterías en el borde derecho como destino de la salida.",
+ "juego": "Los amarillos circulan para abrir el bloque. Los azules cierran interiores y basculan. Si roban, primer pase claro y salida a cualquier miniportería. Reinicia tras gol o pérdida.",
+ "punto": "Robo y gol en miniportería, 2 puntos; robo sin gol, 1. Gol amarillo, 1 punto. Serie de 12 acciones.",
+ "consigna": "Compactos y sal con el primer pase.",
+ "variantes": {
+  "facil": "Amarillos con 2 toques y sin extremos abiertos (propuesta).",
+  "dificil": "Se añaden 2 comodines amarillos y salida con un jugador más (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, campo de 44 × 34 m y líneas de 4 más juntas, 8 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (villarreal)",
+  "titulo_original": "MARCELINO, BLOQUE BAJO DEFENSIVO",
+  "ref": "toplidercoach.com/marcelino-bloque-bajo-defensivo/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 18 jugadores, campo entero, 3 muñecos y el esquema (4-4 contra 1-4-3-3 con miniporterías de salida); posiciones, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   52,
+   40
+  ],
+  "tag": "mitad de campo (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 55,
+   "ymin": -2,
+   "ymax": 42
+  },
+  "porterias": [
+   {
+    "x": 0,
+    "y": 20,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "goals": [
+   [
+    52,
+    8,
+    "R"
+   ],
+   [
+    52,
+    20,
+    "R"
+   ],
+   [
+    52,
+    32,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "D",
+    "x": 10,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 34,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 33,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 34,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 35,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 20,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 35,
+    "y": 29,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 46,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 46,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 46,
+    "y": 25,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 46,
+    "y": 35,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     46,
+     15
+    ],
+    "b": [
+     37,
+     20
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     37,
+     20
+    ],
+    "b": [
+     28,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     18,
+     24
+    ],
+    "b": [
+     31,
+     24
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

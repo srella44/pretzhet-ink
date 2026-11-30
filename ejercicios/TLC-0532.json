@@ -1,0 +1,226 @@
+{
+ "id": "TLC-0532",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Salida por zonas",
+ "formato": "10 contra 6",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "16 jug. + portero",
+ "espacio": "56 × 44 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; se cambian los roles tras cada serie (propuesta).",
+ "objetivo": "Salir jugando con zonas que crean superioridad e inferioridad.",
+ "montaje": "Medio campo de 56 × 44 m con portería y portero. 10 amarillos: portero, 4 defensas, 2 pivotes, 2 extremos y un delantero. 6 azules: 2 delanteros limitados a 2 zonas de 6 × 14 m y 4 en el centro.",
+ "juego": "El portero saca de mano o pie. Los amarillos buscan conectar con el delantero o salir por banda. Los delanteros azules solo pueden presionar en su zona; los otros 4 presionan al receptor.",
+ "punto": "12 pases seguidos o pase al delantero, 1 punto. Si los azules roban, 1 punto de ellos. Gana el primero en 6.",
+ "consigna": "Sal limpio y encuentra al delantero.",
+ "variantes": {
+  "facil": "Un delantero azul puede salir de su zona solo 5 s (propuesta).",
+  "dificil": "Se añade una línea de 4 defensas azules que aprieta a los cercanos (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, campo de 46 × 36 m y sin zonas limitadas (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (aston_villa)",
+  "titulo_original": "EMERY SALIDA DE BALÓN",
+  "ref": "toplidercoach.com/emery-salida-de-balon/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 16 jugadores, medio campo, 1 portero y 2 colores y la idea (salida con zonas); reparto de jugadores, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   56,
+   44
+  ],
+  "tag": "medio campo (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 59,
+   "ymin": -2,
+   "ymax": 46
+  },
+  "porterias": [
+   {
+    "x": 0,
+    "y": 22,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     13,
+     5,
+     19,
+     19
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     13,
+     25,
+     19,
+     39
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 11,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 38,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 41,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 49,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 16,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 16,
+    "y": 32,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 31,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 31,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 31,
+    "y": 34,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 40,
+    "y": 22,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     22
+    ],
+    "b": [
+     11,
+     16
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     11,
+     16
+    ],
+    "b": [
+     11,
+     28
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     11,
+     28
+    ],
+    "b": [
+     23,
+     27
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     23,
+     27
+    ],
+    "b": [
+     48,
+     22
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 12,
+    "n": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "id": "TLC-0536",
+ "bloque": "Finalización",
+ "titulo": "Ataque en 4-1-4-1 por fases",
+ "formato": "10 jug. + 3 porteros",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug. + 3 porteros",
+ "espacio": "46 × 36 m",
+ "duracion": "14 min",
+ "series": "3 repeticiones por fase y 1 min de descanso entre fases (propuesta).",
+ "objetivo": "Combinar en sistema y pasar a ataque contra defensa con parada al tocar.",
+ "montaje": "Medio campo de 46 × 36 m con portería y portero. 10 jugadores en 1-4-1-4-1 y 2 porteros de relevo. Fase 1: todos atacan sin oposición. Fase 2: 5 contra 5 (mitad del equipo contra la otra mitad).",
+ "juego": "Fase 1: combinan hasta finalizar. Fase 2: 5v5 hacia la portería; cuando el equipo defensor toca el balón, se para la acción. Cada fase se repite 3 veces.",
+ "punto": "Fase 1: gol, 2 puntos. Fase 2: gol, 2 puntos; robo, 1 para los defensores. Gana quien más sume en 3 rondas.",
+ "consigna": "Combina en sistema y finaliza.",
+ "variantes": {
+  "facil": "Solo fase 1, sin oposición, con 2 toques como mínimo (propuesta).",
+  "dificil": "Campo reducido a 36 × 28 m y una portería con dos miniporterías (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, 7v7 por fases y portería de 6 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (milan)",
+  "titulo_original": "SERGIO CONCEIÇAO, FINALIZACIÓN +ATAQUE",
+  "ref": "toplidercoach.com/sergio-conceicao-finalizacion-ataque/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 10 jugadores, 3 porteros, medio campo, 1-4-1-4-1 y las 3 fases (combinación, ataque y defensa con la mitad del equipo); puntos y series son propuesta (propuesta). Diagrama dibujado de la fase 1.",
+ "diagrama": {
+  "field": [
+   46,
+   36
+  ],
+  "tag": "media cancha (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 49,
+   "ymin": -2,
+   "ymax": 38
+  },
+  "porterias": [
+   {
+    "x": 46,
+    "y": 18,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 30,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 18,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 30,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 39,
+    "y": 18,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     14
+    ],
+    "b": [
+     16,
+     18
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     18
+    ],
+    "b": [
+     26,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     14
+    ],
+    "b": [
+     39,
+     18
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     26,
+     30
+    ],
+    "b": [
+     37,
+     26
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "id": "TLC-0501",
+ "bloque": "Técnica y duelos",
+ "titulo": "Cerrar el pase interior",
+ "formato": "4+3 contra 6",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "13 jug. + portero",
+ "espacio": "38 × 20 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min; cambio de roles tras cada serie (propuesta).",
+ "objetivo": "Proteger el interior en bloque medio y salir rápido tras robo.",
+ "montaje": "Franja de 38 × 20 m. Dentro: 3 atacantes en triángulo y 6 defensas azules (4 medios y 2 delanteros). Fuera, línea de 4 amarilla que circula. Miniporterías en los extremos y portería con portero arriba.",
+ "juego": "La línea de 4 mueve el balón y busca pase interior a un vértice del triángulo, que gira y marca en miniportería. Si los azules roban, corren hasta la portería y marcan lo antes posible.",
+ "punto": "Gol en miniportería, 1 punto; gol del equipo azul tras robo, 2. Máximo 15 s por acción.",
+ "consigna": "Cierra el interior y sal vertical.",
+ "variantes": {
+  "facil": "Quitar un delantero azul para dejar 4v3 dentro (propuesta).",
+  "dificil": "Pase interior a un toque y 4 toques máximo del triángulo (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, franja de 30 × 18 m y tres defensas menos de presión (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (villarreal)",
+  "titulo_original": "MARCELINO 1-4-4-2 CERRAR JUEGO INTERIOR",
+  "ref": "toplidercoach.com/marcelino-1-4-4-2-cerrar-juego-interior/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 13 jugadores, medio campo, 3 muñecos y la dinámica (franja de 35–40 × 20 m, triángulo interior, línea de 4); tiempos y puntos son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   38,
+   22
+  ],
+  "tag": "franja 38 × 20 m",
+  "extent": {
+   "xmin": -3,
+   "xmax": 42,
+   "ymin": -4,
+   "ymax": 28
+  },
+  "porterias": [
+   {
+    "x": 19,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "goals": [
+   [
+    0,
+    6,
+    "L"
+   ],
+   [
+    38,
+    6,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 25,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 25,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 25,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 25,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 12,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 12,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 12,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 12,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 18,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 18,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15,
+     25
+    ],
+    "b": [
+     23,
+     25
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     23,
+     25
+    ],
+    "b": [
+     29,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     29,
+     6
+    ],
+    "b": [
+     37,
+     6.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

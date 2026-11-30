@@ -1,0 +1,158 @@
+{
+ "id": "TLC-0528",
+ "bloque": "Finalización",
+ "titulo": "Centros y remate",
+ "formato": "4 rematadores + 4 centradores",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. + 2 porteros",
+ "espacio": "36 × 28 m",
+ "duracion": "12 min",
+ "series": "4 series de 2 min y 1 min de descanso, rotando roles (propuesta).",
+ "objetivo": "Coordinar centro y remate a primer contacto desde ambos perfiles.",
+ "montaje": "Área de 36 × 28 m con portería y portero y una portería sin portero en la frontal. 2 parejas de rematadores en cada costado y 2 parejas de centradores tras la frontal, con balones.",
+ "juego": "El centrador manda un centro raso o con bote. Dos rematadores entran a la vez y chutan de primeras. Se encadenan dos centros seguidos. Se cambian roles tras cada serie.",
+ "punto": "Gol, 2 puntos; remate a portería, 1. Máximo 12 centros por serie. Gol a un toque, +1.",
+ "consigna": "Llega a tiempo y remata a un toque.",
+ "variantes": {
+  "facil": "Centros más fáciles, a 8 m y sin bote (propuesta).",
+  "dificil": "Tras el centro se suma un jugador de banda y un defensa pasivo (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, centros desde 10 m y portería de 6 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern_munich)",
+  "titulo_original": "KOMPANY, CENTROS LATERALES",
+  "ref": "toplidercoach.com/kompany-centros-laterales/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 8 jugadores, 2 porteros, medio campo, 3 muñecos y la organización (2 parejas de rematadores y 2 de centradores tras una portería); distancias, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   28
+  ],
+  "tag": "área (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 39,
+   "ymin": -4,
+   "ymax": 34
+  },
+  "porterias": [
+   {
+    "x": 18,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 18,
+    "y": 28,
+    "lado": "B",
+    "ancho": 6,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 6,
+    "y": 31,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 9,
+    "y": 31,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 27,
+    "y": 31,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 30,
+    "y": 31,
+    "f": 180,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     31
+    ],
+    "b": [
+     15,
+     8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     5,
+     13
+    ],
+    "b": [
+     14,
+     7
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     7,
+     17
+    ],
+    "b": [
+     19,
+     8
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 6,
+    "n": 3
+   }
+  ]
+ }
+}

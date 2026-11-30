@@ -1,0 +1,167 @@
+{
+ "id": "TLC-0491",
+ "bloque": "Defensa y presión",
+ "titulo": "Línea de 4 contra ataque",
+ "formato": "4v4 + portero",
+ "edad": "14–18 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. + portero",
+ "espacio": "40 × 34 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min; cambio de roles entre series (propuesta).",
+ "objetivo": "Atacar con ventaja en banda ante una línea de 4 y salir rápido al robar.",
+ "montaje": "Media cancha de 40 × 34 m con portería y portero. 4 defensas azules en línea; 12 m por delante, 3 miniporterías. 4 atacantes (delantero, mediapunta y 2 extremos algo adelantados a los laterales).",
+ "juego": "El entrenador pasa al delantero, que descarga de cara al mediapunta y empieza el 4v4 hacia la portería. Si la línea roba, sale rápido y marca en cualquier miniportería.",
+ "punto": "Gol, 1 punto; gol tras pase de extremo, 2. Gol en miniportería, 1. Acción termina en gol, fuera o a los 20 s.",
+ "consigna": "Descarga rápida y ataca la banda.",
+ "variantes": {
+  "facil": "Una descarga a un toque y los defensas no pueden salir de su línea hasta el primer pase (propuesta).",
+  "dificil": "Tras 8 s entra un quinto defensa que cierra por dentro (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, campo de 30 × 28 m y portería de 5 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (arsenal)",
+  "titulo_original": "ARTETA DEFENSA DE LÍNEA DE 4",
+  "ref": "toplidercoach.com/arteta-defensa-de-linea-de-4/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 8 jugadores, 1 portero, medio campo, 3 miniporterías y el esquema de inicio; medidas, puntos, tiempos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   34
+  ],
+  "tag": "media cancha (recorte)",
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -2,
+   "ymax": 36
+  },
+  "porterias": [
+   {
+    "x": 40,
+    "y": 17,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "goals": [
+   [
+    16,
+    7,
+    "L"
+   ],
+   [
+    16,
+    17,
+    "L"
+   ],
+   [
+    16,
+    27,
+    "L"
+   ]
+  ],
+  "players": [
+   {
+    "r": "D",
+    "x": 28,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 30,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 17,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 31,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     20,
+     17
+    ],
+    "b": [
+     23,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     23,
+     10
+    ],
+    "b": [
+     25,
+     3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     25,
+     3
+    ],
+    "b": [
+     34,
+     14
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "id": "TLC-0497",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Rueda de pases en T",
+ "formato": "5+1 jugadores",
+ "edad": "12–18 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "10 min",
+ "series": "4 series de 2 min, con 40 s de descanso y cambio de sentido de giro (propuesta).",
+ "objetivo": "Pasar con perfil abierto, descargar de cara, cambiar de lado y cerrar con pared.",
+ "montaje": "Zona de 30 × 30 m con 5 conos en T: 3 arriba (a 10 m entre sí) y 2 en el tronco (a 9 m). 5 jugadores, uno en cada cono; el sexto espera. El balón sale de la base.",
+ "juego": "La base pasa a la izquierda de la T; este devuelve de cara al del tronco, que juega largo al cono más lejano. Pared final de ese jugador con el central superior. Todos rotan en sentido antihorario.",
+ "punto": "20 pases buenos seguidos, 1 punto. Si cae el balón o se rompe la rotación, se vuelve a 0.",
+ "consigna": "Perfil abierto y descarga firme.",
+ "variantes": {
+  "facil": "Un balón y sin límite de toques (propuesta).",
+  "dificil": "Descargas a un toque y segundo balón en la rueda (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–18 años (propuesta). En 12–13 años, distancias de 7 m entre posiciones (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (spain_national_team)",
+  "titulo_original": "LUIS DE LA FUENTE RUEDA DE PASES «T»",
+  "ref": "toplidercoach.com/luis-de-la-fuente-rueda-de-pases-t/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 6 jugadores, 30 × 30 m, 5 conos y la secuencia (base, descarga, pase al alejado, pared); distancias, puntos y series son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "cones": [
+   [
+    3,
+    7
+   ],
+   [
+    15,
+    4
+   ],
+   [
+    27,
+    7
+   ],
+   [
+    18,
+    17
+   ],
+   [
+    18,
+    25
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 17,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 25,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 25,
+    "y": 25,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15,
+     25
+    ],
+    "b": [
+     5,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     5,
+     7
+    ],
+    "b": [
+     15,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     15,
+     17
+    ],
+    "b": [
+     25,
+     7
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     25,
+     7
+    ],
+    "b": [
+     15,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}
