@@ -1,0 +1,174 @@
+{
+ "id": "AX-E28",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Circulación en amplitud",
+ "formato": "6v6",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "40 × 30 m · 3 carriles",
+ "duracion": "15 min",
+ "series": "4 × 3 min con 1 min de pausa (propuesta).",
+ "objetivo": "Circular con amplitud y conectar zonas: usar los carriles exteriores para abrir al rival y el carril central para entrar. Cómo explicarlo: «abre por fuera, conecta por dentro». Errores típicos: todos por el carril central, banda cerrada, pase al interior sin apoyo. Qué observar: ocupación de carriles y conexión fuera–dentro.",
+ "montaje": "Campo de 40 × 30 m en 3 carriles de 10 m. 6 amarillos contra 6 azules (se dibujan 5 y 4). En cada carril exterior debe haber siempre un jugador amarillo. Balón en el carril central.",
+ "juego": "El equipo con balón debe pasar al menos una vez por cada carril antes de poder finalizar. Los azules defienden por zonas y no pueden salir de su carril hasta el primer pase al exterior.",
+ "punto": "Pasar por los 3 carriles y finalizar = 2 puntos; solo por 2 carriles = 1. Gana el primero en 8.",
+ "consigna": "Abre por fuera, conecta por dentro.",
+ "variantes": {
+  "facil": "Los azules solo defienden el carril central.",
+  "dificil": "Tras abrir, el siguiente pase debe ser al interior y solo 2 toques."
+ },
+ "adaptacion": "Infantil: campo de 36 × 26 m. Cadete: como en la ficha.",
+ "fuente": {
+  "autor": "Alex Ortiz · Base de datos xlsm",
+  "titulo_original": "JDP Circulación Amplitud - Conectar",
+  "ref": "BASE-DATOS-EJERCICIOS-@ALEXORTIZ1987.xlsm · BASE DE DATOS!33"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (base): solo título, objetivos y espacio original de 40 × 30 m (14–18 años). (propuesta): jugadores, reglas, puntuación, series, variantes, adaptación a 12–15 años y dibujo; dibujo esquemático con menos jugadores.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -1.4,
+   "xmax": 41.4,
+   "ymin": -1.4,
+   "ymax": 31.4
+  },
+  "tag": "40 × 30 m · 3 carriles",
+  "lines": [
+   [
+    [
+     0,
+     10
+    ],
+    [
+     40,
+     10
+    ],
+    "5 3"
+   ],
+   [
+    [
+     0,
+     20
+    ],
+    [
+     40,
+     20
+    ],
+    "5 3"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 26,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 25,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 17,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6.8,
+     14.6
+    ],
+    "b": [
+     11.4,
+     4.8
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     12.4,
+     5
+    ],
+    "b": [
+     25.6,
+     14.4
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     26.6,
+     14
+    ],
+    "b": [
+     31.6,
+     5.8
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

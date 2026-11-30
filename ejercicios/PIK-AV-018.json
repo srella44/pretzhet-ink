@@ -1,0 +1,172 @@
+{
+ "id": "PIK-AV-018",
+ "bloque": "Rondos",
+ "titulo": "Rondo y contraataque",
+ "formato": "5v2 + 3v1",
+ "edad": "11–13 años",
+ "nivel": "Normal",
+ "jugadores": "9–10 jug.",
+ "espacio": "Cuadrado 12 m + zona de 12 × 16 m",
+ "duracion": "12 min",
+ "series": "4 × 3 min; rotan los 2 defensores (propuesta).",
+ "objetivo": "Pasar de conservar a atacar en cuanto hay 5 pases: salida rápida hacia portería con ventaja numérica. Cómo explicarlo: «cinco pases y salgo a por gol». Errores típicos: seguir circulando cuando ya hay hueco, el que sale no recibe de cara, los dos que se quedan no apoyan. Qué observar: velocidad de la transición y apoyo del tercer jugador.",
+ "montaje": "Cuadrado de 12 m con 5 amarillos (4 en esquinas, 1 dentro) y 2 azules. Pegado, zona de ataque con portería de 6 m, portero y 2 amarillos de espera.",
+ "juego": "Los amarillos hacen 5 pases a 2 toques. Tras el 5.º, el que recibe pasa a la zona de ataque: 3v1 con portero. Si los azules roban, vuelve el rondo.",
+ "punto": "Gol = 3; 5 pases = 1; parada = 1. Gana quien más puntos junte en las series.",
+ "consigna": "Cinco pases y salgo a por gol.",
+ "variantes": {
+  "facil": "Solo 3 pases antes de poder salir y portería de 8 m.",
+  "dificil": "Salir en menos de 6 segundos tras el 5.º pase y 2 toques en ataque."
+ },
+ "adaptacion": "Alevín: rondo de 10 m y 4 pases. Infantil (12–13): como en la ficha. Cadete: 1 contra 1 en la zona final.",
+ "fuente": {
+  "autor": "The Coaches Zone · YouTube",
+  "titulo_original": "Rondo con salida al contraataque",
+  "ref": "https://www.youtube.com/watch?v=Z6npmkzsROU"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Desarrollado por IA a partir del título. Fuente: solo el título («rondo que se transforma en ataque rápido»), sin análisis de vídeo. (propuesta): toda la mecánica: medidas, 5 pases, 3v1 con portero, puntuación, series, variantes, adaptación y edad.",
+ "diagrama": {
+  "field": [
+   24,
+   16
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 30,
+   "ymin": -3,
+   "ymax": 19
+  },
+  "tag": "cuadrado 12 m + zona de ataque",
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     16
+    ],
+    "4 3"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 24,
+    "y": 8,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10.5,
+    "y": 2,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 10.5,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 4.5,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7.5,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 12,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.3,
+     2.8
+    ],
+    "b": [
+     5.4,
+     7.4
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     6.8,
+     7.4
+    ],
+    "b": [
+     18.2,
+     4.6
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     19,
+     5.2
+    ],
+    "b": [
+     23.4,
+     7.6
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

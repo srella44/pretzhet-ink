@@ -1,0 +1,153 @@
+{
+ "id": "ACO-006",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Salida de balón con comodín",
+ "formato": "5v3",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug.",
+ "espacio": "40 × 28 m",
+ "duracion": "14 min",
+ "series": "4 × 3 min con 1 min de pausa; rotar los 3 presionadores (propuesta).",
+ "objetivo": "Crear superioridad en la salida: 2 centrales y 2 laterales más un comodín interior contra la primera línea de presión, buscando amplitud, al jugador libre y el momento del cambio de orientación. Cómo explicarlo: «atraer, soltar y cambiar». Errores típicos: laterales sin abrirse, comodín entre líneas sin perfil, cambio tarde. Qué observar: quién queda libre y cuándo se ve.",
+ "montaje": "Campo de 40 × 28 m. 2 centrales y 2 laterales amarillos, 1 comodín blanco interior y 3 azules que presionan. En la zona de recepción, 2 mediocentros.",
+ "juego": "Los 5 salen jugando contra los 3 que presionan y deben pasar a un mediocentro de la zona. Si roban los azules o sale el balón, nueva salida.",
+ "punto": "Pase controlado a la zona = 1 punto; tras cambio de orientación = 2. Cada 3 pérdidas rotan los presionadores.",
+ "consigna": "Atrae, suelta y cambia.",
+ "variantes": {
+  "facil": "Solo 2 presionadores y toques libres.",
+  "dificil": "4 presionadores y 3 toques máximo en toda la salida."
+ },
+ "adaptacion": "Alevín (10–11): campo 30 × 22 m, 2 presionadores. Infantil (12–13): como en la ficha.",
+ "fuente": {
+  "autor": "AFOPRO · Juego combinativo",
+  "titulo_original": "JUEGO DE POSICIÓN – SALIDA DE BALÓN",
+  "ref": "mejoradelataquecombinativo.pdf · p. 13"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (base): objetivos (superioridad en salida, amplitud con laterales, hombre libre, cambio de orientación) y juego con comodín interior contra la primera línea de presión; texto cortado. (propuesta): medidas, zona de recepción, jugadores, puntuación, series, variantes y adaptación. Dibujo esquemático.",
+ "diagrama": {
+  "field": [
+   40,
+   28
+  ],
+  "extent": {
+   "xmin": -1.4,
+   "xmax": 41.4,
+   "ymin": -1.4,
+   "ymax": 29.4
+  },
+  "tag": "40 × 28 m",
+  "lines": [
+   [
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     28
+    ],
+    "5 3"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 16,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 21,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 20,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8.8,
+     10.8
+    ],
+    "b": [
+     15.2,
+     13.4
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     16.8,
+     13.2
+    ],
+    "b": [
+     30.2,
+     8.6
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

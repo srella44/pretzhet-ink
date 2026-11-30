@@ -1,0 +1,150 @@
+{
+ "id": "AX-E20",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Desmarques: atraer y mover",
+ "formato": "6v6",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "15 min",
+ "series": "4 × 3 min con 1 min de pausa (propuesta).",
+ "objetivo": "Atraer y mover: desmarques de apoyo y de ruptura para liberar a un compañero, con un jugador que fija y otro que ataca el hueco. Cómo explicarlo: «uno atrae, otro se va». Errores típicos: desmarcarse dos a la vez al mismo sitio, desmarques sin balón en juego. Qué observar: sincronía del desmarque con el pase.",
+ "montaje": "Campo de 40 × 30 m. 6 amarillos contra 6 azules (se dibujan 5 y 4) con una portería de 4 m por fondo. Balón en un amarillo.",
+ "juego": "A 2 toques. Antes de pasar al delantero se exige un desmarque de apoyo y otro de ruptura. El gol solo vale si un jugador ha atraído a su marca y otro ha recibido en carrera.",
+ "punto": "Gol tras desmarque doble = 3 puntos; gol normal = 1. Gana el primero en 8.",
+ "consigna": "Uno atrae, otro se va.",
+ "variantes": {
+  "facil": "Sin la regla del desmarque doble y 3 toques.",
+  "dificil": "Los delanteros marcan a 1 toque y solo hay 12 segundos por ataque."
+ },
+ "adaptacion": "Infantil: campo de 36 × 26 m y 5v5. Cadete: como en la ficha.",
+ "fuente": {
+  "autor": "Alex Ortiz · Base de datos xlsm",
+  "titulo_original": "JPO Desmarques Atraer Mover",
+  "ref": "BASE-DATOS-EJERCICIOS-@ALEXORTIZ1987.xlsm · BASE DE DATOS!25"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (base): solo título, objetivos y espacio original de 40 × 30 m (14–18 años). (propuesta): jugadores, reglas, puntuación, series, variantes, adaptación a 12–15 años y dibujo; dibujo esquemático con menos jugadores.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -1.4,
+   "xmax": 41.4,
+   "ymin": -1.4,
+   "ymax": 31.4
+  },
+  "tag": "40 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 25,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6.8,
+     15
+    ],
+    "b": [
+     14.4,
+     6.6
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     16,
+     6
+    ],
+    "b": [
+     26.2,
+     9.6
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     15.4,
+     6.8
+    ],
+    "b": [
+     24.8,
+     13.2
+    ],
+    "k": "run",
+    "n": 3,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

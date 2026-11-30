@@ -1,0 +1,160 @@
+{
+ "id": "ATH-002",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Una portería de más",
+ "formato": "4v3",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–10 jug.",
+ "espacio": "30 × 24 m",
+ "duracion": "14 min",
+ "series": "4 × 3 min; cambian los equipos de rol (propuesta).",
+ "objetivo": "Buscar siempre el espacio y la superioridad que da tener una portería más que jugadores. Cómo explicarlo: «hay más puertas que defensores: encuentra la libre». Errores típicos: atacar siempre la misma puerta, mirar solo al balón. Qué observar: cambios de orientación y lectura de la portería libre.",
+ "montaje": "Campo de 30 × 24 m con 5 porterías de 2 m con conos (una más que jugadores de un equipo). 4 amarillos contra 3 azules; amarillos con balón.",
+ "juego": "Los amarillos pasan por cualquier portería a un compañero al otro lado: eso es gol. No se puede puntuar dos veces seguidas por la misma puerta.",
+ "punto": "Pase por portería = 1 punto. Si se pierde, defienden los azules. Rotar cada 3 min.",
+ "consigna": "Busca la puerta libre.",
+ "variantes": {
+  "facil": "5v3 y portería libre de repetir.",
+  "dificil": "3 toques, 4 porterías y portería prohibida tras cada gol."
+ },
+ "adaptacion": "Alevín: 5 porterías de 3 m y 5v2. Infantil: como en la ficha. Cadete: puntuar solo tras cambio de orientación.",
+ "fuente": {
+  "autor": "Athletic Club · Lezama 2005",
+  "titulo_original": "POSESIÓN GOL LÍNEAS – Nº DE PORTERÍAS +1",
+  "ref": "Manual-de-ejercicios-athleticclub-futbol.pdf · p. 6"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (base, texto cortado, PDF no disponible en el repositorio): idea general y reglas parciales. (propuesta): medidas, reparto de jugadores, puntuación, series, variantes, adaptación, edad y dibujo; dibujo esquemático.",
+ "diagrama": {
+  "field": [
+   30,
+   24
+  ],
+  "extent": {
+   "xmin": -1.4,
+   "xmax": 31.4,
+   "ymin": -1.4,
+   "ymax": 25.4
+  },
+  "tag": "30 × 24 m · 5 porterías",
+  "goals": [
+   [
+    0,
+    12,
+    "L"
+   ],
+   [
+    30,
+    12,
+    "R"
+   ]
+  ],
+  "cones": [
+   [
+    11,
+    3
+   ],
+   [
+    13,
+    3
+   ],
+   [
+    11,
+    21
+   ],
+   [
+    13,
+    21
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    21,
+    12
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 16,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6.8,
+     12.1
+    ],
+    "b": [
+     13.2,
+     7.6
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     14.8,
+     7.4
+    ],
+    "b": [
+     21.2,
+     7.2
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}
