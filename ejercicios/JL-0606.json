@@ -1,0 +1,256 @@
+{
+ "id": "JL-0606",
+ "bloque": "Finalización",
+ "titulo": "6v6 + 1 en hexágono",
+ "formato": "6v6 + 1",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "13 jug.",
+ "espacio": "28 × 24 m",
+ "duracion": "14 min",
+ "series": "5 series de 2 min con 40 s de pausa; el comodín y los exteriores rotan cada serie (propuesta). Gana quien sume más puntos.",
+ "objetivo": "Finalizar contra un bloque de 7 defensores con jugadores exteriores como apoyo: paciencia, pase interior y tiro con remate secundario. Cómo explicarlo: «fuera abre, dentro remata y el comodín no te deja libre». Errores típicos: forzar el tiro, no usar a los exteriores. Qué observar: la paciencia y el tercer hombre (propuesta).",
+ "montaje": "Hexágono de 11 m de radio con conos y 2 porterías de 3 m en lados opuestos. Cada equipo: 3 en los lados exteriores y 3 dentro, más 1 comodín blanco que ayuda al equipo sin balón.",
+ "juego": "Juegan 3v3 dentro apoyados por los 3 exteriores de su equipo (no entran). El comodín defiende con el equipo sin balón dentro del hexágono. Cada 2 min rotan interiores, exteriores y comodín.",
+ "punto": "Gol = 1; gol tras pase de un exterior, 2.",
+ "consigna": "Fuera abre, dentro remata.",
+ "variantes": {
+  "facil": "Comodín sin robar, solo molestar.",
+  "dificil": "Exteriores a 1 toque y 8 s por ataque."
+ },
+ "adaptacion": "Cadete (14–15): radio 11 m. Con 8 jugadores: 3v3 + 1 comodín y 2 exteriores por equipo; radio 9 m.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 6:6 + 1 | entrada 606",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 134"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado): juego 6:6 + 1 comodín que va con el equipo que defiende; cada equipo sitúa a tres jugadores en los lados exteriores del hexágono y otros tres (resto cortado). (propuesta): porterías, reglas del comodín, medidas, puntuación, series, variantes, adaptación y edad. En el diagrama se dibujan 2 interiores, 2 exteriores y el comodín.",
+ "diagrama": {
+  "field": [
+   28,
+   24
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 31,
+   "ymin": -2.9,
+   "ymax": 26.9
+  },
+  "tag": "hexágono · radio 11 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     3.3,
+     10.5,
+     3.7,
+     13.5
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     24.3,
+     10.5,
+     24.7,
+     13.5
+    ]
+   }
+  ],
+  "cones": [
+   [
+    3.5,
+    10.5
+   ],
+   [
+    3.5,
+    13.5
+   ],
+   [
+    24.5,
+    10.5
+   ],
+   [
+    24.5,
+    13.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 11,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 14,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 22.2,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 22.5,
+    "y": 17.5,
+    "f": -135
+   },
+   {
+    "r": "B",
+    "x": 5.5,
+    "y": 17.5,
+    "f": -45
+   },
+   {
+    "r": "B",
+    "x": 14,
+    "y": 1.8,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11.2,
+     12.67
+    ],
+    "b": [
+     13.8,
+     21.53
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     14.14,
+     21.52
+    ],
+    "b": [
+     16.86,
+     8.68
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.45,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     17.78,
+     8.44
+    ],
+    "b": [
+     22.62,
+     11.16
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "lines": [
+   [
+    [
+     25.0,
+     12.0
+    ],
+    [
+     19.5,
+     21.53
+    ],
+    "6 5"
+   ],
+   [
+    [
+     19.5,
+     21.53
+    ],
+    [
+     8.5,
+     21.53
+    ],
+    "6 5"
+   ],
+   [
+    [
+     8.5,
+     21.53
+    ],
+    [
+     3.0,
+     12.0
+    ],
+    "6 5"
+   ],
+   [
+    [
+     3.0,
+     12.0
+    ],
+    [
+     8.5,
+     2.47
+    ],
+    "6 5"
+   ],
+   [
+    [
+     8.5,
+     2.47
+    ],
+    [
+     19.5,
+     2.47
+    ],
+    "6 5"
+   ],
+   [
+    [
+     19.5,
+     2.47
+    ],
+    [
+     25.0,
+     12.0
+    ],
+    "6 5"
+   ]
+  ]
+ }
+}
