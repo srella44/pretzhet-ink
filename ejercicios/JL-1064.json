@@ -1,0 +1,112 @@
+{
+ "id": "JL-1064",
+ "bloque": "Defensa y presión",
+ "titulo": "1v1 a dos zonas",
+ "formato": "1v1",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug.",
+ "espacio": "20 × 12 m",
+ "duracion": "12 min",
+ "series": "6 series de 1 min por pareja con 30 s de pausa; cambian los papeles cada serie (propuesta).",
+ "objetivo": "Defender una zona en vez de una portería: cerrar el paso al atacante y evitar que pare el balón dentro. Cómo explicarlo: «tu zona es de ocho metros: no dejes entrar el balón». Errores típicos: defender solo al jugador, olvidar la zona. Qué observar: posición entre balón y zona y cambios de ritmo (propuesta).",
+ "montaje": "Tres campos de 20 × 12 m con dos zonas marcadas de 3 × 8 m, una en cada fondo. En cada campo: 1 amarillo con balón y 1 azul. Cada jugador ataca una zona y defiende la otra.",
+ "juego": "El amarillo conduce hacia la zona derecha e intenta parar el balón con la suela dentro. El azul defiende la zona. Si roba, ataca la zona contraria y se invierten los papeles. Cada serie dura 1 min.",
+ "punto": "Parar el balón en la zona rival = 1 punto; hacerlo tras robar, 2.",
+ "consigna": "Tu zona es tuya: no dejes entrar el balón.",
+ "variantes": {
+  "facil": "Zonas de 4 × 10 m y defensor a 2 m.",
+  "dificil": "Zonas de 2 × 6 m y 8 s por ataque."
+ },
+ "adaptacion": "Alevín (10–11): 20 × 12 m. Infantil (12–13): 22 × 14 m. Con 4 jugadores: 2 campos.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 1:1 | entrada 1064",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 228"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado): juego 1:1 (3 parejas); se delimitan dos zonas marcadas, cada jugador ataca y defiende una zona marcada; el jugador que defiende... (resto cortado). (propuesta): medidas de las zonas, qué cuenta como punto, robo, puntuación, series, variantes, adaptación y edad. Se dibuja un campo de los tres.",
+ "diagrama": {
+  "field": [
+   20,
+   12
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 23,
+   "ymin": -2.9,
+   "ymax": 14.9
+  },
+  "tag": "20 × 12 m · 2 zonas de 3 × 8 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     2,
+     3,
+     10
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     17,
+     2,
+     20,
+     10
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 6,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5.41,
+     5.71
+    ],
+    "b": [
+     9.59,
+     2.69
+    ],
+    "k": "cond",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     10.88,
+     2.93
+    ],
+    "b": [
+     17.92,
+     4.87
+    ],
+    "k": "cond",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   }
+  ]
+ }
+}

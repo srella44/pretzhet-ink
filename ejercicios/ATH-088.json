@@ -1,0 +1,164 @@
+{
+ "id": "ATH-088",
+ "bloque": "Defensa y presión",
+ "titulo": "1v1, 2v1 y 2v2 con contra",
+ "formato": "2v2 + 2 comodines",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–12 jug.",
+ "espacio": "32 × 22 m",
+ "duracion": "15 min",
+ "series": "3 bloques de 4 min (1v1, 2v1, 2v2) con 1 min de pausa; los pares rotan tras cada ataque y se cambian de rol cada bloque (propuesta).",
+ "objetivo": "Defender en inferioridad o igualdad y reaccionar al robo con un contraataque inmediato. Cómo explicarlo: «si robas, ataca ya; si pierdes, vuelve a tapar». Errores típicos: defensor que se queda mirando tras el pase, atacante que no mira la portería contraria. Qué observar: primera acción tras robar (pase o conducción) (propuesta).",
+ "montaje": "Campo de 32 × 22 m con una portería de 4 m en cada fondo y 2 comodines fuera de las bandas. Se empieza en 1v1, luego 2v1 y por último 2v2.",
+ "juego": "El equipo con balón ataca. Los comodines exteriores solo juegan tras un primer pase hacia ellos. Si el defensor roba, ataca la portería contraria al instante y los papeles se invierten. Si el balón sale o hay gol, saca el otro par.",
+ "punto": "Gol = 1 punto; gol tras robar (contraataque), 2.",
+ "consigna": "Roba y ataca ya; pierde y tapa.",
+ "variantes": {
+  "facil": "Empieza en 2v1 y los comodines juegan siempre.",
+  "dificil": "Un comodín solo puede jugar en el segundo pase y 6 s por ataque."
+ },
+ "adaptacion": "Alevín (10–11): 28 × 20 m, empezar en 1v1. Infantil (12–13): 32 × 22 m, hasta 2v2. Con 6 jugadores: 1 par y un solo comodín.",
+ "fuente": {
+  "autor": "Athletic Club Lezama 2005",
+  "titulo_original": "ACCIONES ESPECÍFICO DEFENSA-ATAQUE 2",
+  "ref": "Manual-de-ejercicios-athleticclub-futbol.pdf  ·  p.130"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado): acciones 1v1 con posibilidad de contraataque si hay robo, 2v1 igual y 2v2 con posibilidad de superioridad; los comodines exteriores se habilitan tras un pase; si hay robo la situación cambia a favor de quien tiene el balón. (propuesta): medidas, porterías, rotación, puntuación, series, variantes, adaptación y diagrama (sin ver el dibujo original).",
+ "diagrama": {
+  "field": [
+   32,
+   22
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 35,
+   "ymin": -4,
+   "ymax": 26
+  },
+  "tag": "32 × 22 m · 2 comodines exteriores",
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 16,
+    "y": -1.9,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 24,
+    "y": 23.9,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8.41,
+     8.44
+    ],
+    "b": [
+     15.59,
+     -1.34
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     8.79,
+     15.15
+    ],
+    "b": [
+     23.21,
+     17.85
+    ],
+    "k": "run",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     16.34,
+     -1.06
+    ],
+    "b": [
+     23.66,
+     17.16
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     24.64,
+     17.52
+    ],
+    "b": [
+     31.36,
+     12.48
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 11,
+    "lado": "L",
+    "ancho": 4,
+    "portero": false
+   },
+   {
+    "x": 32,
+    "y": 11,
+    "lado": "R",
+    "ancho": 4,
+    "portero": false
+   }
+  ]
+ }
+}

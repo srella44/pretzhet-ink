@@ -1,0 +1,143 @@
+{
+ "id": "IG-DcBmnGUhrhu",
+ "bloque": "Defensa y presión",
+ "titulo": "Atacas y luego defiendes",
+ "formato": "1v1 → 2v1 → 2v2",
+ "edad": "10–11 años",
+ "nivel": "Normal",
+ "jugadores": "6–8 jug. + portero",
+ "espacio": "34 × 22 m",
+ "duracion": "15 min",
+ "series": "6 rondas por grupo; entre rondas 20 s de pausa. Cada jugador pasa por atacar, defender y esperar (propuesta).",
+ "objetivo": "Cambiar de rol al instante: el que ataca y acaba pasa a defender, y el que defiende puede contraatacar. Cómo explicarlo: «acabas tu ataque y ya eres defensor». Errores típicos: celebrar el tiro, defensor que se tira al suelo. Qué observar: velocidad de reacción tras finalizar y uso de las miniporterías al robar (propuesta).",
+ "montaje": "Campo de 34 × 22 m con portería de 6 m y portero a la derecha. A la izquierda, 2 miniporterías de 3 m. Atacantes en cola con balones a 8 m del fondo.",
+ "juego": "1v1 ante el portero. Quien ataca, al acabar, pasa a defender contra el siguiente atacante. Éste se queda para defender un 2v1. Un último compañero entra y iguala a 2v2. Si el defensor roba, ataca una miniportería.",
+ "punto": "Gol = 1 punto; robo y gol en miniportería, 2.",
+ "consigna": "Acabas y ya eres defensor.",
+ "variantes": {
+  "facil": "Se queda en 1v1 y 2v1 sin 2v2.",
+  "dificil": "Se pasa a 2v2 directamente y 8 s por ataque."
+ },
+ "adaptacion": "Alevín (10–11): 34 × 22 m. Benjamín (8–9): 28 × 18 m y portería de 5 m. Con 5 jugadores: solo 1v1 y 2v1.",
+ "fuente": {
+  "autor": "@edf.futebol (Instagram)",
+  "titulo_original": "El último atacante hereda la defensa",
+  "ref": "https://www.instagram.com/edf.futebol/reel/DcBmnGUhrhu/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (resumen público del autor): un atacante finaliza ante el portero y pasa a defender un duelo; el nuevo atacante se queda para defender un 2v1; la incorporación final iguala a dos; en cualquier fase la defensa puede contraatacar a una miniportería. (propuesta): medidas, número de jugadores, cola, puntuación, series, variantes, adaptación y edad (U11). Sin fotogramas: el dibujo muestra la fase 2v1 con el último defensor entrando.",
+ "diagrama": {
+  "field": [
+   34,
+   22
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 37,
+   "ymin": -2.9,
+   "ymax": 24.9
+  },
+  "tag": "34 × 22 m · portería y 2 miniporterías",
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 20,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14.0,
+     6.7
+    ],
+    "b": [
+     14.0,
+     15.3
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     8.77,
+     19.79
+    ],
+    "b": [
+     18.23,
+     17.21
+    ],
+    "k": "run",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     14.78,
+     15.81
+    ],
+    "b": [
+     33.22,
+     11.19
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "porterias": [
+   {
+    "x": 34,
+    "y": 11,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "lado": "L",
+    "ancho": 3,
+    "portero": false
+   },
+   {
+    "x": 0,
+    "y": 16,
+    "lado": "L",
+    "ancho": 3,
+    "portero": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "id": "JL-1043",
+ "bloque": "Defensa y presión",
+ "titulo": "3 con balón contra 6 defensores",
+ "formato": "3v6",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "9 jug.",
+ "espacio": "18 × 14 m",
+ "duracion": "12 min",
+ "series": "6 series de 1 min 30 s con 30 s de pausa; en cada serie cambian 3 defensores por 3 atacantes (propuesta).",
+ "objetivo": "Recuperar el balón en superioridad numérica con entrada de cara y cobertura, sin lanzarse al suelo. Cómo explicarlo: «dos presionan al mismo balón y uno cubre». Errores típicos: ir los seis al mismo balón, entrar de espaldas. Qué observar: coordinación de la pareja y cómo se reparten los 3 atacantes (propuesta).",
+ "montaje": "Campo de 18 × 14 m. 3 atacantes amarillos, cada uno con su balón, y 6 defensores azules repartidos por el campo.",
+ "juego": "Los defensores buscan robar entrando de cara. Quien roba cambia de papel con el atacante al que le ha quitado el balón. Quien conserva su balón sin perderlo cuando suena el tiempo suma.",
+ "punto": "Cada atacante que acaba la serie con su balón = 1 punto; cada robo = 1 punto al defensor.",
+ "consigna": "Entra de cara y cubre al compañero.",
+ "variantes": {
+  "facil": "Solo 4 defensores y espacio de 20 × 16 m.",
+  "dificil": "6 defensores en 16 × 12 m y el atacante solo puede conducir con un pie."
+ },
+ "adaptacion": "Alevín (10–11): 18 × 14 m. Infantil (12–13): 16 × 12 m. Con 6 jugadores: 2v4.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 3:6 | entrada 1043",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 224"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado): juego 3:6, tres atacantes cada uno con un balón contra seis defensores que tratan de recuperarlo mediante una entrada de cara; si lo consiguen... (resto cortado). (propuesta): medidas, qué ocurre tras el robo, puntuación, series, rotación, variantes, adaptación y edad.",
+ "diagrama": {
+  "field": [
+   18,
+   14
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 21,
+   "ymin": -2.9,
+   "ymax": 16.9
+  },
+  "tag": "18 × 14 m · 3 balones",
+  "players": [
+   {
+    "r": "A",
+    "x": 3.5,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3.5,
+    "y": 11.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 7,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 11.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 7,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8.0,
+     12.5
+    ],
+    "b": [
+     5.2,
+     11.8
+    ],
+    "k": "run",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     8.0,
+     2.0
+    ],
+    "b": [
+     5.2,
+     2.8
+    ],
+    "k": "run",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     15.2,
+     6.65
+    ],
+    "b": [
+     16.8,
+     3.85
+    ],
+    "k": "cond",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

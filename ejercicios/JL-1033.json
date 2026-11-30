@@ -1,0 +1,114 @@
+{
+ "id": "JL-1033",
+ "bloque": "Defensa y presión",
+ "titulo": "1v1+1 con dos porterías anchas",
+ "formato": "1v1 + 1",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "9 jug.",
+ "espacio": "20 × 12 m",
+ "duracion": "15 min",
+ "series": "5 series de 1 min por grupo con 30 s de pausa; el comodín cambia cada minuto (propuesta).",
+ "objetivo": "Defender una portería ancha en 1v1 con ayuda: orientar al atacante hacia un lado y cerrar el hueco. Cómo explicarlo: «cierra el centro, deja el lado y defiende». Errores típicos: dejar la portería abierta, comodín muy cerca del defensor. Qué observar: la posición entre balón y portería (propuesta).",
+ "montaje": "Tres campos de 20 × 12 m en paralelo, con dos porterías anchas de 6 m y sin portero. En cada campo: 1 atacante amarillo con balón, 1 defensor azul y 1 comodín blanco que juega con quien defiende.",
+ "juego": "El atacante intenta marcar en la portería derecha y defiende la izquierda. Si el defensor roba, contraataca a la otra portería con el comodín de apoyo. Cada 1 min cambia el comodín.",
+ "punto": "Gol = 1 punto; gol tras robar, 2.",
+ "consigna": "Cierra el centro y defiende el hueco.",
+ "variantes": {
+  "facil": "Portería de 8 m y el comodín puede entrar siempre.",
+  "dificil": "Porterías de 5 m y 8 s por ataque."
+ },
+ "adaptacion": "Infantil (12–13): 20 × 12 m. Cadete (14–15): 22 × 14 m y porterías de 5 m. Con 6 jugadores: 2 campos.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 1:1 + 1 | entrada 1033",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 222"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado): juego 1:1 + 1 comodín que va con el jugador que defiende (3 grupos; cada 1 min cambiar al comodín); se colocan en el campo dos porterías anchas... (resto cortado). (propuesta): medidas, anchura de las porterías, reglas de robo y contraataque, puntuación, series, variantes, adaptación. Se dibuja un campo de los tres.",
+ "diagrama": {
+  "field": [
+   20,
+   12
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 23,
+   "ymin": -2.9,
+   "ymax": 14.9
+  },
+  "tag": "20 × 12 m · 2 porterías de 6 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 16,
+    "y": 9,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4.41,
+     5.71
+    ],
+    "b": [
+     8.59,
+     2.69
+    ],
+    "k": "cond",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     9.89,
+     2.88
+    ],
+    "b": [
+     19.51,
+     4.42
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 6,
+    "lado": "L",
+    "ancho": 6,
+    "portero": false
+   },
+   {
+    "x": 20,
+    "y": 6,
+    "lado": "R",
+    "ancho": 6,
+    "portero": false
+   }
+  ]
+ }
+}
