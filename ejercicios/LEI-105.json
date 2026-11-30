@@ -1,0 +1,227 @@
+{
+ "id": "LEI-105",
+ "bloque": "Técnica y duelos",
+ "titulo": "Tres formas de marcar",
+ "formato": "4v4v4",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug.",
+ "espacio": "36 × 30 m",
+ "duracion": "15 min",
+ "series": "5 × 3 min con 1 min de pausa; cada 3 min se cambian las puertas de cada equipo (propuesta).",
+ "objetivo": "Jugar con un solo balón y tres equipos con objetivos distintos: leer rápido quién tiene qué objetivo y cambiar de ataque al robar. Cómo explicarlo: «mira a dónde marca tu equipo antes de recibir». Errores típicos: atacar la puerta equivocada, ir todos tras el balón, no cambiar de lado al robar. Qué observar: visión del campo y velocidad de transición.",
+ "montaje": "Campo de 36 × 30 m. Arriba, puertas de conos de 2 m (1 y 2); abajo, 3 y 4. En el centro, una zona de 8 × 6 m. 3 equipos de 4: círculo (amarillo), cuadrado (azul) y X (rojo).",
+ "juego": "Un solo balón. Círculo marca por las puertas 1 y 2, cuadrado por 3 y 4. X marca conduciendo y parando el balón en la zona central. Quien roba ataca ya.",
+ "punto": "Cada gol = 1 punto. Cada 3 min cambian las puertas.",
+ "consigna": "Mira tu objetivo y cambia de ataque al robar.",
+ "variantes": {
+  "facil": "Un defensor menos por equipo y puertas de 3 m.",
+  "dificil": "Nadie marca sin 2 pases previos y X solo cuenta con el balón dominado 3 s."
+ },
+ "adaptacion": "Alevín (10–11): 3 equipos de 3 en 30 × 25 m. Infantil (12–13): como en la ficha. Cadete: un equipo tiene ventaja de dos toques (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "3 Ways to score",
+  "ref": "LeicesterCity.pdf · p. 119"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado y sin gráfico (PDF no disponible en el repositorio), leído en inglés. Fuente: 3 grupos iguales con petos distintos; el círculo marca en las porterías 1 y 2, el cuadrado en la 3 y 4; las X marcan conduciendo y parando el balón entre las porterías; se cambian las porterías con regularidad. (propuesta): medidas, colocación de las puertas, zona central, puntuación, series, variantes, adaptación y dibujo. Dibujo con 3 jugadores por equipo para que se lea mejor (en la práctica son 4).",
+ "diagrama": {
+  "field": [
+   36,
+   30
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -4,
+   "ymax": 34
+  },
+  "tag": "36 × 30 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     14,
+     12,
+     22,
+     18
+    ]
+   }
+  ],
+  "cones": [
+   [
+    8,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    26,
+    0
+   ],
+   [
+    28,
+    0
+   ],
+   [
+    8,
+    30
+   ],
+   [
+    10,
+    30
+   ],
+   [
+    26,
+    30
+   ],
+   [
+    28,
+    30
+   ]
+  ],
+  "labels": [
+   [
+    9,
+    -1.4,
+    "1",
+    "middle"
+   ],
+   [
+    27,
+    -1.4,
+    "2",
+    "middle"
+   ],
+   [
+    9,
+    32.4,
+    "3",
+    "middle"
+   ],
+   [
+    27,
+    32.4,
+    "4",
+    "middle"
+   ],
+   [
+    18,
+    20.6,
+    "ZONA X",
+    "middle"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 6,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 5,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 12,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 24,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 25,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 18,
+    "f": -90
+   },
+   {
+    "r": "B",
+    "x": 3,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 33,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 18,
+    "y": 9.5,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11.6,
+     11
+    ],
+    "b": [
+     9.4,
+     2
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     18,
+     10.4
+    ],
+    "b": [
+     18,
+     14
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     25.4,
+     19
+    ],
+    "b": [
+     27.5,
+     28
+    ],
+    "k": "cond",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}

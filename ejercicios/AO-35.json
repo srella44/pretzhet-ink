@@ -1,0 +1,175 @@
+{
+ "id": "AO-35",
+ "bloque": "Rondos",
+ "titulo": "Doble rondo 8v3",
+ "formato": "8v3 (4v2 + 4v1)",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "11 jug.",
+ "espacio": "2 cuadrados de 10 × 10 m",
+ "duracion": "12 min",
+ "series": "4 × 3 min con 1 min de pausa; cada serie cambia los 3 defensores (propuesta).",
+ "objetivo": "Mover el balón para atraer a los defensores y, aprovechando la superioridad, cambiar de cuadrado. Cómo explicarlo: «atrae en un cuadrado y cambia al otro donde hay más espacio». Errores típicos: jugar solo en un cuadrado, pasar por la línea central sin mirar, defensores sin ayuda. Qué observar: cambio de cuadrado a tiempo y presión del defensor solitario.",
+ "montaje": "Dos cuadrados de 10 × 10 m juntos. En uno, 4 atacantes y 2 defensores; en el otro, 4 atacantes y 1 defensor. 1 balón.",
+ "juego": "Los 8 atacantes juegan a 2 toques y pasan de un cuadrado al otro por los 2 jugadores de la línea común. Quien pierde el balón cambia con el defensor que lo roba.",
+ "punto": "Pase completado = 1 punto; cambio de cuadrado = 3. Gana quien llegue a 15.",
+ "consigna": "Atrae aquí y cambia de cuadrado.",
+ "variantes": {
+  "facil": "Un defensor en cada cuadrado y toques libres.",
+  "dificil": "Un toque para los de la línea común y 3 defensores en el primer cuadrado."
+ },
+ "adaptacion": "Alevín (10–11): cuadrados de 8 × 8 m. Infantil (12–13): como en la ficha. Cadete: el cambio de cuadrado vale solo si el balón sale de primeras (propuesta).",
+ "fuente": {
+  "autor": "Alex Ortiz · Ebook 2018",
+  "titulo_original": "Rondo 35 — Doble Rondo Cuadrado 8 vs 3",
+  "ref": "Ebook-2018-Alex-Ortiz-.pdf · p. 38"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (base, PDF no disponible en el repositorio): solo el título y el objetivo. (propuesta): medidas, reparto de jugadores, reglas, puntuación, series, variantes, adaptación, edad y dibujo.",
+ "diagrama": {
+  "field": [
+   20,
+   10
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 12.5
+  },
+  "tag": "2 cuadrados de 10 × 10 m",
+  "lines": [
+   [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     10
+    ],
+    "4 4"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 0,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 0,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 10,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 10,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 4,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6.5,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5.8,
+     0.6
+    ],
+    "b": [
+     9.3,
+     2.6
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     10,
+     3.8
+    ],
+    "b": [
+     10,
+     6.2
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     10.7,
+     7.4
+    ],
+    "b": [
+     14.5,
+     9.5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}

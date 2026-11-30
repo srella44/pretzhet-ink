@@ -1,0 +1,120 @@
+{
+ "id": "AO-28",
+ "bloque": "Rondos",
+ "titulo": "Rondo cuadrado 3v1",
+ "formato": "3v1",
+ "edad": "8–11 años",
+ "nivel": "Fácil",
+ "jugadores": "4 jug.",
+ "espacio": "8 × 8 m",
+ "duracion": "8 min",
+ "series": "6 rondas de 1 min con 20 s de pausa; cada ronda cambia el defensor (propuesta).",
+ "objetivo": "Ofrecer siempre líneas de pase al que tiene el balón: nadie queda a su espalda ni detrás del defensor. Cómo explicarlo: «después de pasar, muévete a una esquina libre para ser opción». Errores típicos: quedarse mirando, dos jugadores en la misma línea, pase flojo. Qué observar: movimiento tras el pase y ángulo de apoyo.",
+ "montaje": "Cuadrado de 8 × 8 m con 4 conos. 3 atacantes en 3 esquinas, uno con balón, y 1 defensor dentro.",
+ "juego": "Los atacantes se pasan el balón a 2 toques y, tras pasar, el pasador va a la esquina libre. El defensor intenta tocar el balón; si lo toca, cambia con quien falló.",
+ "punto": "Pase = 1 punto; 10 seguidos = +3. Robo del defensor = 2. 6 rondas.",
+ "consigna": "Pasa y muévete a la esquina libre.",
+ "variantes": {
+  "facil": "Toques libres y cuadrado de 10 × 10 m.",
+  "dificil": "Un toque y cuadrado de 7 × 7 m."
+ },
+ "adaptacion": "Prebenjamín–benjamín (6–9): cuadrado de 10 × 10 m y toques libres. Alevín: como en la ficha. Infantil: 2 defensores en 10 × 10 m (propuesta).",
+ "fuente": {
+  "autor": "Alex Ortiz · Ebook 2018",
+  "titulo_original": "Rondo 28 — Rondo Cuadrado 3 vs 1",
+  "ref": "Ebook-2018-Alex-Ortiz-.pdf · p. 31"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (base, PDF no disponible en el repositorio): solo el título y el objetivo. (propuesta): medidas, reparto de jugadores, reglas, puntuación, series, variantes, adaptación, edad y dibujo.",
+ "diagrama": {
+  "field": [
+   8,
+   8
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 10.5,
+   "ymin": -2.5,
+   "ymax": 10.5
+  },
+  "tag": "8 × 8 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 0,
+    "y": 0,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 3.8,
+    "y": 4,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     0.8,
+     0
+    ],
+    "b": [
+     7.2,
+     0
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     8,
+     0.8
+    ],
+    "b": [
+     8,
+     7.2
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     0,
+     0.8
+    ],
+    "b": [
+     0,
+     7.2
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

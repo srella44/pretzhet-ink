@@ -1,0 +1,180 @@
+{
+ "id": "LEI-087",
+ "bloque": "Técnica y duelos",
+ "titulo": "Mantener y marcar",
+ "formato": "5v5+4 apoyos",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "14 jug. + 2 porteros",
+ "espacio": "40 × 32 m",
+ "duracion": "16 min",
+ "series": "4 × 3 min con 1 min de pausa; los equipos cambian de rol y los apoyos rotan cada serie (propuesta).",
+ "objetivo": "Marcar rápido cuando se tiene el balón y, al perderlo, saber mantener la posesión con ayuda para salir de la presión. Cómo explicarlo: «si no hay tiro, juega con el apoyo; si lo hay, dispara». Errores típicos: disparar sin ángulo, perder el balón al salir de presión, apoyos que no se mueven. Qué observar: cambio de actitud al perder el balón.",
+ "montaje": "Doble área, 40 × 32 m, portería de 6 m con portero en cada fondo. 5 blancos (A) contra 5 azules (D). 4 rojos (B), uno por esquina, son estaciones de pase.",
+ "juego": "A marca en las 2 porterías. Si D roba, juega con los 4 rojos e intenta visitarlos todos pasándoles el balón; si lo logra, punto para D.",
+ "punto": "Gol = 1 punto; visitar las 4 esquinas sin perder el balón = 1 punto para D.",
+ "consigna": "Dispara si hay hueco; si no, apóyate y mantén.",
+ "variantes": {
+  "facil": "Solo hay que visitar 3 esquinas y los apoyos juegan a 2 toques.",
+  "dificil": "Visitar las 4 esquinas en menos de 40 s y A solo marca de primeras."
+ },
+ "adaptacion": "Alevín (10–11): 4v4 en 35 × 28 m. Infantil (12–13): como en la ficha. Cadete: los apoyos se mueven por la banda (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "Hold the Ball and Score",
+  "ref": "LeicesterCity.pdf · p. 98"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado y sin gráfico (PDF no disponible en el repositorio), leído en inglés. Fuente: doble área, equipos blanco y azul, rojos de estación de pase; blanco puede marcar en las 2 porterías; si azul roba juega con los rojos y debe mantener el balón; si visita los 4 rojos… (texto cortado). (propuesta): resultado de visitar los 4 rojos, medidas, número de jugadores, puntuación, series, variantes, adaptación y dibujo.",
+ "diagrama": {
+  "field": [
+   40,
+   32
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 42.5,
+   "ymin": -2.5,
+   "ymax": 34.5
+  },
+  "tag": "40 × 32 m",
+  "porterias": [
+   {
+    "x": 40,
+    "y": 16,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 0,
+    "y": 16,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 16,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 21,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 23,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 2,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 38,
+    "y": 2,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 2,
+    "y": 30,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 38,
+    "y": 30,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14.8,
+     16
+    ],
+    "b": [
+     25.2,
+     16
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     26.8,
+     16
+    ],
+    "b": [
+     38.6,
+     16
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

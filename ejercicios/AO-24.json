@@ -1,0 +1,128 @@
+{
+ "id": "AO-24",
+ "bloque": "Rondos",
+ "titulo": "Rondo rectangular 6v2",
+ "formato": "6v2",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "14 × 10 m",
+ "duracion": "10 min",
+ "series": "5 rondas de 2 min con 30 s de pausa; cada ronda entran 2 defensores nuevos (propuesta).",
+ "objetivo": "Mantener la posesión y, sobre todo, filtrar pases por el interior del dispositivo, entre los dos defensores. Cómo explicarlo: «mueve el balón para abrir a los defensores y pasa por el hueco que dejan». Errores típicos: pasar siempre por fuera, mirar solo al balón, pase flojo entre defensores. Qué observar: pase filtrado con fuerza y perfil abierto del que recibe.",
+ "montaje": "Rectángulo de 14 × 10 m. 6 atacantes en el perímetro (2 por lado largo y 1 por lado corto) y 2 defensores dentro. 1 balón.",
+ "juego": "Los atacantes juegan a 2 toques e intentan pasar entre los 2 defensores. Si un defensor toca el balón, el atacante que lo perdió ocupa su puesto.",
+ "punto": "Pase filtrado entre defensores = 2 puntos; otro pase seguido = 1. Gana quien suma 10.",
+ "consigna": "Mueve el balón y filtra por el centro.",
+ "variantes": {
+  "facil": "Toques libres y un solo defensor.",
+  "dificil": "Un toque y el filtrado solo vale si el defensor no lo toca con la pierna."
+ },
+ "adaptacion": "Alevín (10–11): rectángulo de 12 × 8 m. Infantil (12–13): como en la ficha. Cadete: 3 defensores en 16 × 12 m (propuesta).",
+ "fuente": {
+  "autor": "Alex Ortiz · Ebook 2018",
+  "titulo_original": "Rondo 24 — Rondo Rectangular 6 vs 2",
+  "ref": "Ebook-2018-Alex-Ortiz-.pdf · p. 27"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (base, PDF no disponible en el repositorio): solo el título y el objetivo. (propuesta): medidas, reparto de jugadores, reglas, puntuación, series, variantes, adaptación, edad y dibujo.",
+ "diagrama": {
+  "field": [
+   14,
+   10
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 16.5,
+   "ymin": -2.5,
+   "ymax": 12.5
+  },
+  "tag": "14 × 10 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 3.5,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 10.5,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 3.5,
+    "y": 10,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 10.5,
+    "y": 10,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 0,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 3.2,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 6.8,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     0.8,
+     5
+    ],
+    "b": [
+     13.2,
+     5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     14.3,
+     5.8
+    ],
+    "b": [
+     11,
+     9.4
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

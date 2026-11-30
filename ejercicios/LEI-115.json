@@ -1,0 +1,165 @@
+{
+ "id": "LEI-115",
+ "bloque": "Técnica y duelos",
+ "titulo": "Salida de balón 4v2",
+ "formato": "4v2 + portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "7 jug. (portero + 4 + 2)",
+ "espacio": "45 × 30 m",
+ "duracion": "15 min",
+ "series": "5 × 3 min con 1 min de pausa; cada serie rotan los 2 presionadores con 2 defensas (propuesta).",
+ "objetivo": "Salir jugando desde el portero ante una presión de 2 delanteros, usando bien la anchura y la altura de los laterales. Cómo explicarlo: «el central abre, el lateral sube y el portero siempre da un pase seguro». Errores típicos: pases rasos al centro, laterales muy bajos, portero que patea sin mirar. Qué observar: ángulos de pase y decisión del portero.",
+ "montaje": "Medio campo de 45 × 30 m en 6 cuadrículas de 15 × 15 m. Portero con balón en su portería, 2 centrales y 2 laterales contra 2 delanteros que defienden en esa mitad.",
+ "juego": "El portero saca en corto a un central. Los centrales se abren a las cuadrículas exteriores y los laterales suben a las esquinas lejanas. Los delanteros presionan.",
+ "punto": "Un lateral controla en la última cuadrícula = 1 punto; robo de los delanteros = 1 para ellos.",
+ "consigna": "Abre el campo y busca el pase seguro.",
+ "variantes": {
+  "facil": "Un delantero solo presiona y el portero puede dar el balón a cualquiera.",
+  "dificil": "Presionan los 2 y el portero saca solo a un central, a 2 toques."
+ },
+ "adaptacion": "Infantil (12–13): sin tiempo límite. Cadete (14–15): como en la ficha. Juvenil: añade un mediocentro (5v2) (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "Playing out from the back.in 4-3-3.",
+  "ref": "LeicesterCity.pdf · p. 131"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado y sin gráfico (PDF no disponible en el repositorio), leído en inglés. Fuente: un lado del campo dividido en 6 cuadrículas; el portero saca a los defensas; solo 2 delanteros defienden (4v2); los 2 centrales buscan las cuadrículas exteriores y los 2 laterales las esquinas lejanas… (texto cortado). (propuesta): medidas, puntuación, series, variantes, adaptación y dibujo.",
+ "diagrama": {
+  "field": [
+   45,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 49,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "45 × 30 m · 6 cuadrículas",
+  "lines": [
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     30
+    ],
+    "5 4"
+   ],
+   [
+    [
+     30,
+     0
+    ],
+    [
+     30,
+     30
+    ],
+    "5 4"
+   ],
+   [
+    [
+     0,
+     15
+    ],
+    [
+     45,
+     15
+    ],
+    "5 4"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 15,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 11,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 11.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 18.5,
+    "f": 180
+   }
+  ],
+  "balls": [
+   [
+    2.4,
+    15
+   ]
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     14.6
+    ],
+    "b": [
+     10.4,
+     6.6
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 4,
+    "s1": 8
+   },
+   {
+    "a": [
+     11.8,
+     5.6
+    ],
+    "b": [
+     26.4,
+     3.3
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

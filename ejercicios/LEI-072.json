@@ -1,0 +1,172 @@
+{
+ "id": "LEI-072",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "3v3 y final 1v1",
+ "formato": "3v3+3 y 1v1",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug. + portero",
+ "espacio": "30 × 20 m",
+ "duracion": "15 min",
+ "series": "5 × 3 min con 1 min de pausa; cada serie cambian los equipos y quién hace de apoyo objetivo (propuesta).",
+ "objetivo": "Enlazar un juego de posesión con un duelo individual: primero se busca el hueco para llegar al jugador objetivo y después se decide solo con regate y disparo. Cómo explicarlo: «paso a paso para llegar, y cuando recibes, decide tú». Errores típicos: pasar en el 1v1 en lugar de regatear, chutar con prisa, atacantes que no se ofrecen al objetivo. Qué observar: dirección de la carrera y disparo bajo presión.",
+ "montaje": "Cuadro de 20 × 20 m y detrás una portería de 5 m con portero. 3 amarillos contra 3 azules dentro. 3 apoyos: 2 en las bandas y 1 «objetivo» en la línea del cuadro.",
+ "juego": "Los A conservan con los apoyos de banda. Si pasan al objetivo, este juega 1v1 contra el azul más cercano, que sale tras él. No puede pasar: regatea y remata en 8 s.",
+ "punto": "Gol en el 1v1 = 2 puntos. Si roba el defensor o sale el balón, 1 para los azules.",
+ "consigna": "Llega al objetivo y decide solo de cara.",
+ "variantes": {
+  "facil": "El defensor sale 2 s tarde y el objetivo puede pasar al apoyo.",
+  "dificil": "Defensor que sale al mismo tiempo y solo 5 s para rematar."
+ },
+ "adaptacion": "Alevín (10–11): 2v2 + apoyos en 25 × 18 m. Infantil (12–13): como en la ficha. Cadete: dos defensores persiguen en el 1v1 (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "3 x 1 against 1",
+  "ref": "LeicesterCity.pdf · p. 79"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado y sin gráfico (PDF no disponible en el repositorio), leído en inglés. Fuente: 3 atacantes contra 3 defensores en el área; 3 apoyos intentan pasar a un jugador que juega 1v1 contra un defensor, sin pases, y debe resolver solo; objetivos: dirección de la carrera, disparo bajo presión, 1v1, regate. (propuesta): medidas, colocación de los apoyos, puntuación, series, variantes, adaptación y dibujo.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 33,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "tag": "30 × 20 m",
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     20
+    ],
+    "5 4"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 30,
+    "y": 10,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8.5,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 9,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 9,
+    "y": 20,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 10,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12.6,
+     9
+    ],
+    "b": [
+     19.2,
+     9.9
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     20.5,
+     10
+    ],
+    "b": [
+     26.5,
+     10
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     14.6,
+     12.6
+    ],
+    "b": [
+     21,
+     11.4
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

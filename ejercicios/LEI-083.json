@@ -1,0 +1,145 @@
+{
+ "id": "LEI-083",
+ "bloque": "Técnica y duelos",
+ "titulo": "El conejo y el cazador",
+ "formato": "1v1 en parejas",
+ "edad": "8–11 años",
+ "nivel": "Fácil",
+ "jugadores": "4–12 jug. (parejas)",
+ "espacio": "10 × 10 m",
+ "duracion": "10 min",
+ "series": "Cada pareja hace 6 salidas (3 como conejo y 3 como cazador) y descansa 1 min; se montan varios cuadrados (propuesta).",
+ "objetivo": "Conducir a velocidad con cambios de dirección, proteger el balón y huir de un rival en un juego de persecución. Cómo explicarlo: «sal rápido de la madriguera y no mires atrás, mira a dónde vas». Errores típicos: salir despacio, mirar solo al cazador, perder el balón en el primer giro. Qué observar: aceleración, giro y balón pegado al pie.",
+ "montaje": "Cuadrado de 10 × 10 m. El conejo, con balón, en una esquina y a 2 m una puerta de conos de 1,5 m. El cazador, sin balón, en la esquina contraria, 2 m hacia dentro.",
+ "juego": "El conejo sale conduciendo por la puerta. Entonces el cazador corre a tocarle antes de que cruce la línea del lado opuesto. Si le toca o el balón sale, gana el cazador.",
+ "punto": "Conejo que cruza con balón = 1 punto; cazador que le toca = 1. Se cambian roles tras cada salida.",
+ "consigna": "Sal rápido, balón pegado y cambia de dirección.",
+ "variantes": {
+  "facil": "El cazador espera 2 s antes de salir y la línea de meta está a solo 8 m.",
+  "dificil": "El cazador sale a la vez que el conejo y el conejo solo conduce con la pierna menos hábil."
+ },
+ "adaptacion": "Prebenjamín–benjamín (6–9): sin balón en el cazador y cuadrado de 12 × 12 m. Alevín: como en la ficha. Infantil: el cazador también conduce y puede quitar el balón (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "Rabbit and the Hunter",
+  "ref": "LeicesterCity.pdf · p. 93"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado y sin gráfico (PDF no disponible en el repositorio), leído en inglés. Fuente: campo de 10 × 10 m; el conejo en una esquina y el cazador en la opuesta, 2 m hacia dentro; cuando el conejo sale y cruza una pequeña puerta, el cazador empieza; el conejo intenta cruzar las líneas sin ser tocado; después se cambian los roles. (propuesta): balón del conejo, línea de meta, puntuación, series, variantes, adaptación y dibujo.",
+ "diagrama": {
+  "field": [
+   10,
+   10
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 12,
+   "ymin": -2,
+   "ymax": 12
+  },
+  "tag": "10 × 10 m",
+  "cones": [
+   [
+    3,
+    0.9
+   ],
+   [
+    3,
+    2.4
+   ]
+  ],
+  "lines": [
+   [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     10
+    ],
+    "4 3"
+   ]
+  ],
+  "labels": [
+   [
+    0.2,
+    -0.7,
+    "MADRIGUERA",
+    "start"
+   ],
+   [
+    10.3,
+    5,
+    "META",
+    "start"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1,
+    "y": 1.8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 8,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.8,
+     1.7
+    ],
+    "b": [
+     3.4,
+     1.7
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 5,
+    "s1": 5
+   },
+   {
+    "a": [
+     3.8,
+     1.9
+    ],
+    "b": [
+     9.4,
+     4.6
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 5,
+    "s1": 5
+   },
+   {
+    "a": [
+     8,
+     7.2
+    ],
+    "b": [
+     8.6,
+     4.2
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "id": "LEI-056",
+ "bloque": "Técnica y duelos",
+ "titulo": "Ataque 1v1 con apoyos",
+ "formato": "4v4+4 apoyos",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug. + 2 porteros",
+ "espacio": "35 × 25 m",
+ "duracion": "16 min",
+ "series": "4 × 3 min con 1 min de pausa. En cada serie A y B cambian de rol y los apoyos C rotan con quien haya marcado menos (propuesta).",
+ "objetivo": "Atacar la portería con duelos 1v1 dentro de un 4v4, con apoyos que dan balones nuevos para no parar el juego. Cómo explicarlo: «recibe, mira la portería y busca ganar a tu defensor». Errores típicos: pasar cuando se puede encarar, defensor que se tira al suelo, apoyos que tardan en dar el balón. Qué observar: quién encara, orientación del primer control y rapidez del contraataque.",
+ "montaje": "Campo de 35 × 25 m, portería de 5 m con portero en cada fondo. 4 amarillos (A) atacan la portería 1 y 4 azules (B) defienden. 4 apoyos (C) fuera: 2 en la banda y 2 en el fondo de esa mitad.",
+ "juego": "Un apoyo pasa a un A y empieza el 4v4. Los apoyos solo pasan, no se tocan. Si B roba, contraataca a la portería 2 y A defiende.",
+ "punto": "Gol = 1 punto; gol tras robo = 2. Cada 3 min A y B cambian de rol.",
+ "consigna": "Recibe de cara y encara a tu defensor.",
+ "variantes": {
+  "facil": "3 atacantes contra 2 defensores y apoyos que pasan al pie.",
+  "dificil": "Máximo 8 s por ataque y los apoyos sirven al hueco."
+ },
+ "adaptacion": "Alevín (10–11): 3v3 en 30 × 20 m. Infantil (12–13): como en la ficha. Cadete: añade fuera de juego (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "One versus one attack.",
+  "ref": "LeicesterCity.pdf · p. 62"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado y sin gráfico (PDF no disponible en el repositorio), leído en inglés. Fuente: 3 grupos de 4 (A, B y apoyos C); A juega contra B hacia porterías con portero en un campo de 25 × 35 m; los C, en banda y línea de fondo de una mitad, pasan a A; si B roba contraataca; A y B cambian de rol. (propuesta): edad, nivel, puntuación, series, variantes, adaptación y dibujo.",
+ "diagrama": {
+  "field": [
+   35,
+   25
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 39,
+   "ymin": -3,
+   "ymax": 28
+  },
+  "tag": "35 × 25 m",
+  "porterias": [
+   {
+    "x": 35,
+    "y": 12.5,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   },
+   {
+    "x": 0,
+    "y": 12.5,
+    "lado": "L",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 11,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 12.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 8.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 16.5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": 25,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": 35,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 35,
+    "y": 21,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     17.3,
+     0.8
+    ],
+    "b": [
+     14.4,
+     11.6
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     14.8,
+     12.5
+    ],
+    "b": [
+     22.5,
+     12.5
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     23,
+     12.5
+    ],
+    "b": [
+     34,
+     12.5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}

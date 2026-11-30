@@ -1,0 +1,212 @@
+{
+ "id": "LEI-119",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Zonas de descarga",
+ "formato": "8v8 (3-2-2)",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "14 jug. + 2 porteros",
+ "espacio": "50 × 35 m",
+ "duracion": "18 min",
+ "series": "4 × 4 min con 1 min de pausa; cada serie los mediocentros cambian con los delanteros (propuesta).",
+ "objetivo": "Usar una zona de descarga como pase seguro para salir de la presión y construir desde atrás con jugadores libres que juegan de cara. Cómo explicarlo: «si no hay pase limpio, descarga al centro y vuelve a girar el juego». Errores típicos: pase raso hacia los delanteros rivales, zona de descarga ocupada por dos, no mirar antes de recibir. Qué observar: pase a la zona y rapidez de la descarga.",
+ "montaje": "Campo de 50 × 35 m con portería de 5 m y portero. Dos zonas de descarga de 7 × 7 m (sin robo). Equipos en 3-2-2: 3 defensas, 2 medios (4 y 8) y 2 delanteros.",
+ "juego": "El portero pasa a un defensa o a la zona, donde un medio descarga atrás. Luego se juega a los medios, a la segunda zona o a los delanteros.",
+ "punto": "Gol = 1 punto; llegar a la segunda zona con balón = 1.",
+ "consigna": "Si no hay pase limpio, descarga al medio y gira.",
+ "variantes": {
+  "facil": "Los delanteros rivales no presionan al portero ni a los defensas.",
+  "dificil": "Máximo 3 toques por jugador y solo se puede descargar una vez por ataque."
+ },
+ "adaptacion": "Infantil (12–13): 7v7 en 45 × 30 m. Cadete (14–15): como en la ficha. Juvenil: las zonas se mueven al lado del balón (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "Dumping the ball.",
+  "ref": "LeicesterCity.pdf · p. 136"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Texto de la base cortado y sin gráfico (PDF no disponible en el repositorio), leído en inglés. Fuente: campo de 50 × 35 m con dos zonas de descarga; equipos en 3-2-2; el portero juega a los defensas o a la zona de descarga para que el 4 o el 8 descarguen atrás; los defensas pasan a los medios o a la segunda zona o al 9… (texto cortado). (propuesta): tamaño de las zonas, norma de no robar, puntuación, series, variantes, adaptación y dibujo. Dibujo con el equipo A completo y solo 4 jugadores del rival (en la práctica son 8).",
+ "diagrama": {
+  "field": [
+   50,
+   35
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 52,
+   "ymin": -2.5,
+   "ymax": 37.5
+  },
+  "tag": "50 × 35 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     13,
+     14,
+     20,
+     21
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     30,
+     14,
+     37,
+     21
+    ]
+   }
+  ],
+  "labels": [
+   [
+    16.5,
+    12.7,
+    "DESCARGA",
+    "middle"
+   ],
+   [
+    33.5,
+    12.7,
+    "DESCARGA",
+    "middle"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 17.5,
+    "lado": "L",
+    "ancho": 5,
+    "portero": true
+   },
+   {
+    "x": 50,
+    "y": 17.5,
+    "lado": "R",
+    "ancho": 5,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 6.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 17.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 28.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16.5,
+    "y": 17.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 28,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7.8,
+     17.5
+    ],
+    "b": [
+     15.7,
+     17.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     16,
+     18.4
+    ],
+    "b": [
+     7.6,
+     27.8
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     7.9,
+     28.5
+    ],
+    "b": [
+     20.2,
+     27.2
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8
+   }
+  ]
+ }
+}
