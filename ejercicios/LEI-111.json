@@ -1,0 +1,177 @@
+{
+ "id": "LEI-111",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Cuatro equipos, 4 porterías",
+ "formato": "4v4+4v4",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "16 jug.",
+ "espacio": "36 × 36 m",
+ "duracion": "16 min",
+ "series": "4 partidos de 4′ con 1′ de pausa; los equipos rotan de dirección de juego (propuesta).",
+ "objetivo": "Conducir, levantar la cabeza y orientarse en un espacio compartido con otro partido. Cómo explicarlo: «tu balón es el tuyo; no toques el del otro partido». Errores típicos: chocar con el partido cruzado, tocar el balón ajeno, tirar sin cruzar la línea. Qué observar: cabeza arriba, esquivar al otro grupo y 1–2 toques para decidir. Material: 4 porterías pequeñas, 2 balones, conos, petos de 4 colores.",
+ "montaje": "Cuadrado de 36 × 36 m con una portería por lado. Dos partidos cruzados: amarillos contra azules (izquierda y derecha) y rojos contra blancos (arriba y abajo), cada uno con su balón.",
+ "juego": "Nadie toca el balón del otro partido (si lo toca, saque del rival). Antes de tirar hay que conducir el balón sobre una línea a 6 m de la portería (1 y 2) esquivando al otro grupo.",
+ "punto": "Gol: 1. Gol sin tocar el balón ajeno ni chocar: 2.",
+ "consigna": "Cabeza arriba: esquiva y conduce.",
+ "variantes": {
+  "facil": "Sin línea de conducción previa (propuesta).",
+  "dificil": "Un solo balón para los dos partidos con un cono de color que decide el ataque (propuesta)."
+ },
+ "adaptacion": "Infantil (12–13): 3v3 por equipo en 30 × 30 m. Cadete (14–15): 4v4 en 36 × 36 m y presión intensa (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "4v4 Dribbling Game.",
+  "ref": "LeicesterCity.pdf · p. 126"
+ },
+ "completado": "Fuente: 4 equipos a la vez, 2 equipos juegan en una dirección y el otro partido entre las otras dos porterías, cada partido con su balón (el otro equipo no puede tocarlo), hay que conducir sobre la línea de fondo antes de tirar. (propuesta): medidas, línea a 6 m, puntuación, series, variantes y adaptación. En el dibujo hay 3 jugadores por equipo.",
+ "diagrama": {
+  "field": [
+   36,
+   36
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -2,
+   "ymax": 38
+  },
+  "porterias": [
+   {
+    "x": 0,
+    "y": 18,
+    "lado": "L",
+    "ancho": 4
+   },
+   {
+    "x": 36,
+    "y": 18,
+    "lado": "R",
+    "ancho": 4
+   },
+   {
+    "x": 18,
+    "y": 0,
+    "lado": "T",
+    "ancho": 4
+   },
+   {
+    "x": 18,
+    "y": 36,
+    "lado": "B",
+    "ancho": 4
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 25,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 19,
+    "y": 4,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 10,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": 28,
+    "y": 6,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 11,
+    "y": 31,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": 27,
+    "y": 32,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": 19,
+    "y": 34,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     12
+    ],
+    "b": [
+     14,
+     18
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 10
+   },
+   {
+    "a": [
+     19,
+     4
+    ],
+    "b": [
+     28,
+     6
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 8,
+    "s1": 10
+   }
+  ],
+  "labels": []
+ },
+ "top": "",
+ "probado": false
+}

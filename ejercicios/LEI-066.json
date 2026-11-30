@@ -1,0 +1,198 @@
+{
+ "id": "LEI-066",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "7v7 en tres zonas",
+ "formato": "7v7",
+ "edad": "14–15 años",
+ "nivel": "Medio",
+ "jugadores": "14–16 jug.",
+ "espacio": "44 × 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 4′ con 1′ de pausa; en cada serie se cambia el equipo atacante (propuesta).",
+ "objetivo": "Jugar desde los centrocampistas hacia los delanteros y definir en un 2v2. Cómo explicarlo: «cinco construyen, dos esperan; el pase al delantero es el premio». Errores típicos: pase vertical forzado sin apoyo, delanteros juntos, centrocampistas que miran solo hacia dentro. Qué observar: pase al pie o al espacio del delantero y arranques de la pareja. Material: 1 portería, 6 balones, conos, petos de 2 colores.",
+ "montaje": "Campo de 44 × 30 m: zona media (26 m) y zona de ataque (18 m) con portería y portero. 5 amarillos contra 5 azules en la media; 2 delanteros contra 2 defensas en ataque.",
+ "juego": "Nadie sale de su zona. Los 5 medios se pasan el balón y buscan al delantero (1), que juega 2v2 y tira (2). Si la defensa roba, conduce hasta el fondo y tira.",
+ "punto": "Gol del ataque: 1. Gol tras robo y conducción: 2.",
+ "consigna": "Construye con cinco, entra en los delanteros.",
+ "variantes": {
+  "facil": "Un tercer delantero entra tras el pase al delantero (propuesta).",
+  "dificil": "Los medios solo tienen 3 toques y 10 s para pasar al delantero (propuesta)."
+ },
+ "adaptacion": "Infantil (12–13): campo de 40 × 26 m y 2 toques libres. Cadete (14–15): campo completo con límite de tiempo. Sin portero se usan 2 miniporterías (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "Two teams play 7v7 in three zones.",
+  "ref": "LeicesterCity.pdf · p. 73"
+ },
+ "completado": "Fuente: 5v5 en la zona de medios, 2v2 en la zona de ataque, nadie sale de su zona, pase a los 2 delanteros y si la defensa roba conduce hasta el fondo y finaliza. (propuesta): medidas, portero, puntuación, series, variantes y adaptación (no se vio el PDF; el texto de la base está cortado).",
+ "diagrama": {
+  "field": [
+   44,
+   30
+  ],
+  "tag": "44 × 30 m",
+  "extent": {
+   "xmin": -2,
+   "xmax": 46,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "lines": [
+   [
+    [
+     26,
+     0
+    ],
+    [
+     26,
+     30
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 44,
+    "y": 15,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 26,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 37,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 37,
+    "y": 19,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     16,
+     21
+    ],
+    "b": [
+     32,
+     21
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 12
+   },
+   {
+    "a": [
+     32,
+     21
+    ],
+    "b": [
+     44,
+     15
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 6
+   }
+  ],
+  "labels": [
+   [
+    13,
+    -0.9,
+    "ZONA MEDIA",
+    "middle"
+   ],
+   [
+    35,
+    -0.9,
+    "ZONA ATAQUE",
+    "middle"
+   ]
+  ]
+ },
+ "top": "",
+ "probado": false
+}

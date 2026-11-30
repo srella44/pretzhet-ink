@@ -1,0 +1,127 @@
+{
+ "id": "RONDO-PLANB-20",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Torneo relámpago",
+ "formato": "3v3",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "12 jug.",
+ "espacio": "4 campos de 18 × 15 m",
+ "duracion": "15 min",
+ "series": "6 rondas de 2′ (fuente) con 20″ para cambiar de campo; total unos 15 min.",
+ "objetivo": "Mantener el ritmo alto y la temperatura con partidos cortos, cambios rápidos y mucha participación. Cómo explicarlo: «ganas, subes; pierdes, bajas; no hay tiempos muertos». Errores típicos: tardar en cambiar de campo, jugar parado, no repartirse las marcas. Qué observar: intensidad, rapidez del cambio y decisiones sin balón. Útil con frío o campo pesado (fuente). Material: 8 miniporterías o conos, 4 balones, petos de 4 colores.",
+ "montaje": "4 campos de 18 × 15 m seguidos, con miniportería en cada fondo. 12 jugadores en 4 equipos de 3: en cada campo juegan 3 contra 3.",
+ "juego": "Partidos de 2′. Al silbato, el ganador sube de campo (1) y el perdedor baja (2) en menos de 20″. En empate, ambos se quedan. Los cambios son rapidísimos: nadie se enfría.",
+ "punto": "Gol: 1 punto. Gana el equipo con más goles tras 6 rondas (propuesta).",
+ "consigna": "Sube de campo y juega ya.",
+ "variantes": {
+  "facil": "Campos de 20 × 15 m y porterías de 4 m (propuesta).",
+  "dificil": "Rondas de 90″ y gol doble si es de primeras (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): 3v3 y rondas de 2′ en 15 × 12 m. Infantil (12–13): 4v4 en 25 × 18 m (propuesta).",
+ "fuente": {
+  "autor": "RONDO · Bonus 3 · Plan B",
+  "titulo_original": "Torneo relámpago",
+  "ref": "RONDO Bonus 3 · Plan B · «Frío o campo pesado»"
+ },
+ "completado": "Fuente (Plan B, «Frío o campo pesado»): partidos 3 contra 3 de 2′, se sube y se baja de campo, cambios rapidísimos. (propuesta): 12 jugadores, medidas, 4 campos, ritmo de cambio, puntuación, variantes y adaptación. En el dibujo solo se ve 1 de los 4 campos.",
+ "diagrama": {
+  "field": [
+   18,
+   15
+  ],
+  "tag": "1 de 4 campos",
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 20.5,
+   "ymin": -2,
+   "ymax": 17
+  },
+  "goals": [
+   [
+    0,
+    7.5,
+    "L"
+   ],
+   [
+    18,
+    7.5,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3.5,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4.5,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 11.5,
+    "y": 7.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3.5,
+     3
+    ],
+    "b": [
+     8,
+     7.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 10
+   },
+   {
+    "a": [
+     8,
+     7.5
+    ],
+    "b": [
+     18,
+     7.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 6
+   }
+  ],
+  "labels": []
+ },
+ "top": "",
+ "probado": false
+}

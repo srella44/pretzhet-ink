@@ -1,0 +1,181 @@
+{
+ "id": "LEI-102",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "4v4 conducir por la puerta",
+ "formato": "4v4",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "30 × 24 m",
+ "duracion": "16 min",
+ "series": "4 partidos de 4′ con 1′ de pausa; tras cada uno se cambian las parejas de defensas (propuesta).",
+ "objetivo": "Atacar conduciendo y crear espacio para el que conduce, y defender cubriendo el centro formando triángulos. Cómo explicarlo: «el que conduce necesita espacio: muévete para dárselo». Errores típicos: defensores alineados sin cobertura, atacantes pegados al que conduce, conducir sin mirar. Qué observar: triángulos defensivos y desmarques de apoyo y de ruptura. Material: 8 conos, 4 balones, petos de 2 colores.",
+ "montaje": "Campo de 30 × 24 m con una puerta de 8 m (2 conos) en cada fondo. 4 amarillos contra 4 azules; empieza un amarillo con balón.",
+ "juego": "Se puntúa conduciendo el balón por la puerta contraria (pasarlo no vale). Los amarillos pasan (1) y conducen (2) para mover a los defensores. Los azules cubren el centro en triángulo.",
+ "punto": "Cruzar la puerta conduciendo: 1. Robar y cruzar en 5 s: 2. Fuera: saca el rival.",
+ "consigna": "Cubre el centro y muévete en triángulo.",
+ "variantes": {
+  "facil": "Puertas más grandes, de 12 m (fuente: porterías más grandes; medida propuesta).",
+  "dificil": "Puertas de 5 m y solo 3 toques por jugador (propuesta)."
+ },
+ "adaptacion": "Infantil (12–13): puertas de 10 m y juego libre. Cadete (14–15): puertas de 6–8 m y límite de toques. Con 6 jugadores, 3v3 en 24 × 20 m (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "4v4 Dribbling between the goals.",
+  "ref": "LeicesterCity.pdf · p. 115"
+ },
+ "completado": "Fuente: se conduce el balón a través de la línea entre los conos de gol; mantener cubierto el centro, cubrir a los defensores que suben (triángulos), variante: porterías más grandes. (propuesta): medidas, reglas de gol, puntuación, series, variantes y adaptación (la base está cortada y no se vio el PDF).",
+ "diagrama": {
+  "field": [
+   30,
+   24
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 32.5,
+   "ymin": -2,
+   "ymax": 26
+  },
+  "cones": [
+   [
+    0,
+    8
+   ],
+   [
+    0,
+    16
+   ],
+   [
+    30,
+    8
+   ],
+   [
+    30,
+    16
+   ]
+  ],
+  "lines": [
+   [
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     16
+    ],
+    "3 3"
+   ],
+   [
+    [
+     30,
+     8
+    ],
+    [
+     30,
+     16
+    ],
+    "3 3"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 18,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     12
+    ],
+    "b": [
+     14,
+     12
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 10
+   },
+   {
+    "a": [
+     14,
+     12
+    ],
+    "b": [
+     29,
+     12
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 6
+   }
+  ],
+  "labels": [
+   [
+    0,
+    6.2,
+    "PUERTA",
+    "start"
+   ],
+   [
+    30,
+    6.2,
+    "PUERTA",
+    "end"
+   ]
+  ]
+ },
+ "top": "",
+ "probado": false
+}

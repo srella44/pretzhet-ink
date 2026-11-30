@@ -1,0 +1,126 @@
+{
+ "id": "RONDO-PLANB-12",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "3v3 con bancos",
+ "formato": "3v3",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug.",
+ "espacio": "20 × 12 m",
+ "duracion": "15 min",
+ "series": "4 partidos de 3′ (fuente) con 1′ de pausa; cambian los equipos entre partidos.",
+ "objetivo": "Jugar en espacio pequeño, con pases cortos y tiro raso para marcar. Cómo explicarlo: «pasa raso y tira raso al banco». Errores típicos: tirar alto, tirar sin ángulo, defender solo al que lleva el balón. Qué observar: pase y movimiento, tiro con ángulo y cobertura entre defensores. Material: 2 bancos, 1 balón blando o de fútbol sala, petos. Pensado para pabellón o espacio pequeño (fuente).",
+ "montaje": "Pabellón o campo de 20 × 12 m. En cada fondo, un banco tumbado (3 m) hace de portería. 3 amarillos contra 3 azules; sin portero.",
+ "juego": "3 contra 3 con balón de fútbol sala. Se marca dando al banco con un tiro raso (1 y 2); por el aire no vale. Nadie entra a menos de 2 m del banco. El balón fuera lo saca el rival con el pie.",
+ "punto": "Gol (raso al banco): 1 punto. Gana quien más goles tenga en 3′.",
+ "consigna": "Raso al banco.",
+ "variantes": {
+  "facil": "Bancos de 4 m o 2 bancos por fondo (propuesta).",
+  "dificil": "Dos toques por jugador y el gol solo vale tras un pase previo (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): campo de 16 × 10 m y bancos de 4 m. Infantil (12–13): 20 × 12 m y 2 toques (propuesta).",
+ "fuente": {
+  "autor": "RONDO · Bonus 3 · Plan B",
+  "titulo_original": "3 contra 3 con bancos",
+  "ref": "RONDO Bonus 3 · Plan B · «Pabellón o espacio pequeño»"
+ },
+ "completado": "Fuente (Plan B, «Pabellón o espacio pequeño»): las porterías son dos bancos tumbados, se marca dándoles con un tiro raso, partidos de 3′. (propuesta): medidas, balón de fútbol sala, zona sin entrar, saques, series, variantes y adaptación.",
+ "diagrama": {
+  "field": [
+   20,
+   12
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2,
+   "ymax": 14
+  },
+  "goals": [
+   [
+    0,
+    6,
+    "L"
+   ],
+   [
+    20,
+    6,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 6.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     6
+    ],
+    "b": [
+     8,
+     2
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 10
+   },
+   {
+    "a": [
+     8,
+     2
+    ],
+    "b": [
+     20,
+     6
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 6
+   }
+  ],
+  "labels": []
+ },
+ "top": "",
+ "probado": false
+}

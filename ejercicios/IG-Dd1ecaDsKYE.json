@@ -1,0 +1,174 @@
+{
+ "id": "IG-Dd1ecaDsKYE",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Dos balones, un partido",
+ "formato": "3v3+P",
+ "edad": "9–11 años",
+ "nivel": "Normal",
+ "jugadores": "7 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "15 min",
+ "series": "6 rondas de 2′ con 1′ de pausa; en cada ronda el trío que cambia de balón es el contrario (propuesta).",
+ "objetivo": "Pasar y desplazarse con calidad y pasar de golpe a defender y atacar según una señal. Cómo explicarlo: «cuando suene la señal, suelta el balón y corre a defender». Errores típicos: quedarse con el balón, correr sin mirar dónde está el rival, no repartir marcas. Qué observar: rapidez al cambiar de rol y apoyos al contraatacar. Material: 2 balones por grupo, 1 portería grande, 2 miniporterías, conos, petos.",
+ "montaje": "Campo de 40 × 30 m. Trío A (amarillo) y trío B (azul), cada uno en su zona de 14 × 10 m con un balón. Portería con portero a un lado y 2 miniporterías en el otro.",
+ "juego": "Cada trío pasa y se mueve en su zona. A la señal, A sale con su balón a atacar la portería (1) y B suelta el suyo y corre a defenderla (2). Si B roba, contraataca a las miniporterías.",
+ "punto": "Gol de A: 1. Gol de B tras robo en miniportería: 2. Si el balón sale, vuelven a sus zonas.",
+ "consigna": "A la señal, suelta y corre.",
+ "variantes": {
+  "facil": "La señal la da el entrenador con una palmada y B recibe 2 s de ventaja (propuesta).",
+  "dificil": "Señal sorpresa y un cuarto jugador de A entra a los 5 s (propuesta)."
+ },
+ "adaptacion": "Benjamín (8–9): zonas de 12 × 8 m y sin portería, solo miniporterías. Alevín (10–11): como se describe. Infantil: portero y señal visual (propuesta).",
+ "fuente": {
+  "autor": "@edf.futebol (Instagram)",
+  "titulo_original": "Dos balones se convierten en un partido",
+  "ref": "https://www.instagram.com/edf.futebol/reel/Dd1ecaDsKYE/"
+ },
+ "completado": "Fuente: descripción pública (dos tríos con un balón por grupo; a la señal un trío abandona el suyo y defiende la portería principal; si roba contraataca a las metas pequeñas). (propuesta): medidas, portero, quién ataca, puntuación, series, variantes y adaptación. No se vio el vídeo.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     2,
+     2,
+     16,
+     12
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     2,
+     18,
+     16,
+     28
+    ]
+   }
+  ],
+  "goals": [
+   [
+    0,
+    9,
+    "L"
+   ],
+   [
+    0,
+    21,
+    "L"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 15,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 5,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 12,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 9,
+    "y": 26,
+    "f": 0
+   }
+  ],
+  "balls": [
+   [
+    7,
+    23
+   ]
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     7
+    ],
+    "b": [
+     34,
+     12
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 12
+   },
+   {
+    "a": [
+     12,
+     22
+    ],
+    "b": [
+     34,
+     18
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 12
+   }
+  ],
+  "labels": [
+   [
+    9,
+    -0.9,
+    "TRÍO A",
+    "middle"
+   ],
+   [
+    9,
+    30.5,
+    "TRÍO B",
+    "middle"
+   ]
+  ]
+ },
+ "top": "",
+ "probado": false
+}

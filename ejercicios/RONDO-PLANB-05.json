@@ -1,0 +1,113 @@
+{
+ "id": "RONDO-PLANB-05",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "1v1 a cuatro porterías",
+ "formato": "1v1",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "4 jug.",
+ "espacio": "10 × 10 m",
+ "duracion": "10 min",
+ "series": "6 partidos de 40″ (fuente): los 4 se enfrentan todos contra todos (1-2, 3-4, 1-3, 2-4, 1-4, 2-3).",
+ "objetivo": "Proteger el balón, mirar los 4 lados y elegir la portería libre con el regate o el engaño. Cómo explicarlo: «mira dónde está el rival y tira al lado libre». Errores típicos: atacar siempre la misma portería, dar la espalda al rival, no cambiar de ritmo. Qué observar: cambios de dirección, finta y protección con el cuerpo. Material: 4 miniporterías o 8 conos, 1 balón.",
+ "montaje": "Cuadrado de 10 × 10 m con una miniportería de 2 m por lado. Juegan 2 (1 contra 1); los otros 2 esperan fuera y cuentan los goles.",
+ "juego": "Partidos de 40″ (fuente): se marca en cualquiera de las 4 porterías (1). Tras un gol saca desde el centro quien lo ha encajado. Los 2 de fuera juegan el siguiente.",
+ "punto": "Gol: 1 punto. Todos contra todos: gana quien sume más (fuente).",
+ "consigna": "Mira y elige la portería libre.",
+ "variantes": {
+  "facil": "Porterías de 3 m y sin presión durante 3 s tras el saque (propuesta).",
+  "dificil": "Solo valen los goles tras un regate; gol sin regate no puntúa (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): cuadrado de 12 × 12 m y porterías de 3 m. Infantil (12–13): 10 × 10 m y porterías de 2 m (propuesta).",
+ "fuente": {
+  "autor": "RONDO · Bonus 3 · Plan B",
+  "titulo_original": "1 contra 1 a cuatro porterías",
+  "ref": "RONDO Bonus 3 · Plan B · «Vienen 4»"
+ },
+ "completado": "Fuente (Plan B, «Vienen 4»): cuadrado con una miniportería por lado, se marca en la que se quiera, partidos de 40″, todos contra todos. (propuesta): medidas, 1v1 con 2 jugadores esperando, cuadro de 6 partidos, saque, puntuación, variantes y adaptación.",
+ "diagrama": {
+  "field": [
+   10,
+   10
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 13,
+   "ymin": -3,
+   "ymax": 13
+  },
+  "porterias": [
+   {
+    "x": 0,
+    "y": 5,
+    "lado": "L",
+    "ancho": 3
+   },
+   {
+    "x": 10,
+    "y": 5,
+    "lado": "R",
+    "ancho": 3
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "lado": "T",
+    "ancho": 3
+   },
+   {
+    "x": 5,
+    "y": 10,
+    "lado": "B",
+    "ancho": 3
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3.5,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 12,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": -2,
+    "y": 12,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3.5,
+     5
+    ],
+    "b": [
+     5,
+     10
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": 1,
+    "s0": 10,
+    "s1": 6
+   }
+  ],
+  "labels": []
+ },
+ "top": "",
+ "probado": false
+}

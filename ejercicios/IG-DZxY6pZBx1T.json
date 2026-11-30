@@ -1,0 +1,149 @@
+{
+ "id": "IG-DZxY6pZBx1T",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "3v3 con señal y repliegue",
+ "formato": "3v2→2v3",
+ "edad": "10–11 años",
+ "nivel": "Normal",
+ "jugadores": "6–7 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "15 min",
+ "series": "5 rondas de 2′ con 1′ de pausa; en cada ronda se cambia quién ataca primero (propuesta).",
+ "objetivo": "Leer una señal visual, aprovechar la superioridad temporal y replegar rápido para recuperar la igualdad. Cómo explicarlo: «mira la señal, ataca rápido y, al acabar, corre a tu sitio». Errores típicos: atacar sin mirar la señal, quedarse mirando el remate, el que finaliza no vuelve. Qué observar: escaneo antes de la señal, velocidad del repliegue, comunicación para repartir marcas. Usar señales simples y pausas amplias antes de pedir velocidad (fuente). Material: 2 miniporterías, 2 balones, conos de 2 colores, petos.",
+ "montaje": "Campo de 30 × 20 m con miniportería en cada fondo. 3 amarillos contra 3 azules. El entrenador muestra un cono de color: el defensor señalado espera fuera, con un balón.",
+ "juego": "3v2: los amarillos finalizan (1). Quien termina corre a volver (2). El azul de fuera entra con su balón y los 3 azules contraatacan (3) contra 2.",
+ "punto": "Gol: 1. Gol de los amarillos tras robar en el repliegue: 2.",
+ "consigna": "Mira la señal, ataca y vuelve.",
+ "variantes": {
+  "facil": "Señal dicha en voz alta y 5 s de ventaja para el que vuelve (propuesta).",
+  "dificil": "Señales con 2 colores a la vez y el balón de contraataque sale a los 3 s (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): campo de 25 × 18 m y señal clara. Infantil (12–13): 30 × 20 m y señales dobles (propuesta).",
+ "fuente": {
+  "autor": "@edf.futebol (Instagram)",
+  "titulo_original": "Leer el estímulo y equilibrar el 3 contra 3",
+  "ref": "https://www.instagram.com/edf.futebol/reel/DZxY6pZBx1T/"
+ },
+ "completado": "Fuente: descripción pública (3v3 con superioridad temporal tras señal visual y repliegue ante un 2 contra 3). (propuesta): quién espera fuera, reglas de entrada, puntuación, medidas, series, variantes y adaptación. No se vio el vídeo.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 32.5,
+   "ymin": -4,
+   "ymax": 22
+  },
+  "goals": [
+   [
+    0,
+    10,
+    "L"
+   ],
+   [
+    30,
+    10,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": -2,
+    "f": 90,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     6
+    ],
+    "b": [
+     12,
+     10
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     12,
+     10
+    ],
+    "b": [
+     30,
+     10
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 6
+   },
+   {
+    "a": [
+     14,
+     -2
+    ],
+    "b": [
+     24,
+     5
+    ],
+    "k": "cond",
+    "n": 3,
+    "side": 1,
+    "s0": 10,
+    "s1": 10
+   }
+  ],
+  "labels": [
+   [
+    16,
+    -3.2,
+    "SEÑAL: ESPERA FUERA",
+    "middle"
+   ]
+  ]
+ },
+ "top": "",
+ "probado": false
+}

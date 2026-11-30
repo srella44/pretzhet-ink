@@ -1,0 +1,245 @@
+{
+ "id": "AX-E39",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Salir jugando por zonas",
+ "formato": "10v10+2",
+ "edad": "14–18 años",
+ "nivel": "Alto",
+ "jugadores": "22 jug.",
+ "espacio": "54 × 36 m",
+ "duracion": "20 min",
+ "series": "4 series de 5′ con 1′ de pausa; cada serie los jugadores de una zona pasan a la siguiente y los de la última a la primera (propuesta).",
+ "objetivo": "Salir jugando desde el portero conectando las tres zonas del campo: superar la primera presión, encontrar al centrocampista libre y llegar con ventaja al último tercio. Cómo explicarlo: «saca con el pase que supera a un rival y busca siempre al libre de la zona siguiente». Errores típicos: el portero saca largo sin mirar, los jugadores se juntan en una zona, no se ofrece nadie entre líneas. Qué observar: perfil abierto al recibir, apoyos del portero, tiempos de la primera presión. Material: 2 porterías, 10 balones, conos y petos de 2 colores.",
+ "montaje": "Campo de 54 × 36 m en 3 zonas de 18 m, con portería y portero en cada fondo. Zona 1: 4 atacantes contra 2. Zona 2: 4 contra 4. Zona 3: 2 atacantes contra 4 y portero.",
+ "juego": "El portero saca (1) y el balón pasa por las 3 zonas sin saltarse ninguna (2 y 3) hasta el tiro (4). Nadie sale de su zona. Si la defensa roba, conduce hasta el fondo contrario.",
+ "punto": "Gol: 1. Gol tras pasar por las 3 zonas: 2. Conducción de la defensa hasta el fondo: 1.",
+ "consigna": "Libre de la zona, libre de la siguiente.",
+ "variantes": {
+  "facil": "Un jugador atacante puede cambiar de zona para ayudar (propuesta).",
+  "dificil": "Máximo 8 s por zona y el pase a la zona 3 solo vale si va a un toque (propuesta)."
+ },
+ "adaptacion": "Cadete (14–15): campo de 48 × 32 m. Juvenil (16–18): 54 × 36 m y presión intensa. Con menos de 22, quitar un jugador a cada zona (propuesta).",
+ "fuente": {
+  "autor": "Alex Ortiz · Base de datos de ejercicios",
+  "titulo_original": "PR Salir Jugando Conectar Zonas",
+  "ref": "BASE-DATOS-EJERCICIOS-@ALEXORTIZ1987.xlsm · fila 44"
+ },
+ "completado": "La fuente solo da título, objetivo (salir jugando, conectar zonas), 22 jugadores y 54 × 36 m. (propuesta): reparto por zonas, reglas, puntuación, series, variantes y adaptación. En el dibujo hay 6 atacantes y 5 defensores con portero.",
+ "diagrama": {
+  "field": [
+   54,
+   36
+  ],
+  "tag": "54 × 36 m",
+  "extent": {
+   "xmin": -2,
+   "xmax": 56,
+   "ymin": -2,
+   "ymax": 38
+  },
+  "lines": [
+   [
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     36
+    ],
+    "6 5"
+   ],
+   [
+    [
+     36,
+     0
+    ],
+    [
+     36,
+     36
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 54,
+    "y": 18,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 18,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 29,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 43,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 44,
+    "y": 26,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 47,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 40,
+    "y": 19,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     18
+    ],
+    "b": [
+     9,
+     18
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 10
+   },
+   {
+    "a": [
+     9,
+     18
+    ],
+    "b": [
+     25,
+     9
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     25,
+     9
+    ],
+    "b": [
+     43,
+     12
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     43,
+     12
+    ],
+    "b": [
+     54,
+     18
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": 1,
+    "s0": 10,
+    "s1": 6
+   }
+  ],
+  "labels": [
+   [
+    9,
+    -0.9,
+    "ZONA 1",
+    "middle"
+   ],
+   [
+    27,
+    -0.9,
+    "ZONA 2",
+    "middle"
+   ],
+   [
+    45,
+    -0.9,
+    "ZONA 3",
+    "middle"
+   ]
+  ]
+ },
+ "top": "",
+ "probado": false
+}

@@ -1,0 +1,192 @@
+{
+ "id": "RONDO-PB-S06",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "El reto de los campeones",
+ "formato": "1v1",
+ "edad": "6–7 años",
+ "nivel": "Fácil",
+ "jugadores": "6–12 jug.",
+ "espacio": "3 campos de 16 × 6 m",
+ "duracion": "12 min",
+ "series": "12 partidillos de 40″ (fuente) con 20″ para cambiar de campo; dura unos 12 min.",
+ "objetivo": "Jugar muchos 1 contra 1 y competir con ganas: ganar sube de campo y perder baja, y todos juegan siempre. Cómo explicarlo: «quien marca sube, quien pierde baja; todos jugamos». Errores típicos: esperar sin jugar, no cambiar rápido de campo, tirar sin ángulo. Qué observar: regate, protección del balón y reacción tras gol o derrota. Material: 6 miniporterías o conos, 1 balón por campo.",
+ "montaje": "Tres campos de 16 × 6 m seguidos, con portería de 2 m (2 conos) en cada fondo. El campo 1 es el de los campeones. Una pareja de 1 contra 1 por campo.",
+ "juego": "Partidillo de 40″. Al sonar, quien ha marcado más sube un campo (1) y el otro baja (2). En empate ambos se quedan. En los extremos, quien no puede subir o bajar se queda.",
+ "punto": "Se sube y se baja de campo (fuente). Gana quien acabe en el campo 1.",
+ "consigna": "Marca y sube.",
+ "variantes": {
+  "facil": "Porterías anchas, de 3 m (fuente).",
+  "dificil": "2 contra 2 (fuente)."
+ },
+ "adaptacion": "Benjamín (8–9): campos de 20 × 8 m y 40″ + 2 toques. Prebenjamín (6–7): campos pequeños y premio simbólico (propuesta).",
+ "fuente": {
+  "autor": "RONDO · Vol. 1 · Prebenjamín (6–7 años)",
+  "titulo_original": "El reto de los campeones",
+  "ref": "RONDO Vol1 · págs. 7, 9, 18, 29, 38, 40"
+ },
+ "completado": "Fuente: tres campitos de 1 contra 1, partidillos de 40″, quien marca sube un campo y el otro baja, todos juegan siempre; más fácil con porterías anchas y más difícil 2 contra 2. (propuesta): medidas, empates, series, número de partidillos y adaptación.",
+ "diagrama": {
+  "field": [
+   16,
+   18
+  ],
+  "tag": "3 campos de 16 × 6 m",
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 30,
+   "ymin": -2,
+   "ymax": 20
+  },
+  "lines": [
+   [
+    [
+     0,
+     6
+    ],
+    [
+     16,
+     6
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     12
+    ],
+    [
+     16,
+     12
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    3,
+    "L"
+   ],
+   [
+    16,
+    3,
+    "R"
+   ],
+   [
+    0,
+    9,
+    "L"
+   ],
+   [
+    16,
+    9,
+    "R"
+   ],
+   [
+    0,
+    15,
+    "L"
+   ],
+   [
+    16,
+    15,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     8
+    ],
+    "b": [
+     8,
+     4
+    ],
+    "k": "run",
+    "n": 1,
+    "side": 1,
+    "s0": 0,
+    "s1": 4
+   },
+   {
+    "a": [
+     8,
+     10
+    ],
+    "b": [
+     8,
+     14
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 0,
+    "s1": 4
+   }
+  ],
+  "labels": [
+   [
+    17,
+    3.3,
+    "CAMPEONES",
+    "start"
+   ],
+   [
+    17,
+    9.3,
+    "CAMPO 2",
+    "start"
+   ],
+   [
+    17,
+    15.3,
+    "CAMPO 3",
+    "start"
+   ]
+  ]
+ },
+ "top": "",
+ "probado": false
+}

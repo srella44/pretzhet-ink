@@ -1,0 +1,165 @@
+{
+ "id": "ABP-010",
+ "bloque": "Balón parado",
+ "titulo": "Falta lateral: atrás y tiro",
+ "formato": "4v4+P",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "9–10 jug.",
+ "espacio": "Medio campo",
+ "duracion": "15 min",
+ "series": "3 series de 6 lanzamientos (3 desde cada lado) con 1′30″ de pausa; tras cada serie, 2 atacantes pasan a defender y 2 defensores a atacar (propuesta).",
+ "objetivo": "Jugada ensayada de falta lateral: arrastrar a la defensa al área y sacar el balón raso hacia atrás a un tirador que llega libre. Cómo explicarlo: primero andando; después a ritmo real. Errores típicos: el pase atrás sale fuerte o alto, el tirador llega parado, los dos arrastres se cruzan en el mismo lugar. Qué observar: que A3 y A4 lleguen antes que el balón y que el tirador llegue lanzado. Material: 1 portería grande, 10 balones, conos y petos de 2 colores.",
+ "montaje": "Medio campo con portería y portero. Falta lateral a 18 m de la línea de fondo, junto a la banda izquierda. 4 defensores en línea en el área. A1 con balón, A2 en el borde del área, A3 y A4 en el área.",
+ "juego": "A3 arrastra al primer palo (1) y A4 al segundo (2). A1 saca raso atrás a A2 (3), que llega de frente y tira de primeras (4). A3 y A4 siguen al rechace.",
+ "punto": "Gol: 2. Tiro entre palos: 1. Despeje: 1 para la defensa.",
+ "consigna": "Arrastra dentro, remata desde fuera.",
+ "variantes": {
+  "facil": "Defensa pasiva en línea y sin portero (propuesta).",
+  "dificil": "Defensa en zona con un defensor que sale a A2 y un cuarto atacante que simula en el segundo palo (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): falta a 15 m y balón n.º 4. Infantil (12–13): 18 m y balón n.º 5. En fútbol 7, 3 atacantes y 3 defensores (propuesta).",
+ "fuente": {
+  "autor": "AFOPRO · 25 acciones a balón parado",
+  "titulo_original": "FALTA LATERAL 2",
+  "ref": "25-jugadas-ensayadas.pdf · p. 15"
+ },
+ "completado": "La fuente es solo un esquema gráfico sin texto y no se pudo ver la página: colocación, movimientos, puntuación, series, variantes y adaptación son (propuesta) a partir del nombre de la jugada. Revisar con el dibujo de AFOPRO.",
+ "diagrama": {
+  "field": [
+   36,
+   32
+  ],
+  "tag": "medio campo",
+  "extent": {
+   "xmin": -1,
+   "xmax": 37,
+   "ymin": -2.5,
+   "ymax": 33
+  },
+  "porterias": [
+   {
+    "x": 18,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 17,
+    "f": -45,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 17.5,
+    "y": 15,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 14,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 13,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 7,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 7,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 8,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10,
+     14
+    ],
+    "b": [
+     10,
+     10.5
+    ],
+    "k": "run",
+    "n": 1,
+    "side": 1,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     27,
+     13
+    ],
+    "b": [
+     25,
+     10.5
+    ],
+    "k": "run",
+    "n": 2,
+    "side": -1,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     5,
+     17
+    ],
+    "b": [
+     17.5,
+     15
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     17.5,
+     15
+    ],
+    "b": [
+     18,
+     0
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": 1,
+    "s0": 10,
+    "s1": 6
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

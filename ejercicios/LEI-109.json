@@ -1,0 +1,183 @@
+{
+ "id": "LEI-109",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "6v6 conducir y rematar",
+ "formato": "6v6+2P",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "14 jug.",
+ "espacio": "50 × 34 m",
+ "duracion": "26 min",
+ "series": "3 partidos de 7′ con 2′ de pausa (fuente: 3 × 7′); se cambia de lado en cada partido.",
+ "objetivo": "Atacar por las bandas conduciendo y finalizar de primeras. Cómo explicarlo: «conduce por la puerta de la banda y, en cuanto la cruces, tira de primeras». Errores típicos: cruzar la puerta sin ritmo, parar el balón antes de tirar, no ocupar el centro. Qué observar: conducción con la cabeza arriba y llegada de un compañero al segundo palo. Material: 2 porterías, 8 conos, 6 balones, petos de 2 colores.",
+ "montaje": "Campo de 50 × 34 m con portería y portero en cada fondo. 2 puertas de 3 m (conos) en cada banda, a 15 m de cada portería.",
+ "juego": "Se juega a gol con una condición: antes de tirar hay que conducir el balón por una puerta de banda (1). Tras cruzarla, el tiro es de primeras (2). Los defensas reciben del portero en la zona de tiro.",
+ "punto": "Gol tras puerta: 2. Gol sin puerta: no vale. Gol de la defensa tras robar: 1.",
+ "consigna": "Cruza la puerta y remata a un toque.",
+ "variantes": {
+  "facil": "Puertas de 5 m y tiro con 2 toques (propuesta).",
+  "dificil": "Solo se tira tras cruzar la puerta del lado contrario a donde empezó la jugada (propuesta)."
+ },
+ "adaptacion": "Infantil (12–13): 40 × 28 m y 5v5. Cadete (14–15): 50 × 34 m y 6v6 con marcaje presionante (propuesta).",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "6v6 Dribbling Game.",
+  "ref": "LeicesterCity.pdf · p. 124"
+ },
+ "completado": "Fuente: 3 × 7′, 2 porterías, 2 equipos de 6, hay que conducir por puertas con conos en las bandas y luego tirar de primeras; los defensas reciben del portero en la zona de tiro. (propuesta): medidas, ubicación de puertas, puntuación, variantes y adaptación (base cortada, sin ver el PDF). En el dibujo hay 4 jugadores por equipo.",
+ "diagrama": {
+  "field": [
+   50,
+   34
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 52,
+   "ymin": -2,
+   "ymax": 36
+  },
+  "porterias": [
+   {
+    "x": 0,
+    "y": 17,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 50,
+    "y": 17,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    15,
+    3
+   ],
+   [
+    15,
+    6.4
+   ],
+   [
+    35,
+    3
+   ],
+   [
+    35,
+    6.4
+   ],
+   [
+    15,
+    27.6
+   ],
+   [
+    15,
+    31
+   ],
+   [
+    35,
+    27.6
+   ],
+   [
+    35,
+    31
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 22,
+    "y": 14,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 4.7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 38,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 24,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 42,
+    "y": 6,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     22,
+     14
+    ],
+    "b": [
+     14,
+     4.7
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     14,
+     4.7
+    ],
+    "b": [
+     36,
+     12
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": -1,
+    "s0": 10,
+    "s1": 12
+   }
+  ],
+  "labels": [
+   [
+    15,
+    10,
+    "PUERTA",
+    "middle"
+   ]
+  ]
+ },
+ "top": "",
+ "probado": false
+}

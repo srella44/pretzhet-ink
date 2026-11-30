@@ -1,0 +1,164 @@
+{
+ "id": "AX-E32",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Centros y segunda jugada",
+ "formato": "8v8+2",
+ "edad": "14–18 años",
+ "nivel": "Alto",
+ "jugadores": "18–20 jug.",
+ "espacio": "60 × 50 m",
+ "duracion": "20 min",
+ "series": "4 bloques de 4′ con 1′ de pausa; en cada bloque cambian los papeles (ataque, defensa, comodines) (propuesta).",
+ "objetivo": "Mejorar los centros laterales y, sobre todo, la segunda jugada: ocupar primer palo, penalti y segundo palo, y llegar al rechace con jugadores desde fuera del área. Cómo explicarlo: «tres al remate y dos esperan el rechace fuera del área». Errores típicos: centrar sin ocupar zonas, que todos vayan al mismo palo, nadie fuera del área para el rechace, el centro sale flojo. Qué observar: tiempos de llegada, el centrador mira antes de golpear, los defensores cierran el pasillo al despejar. Material: 1 portería grande, 12 balones, petos de 3 colores.",
+ "montaje": "Campo de 60 × 50 m con portería y portero. 8 atacantes contra 8 defensores. 2 comodines (peto blanco) en las bandas, a 25 m de la portería, que solo juegan con el ataque.",
+ "juego": "El ataque busca a un comodín (1), que conduce y centra (2). Tres rematan (1.er palo, penalti, 2.º palo); dos esperan fuera del área la segunda jugada (3). El balón sigue vivo hasta que sale.",
+ "punto": "Gol de centro: 1. Gol en segunda jugada: 2. Despeje fuera del área: 1 defensa.",
+ "consigna": "Ocupa tu zona y llega al rechace.",
+ "variantes": {
+  "facil": "Sin defensores en el primer centro y con 4 defensores pasivos en el segundo (propuesta).",
+  "dificil": "Los comodines solo pueden centrar a un toque y el rechace se juega con 2 toques como máximo (propuesta)."
+ },
+ "adaptacion": "Cadete (14–15): campo de 50 × 40 m y centros bombeados. Juvenil (16–18): 60 × 50 m y centro tenso. Con menos jugadores, 6v6 y un solo comodín (propuesta).",
+ "fuente": {
+  "autor": "Alex Ortiz · Base de datos de ejercicios",
+  "titulo_original": "PC Centros Laterales Segunda Jugada",
+  "ref": "BASE-DATOS-EJERCICIOS-@ALEXORTIZ1987.xlsm · fila 37"
+ },
+ "completado": "La fuente solo da título, objetivo (centros y segunda jugada), 20 jugadores y 60 × 50 m. (propuesta): reparto 8v8 + 2 comodines + 2 porteros, reglas, puntuación, series, variantes y adaptación. En el dibujo hay 4 atacantes y 3 defensores de los 8.",
+ "diagrama": {
+  "field": [
+   50,
+   40
+  ],
+  "tag": "60 × 50 m (esquema)",
+  "extent": {
+   "xmin": -1,
+   "xmax": 52,
+   "ymin": -2,
+   "ymax": 42
+  },
+  "porterias": [
+   {
+    "x": 0,
+    "y": 20,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 32,
+    "y": 3,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 32,
+    "y": 37,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 28,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 20.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 29,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     32,
+     3
+    ],
+    "b": [
+     24,
+     4
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": 1,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     24,
+     4
+    ],
+    "b": [
+     11,
+     12
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 10,
+    "s1": 12
+   },
+   {
+    "a": [
+     34,
+     11
+    ],
+    "b": [
+     27,
+     16
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "s0": 10,
+    "s1": 10
+   }
+  ],
+  "labels": [
+   [
+    38,
+    24,
+    "2.ª JUGADA",
+    "start"
+   ]
+  ]
+ },
+ "top": "",
+ "probado": false
+}

@@ -1,0 +1,166 @@
+{
+ "id": "ABP-008",
+ "bloque": "Balón parado",
+ "titulo": "Falta frontal: toque atrás",
+ "formato": "4v4+P",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "9–10 jug.",
+ "espacio": "Medio campo",
+ "duracion": "15 min",
+ "series": "3 series de 6 lanzamientos (3 desde cada lado) con 1′30″ de pausa; tras cada serie, 2 atacantes pasan a defender y 2 defensores a atacar (propuesta).",
+ "objetivo": "Jugada ensayada de falta frontal: tocar atrás para que un tercer jugador tire con ángulo mientras los otros arrastran a la defensa. Cómo explicarlo: primero sin defensa, señalando con conos el punto del tirador; después a ritmo real. Errores típicos: el toque atrás sale fuerte, el tirador se queda corto o muy cruzado, los arrastres paran antes de tiempo. Qué observar: toque atrás suave, tiro de primeras por el lado de la barrera y llegada al rechace. Material: 1 portería grande, 10 balones, conos y petos de 2 colores.",
+ "montaje": "Medio campo con portería y portero. Falta frontal a 20 m, centrada. Barrera de 3 defensores a 9 m y 1 suelto a la derecha. A1 con balón, A2 a 6 m detrás y a la derecha, A3 y A4 a los lados.",
+ "juego": "A1 toca atrás a A2 (1). Mientras, A3 y A4 arrastran a la defensa hacia fuera (2 y 3). A2 tira de primeras, raso, al palo derecho por fuera de la barrera (4).",
+ "punto": "Gol: 2. Tiro entre palos: 1. Rechace que acaba en tiro: 1 más.",
+ "consigna": "Toque atrás y tira de primeras.",
+ "variantes": {
+  "facil": "Sin arrastres, solo con el toque y el tiro (propuesta).",
+  "dificil": "Cada serie el tirador puede cambiar entre A2 y A1, que se queda como señuelo (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): falta a 16–18 m y balón n.º 4. Infantil (12–13): 20 m y balón n.º 5. En fútbol 7, barrera de 2 y 3 atacantes (propuesta).",
+ "fuente": {
+  "autor": "AFOPRO · 25 acciones a balón parado",
+  "titulo_original": "FALTA FRONTAL 6",
+  "ref": "25-jugadas-ensayadas.pdf · p. 12"
+ },
+ "completado": "La fuente es solo un esquema gráfico sin texto y no se pudo ver la página: colocación, movimientos, puntuación, series, variantes y adaptación son (propuesta) a partir del nombre de la jugada. Revisar con el dibujo de AFOPRO.",
+ "diagrama": {
+  "field": [
+   36,
+   32
+  ],
+  "tag": "medio campo",
+  "extent": {
+   "xmin": -1,
+   "xmax": 37,
+   "ymin": -2.5,
+   "ymax": 33
+  },
+  "porterias": [
+   {
+    "x": 18,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 18,
+    "y": 19,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 26,
+    "f": -135
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 18,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 16,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 11,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 11,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 11,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 10,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     18,
+     19
+    ],
+    "b": [
+     25,
+     26
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 12
+   },
+   {
+    "a": [
+     7,
+     18
+    ],
+    "b": [
+     8,
+     6
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     33,
+     16
+    ],
+    "b": [
+     32,
+     6
+    ],
+    "k": "run",
+    "n": 3,
+    "side": -1,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     25,
+     26
+    ],
+    "b": [
+     21,
+     0
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": 1,
+    "s0": 12,
+    "s1": 6,
+    "nt": 0.45
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

@@ -1,0 +1,153 @@
+{
+ "id": "RONDO-AL-S08",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "La pared",
+ "formato": "4v4",
+ "edad": "10–11 años",
+ "nivel": "Normal",
+ "jugadores": "8–10 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "14 min",
+ "series": "4 partidos de 3′ con 1′ de pausa; cambian los equipos tras cada partido (propuesta).",
+ "objetivo": "Usar la pared (pase y devolución) para superar al rival y llegar a gol. Cómo explicarlo: «pasa, arranca al espacio y recibe de vuelta». Errores típicos: pasar y quedarse parado, devolver al mismo sitio, no ver el espacio detrás del defensor. Qué observar: pase tenso, arranque inmediato, devolución al espacio. Material: 2 porterías, 6 conos, 2 balones, petos de 2 colores.",
+ "montaje": "Campo de 30 × 20 m con una portería de 4 m en cada fondo. 4 amarillos contra 4 azules (con 10 jugadores, dos jugadores esperan y entran en el siguiente partido).",
+ "juego": "Partido con porterías. Una pared son dos pases entre los mismos compañeros: pase al compañero (1), arranque al espacio (2) y devolución (3). Los azules defienden con marcaje individual.",
+ "punto": "Gol tras pared: 2 puntos. Gol sin pared: 1 punto (fuente).",
+ "consigna": "Pasa, corre y recibe.",
+ "variantes": {
+  "facil": "Los apoyos siempre devuelven la pared (fuente).",
+  "dificil": "La pared al primer toque vale 3 puntos (fuente)."
+ },
+ "adaptacion": "Benjamín (8–9): campo de 25 × 18 m y pared libre. Infantil (12–13): 35 × 22 m, 2 toques y pared al primer toque (propuesta).",
+ "fuente": {
+  "autor": "RONDO · Vol. 3 · Alevín (10–11 años)",
+  "titulo_original": "La pared",
+  "ref": "RONDO Vol3 · págs. 28, 30, 32, 40, 42, 44"
+ },
+ "completado": "Fuente: partido con porterías, gol doble tras pared entre dos compañeros (2 puntos / 1); más fácil si los apoyos devuelven la pared y más difícil con la pared al primer toque (3 puntos). (propuesta): medidas, formato 4v4, marcaje, series, cambios y adaptación.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 32.5,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "goals": [
+   [
+    0,
+    10,
+    "L"
+   ],
+   [
+    30,
+    10,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     10
+    ],
+    "b": [
+     14,
+     5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 10
+   },
+   {
+    "a": [
+     8,
+     10
+    ],
+    "b": [
+     18,
+     12
+    ],
+    "k": "run",
+    "n": 2,
+    "side": -1,
+    "s0": 10,
+    "s1": 8
+   },
+   {
+    "a": [
+     14,
+     5
+    ],
+    "b": [
+     20,
+     10
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 10
+   }
+  ],
+  "labels": []
+ },
+ "top": "",
+ "probado": false
+}

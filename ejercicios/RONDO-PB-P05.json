@@ -1,0 +1,132 @@
+{
+ "id": "RONDO-PB-P05",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "El míster comodín",
+ "formato": "3v3+1",
+ "edad": "6–7 años",
+ "nivel": "Fácil",
+ "jugadores": "7 jug.",
+ "espacio": "20 × 14 m",
+ "duracion": "12 min",
+ "series": "4 partidos de 3′ con 1′ de pausa; cambian los equipos tras cada partido (propuesta).",
+ "objetivo": "Jugar en superioridad: dar el pase al comodín y recibirlo de vuelta para avanzar. Cómo explicarlo: «si estás en apuros, pasa al míster y vuelve a ofrecerte». Errores típicos: dar el balón al míster y quedarse parado, no mirar a los compañeros. Qué observar: pase y movimiento, y si el míster ayuda al que menos pasa. Material: 2 porterías pequeñas, 6 conos, 1 balón, petos de 2 colores.",
+ "montaje": "Campo de 20 × 14 m con portería de 3 m (2 conos) en cada fondo. 3 amarillos contra 3 azules. El míster, dentro del campo, siempre se une al equipo que tiene el balón.",
+ "juego": "3 contra 3. El míster juega con quien tiene el balón y no puede tirar: solo ayuda con un pase (fuente), de vuelta al jugador o a otro (1 y 2). Quien recibe tira. Tras un gol saca el otro equipo.",
+ "punto": "Gol: 1 punto (fuente).",
+ "consigna": "Pasa al míster y ofrécete.",
+ "variantes": {
+  "facil": "El míster ayuda a quien lo pasa peor (fuente).",
+  "dificil": "El comodín es un jugador por turnos (fuente)."
+ },
+ "adaptacion": "Benjamín (8–9): campo de 25 × 16 m y comodín jugador que no puede tirar. Prebenjamín (6–7): como se describe, con porterías anchas (propuesta).",
+ "fuente": {
+  "autor": "RONDO · Vol. 1 · Prebenjamín (6–7 años)",
+  "titulo_original": "Partido con el míster comodín",
+  "ref": "RONDO Vol1 · págs. 8, 12, 16, 31, 35, 39"
+ },
+ "completado": "Fuente: 3 contra 3 con el míster jugando siempre con quien tiene el balón, sin poder tirar, solo ayuda con un pase; gol 1 punto; más fácil si ayuda a quien lo pasa peor y más difícil si el comodín es un jugador por turnos. (propuesta): medidas, reglas de saque, series y adaptación.",
+ "diagrama": {
+  "field": [
+   20,
+   14
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2,
+   "ymax": 16
+  },
+  "goals": [
+   [
+    0,
+    7,
+    "L"
+   ],
+   [
+    20,
+    7,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 11.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 9.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 3,
+    "y": 10.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     7
+    ],
+    "b": [
+     3.5,
+     10
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 8
+   },
+   {
+    "a": [
+     3.5,
+     10
+    ],
+    "b": [
+     9,
+     11.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8
+   }
+  ],
+  "labels": []
+ },
+ "top": "",
+ "probado": false
+}
