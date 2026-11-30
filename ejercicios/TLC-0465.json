@@ -1,0 +1,192 @@
+{
+ "id": "TLC-0465",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Contraataque 5v5 y 5v5",
+ "formato": "5v5 + 5v5",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "20 jug. + 2 porteros",
+ "espacio": "60 × 30 m",
+ "duracion": "18 min",
+ "series": "4 bloques de 4 min; pausa 1 min. Cambian de zona los grupos tras cada bloque.",
+ "objetivo": "Trabajar recuperación, salida rápida y defensa en igualdad con una línea de no retorno. Cómo explicarlo: «roba y suelta, el que cruza, no vuelve». Errores típicos: no usar los 5 de la zona central y atacar en lento. Qué observar: velocidad del primer pase y comportamiento colectivo.",
+ "montaje": "Campo de 60 × 30 m en 3 zonas de 20 m. Zona 1: 5 amarillos defienden y 5 azules atacan. Zona 2: otros 5 amarillos esperan. Zona 3: 5 azules defienden. Portería y portero en cada fondo.",
+ "juego": "Se juega 5v5 en zona 1. Si los amarillos roban, conectan con los 5 de la zona 2, que corren a la zona 3 y juegan 5v5. Quien cruza a la zona 3 no puede volver.",
+ "punto": "Gol amarillo en la zona 3 = 2. Gol azul en la zona 1 = 1.",
+ "consigna": "Roba, suelta rápido y ataca hacia delante.",
+ "variantes": {
+  "facil": "Los 5 de la zona 2 empiezan con 3 m de ventaja.",
+  "dificil": "Los 5 de la zona 2 salen solo cuando el balón está pasado la línea de la zona 1."
+ },
+ "adaptacion": "Alevín: 4v4 en 45 × 25 m. Infantil: tal cual. Cadete: máximo 3 toques en la zona 3.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (PSG)",
+  "titulo_original": "LUIS ENRIQUE PARTIDO CONTRAATAQUE",
+  "ref": "toplidercoach.com/luis-enriquepartido-contraataque/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): equipos de 10 (5+5), 5v5 en cada extremo, medidas, series y puntuación (la fuente: 3 zonas, 5v5 en zona defensiva, conexión con los 5 de la zona central, 5v5 en zona ofensiva sin retroceder; 20 jugadores y 2 porteros).",
+ "diagrama": {
+  "field": [
+   60,
+   30
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 62.5,
+   "ymin": -2.5,
+   "ymax": 32.5
+  },
+  "tag": "60 × 30 m",
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     30
+    ],
+    "6 5"
+   ],
+   [
+    [
+     40,
+     0
+    ],
+    [
+     40,
+     30
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 15,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 60,
+    "y": 15,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 21,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 51,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 51,
+    "y": 22,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11,
+     15
+    ],
+    "b": [
+     30,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     30,
+     21
+    ],
+    "b": [
+     46,
+     21
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    10,
+    29,
+    "ZONA 1",
+    "middle"
+   ],
+   [
+    30,
+    29,
+    "ZONA 2",
+    "middle"
+   ],
+   [
+    50,
+    29,
+    "ZONA 3",
+    "middle"
+   ]
+  ]
+ }
+}

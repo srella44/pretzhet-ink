@@ -1,0 +1,148 @@
+{
+ "id": "TLC-0448",
+ "bloque": "Finalización",
+ "titulo": "Combinación y 1v1 a puerta",
+ "formato": "3 + 1v1",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. + portero",
+ "espacio": "30 × 24 m",
+ "duracion": "14 min",
+ "series": "2 series de 5 min por lado; pausa 1 min. Cambian de costado y de rol tras cada repetición.",
+ "objetivo": "Precisión en el pase, tercer hombre y 1v1 cerca del área con finalización. Cómo explicarlo: «tres toques bien dados y a por el duelo». Errores típicos: pase flojo que frena la jugada, defensor mal orientado, tiro sin decidir. Qué observar: cambio de ritmo del atacante y perfil corporal del defensor.",
+ "montaje": "Campo de 30 × 24 m, portería a la derecha. En el costado alto: A1 con balón, A2 a 8 m y A3 a 13 m. Un defensor espera en el borde del área. El costado bajo es igual y se alterna.",
+ "juego": "A1 pasa a A2, que deja de cara a A3 (tercer hombre). A3 conduce y juega 1v1 contra el defensor, que sale al recibir A3. Tiene 8 s para tirar.",
+ "punto": "Gol = 1; robo del defensor = 1. 5 repeticiones y se rota.",
+ "consigna": "Pase firme, control hacia delante y ataca el duelo.",
+ "variantes": {
+  "facil": "Sin defensor al principio y portero sin intervenir.",
+  "dificil": "Segundo atacante en la frontal: 2v1 si el 1v1 se bloquea."
+ },
+ "adaptacion": "Alevín: pase corto y 1v1 en 10 m. Infantil: tal cual. Cadete: tope de 6 s.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Dorival Júnior)",
+  "titulo_original": "DORIVAL JÚNIOR FINALIZACIÓN DUELOS",
+  "ref": "toplidercoach.com/dorival-junior-finalizacion-duelos/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, distancias, tiempo de 8 s, puntuación y rotación (la fuente: secuencia de pase con tercer hombre desde los costados de la portería que activa un 1v1 cerca del borde del área, cada repetición desde un lado distinto).",
+ "diagrama": {
+  "field": [
+   30,
+   24
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 32.5,
+   "ymin": -2.5,
+   "ymax": 26.5
+  },
+  "tag": "30 × 24 m",
+  "porterias": [
+   {
+    "x": 30,
+    "y": 12,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 24,
+    "y": 2.5,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 21.5,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 19,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     24,
+     2.5
+    ],
+    "b": [
+     16,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     5
+    ],
+    "b": [
+     9,
+     13
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     9,
+     13
+    ],
+    "b": [
+     23,
+     18
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    3,
+    22,
+    "OTRO COSTADO IGUAL",
+    "start"
+   ]
+  ]
+ }
+}

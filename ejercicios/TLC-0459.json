@@ -1,0 +1,174 @@
+{
+ "id": "TLC-0459",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Transiciones 2v2 con cambio",
+ "formato": "2v2 por turnos",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug. + 2 porteros",
+ "espacio": "40 × 24 m",
+ "duracion": "14 min",
+ "series": "6 turnos de 2 min por pareja; pausa 1 min. Las parejas salen por orden, 1 pareja de cada equipo en juego.",
+ "objetivo": "Duelos 2v2 con alternancia ataque–defensa y toma de decisiones en ambos roles. Cómo explicarlo: «acabas el ataque y ya defiendes». Errores típicos: no replegar, defender en línea y sin cobertura. Qué observar: intensidad en el cambio de rol, perfil corporal y distancia del defensor.",
+ "montaje": "Campo de 40 × 24 m en 2 mitades, con portería y portero en cada fondo. 2 equipos de 6 en 3 parejas. En juego, 1 pareja amarilla (ataca a la derecha) y 1 azul (a la izquierda). El resto espera en las esquinas.",
+ "juego": "2v2 con balón del portero. Al acabar la acción (gol, tiro, pérdida o parada) hay 4 s para recolocarse; entra otra pareja y saca el portero rival.",
+ "punto": "Gol = 1. Gana quien más sume en 6 turnos.",
+ "consigna": "Termina, repliega y defiende con tu pareja.",
+ "variantes": {
+  "facil": "Con 2 balones y cambio automático al acabar el turno.",
+  "dificil": "Con tope de 6 s para finalizar cada ataque."
+ },
+ "adaptacion": "Alevín: 20 × 16 m. Infantil: tal cual. Cadete: tope de 6 s.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Inter de Milán)",
+  "titulo_original": "INZAGHI TRANSICIONES 2X2",
+  "ref": "toplidercoach.com/inzaghi-transiciones-2x2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 3 parejas por equipo, turnos de 2 min, tiempo de recolocación de 4 s y puntuación (la fuente: 2v2 en dos mitades con porterías en ambos sentidos, cada equipo ataca en un sentido y defiende en el otro, tiempo justo para replegar tras finalizar, rotaciones).",
+ "diagrama": {
+  "field": [
+   40,
+   24
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 43.5,
+   "ymin": -3.5,
+   "ymax": 27.5
+  },
+  "tag": "40 × 24 m",
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     24
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 12,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 40,
+    "y": 12,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 13,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 27,
+    "f": -90,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 27,
+    "f": -90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 27,
+    "f": -90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 37,
+    "y": 27,
+    "f": -90,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     13,
+     8
+    ],
+    "b": [
+     16,
+     17
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     17
+    ],
+    "b": [
+     30,
+     22
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     30,
+     22
+    ],
+    "b": [
+     40,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

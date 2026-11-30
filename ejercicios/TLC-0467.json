@@ -1,0 +1,155 @@
+{
+ "id": "TLC-0467",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Tríos, dejar de cara y 1v1",
+ "formato": "3 + 1v1",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug. + portero",
+ "espacio": "40 × 24 m",
+ "duracion": "14 min",
+ "series": "2 series de 5 min por lado; pausa 1 min. Rota el trío tras cada 1v1.",
+ "objetivo": "Circulación rápida por tríos, dejar de cara, tercer hombre y desequilibrio en 1v1. Cómo explicarlo: «combina y ataca el duelo». Errores típicos: pase sin ritmo, receptor mal perfilado, atacante sin intención. Qué observar: coordinación del trío y decisión del último jugador.",
+ "montaje": "Campo de 40 × 24 m, portería a la derecha. Dos tríos de atacantes (central y lateral), separados 8 m. Un defensor espera junto a la portería. El trío central empieza con balón.",
+ "juego": "A1 pasa a A2, que deja de cara a A3 (tercer hombre). A3 ataca el 1v1 contra el defensor, que sale al recibir A3. Tiene 8 s para tirar. Sale el otro trío.",
+ "punto": "Gol = 1. Robo del defensor = 1. Rotan cada 3 repeticiones.",
+ "consigna": "Pasa, deja de cara y ataca el duelo.",
+ "variantes": {
+  "facil": "Defensor al 50 % y sin límite de tiempo.",
+  "dificil": "Defensor a ritmo real y tope de 6 s."
+ },
+ "adaptacion": "Alevín: pases a 6 m y 1v1 en zona corta. Infantil: tal cual. Cadete: máximo 2 toques en el trío.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Real Madrid)",
+  "titulo_original": "ZIDANE PASES POR TRIOS + DUELOS",
+  "ref": "toplidercoach.com/zidane-pases-por-trios-duelos/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, distancias del trío, 8 s para tirar, series y puntuación (la fuente: 2 tríos con combinación de pases, dejar de cara y tercer hombre, último receptor ataca 1v1 contra un defensor que sale desde el fondo, con rotaciones).",
+ "diagrama": {
+  "field": [
+   40,
+   24
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 42.5,
+   "ymin": -2.5,
+   "ymax": 26.5
+  },
+  "tag": "40 × 24 m",
+  "porterias": [
+   {
+    "x": 40,
+    "y": 12,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 3,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 6,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 3,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     15
+    ],
+    "b": [
+     14,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     10
+    ],
+    "b": [
+     22,
+     16
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     16
+    ],
+    "b": [
+     31,
+     15
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    22,
+    22,
+    "TRÍO CENTRAL",
+    "middle"
+   ]
+  ]
+ }
+}

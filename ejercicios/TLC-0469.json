@@ -1,0 +1,182 @@
+{
+ "id": "TLC-0469",
+ "bloque": "Técnica y duelos",
+ "titulo": "Tres zonas: ataca y defiende",
+ "formato": "1v1 + 2 apoyos",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "7 jug.",
+ "espacio": "36 × 12 m",
+ "duracion": "12 min",
+ "series": "6 rondas de 2 min; pausa 30 s. Rotan atacante, defensor y apoyos cada ronda.",
+ "objetivo": "Duelos 1v1 en ataque y en defensa con una combinación entre ambos. Cómo explicarlo: «regatea, combina y ahora defiendes». Errores típicos: bajar el ritmo en la combinación y defender de frente. Qué observar: cambio de mentalidad y orientación corporal.",
+ "montaje": "Campo de 36 × 12 m en 3 zonas de 12 × 12 m. Zona 1: atacante con balón y defensor. Zona 2: 2 apoyos comodines. Zona 3: atacante rival con balón. Los otros 2 esperan fuera.",
+ "juego": "El atacante supera al defensor, pasa a la zona 2 y combina con un apoyo (2 toques). Al llegar a la zona 3, defiende el 1v1 contra el atacante rival.",
+ "punto": "Superar al defensor = 1. Frenar o robar en zona 3 = 1.",
+ "consigna": "Cambia de ataque a defensa sin pausa.",
+ "variantes": {
+  "facil": "Apoyos pasivos y 1v1 en 8 m de largo.",
+  "dificil": "Apoyos a 1 toque y 1v1 con tope de 6 s."
+ },
+ "adaptacion": "Alevín: zonas de 10 × 10 m. Infantil: tal cual. Cadete: tope de 6 s por acción.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (PSV Eindhoven)",
+  "titulo_original": "ROGER SCHMIDT DUELOS 1X1",
+  "ref": "toplidercoach.com/roger-schmidtduelos-1x1/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas de las 3 zonas, reparto de 7 jugadores, series, puntuación y rotación (la fuente: 3 espacios, 1v1 ofensivo, combinación rápida de pases y 1v1 defensivo en el campo contrario, con rotaciones de roles).",
+ "diagrama": {
+  "field": [
+   36,
+   12
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 38.5,
+   "ymin": -2.5,
+   "ymax": 17
+  },
+  "tag": "36 × 12 m",
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     12
+    ],
+    "6 5"
+   ],
+   [
+    [
+     24,
+     0
+    ],
+    [
+     24,
+     12
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 16,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 6,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 15,
+    "f": -90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 15,
+    "f": -90,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     6
+    ],
+    "b": [
+     11,
+     3
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     11,
+     3
+    ],
+    "b": [
+     16,
+     3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     9
+    ],
+    "b": [
+     26,
+     6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    6,
+    -1.2,
+    "ZONA 1",
+    "middle"
+   ],
+   [
+    18,
+    -1.2,
+    "ZONA 2",
+    "middle"
+   ],
+   [
+    30,
+    -1.2,
+    "ZONA 3",
+    "middle"
+   ]
+  ]
+ }
+}

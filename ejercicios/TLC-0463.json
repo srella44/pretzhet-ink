@@ -1,0 +1,181 @@
+{
+ "id": "TLC-0463",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Partido y tercer hombre",
+ "formato": "6v6 + 1",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "13 jug. + 2 porteros",
+ "espacio": "40 × 26 m",
+ "duracion": "16 min",
+ "series": "4 partidos de 3 min; pausa 1 min. Rota el jugador neutral tras cada gol.",
+ "objetivo": "Combinar en espacio reducido: pasar al jugador alejado, que este deje de cara y activar al tercer hombre. Cómo explicarlo: «sin el neutral no hay tiro». Errores típicos: pase corto fácil, no dejar de cara, neutral parado. Qué observar: perfiles, apoyos y lectura de cuándo jugar largo.",
+ "montaje": "Campo de 40 × 26 m en dos mitades de 20 m, portería y portero en cada fondo. En cada mitad, 3 amarillos y 3 azules que no cambian de sector. Un neutral en la franja central de 6 m.",
+ "juego": "Para progresar hay que pasar a un compañero del otro sector. Este deja el balón de cara al neutral. Solo tras tocar el neutral se puede tirar a cualquiera de las dos porterías.",
+ "punto": "Gol tras el neutral = 1. Sin neutral, anulado.",
+ "consigna": "Busca al lejano, déjala de cara y activa al neutral.",
+ "variantes": {
+  "facil": "Neutral en 2 toques y 5v5 por sector.",
+  "dificil": "Neutral a 1 toque y sin fuera de juego en el sector."
+ },
+ "adaptacion": "Alevín: 4v4 en 30 × 20 m. Infantil: tal cual. Cadete: toque libre y 2 toques en ataque.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (FC Barcelona)",
+  "titulo_original": "XAVI HERNÁNDEZ PARTIDO TERCER HOMBRE",
+  "ref": "toplidercoach.com/xavi-hernandezpartido-tercer-hombre/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 3v3 en cada sector, franja del neutral, rotación y puntuación (la fuente: doble área en 2 partes con 6 jugadores por parte, jugador neutral en franja central y regla de no finalizar sin usarlo).",
+ "diagrama": {
+  "field": [
+   40,
+   26
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 43.5,
+   "ymin": -3.5,
+   "ymax": 29.5
+  },
+  "tag": "40 × 26 m",
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     26
+    ],
+    "6 5"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     17,
+     0,
+     23,
+     26
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 13,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 40,
+    "y": 13,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 19,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 13,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     19
+    ],
+    "b": [
+     31,
+     20
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     31,
+     20
+    ],
+    "b": [
+     20,
+     13
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     13
+    ],
+    "b": [
+     6,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

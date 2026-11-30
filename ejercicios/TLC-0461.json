@@ -1,0 +1,168 @@
+{
+ "id": "TLC-0461",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Salida 2 centrales y pérdida",
+ "formato": "3v3 + 2",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "8 jug. + portero",
+ "espacio": "44 × 28 m",
+ "duracion": "16 min",
+ "series": "6 rondas de 2 min; pausa 1 min. Cada 2 rondas cambian los centrales.",
+ "objetivo": "Salida de balón con 2 centrales contra 1 punta y reacción inmediata tras una pérdida cerca de la portería. Cómo explicarlo: «asegura o progresa, pero decide». Errores típicos: pase arriesgado y perfiles cerrados. Qué observar: lectura del riesgo, distancias entre centrales y cobertura.",
+ "montaje": "Campo de 44 × 28 m. Portería grande a la izquierda con portero y mini de 3 m a la derecha. 2 centrales, 1 pivote y 2 laterales amarillos contra 1 punta azul. Otros 2 azules esperan a 12 m.",
+ "juego": "Los centrales circulan con el portero y buscan progresar. Si no pueden, tiran a la mini. Con ese tiro o con pérdida, los 3 azules contraatacan a la portería grande.",
+ "punto": "Gol azul = 1. Despeje o robo amarillo con pase a un lateral = 1.",
+ "consigna": "Asegura, decide y corrige tu posición.",
+ "variantes": {
+  "facil": "El punta presiona solo al 70 % y los 2 azules salen a los 3 s.",
+  "dificil": "Los 2 azules salen al tiro y el punta cierra pase al pivote."
+ },
+ "adaptacion": "Alevín: 2 centrales + portero y sin contraataque. Infantil: tal cual. Cadete: 3v3 inmediato.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Chelsea)",
+  "titulo_original": "POCHETINO TRANSICIÓN LÍNEA DEFENSIVA",
+  "ref": "toplidercoach.com/pochetinotransicion-linea-defensiva/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, jugadores por equipo, mini de 3 m, series y puntuación (la fuente: salida con 2 centrales contra 1 punta, tiro a portería pequeña, pérdida real o provocada y transición defensiva con corrección de perfiles y distancias).",
+ "diagrama": {
+  "field": [
+   44,
+   28
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 46.5,
+   "ymin": -2.5,
+   "ymax": 30.5
+  },
+  "tag": "44 × 28 m",
+  "goals": [
+   [
+    44,
+    14,
+    "R"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 14,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 20,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 22,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     20
+    ],
+    "b": [
+     9,
+     8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     8
+    ],
+    "b": [
+     21,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     21,
+     14
+    ],
+    "b": [
+     44,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     33,
+     6
+    ],
+    "b": [
+     16,
+     6
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    22,
+    26.5,
+    "CONTRAATAQUE AZUL",
+    "middle"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "TLC-0487",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Rueda de pases con 2 balones",
+ "formato": "8 con 2 balones",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "8 jug.",
+ "espacio": "40 × 28 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min; pausa 1 min. Cada serie cambian los puestos.",
+ "objetivo": "Pases cortos y medios, perfiles de recepción y paredes con dos balones a la vez. Cómo explicarlo: «tu balón sale a la vez que el otro». Errores típicos: coincidir con el otro balón y recibir parado. Qué observar: concentración, coordinación y velocidad.",
+ "montaje": "Campo de 40 × 28 m con 4 muñecos o conos en el centro. 2 extremos con balón, uno en cada fondo. 2 interiores a 10 m, 2 exteriores en banda y 2 compañeros de pared a 8 m.",
+ "juego": "Los 2 balones salen a la vez. El extremo pasa al interior, que devuelve de primera al exterior; este da pared. Cada balón termina en el extremo contrario por carril distinto.",
+ "punto": "Rueda completa sin choque ni pérdida = 1. 6 seguidas = 3.",
+ "consigna": "Tu balón sale a la vez que el del compañero.",
+ "variantes": {
+  "facil": "Un solo balón y rueda lenta.",
+  "dificil": "Un toque en todos los pases y 3 balones."
+ },
+ "adaptacion": "Alevín: 1 balón y 6 jugadores. Infantil: tal cual. Cadete: 1 toque.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Spartak de Praga)",
+  "titulo_original": "BRIAN PRISKE RUEDA DE PASES",
+  "ref": "toplidercoach.com/brian-priskerueda-de-pases/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 8 jugadores, distancias, series y puntuación (la fuente: rueda simétrica con 2 balones que salen a la vez de los extremos, interior que devuelve de cara, pared con exterior y cruce de balones al extremo contrario).",
+ "diagrama": {
+  "field": [
+   40,
+   28
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 42.5,
+   "ymin": -2.5,
+   "ymax": 30.5
+  },
+  "tag": "40 × 28 m",
+  "cones": [
+   [
+    20,
+    11
+   ],
+   [
+    20,
+    17
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 14,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 38,
+    "y": 14,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 24,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 24,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     14
+    ],
+    "b": [
+     12,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     38,
+     14
+    ],
+    "b": [
+     28,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     14
+    ],
+    "b": [
+     14,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     28,
+     14
+    ],
+    "b": [
+     26,
+     24
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     4
+    ],
+    "b": [
+     22,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     26,
+     24
+    ],
+    "b": [
+     18,
+     24
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

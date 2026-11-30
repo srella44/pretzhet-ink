@@ -1,0 +1,167 @@
+{
+ "id": "TLC-0450",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Ataque por banda y repliegue",
+ "formato": "8 en 4-4-2",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. + portero",
+ "espacio": "44 × 28 m",
+ "duracion": "16 min",
+ "series": "6 secuencias por lado (12 en total); pausa 1 min a la mitad. Cambia el lado de inicio cada vez.",
+ "objetivo": "Automatizar la progresión por banda (lateral, interior y delantero) con centro y remate, y replegar enseguida por el centro. Cómo explicarlo: «centras y vuelves». Errores típicos: no desdoblar a tiempo, centro sin zona, repliegue lento. Qué observar: ocupar primer y segundo palo y reorganizar el 4-4-2.",
+ "montaje": "Medio campo de 44 × 28 m, portería a la derecha. 8 jugadores en 4-4-2 sin centrales: 2 laterales, 4 medios y 2 delanteros. Un lateral tiene el balón; los delanteros esperan en el área.",
+ "juego": "El lateral pasa al interior y desdobla por fuera. Recibe el pase en ruptura y centra. Rematan los 2 delanteros. Después, delanteros y medio que subió replegan al 4-4-2.",
+ "punto": "Gol = 2. Remate = 1. Repliegue en menos de 10 s = 1.",
+ "consigna": "Centra y vuelve rápido a tu sitio.",
+ "variantes": {
+  "facil": "Un defensor pasivo en cada banda y sin límite de tiempo de repliegue.",
+  "dificil": "Con 2 defensores activos en el área y repliegue en 8 s."
+ },
+ "adaptacion": "Alevín: 6 jugadores sin repliegue. Infantil: tal cual. Cadete: repliegue en 8 s.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Inter de Milán)",
+  "titulo_original": "SIMONE INZAGHI, ATAQUE EXTERIOR Y TRANSICIÓN",
+  "ref": "toplidercoach.com/simone-inzaghiataque-exterior-y-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 8 jugadores en lugar de 11, tiempo de repliegue, puntuación y series (la fuente: 1-4-4-2 sin centrales, combinación por banda con centro y remate, y repliegue inmediato de delanteros y del medio que ha subido, alternando lados).",
+ "diagrama": {
+  "field": [
+   44,
+   28
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 46.5,
+   "ymin": -2.5,
+   "ymax": 30.5
+  },
+  "tag": "44 × 28 m",
+  "porterias": [
+   {
+    "x": 44,
+    "y": 14,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 25,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 19,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     25
+    ],
+    "b": [
+     21,
+     20
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     25
+    ],
+    "b": [
+     36,
+     25
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     21,
+     20
+    ],
+    "b": [
+     36,
+     25
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     36,
+     25
+    ],
+    "b": [
+     38,
+     13
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    30,
+    1.5,
+    "REPLIEGUE",
+    "middle"
+   ]
+  ]
+ }
+}

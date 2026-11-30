@@ -1,0 +1,151 @@
+{
+ "id": "TLC-0471",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Finalizar rápido y 3v2",
+ "formato": "3v3 con retraso",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "6 jug. + 2 porteros",
+ "espacio": "44 × 24 m",
+ "duracion": "14 min",
+ "series": "6 rondas de 2 min; pausa 1 min. Se alternan los roles de forma continua.",
+ "objetivo": "Finalizar a máxima velocidad sin oposición y atacar en 3v2 temporal. Cómo explicarlo: «tira rápido y aprovecha el 3v2». Errores típicos: tiros sin fuerza, no atacar el espacio libre. Qué observar: velocidad de ejecución y lectura de la superioridad antes de que llegue el tercero.",
+ "montaje": "Campo de 44 × 24 m con portería y portero en cada fondo. 2 equipos de 3: el azul sirve 2 balones desde la banda. Un cono en la banda a 12 m marca el recorrido de retraso.",
+ "juego": "El amarillo recibe 2 balones seguidos y tira sin oposición. Con el segundo empieza un 3v2: el tercer azul llega tras rodear el cono. Al acabar, el azul ataca 3v2 a la otra portería.",
+ "punto": "Gol = 1 punto. Gol en 3v2 = 2.",
+ "consigna": "Tira ya y aprovecha el 3v2.",
+ "variantes": {
+  "facil": "Sin retraso: 3v3 y portero fijo.",
+  "dificil": "Retraso de 6 s y tope de 8 s para finalizar."
+ },
+ "adaptacion": "Alevín: 2 jugadores por equipo y 2v1. Infantil: tal cual. Cadete: retraso de 6 s.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Bayern Múnich)",
+  "titulo_original": "NAGELSMANN FINALIZACIÓN Y TRANSICIONES",
+  "ref": "toplidercoach.com/nagelsmannfinalizacion-y-transiciones/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 3v3, balones desde la banda, recorrido de retraso, series y puntuación (la fuente: 2 equipos de 3, finalización sin oposición con 2 balones y 3v2 porque un defensor llega con retraso tras una carrera; cambio de roles continuo).",
+ "diagrama": {
+  "field": [
+   44,
+   24
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 47.5,
+   "ymin": -3.5,
+   "ymax": 27.5
+  },
+  "tag": "44 × 24 m",
+  "cones": [
+   [
+    28,
+    27
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 12,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 44,
+    "y": 12,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 26,
+    "f": -90,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     24,
+     26
+    ],
+    "b": [
+     14,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     12
+    ],
+    "b": [
+     44,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     24,
+     26
+    ],
+    "b": [
+     34,
+     12
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

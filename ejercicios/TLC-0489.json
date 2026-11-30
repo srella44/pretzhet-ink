@@ -1,0 +1,141 @@
+{
+ "id": "TLC-0489",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Salida y extremos por dentro",
+ "formato": "9 + portero",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug. (incl. portero)",
+ "espacio": "50 × 32 m",
+ "duracion": "14 min",
+ "series": "5 series de 2 min; pausa 1 min. Cada serie cambian los puestos de delanteros y extremos.",
+ "objetivo": "Automatizar la salida y sincronizar el apoyo de los delanteros con la ruptura de los extremos. Cómo explicarlo: «ellos bajan y vosotros rompéis». Errores típicos: rupturas antes del pase y delanteros a la misma altura. Qué observar: tiempos de apoyo y ruptura.",
+ "montaje": "Medio campo de 50 × 32 m, sin oposición. Portero, 2 centrales, 2 laterales, 1 mediocentro, 2 delanteros y 2 extremos en su estructura. Empieza siempre el portero con balón.",
+ "juego": "El portero pasa al central derecho, que controla orientado. Un delantero baja a apoyar y el otro queda a media altura. Cuando el balón va al delantero, los 2 extremos rompen hacia dentro y reciben el pase.",
+ "punto": "Extremo que recibe en ruptura = 1. 6 ruedas seguidas = 3.",
+ "consigna": "Apoya, fija y rompe por dentro.",
+ "variantes": {
+  "facil": "Un solo delantero baja y 1 extremo rompe.",
+  "dificil": "Con 3 rivales pasivos en línea y 2 toques."
+ },
+ "adaptacion": "Alevín: 7 jugadores sin laterales. Infantil: tal cual. Cadete: con oposición pasiva.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Olympique de Marsella)",
+  "titulo_original": "DE ZERBI SALIDA DE BALÓN EXTREMOS DENTRO",
+  "ref": "toplidercoach.com/de-zerbisalida-de-balon-extremos-dentro/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, estructura de 10 jugadores, series y puntuación (la fuente: salida de balón sin oposición desde el portero, central que controla orientado, delanteros que apoyan y extremos que rompen hacia dentro para fijar a los centrales).",
+ "diagrama": {
+  "field": [
+   50,
+   32
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 52.5,
+   "ymin": -2.5,
+   "ymax": 34.5
+  },
+  "tag": "50 × 32 m",
+  "players": [
+   {
+    "r": "G",
+    "x": 3,
+    "y": 16,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 29,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 22,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     16
+    ],
+    "b": [
+     12,
+     22
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     33,
+     22
+    ],
+    "b": [
+     26,
+     22
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     12,
+     22
+    ],
+    "b": [
+     26,
+     22
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

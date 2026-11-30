@@ -1,0 +1,195 @@
+{
+ "id": "TLC-0452",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Combina, presiona y repliega",
+ "formato": "6 en 1-4-3-3",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "6 jug. + portero",
+ "espacio": "40 × 28 m",
+ "duracion": "14 min",
+ "series": "5 series de 2 min de trabajo; pausa 1 min. En cada serie cambian los puestos.",
+ "objetivo": "Esfuerzos de partido: combinar y finalizar, cambiar de puesto, presionar en grupo y replegar. Cómo explicarlo: «finaliza, presiona, repliega». Errores típicos: cambios de puesto descoordinados y presión de uno solo. Qué observar: velocidad de circulación y sincronía en la presión.",
+ "montaje": "Campo de 40 × 28 m con portería a la derecha. 6 jugadores: mediocentro, 2 interiores, 2 extremos y 1 delantero. Un disco amarillo a 8 m del área marca la presión. Línea de 5 conos.",
+ "juego": "Combinan de atrás a delante y tiran a puerta. Rotan los interiores y los extremos cambian de lado. Luego presionan juntos al disco, hacen 5 s de pausa y vuelven trotando a la línea de conos.",
+ "punto": "Gol = 1 punto. Presión con los 6 llegando juntos al disco = 1.",
+ "consigna": "Finaliza, presiona junto y vuelve ordenado.",
+ "variantes": {
+  "facil": "Presión al disco al trote y sin límite de tiempo.",
+  "dificil": "Cada serie, el repliegue en 8 s y 2 toques máximo."
+ },
+ "adaptacion": "Alevín: 4 jugadores sin esfuerzo de presión. Infantil: tal cual. Cadete: más ritmo.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (PSG)",
+  "titulo_original": "LUIS ENRIQUE FÍSICO TÉCNICO REPLIEGUE Y TRANSICIÓN",
+  "ref": "toplidercoach.com/luis-enriquefisico-tecnico-repliegue-y-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 6 jugadores, distancias, pausa de 5 s, series y puntuación (la fuente: combinación en 1-4-3-3 con finalización, cambios posicionales, presión grupal hacia un cono amarillo, pausa corta y repliegue colectivo).",
+ "diagrama": {
+  "field": [
+   40,
+   28
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 42.5,
+   "ymin": -2.5,
+   "ymax": 30.5
+  },
+  "tag": "40 × 28 m",
+  "porterias": [
+   {
+    "x": 40,
+    "y": 14,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    3,
+    3
+   ],
+   [
+    3,
+    9
+   ],
+   [
+    3,
+    15
+   ],
+   [
+    3,
+    21
+   ],
+   [
+    3,
+    26
+   ]
+  ],
+  "discs": [
+   [
+    31,
+    4
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 14,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 14,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     14
+    ],
+    "b": [
+     15,
+     7
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     15,
+     7
+    ],
+    "b": [
+     29,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     29,
+     14
+    ],
+    "b": [
+     40,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     29,
+     14
+    ],
+    "b": [
+     31,
+     6
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    31,
+    8,
+    "PRESIÓN",
+    "middle"
+   ],
+   [
+    8,
+    27,
+    "REPLIEGUE",
+    "start"
+   ]
+  ]
+ }
+}

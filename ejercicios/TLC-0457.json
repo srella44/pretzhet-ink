@@ -1,0 +1,190 @@
+{
+ "id": "TLC-0457",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Salida con medio libre y 3v2",
+ "formato": "5v4",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "9 jug. + portero",
+ "espacio": "48 × 28 m",
+ "duracion": "16 min",
+ "series": "6 rondas de 2 min; pausa 1 min. Cada 2 rondas, los equipos cambian de rol.",
+ "objetivo": "Buscar al mediocentro libre a la espalda de la presión, atacar en 3v2 y reaccionar tras pérdida o robo. Cómo explicarlo: «saca limpio y ataca rápido». Errores típicos: pase forzado a los pivotes, no perfilarse para progresar. Qué observar: lectura de la salida y decisión del medio libre.",
+ "montaje": "Campo de 48 × 28 m en 2 zonas (inicio 0–20 m y ataque). En inicio: 2 atacantes, 2 defensores, 1 mediocentro libre y una mini a la izquierda. En ataque: portería grande y 2 defensores más.",
+ "juego": "Se juega 2v2 y se busca al mediocentro libre. Al recibir, progresa y ataca en 3v2 con 2 compañeros. Si los defensores roban en inicio, tiran a la mini.",
+ "punto": "Gol en portería grande = 2. Gol en la mini = 1.",
+ "consigna": "Encuentra al libre, acelera y finaliza en 3v2.",
+ "variantes": {
+  "facil": "Sin presión en la zona de inicio.",
+  "dificil": "Los defensores del 2v2 pueden perseguir al libre 5 s."
+ },
+ "adaptacion": "Alevín: 2v2 + libre en zona pequeña sin 3v2. Infantil: tal cual. Cadete: 8 s de tope.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Selección de Francia)",
+  "titulo_original": "DESCHAMPS, PROGRESIÓN Y TRANSICIÓN",
+  "ref": "toplidercoach.com/deschamps-progresion-y-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, número de jugadores por zona, series, puntuación y mini en zona de inicio (la fuente: 2v2 + medio centro libre en campo propio, progresión con 3v2 a portería grande, 5v4 inicial y transición si se pierde o se recupera).",
+ "diagrama": {
+  "field": [
+   48,
+   28
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 50.5,
+   "ymin": -2.5,
+   "ymax": 30.5
+  },
+  "tag": "48 × 28 m",
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     28
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    14,
+    "L"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 48,
+    "y": 14,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 18,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     9
+    ],
+    "b": [
+     18,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     30,
+     5
+    ],
+    "b": [
+     38,
+     6
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     18,
+     14
+    ],
+    "b": [
+     30,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    10,
+    27,
+    "INICIO",
+    "middle"
+   ],
+   [
+    34,
+    27,
+    "ATAQUE",
+    "middle"
+   ]
+  ]
+ }
+}

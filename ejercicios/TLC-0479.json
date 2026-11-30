@@ -1,0 +1,159 @@
+{
+ "id": "TLC-0479",
+ "bloque": "Finalización",
+ "titulo": "Cargar el área al remate",
+ "formato": "7 + 2 relevos",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "9 jug. + portero",
+ "espacio": "44 × 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min; pausa 1 min. Cada serie cambian los puestos.",
+ "objetivo": "Combinar entre líneas, abrir a banda y llegar varios al remate. Cómo explicarlo: «cada llegada, un jugador más». Errores típicos: no atacar el primer palo y centro sin llegada. Qué observar: coordinación de apoyos y rupturas y ocupación del área.",
+ "montaje": "Medio campo de 44 × 30 m, portería a la derecha. En posiciones reales: 2 medios, 2 mediapuntas, 2 extremos y 1 delantero. 2 relevos esperan fuera. 10 balones en la zona de salida.",
+ "juego": "Los medios salen con una combinación con los mediapuntas. Se abre a banda para centrar o se juega con el delantero. Remata el delantero, los mediapuntas o llegan los medios desde atrás.",
+ "punto": "Gol = 2. Remate sin gol = 1. Cada jugador cuenta sus goles.",
+ "consigna": "Juega rápido y cargad el área.",
+ "variantes": {
+  "facil": "Sin defensores y con 3 balones guiados.",
+  "dificil": "Un defensor central y un lateral activos."
+ },
+ "adaptacion": "Alevín: 5 jugadores y centro raso. Infantil: tal cual. Cadete: con oposición pasiva.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Arsenal)",
+  "titulo_original": "ARTETA FINALIZACIÓN CARGAR ÁREA",
+  "ref": "toplidercoach.com/artetafinalizacion-cargar-area/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 7 jugadores en posición y 2 relevos, series y puntuación (la fuente: delantero, 2 mediapuntas, 2 mediocentros y 2 extremos con combinaciones, apertura a banda y llegada de varios al remate; reinicio manteniendo o rotando puestos).",
+ "diagrama": {
+  "field": [
+   44,
+   30
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 46.5,
+   "ymin": -2.5,
+   "ymax": 32.5
+  },
+  "tag": "44 × 30 m",
+  "porterias": [
+   {
+    "x": 44,
+    "y": 15,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     12
+    ],
+    "b": [
+     22,
+     9
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     22,
+     9
+    ],
+    "b": [
+     30,
+     3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     30,
+     3
+    ],
+    "b": [
+     38,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     12,
+     20
+    ],
+    "b": [
+     32,
+     21
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

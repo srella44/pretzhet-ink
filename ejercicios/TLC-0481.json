@@ -1,0 +1,138 @@
+{
+ "id": "TLC-0481",
+ "bloque": "Finalización",
+ "titulo": "Dejar de cara y rematar",
+ "formato": "3 + mini",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "3 jug. + portero",
+ "espacio": "36 × 24 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min con 4 acciones cada una; pausa 1 min. Rotan los 3 puestos.",
+ "objetivo": "Finalizar tras dejar de cara, tras diagonal interior y tras apoyo frontal, con muchas repeticiones. Cómo explicarlo: «controla y remata a la primera». Errores típicos: no dejar de cara, control largo y disparo sin mirar. Qué observar: rapidez entre acciones y calidad del remate.",
+ "montaje": "Campo de 36 × 24 m, portería a la derecha. 3 jugadores: mediapunta (con 10 balones), delantero y extremo derecho. Una mini de 2 m simula al medio, a 7 m del delantero.",
+ "juego": "1. Pase al delantero, que deja de cara a la mini. 2. Segundo balón: controla y remata. 3. El extremo entra en diagonal y remata. 4. Pared y remate frontal.",
+ "punto": "Gol = 1 por acción. Máximo 4 por serie.",
+ "consigna": "Deja de cara, controla y remata.",
+ "variantes": {
+  "facil": "Sin oposición y la mini abierta.",
+  "dificil": "Un defensor pasivo en el área y 2 toques máximo."
+ },
+ "adaptacion": "Alevín: solo 2 acciones y tiro desde 12 m. Infantil: tal cual. Cadete: máximo 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (PSG)",
+  "titulo_original": "LUIS ENRIQUE DEJAR DE CARA Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/luis-enriquedejar-de-cara-y-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 3 jugadores, distancias, series y puntuación (la fuente: mediapunta, delantero centro y extremo derecho; miniportería que simula al medio; 4 acciones de finalización continuas: dejar de cara, control y tiro, diagonal interior y apoyo frontal).",
+ "diagrama": {
+  "field": [
+   36,
+   24
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 38.5,
+   "ymin": -2.5,
+   "ymax": 26.5
+  },
+  "tag": "36 × 24 m",
+  "cones": [
+   [
+    16,
+    20
+   ],
+   [
+    16,
+    22.5
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 36,
+    "y": 12,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 3,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     12
+    ],
+    "b": [
+     22,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     22,
+     12
+    ],
+    "b": [
+     16,
+     21
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     3
+    ],
+    "b": [
+     30,
+     9
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    14,
+    21.5,
+    "MINI = MEDIO",
+    "end"
+   ]
+  ]
+ }
+}

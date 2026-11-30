@@ -1,0 +1,165 @@
+{
+ "id": "TLC-0483",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Combinación en 1-4-3-3",
+ "formato": "10 en 1-4-3-3",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug. + portero",
+ "espacio": "50 × 32 m",
+ "duracion": "15 min",
+ "series": "5 series de 2 min; pausa 1 min. Cada serie cambian las rutas de salida.",
+ "objetivo": "Progresar de forma organizada con tercer hombre, paredes y cambios de orientación, y llegar varios al remate. Cómo explicarlo: «sal con orden y llega con muchos». Errores típicos: circular lento y perder la estructura. Qué observar: apoyos, rupturas y perfiles.",
+ "montaje": "Medio campo de 50 × 32 m, portería a la derecha. 10 jugadores en 1-4-3-3: 4 defensas, 3 medios y 3 delanteros. Sin oposición. Empieza el defensa derecho con el balón.",
+ "juego": "El defensa pasa al mediocentro y este busca al delantero. El delantero deja el balón de cara al interior (tercer hombre), que abre al extremo. Llegan 3 jugadores al remate y terminan con gol.",
+ "punto": "Gol = 1. Gol con 3 jugadores en el área = 2.",
+ "consigna": "Circula rápido, mantén la estructura y llega al área.",
+ "variantes": {
+  "facil": "Sin oposición y sin límite de toques.",
+  "dificil": "Con 4 rivales pasivos en zona media y 2 toques máximo."
+ },
+ "adaptacion": "Alevín: 1-3-2 con 7 jugadores. Infantil: tal cual. Cadete: con 4 rivales pasivos.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Arsenal)",
+  "titulo_original": "ARTETA COMBINACIÓN 1-4-3-3",
+  "ref": "toplidercoach.com/artetacombinacion-1-4-3-3/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, 10 jugadores, rutas de salida, series y puntuación (la fuente: acciones combinativas posicionales en 1-4-3-3 sin oposición o con oposición pasiva, tercer hombre, paredes y cambios de orientación, finalización con llegada de varios jugadores).",
+ "diagrama": {
+  "field": [
+   50,
+   32
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 52.5,
+   "ymin": -2.5,
+   "ymax": 34.5
+  },
+  "tag": "50 × 32 m",
+  "porterias": [
+   {
+    "x": 50,
+    "y": 16,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 26,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 40,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 27,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7,
+     26
+    ],
+    "b": [
+     20,
+     16
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     16
+    ],
+    "b": [
+     40,
+     16
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     40,
+     16
+    ],
+    "b": [
+     22,
+     24
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     22,
+     24
+    ],
+    "b": [
+     36,
+     27
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

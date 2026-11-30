@@ -1,0 +1,177 @@
+{
+ "id": "TLC-0444",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "2v1 progresivo y repliegue",
+ "formato": "2v1 → 5v5",
+ "edad": "13–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug. + portero",
+ "espacio": "44 × 28 m",
+ "duracion": "16 min",
+ "series": "6 rondas de 2 min; pausa 1 min. Cada 2 rondas rotan atacantes y defensores.",
+ "objetivo": "Reconocer la superioridad y acelerar antes de que lleguen los apoyos; en defensa, replegar y temporizar. Cómo explicarlo: «tienes un momento de ventaja, úsalo». Errores típicos: atacar sin velocidad, defender cada uno por su lado. Qué observar: bascular, cerrar la línea de pase al delantero y comunicarse.",
+ "montaje": "Campo de 44 × 28 m, portería a la derecha y 2 franjas: central (0–18 m) y ofensiva. Central: 2 atacantes y 1 defensor. Ofensiva: delantero, 2 extremos y 1 central rival. 3 defensores esperan atrás.",
+ "juego": "Los 2 atacantes buscan conectar con el delantero. Al lograrlo, los extremos se suman y los 3 defensores salen a replegar. Se juega hasta tiro, gol o robo.",
+ "punto": "Gol = 1. Robo y cruce de la franja central con balón = 1.",
+ "consigna": "Acelera antes de que lleguen; repliega a tope.",
+ "variantes": {
+  "facil": "Los 3 defensores salen con solo 4 m de desventaja.",
+  "dificil": "Defensores salen a 10 m y tienes 10 s para finalizar."
+ },
+ "adaptacion": "Alevín: 2v1 y 3v2 sin franjas. Infantil: tal cual. Cadete: tope de 10 s.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Bayern Múnich)",
+  "titulo_original": "TUCHEL ATAQUE Y TRANSICIÓN",
+  "ref": "toplidercoach.com/tuchel-ataque-y-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, número de rivales por zona, desventaja de los defensores, rotaciones y puntuación (la fuente: 2v1 en zona central, conexión con delantero, extremos que se suman y defensores que repliegan con hándicap, finalización en portería grande).",
+ "diagrama": {
+  "field": [
+   44,
+   28
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 46.5,
+   "ymin": -2.5,
+   "ymax": 30.5
+  },
+  "tag": "44 × 28 m",
+  "lines": [
+   [
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     28
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 44,
+    "y": 14,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 3,
+    "y": 14,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     10
+    ],
+    "b": [
+     27,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     24,
+     4
+    ],
+    "b": [
+     36,
+     7
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     3,
+     14
+    ],
+    "b": [
+     20,
+     20
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    9,
+    26.8,
+    "CENTRAL",
+    "middle"
+   ],
+   [
+    31,
+    26.8,
+    "OFENSIVA",
+    "middle"
+   ]
+  ]
+ }
+}

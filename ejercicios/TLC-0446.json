@@ -1,0 +1,160 @@
+{
+ "id": "TLC-0446",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "5v5 y pase de ruptura",
+ "formato": "5v5",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug.",
+ "espacio": "40 × 24 m",
+ "duracion": "14 min",
+ "series": "4 partidos de 3 min; pausa 1 min. Cambia el equipo que empieza en cada partido.",
+ "objetivo": "Pase en profundidad y desmarque de ruptura en el momento justo; presión coordinada para evitar la ruptura. Cómo explicarlo: «espera, espera… ahora». Errores típicos: salir antes del pase y caer en fuera de juego, defensas que se descuelgan. Qué observar: timing del desmarque y control de la última línea.",
+ "montaje": "Campo de 40 × 24 m con una franja de ruptura de 6 m en cada fondo (conos). 2 equipos de 5. Hay fuera de juego solo en la franja. Empieza el amarillo con balón.",
+ "juego": "Se juega 5v5. Para puntuar, pase a un compañero que rompe la última línea y controla dentro de la franja rival. Si roban, atacan la franja contraria.",
+ "punto": "Control en la franja sin fuera de juego = 1 punto.",
+ "consigna": "Pasa en profundidad solo cuando el compañero arranca.",
+ "variantes": {
+  "facil": "Sin fuera de juego y franja de 8 m.",
+  "dificil": "Franja de 4 m y 2 toques máximo."
+ },
+ "adaptacion": "Alevín: 4v4 en 30 × 20 m. Infantil: tal cual. Cadete: franja de 4 m.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Everton)",
+  "titulo_original": "SEAN DYCHE, PARTIDO 5X5 SSG Y RUPTURA",
+  "ref": "toplidercoach.com/sean-dychepartido-5x5-ssg-y-ruptura/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): franjas de ruptura de 6 m, forma de puntuar, series y rotaciones (la fuente: 5v5 en espacio reducido, línea defensiva que marca el fuera de juego, pase en profundidad a quien rompe, el que roba pasa a atacar).",
+ "diagrama": {
+  "field": [
+   40,
+   24
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 42.5,
+   "ymin": -2.5,
+   "ymax": 26.5
+  },
+  "tag": "40 × 24 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     6,
+     24
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     34,
+     0,
+     40,
+     24
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 11,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 12,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15,
+     5
+    ],
+    "b": [
+     31,
+     4
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     11,
+     12
+    ],
+    "b": [
+     31,
+     4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    3,
+    12,
+    "ZONA",
+    "middle"
+   ],
+   [
+    37,
+    12,
+    "ZONA",
+    "middle"
+   ]
+  ]
+ }
+}

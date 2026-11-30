@@ -1,0 +1,137 @@
+{
+ "id": "TLC-0442",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Partido de 3 equipos",
+ "formato": "3v3v3",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug. (3 equipos de 3)",
+ "espacio": "28 × 24 m",
+ "duracion": "15 min",
+ "series": "5 partidos de 2 min; pausa 1 min. El portero cambia con cada gol recibido.",
+ "objetivo": "Atención y lectura constantes con tres amenazas a la vez. Cómo explicarlo: «solo defiendes tu portería, pero atacas dos». Errores típicos: mirar solo al balón, dejar la portería sin cubrir, atacar siempre al mismo rival. Qué observar: comunicación, cambios de foco y transición tras robo.",
+ "montaje": "Campo de 28 × 24 m con 3 porterías de 5 m (izquierda, derecha y abajo). 3 equipos de 3 (amarillo, azul, rojo): cada uno defiende una portería con 1 portero y 2 jugadores de campo.",
+ "juego": "Juegan los tres a la vez con 1 balón. Cada equipo defiende solo su portería y ataca cualquiera de las otras dos. Quien recibe gol cambia de portero y saca desde su portería.",
+ "punto": "Gol = 1 punto. Gana quien reciba menos goles.",
+ "consigna": "Mira dónde está el balón y ataca la portería libre.",
+ "variantes": {
+  "facil": "Sin portero fijo: portería de 3 m y 3v3v3 en campo de 32 × 28 m.",
+  "dificil": "Un segundo balón en juego o gol doble si llega tras robo."
+ },
+ "adaptacion": "Alevín: 28 × 24 m sin portero. Infantil: tal cual. Cadete: máximo 2 toques y 2 balones. Con 12 jugadores, equipos de 4 en 34 × 28 m.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Borussia Dortmund)",
+  "titulo_original": "EDIN TERZIC,PARTIDO 3 EQUIPOS",
+  "ref": "toplidercoach.com/edin-terzicpartido-3-equipos/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas del campo, equipos de 3 con portero rotativo (la fuente: 12 jugadores y 3 porteros), duración, series y puntuación (la fuente: 3 porterías, 3 equipos que defienden solo la suya y atacan cualquiera de las otras; 12 jugadores y 3 porteros).",
+ "diagrama": {
+  "field": [
+   28,
+   24
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 31,
+   "ymin": -3,
+   "ymax": 27
+  },
+  "tag": "28 × 24 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 12,
+    "lado": "L",
+    "ancho": 5,
+    "portero": true
+   },
+   {
+    "x": 28,
+    "y": 12,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   },
+   {
+    "x": 14,
+    "y": 24,
+    "lado": "B",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 6,
+    "y": 20,
+    "f": -90
+   },
+   {
+    "r": "B",
+    "x": 21,
+    "y": 20,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     12
+    ],
+    "b": [
+     14,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     4
+    ],
+    "b": [
+     28,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   }
+  ]
+ }
+}

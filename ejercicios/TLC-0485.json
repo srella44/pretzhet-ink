@@ -1,0 +1,166 @@
+{
+ "id": "TLC-0485",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Rueda de pases y ruptura",
+ "formato": "7 + línea de 3",
+ "edad": "13–15 años",
+ "nivel": "Medio",
+ "jugadores": "7 jug.",
+ "espacio": "44 × 26 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min; pausa 1 min. Cada serie cambia el perfil de inicio.",
+ "objetivo": "Pared corta, pase filtrado a la ruptura y combinación con apoyos exteriores. Cómo explicarlo: «pared, ruptura y apoyo». Errores típicos: salir antes del pase, receptor sin perfil. Qué observar: timing del desmarque, tercer hombre y velocidad de circulación.",
+ "montaje": "Campo de 44 × 26 m con 3 muñecos alineados a 8 m. Detrás, hueco de 10 m. 3 apoyos exteriores a la derecha y 3 jugadores en la salida (A1 con balón, A2 y A3).",
+ "juego": "A1 da pared con A2. A2 filtra por el hueco a A3, que rompe y enlaza con los 3 apoyos (descarga, apoyo, tercer hombre). Deja el balón en el inicio del otro perfil.",
+ "punto": "Rueda sin fallo = 1. 5 ruedas seguidas = 3 puntos.",
+ "consigna": "Pared, ruptura y combina por fuera.",
+ "variantes": {
+  "facil": "Hueco de 12 m y sin límite de toques.",
+  "dificil": "Solo 2 toques y a ritmo de partido."
+ },
+ "adaptacion": "Alevín: línea de 2 muñecos y sin apoyos exteriores. Infantil: tal cual. Cadete: 2 toques.",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (Selección de Alemania)",
+  "titulo_original": "NAGELSMANN RUEDA DE PASES CON RUPTURA",
+  "ref": "toplidercoach.com/nagelsmannrueda-de-pases-con-ruptura/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente toplidercoach (texto completo en fuentes/toplidercoach_entrenadores.json), original para 16+/18+; aquí adaptado a fútbol base (13–15 años). (propuesta): medidas, distancias entre muñecos, 7 jugadores, series y puntuación (la fuente: 3 muñecos como línea defensiva, espacio a la espalda, 3 apoyos exteriores en perfil derecho, combinación de tercer hombre y posibilidad de hacerlo por ambos perfiles).",
+ "diagrama": {
+  "field": [
+   44,
+   26
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 46.5,
+   "ymin": -2.5,
+   "ymax": 28.5
+  },
+  "tag": "44 × 26 m",
+  "cones": [
+   [
+    18,
+    5
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    21
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 39,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 22,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     6
+    ],
+    "b": [
+     8,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     8,
+     14
+    ],
+    "b": [
+     28,
+     17
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     21
+    ],
+    "b": [
+     28,
+     17
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     28,
+     17
+    ],
+    "b": [
+     34,
+     22
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    18,
+    1.2,
+    "MUÑECOS",
+    "middle"
+   ]
+  ]
+ }
+}
