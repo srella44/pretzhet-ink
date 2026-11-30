@@ -1,0 +1,142 @@
+{
+ "id": "PG-M01-010",
+ "bloque": "Calentamiento",
+ "titulo": "Cuadrado con cuerpo abierto",
+ "formato": "Rueda de 8",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–16 jug.",
+ "espacio": "12 × 12 m",
+ "duracion": "12 min",
+ "series": "3 rondas de 3 min, cambia el sentido en cada una; 45 s de pausa (propuesta).",
+ "objetivo": "Activar la calidad del primer toque: controlar hacia delante con la pierna alejada, el pie de apoyo orientado a la línea de pase y pase firme. Se mejora la recepción orientada, el perfil abierto y el ritmo de pase sin pausas.",
+ "montaje": "Cuadrado de 12 × 12 m con 8 jugadores en el borde: uno en cada esquina y uno en el centro de cada lado (a 6 m). Dos balones en esquinas opuestas.",
+ "juego": "Se pasa en sentido horario. El receptor controla hacia delante, en dirección a su siguiente pase, y pasa al jugador que sigue. Los dos balones circulan a la vez sin cruzarse.",
+ "punto": "El grupo suma 1 por vuelta completa de un balón sin errores. Meta: 12 vueltas en 3 min; un error resta 1 (propuesta).",
+ "consigna": "Controla hacia donde pasas.",
+ "variantes": {
+  "facil": "Un solo balón y pase a los lados del cuadrado (propuesta).",
+  "dificil": "Un toque y un defensor pasivo en el centro que corre a tocar un balón (fuente)."
+ },
+ "adaptacion": "En 8–9 años cuadrado de 10 m y dos toques; en 12–13 años cuadrado de 14 m y pases más largos (propuesta).",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Open-Body Passing Square",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 010"
+ },
+ "completado": "La fuente (en inglés) da cuadrado de 12 × 12 m con jugadores en el exterior, pase en sentido horario, primer toque hacia delante y pase al siguiente; variantes con sentido inverso, un toque y defensor pasivo. Reparto exacto de 8 jugadores, dos balones, puntuación y series son (propuesta). Diagrama dibujado de cero (el del PDF es genérico).",
+ "diagrama": {
+  "field": [
+   12,
+   12
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 14.5,
+   "ymin": -2.5,
+   "ymax": 14.5
+  },
+  "players": [
+   {
+    "r": "A",
+    "x": 0,
+    "y": 0,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 0,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 12,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 0,
+    "y": 12,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 0,
+    "y": 6,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     0,
+     0
+    ],
+    "b": [
+     6,
+     0
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     0
+    ],
+    "b": [
+     12,
+     0
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     0,
+     12
+    ],
+    "b": [
+     6,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   }
+  ],
+  "tag": "12 × 12 m"
+ },
+ "top": "",
+ "probado": false
+}

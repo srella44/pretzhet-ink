@@ -1,0 +1,168 @@
+{
+ "id": "IG-DT-Xui-gtuS",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "1v1 en banda y 3v2",
+ "formato": "1v1 → 3v2 + PT",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. + PT",
+ "espacio": "40 × 28 m",
+ "duracion": "14 min",
+ "series": "8 repeticiones por trío y se cambian roles; 1 min entre rondas (propuesta).",
+ "objetivo": "Ganar el 1v1 en zona abierta, reaccionar al instante tras perder o ganar el duelo y decidir bien en un 3v2 inmediato. Se trabaja la eficacia en el duelo, la rapidez de reacción y la lectura con superioridad.",
+ "montaje": "Campo de 40 × 28 m con portería y PT a la derecha. Banda de 8 m abajo para el duelo: 1 atacante y 1 defensor. 2 atacantes en el centro y 1 defensor en el área. Entrenador arriba con balones.",
+ "juego": "1v1 en la banda hasta llegar al cono final o perder el balón. Al acabar, el entrenador lanza otro balón al centro: los 3 atacantes entran a un 3v2 contra el defensor del duelo y el del área, y tiran en 10 s.",
+ "punto": "Gol 2 puntos; tiro a puerta 1; duelo ganado, 1 punto extra al atacante (propuesta).",
+ "consigna": "Gana el duelo y mira ya.",
+ "variantes": {
+  "facil": "El defensor del 1v1 defiende al 50 % (propuesta).",
+  "dificil": "Tiempo de 6 s para tirar y el defensor del 1v1 cuenta como defensa (propuesta)."
+ },
+ "adaptacion": "En 10–11 años banda de 10 m y 12 s; en 12–13 el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "Reel de Instagram (@coach_3h)",
+  "titulo_original": "1v1 en las bandas y transición 3v2",
+  "ref": "instagram.com/reel/DT-Xui-gtuS/"
+ },
+ "completado": "Desarrollado por IA a partir del título y de la descripción del reel (1v1 en zonas abiertas y transición inmediata de ataque y defensa en 3v2). Reparto de jugadores, medidas, entrada del entrenador, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   34,
+   15
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 36.5,
+   "ymin": -4,
+   "ymax": 19
+  },
+  "porterias": [
+   {
+    "x": 34,
+    "y": 7,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     10.5,
+     18,
+     15
+    ]
+   }
+  ],
+  "cones": [
+   [
+    18,
+    10.5
+   ],
+   [
+    18,
+    15
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 12.7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 12.7,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 21,
+    "y": 0.5,
+    "f": 90,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     12.7
+    ],
+    "b": [
+     17,
+     12.7
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 12,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     21,
+     0.5
+    ],
+    "b": [
+     24,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     8
+    ],
+    "b": [
+     25,
+     8
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 12,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    9,
+    16.5,
+    "BANDA DEL 1v1",
+    "middle"
+   ]
+  ],
+  "tag": "40 × 28 m (esquema)"
+ },
+ "top": "",
+ "probado": false
+}

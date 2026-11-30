@@ -1,0 +1,147 @@
+{
+ "id": "PG-M01-002",
+ "bloque": "Calentamiento",
+ "titulo": "Pasa y corre al cono libre",
+ "formato": "4 por cuadrado",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–20 jug.",
+ "espacio": "10 × 10 m",
+ "duracion": "12 min",
+ "series": "3 rondas de 3 min con 1 min de movilidad entre rondas (propuesta).",
+ "objetivo": "Activar el cuerpo y asegurar el pase raso: pase firme con el interior, recepción con el cuerpo abierto y movimiento inmediato al hueco. La movilidad articular de la vuelta (rodillas, caderas) sirve de calentamiento activo. Corrige: pase flojo, pararse tras pasar, control con el cuerpo cerrado.",
+ "montaje": "Cuadrados de 10 × 10 m, uno por cada 4 jugadores. Cinco conos: cuatro en las esquinas y uno en medio de un lado. Cuatro jugadores en cuatro conos; el quinto queda libre. Un balón.",
+ "juego": "El jugador con balón pasa al compañero de su derecha y corre al cono libre. El receptor controla abierto y pasa al siguiente. Cada vez queda libre otro cono. Tras 10 pases, 5 elevaciones de rodilla.",
+ "punto": "Pase y carrera limpios suman 1; meta 20 sin error; si falla, a 0 (propuesta).",
+ "consigna": "Pasa firme y ocupa el cono libre.",
+ "variantes": {
+  "facil": "Sin límite de toques y pase a la mano del compañero (propuesta).",
+  "dificil": "Un toque, cambio de dirección y primer toque abierto obligatorio (fuente)."
+ },
+ "adaptacion": "En 8–9 años cuadrado de 8 m y 5 pases seguidos; en 12–13 años 12 m y un toque (propuesta).",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Running, Mobility and Short Passing",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 002"
+ },
+ "completado": "La fuente (en inglés) da cuadrados de 10 × 10 m con cuatro jugadores, pase al siguiente y carrera al cono libre, movilidad articular al volver y variantes (un toque, cambio de dirección, primer toque abierto). La posición del quinto cono, el recuento hasta 20, las rondas y la adaptación por edades son (propuesta). Diagrama dibujado de cero (el del PDF es genérico).",
+ "diagrama": {
+  "field": [
+   10,
+   10
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 12.5,
+   "ymin": -2,
+   "ymax": 12.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    0,
+    10
+   ],
+   [
+    5,
+    10
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 0,
+    "y": 0,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 0,
+    "y": 10,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     0,
+     0
+    ],
+    "b": [
+     10,
+     0
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     0,
+     0
+    ],
+    "b": [
+     5,
+     10
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     0
+    ],
+    "b": [
+     10,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    5,
+    11.9,
+    "CONO LIBRE",
+    "middle"
+   ]
+  ],
+  "tag": "10 × 10 m"
+ },
+ "top": "",
+ "probado": false
+}

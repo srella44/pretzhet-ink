@@ -1,0 +1,202 @@
+{
+ "id": "IG-DVYhSweAjFx",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "3v3 central y salida por banda",
+ "formato": "3v3 + 2",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "30 × 40 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min; 1 min de pausa y rota el comodín (propuesta).",
+ "objetivo": "Reaccionar rápido al perder o ganar el balón, sacar el juego a un apoyo en el pasillo y atacar en vertical con superioridad. El equipo que pierde corre a cerrar y el que gana busca profundidad sin pausa.",
+ "montaje": "Campo de 30 × 40 m con cuadrado central de 14 × 14 m, pasillos de 8 m arriba y abajo y una minimeta a cada lado (rojos a la derecha). 3v3 en el cuadrado y un apoyo por pasillo.",
+ "juego": "Quien tiene el balón puede pasar a su apoyo y salir con sus 3 compañeros en ataque rápido por fuera hacia su minimeta. El rival tiene 6 s para replegar.",
+ "punto": "Gol en minimeta 1 punto; gol tras pasar por el apoyo en menos de 8 s, 2 (propuesta). Si roba el rival, cambia el ataque.",
+ "consigna": "Gana y sal en vertical.",
+ "variantes": {
+  "facil": "Pasillos de 10 m y apoyo que se mueve solo por su pasillo (propuesta).",
+  "dificil": "Solo un toque del apoyo y 4 s de repliegue (propuesta)."
+ },
+ "adaptacion": "En 10–11 años cuadrado de 12 × 12 m; en 12–13 el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "Reel de Instagram (@coach_3h)",
+  "titulo_original": "3v3 en cuadrado central y transición por banda",
+  "ref": "instagram.com/reel/DVYhSweAjFx/"
+ },
+ "completado": "Desarrollado por IA a partir del título y de la descripción del reel (reacciones de transición ofensiva y defensiva y ataques verticales desde un 3v3 central con juego por los pasillos). Medidas, minimetas, tiempos, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   18
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -3,
+   "ymax": 21
+  },
+  "goals": [
+   [
+    0,
+    9,
+    "L"
+   ],
+   [
+    40,
+    9,
+    "R"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     11,
+     3,
+     29,
+     15
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     3
+    ],
+    [
+     40,
+     3
+    ],
+    "4 5"
+   ],
+   [
+    [
+     0,
+     15
+    ],
+    [
+     40,
+     15
+    ],
+    "4 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "B",
+    "x": 13,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 21,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 27,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 1.2,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 16.8,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     13,
+     6
+    ],
+    "b": [
+     20,
+     1.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     1.2
+    ],
+    "b": [
+     32,
+     1.8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     27,
+     6
+    ],
+    "b": [
+     35,
+     6
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 12,
+    "s1": 6,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    6,
+    -1.2,
+    "PASILLO",
+    "middle"
+   ],
+   [
+    6,
+    19.2,
+    "PASILLO",
+    "middle"
+   ]
+  ],
+  "tag": "40 × 30 m (esquema)"
+ },
+ "top": "",
+ "probado": false
+}

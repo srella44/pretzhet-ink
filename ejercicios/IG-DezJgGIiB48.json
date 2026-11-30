@@ -1,0 +1,164 @@
+{
+ "id": "IG-DezJgGIiB48",
+ "bloque": "Superioridades",
+ "titulo": "3v2 desde el pasillo exterior",
+ "formato": "3v2 + PT",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "5 jug. + PT",
+ "espacio": "30 × 20 m",
+ "duracion": "12 min",
+ "series": "6 ataques por grupo y se cambia de papel; 2 vueltas (propuesta).",
+ "objetivo": "Atacar con superioridad empezando por el pasillo lateral: conducir para fijar, pasar al compañero libre y decidir entre tirar o seguir. Los defensores aprenden a vigilar al balón sin perder al desmarcado.",
+ "montaje": "Mitad de campo de 30 × 20 m con portería y PT a la derecha. Pasillo exterior de 5 m abajo, con conos. Tres atacantes abajo, uno con balón en el pasillo. Dos defensores ante el área.",
+ "juego": "El del balón conduce por el pasillo hasta la altura del área. Sus dos compañeros se abren por dentro. Pasa al que quede libre y los tres atacan 3v2 hasta tirar. Si el defensor roba, pasa al entrenador.",
+ "punto": "Gol 2 puntos; tiro a puerta 1; si el defensor roba, 1 punto para la defensa (propuesta).",
+ "consigna": "Fija al defensor y pasa al libre.",
+ "variantes": {
+  "facil": "Los defensores empiezan a 2 m de la línea del área y no pueden salir hasta el primer pase (propuesta).",
+  "dificil": "Un tercer defensor entra a los 4 s (3v3 de repente) (propuesta)."
+ },
+ "adaptacion": "En 10–11 años 25 × 18 m y portería de 5 m; en 12–13 el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "Reel de Instagram (@coach_3h)",
+  "titulo_original": "3v2 de superioridad desde el pasillo exterior",
+  "ref": "instagram.com/reel/DezJgGIiB48/"
+ },
+ "completado": "Desarrollado por IA a partir del título. Solo hay una descripción breve del reel (sin fotogramas): dos mitades de campo iguales, ataque 3v2 desde el carril lateral. Medidas, pasillo de 5 m, reglas, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   14
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 32.5,
+   "ymin": -3,
+   "ymax": 17
+  },
+  "porterias": [
+   {
+    "x": 30,
+    "y": 7,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     10,
+     30,
+     14
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     10
+    ],
+    [
+     30,
+     10
+    ],
+    "4 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 8.8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 9,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     12
+    ],
+    "b": [
+     15,
+     12
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 12,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     8.8
+    ],
+    "b": [
+     17,
+     7
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 12,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     15,
+     12
+    ],
+    "b": [
+     17,
+     7.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    10,
+    15.4,
+    "PASILLO EXTERIOR",
+    "middle"
+   ]
+  ],
+  "tag": "30 × 20 m (esquema)"
+ },
+ "top": "",
+ "probado": false
+}

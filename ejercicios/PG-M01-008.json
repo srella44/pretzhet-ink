@@ -1,0 +1,182 @@
+{
+ "id": "PG-M01-008",
+ "bloque": "Calentamiento",
+ "titulo": "Rombo de activación",
+ "formato": "Rombo de 4",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–16 jug.",
+ "espacio": "Rombo de 12 m",
+ "duracion": "12 min",
+ "series": "3 rondas de 3 min con una orden distinta cada vez; 45 s de pausa (propuesta).",
+ "objetivo": "Unir recepción, pase y movimiento inteligente tras el pase. Se trabaja la posición del cuerpo, el ángulo de pase y el desplazamiento inmediato: nadie se queda mirando. Corrige: pase sin mirar, control de espaldas, no moverse tras pasar.",
+ "montaje": "Rombo de 12 m con un cono en cada vértice. Cuatro jugadores por rombo, uno por cono, y un balón. Con más jugadores, varios rombos.",
+ "juego": "El balón circula en sentido horario. Ronda 1: tras pasar, corre al cono del receptor. Ronda 2: cambia de sitio con el de enfrente. Ronda 3: pase en diagonal y cambio de sentido a la orden.",
+ "punto": "Cada pase y cambio limpios suman 1. Meta: 15 en cada ronda; un fallo reinicia la cuenta (propuesta).",
+ "consigna": "Pasa, mira y ocupa el hueco.",
+ "variantes": {
+  "facil": "Pase a la mano o balón parado en la recepción (propuesta).",
+  "dificil": "Un toque, comodín central de apoyo y cambio de sentido sin avisar (fuente)."
+ },
+ "adaptacion": "En 8–9 años rombo de 9 m y dos toques; en 12–13 años rombo de 12 m y un toque (propuesta).",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Diamond Activation",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 008"
+ },
+ "completado": "La fuente (en inglés) da rombo de 12 m con un jugador en cada cono, balón circulando y seguir al balón o cambiar de posición según la orden; variantes con comodín central, un toque y sentido inverso. Las tres rondas, el pase diagonal, la puntuación y las series son (propuesta). Posible mismo ejercicio que WEB-2001 (allí solo hay título): comprobar si sobra uno. Diagrama dibujado de cero (el del PDF es genérico).",
+ "diagrama": {
+  "field": [
+   12,
+   12
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 14.5,
+   "ymin": -2.5,
+   "ymax": 14.5
+  },
+  "nofield": true,
+  "cones": [
+   [
+    6,
+    0
+   ],
+   [
+    12,
+    6
+   ],
+   [
+    6,
+    12
+   ],
+   [
+    0,
+    6
+   ]
+  ],
+  "lines": [
+   [
+    [
+     6,
+     0
+    ],
+    [
+     12,
+     6
+    ],
+    "4 4"
+   ],
+   [
+    [
+     12,
+     6
+    ],
+    [
+     6,
+     12
+    ],
+    "4 4"
+   ],
+   [
+    [
+     6,
+     12
+    ],
+    [
+     0,
+     6
+    ],
+    "4 4"
+   ],
+   [
+    [
+     0,
+     6
+    ],
+    [
+     6,
+     0
+    ],
+    "4 4"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 0,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 12,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 0,
+    "y": 6,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     0
+    ],
+    "b": [
+     12,
+     6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     0
+    ],
+    "b": [
+     12,
+     6
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     12,
+     6
+    ],
+    "b": [
+     6,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "tag": "Rombo de 12 m"
+ },
+ "top": "",
+ "probado": false
+}

@@ -1,0 +1,225 @@
+{
+ "id": "VID-ommblk44",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Tres zonas y cuadrado central",
+ "formato": "5v5 + 2 + 2 PT",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug. + 2 PT",
+ "espacio": "48 × 28 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; 1 min de pausa (propuesta).",
+ "objetivo": "Jugar a través de la zona central: pasar por ella antes de rematar, apoyarse en un comodín y atacar rápido tras recuperar. Se trabaja la progresión por zonas, el apoyo de los comodines y la organización de cada línea.",
+ "montaje": "Campo de 48 × 28 m en tres zonas de 16 m. PT en los fondos y dos minimetas laterales en la zona central. Rojos y azules (5 cada uno) y dos comodines blancos en el centro.",
+ "juego": "5v5 con los comodines siempre con quien tiene el balón. Hay que pasar por la zona central antes de tirar a portería grande. Máx. 3 jugadores por equipo en ella.",
+ "punto": "Gol 2 puntos; minimeta 1 punto; gol sin pasar por la zona central no vale (propuesta).",
+ "consigna": "Pasa por el centro antes de tirar.",
+ "variantes": {
+  "facil": "Sin límite de jugadores en la zona central (propuesta).",
+  "dificil": "Máximo 2 toques en la zona central y solo 1 comodín (propuesta)."
+ },
+ "adaptacion": "En 12–13 años 4v4 + 1 comodín y 40 × 25 m; en 14–15 el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "Reel de Instagram (autor sin identificar)",
+  "titulo_original": "Sin título (fotogramas)",
+  "ref": "Instagram · reel ommblk44"
+ },
+ "completado": "Solo hay 8 fotogramas del vídeo enviado por Sergio: campo con cuadrado central, 5 contra 5 más comodines y cuatro porterías (dos grandes con portero en los fondos y dos minimetas). Zonas de 16 m, las minimetas laterales, la regla de pasar por el centro, el límite de 3 jugadores, la puntuación y las series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   48,
+   22
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 51.5,
+   "ymin": -3,
+   "ymax": 25
+  },
+  "porterias": [
+   {
+    "x": 0,
+    "y": 11,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 48,
+    "y": 11,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     22
+    ],
+    "6 5"
+   ],
+   [
+    [
+     32,
+     0
+    ],
+    [
+     32,
+     22
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "B",
+    "x": 6,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 6,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 12,
+    "y": 11,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 42,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 42,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 24,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 24,
+    "y": 14.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     11
+    ],
+    "b": [
+     24,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     24,
+     10
+    ],
+    "b": [
+     20,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     5
+    ],
+    "b": [
+     29,
+     8
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 10,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    8,
+    -1.2,
+    "ZONA ROJA",
+    "middle"
+   ],
+   [
+    24,
+    -1.2,
+    "ZONA CENTRAL",
+    "middle"
+   ],
+   [
+    40,
+    -1.2,
+    "ZONA AZUL",
+    "middle"
+   ]
+  ],
+  "tag": "48 × 28 m (esquema)"
+ },
+ "top": "",
+ "probado": false
+}

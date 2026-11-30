@@ -1,0 +1,206 @@
+{
+ "id": "IG-DePFKUbCzfZ",
+ "bloque": "Rondos",
+ "titulo": "Rondo 6v3 y ataque",
+ "formato": "6v3 + 3",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug. + 2 PT",
+ "espacio": "44 × 30 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; 1 min de pausa (propuesta).",
+ "objetivo": "Mantener el balón bajo presión en un rondo y convertir 8 pases en un ataque rápido a portería. Quien pierde presiona de inmediato; quien recupera busca a los compañeros que descansan. Mucha intensidad y cambios de papel continuos.",
+ "montaje": "Campo de 44 × 30 m con PT en cada fondo y cuadrado central de 16 × 16 m. Seis rojos y tres azules dentro; otros tres azules esperan junto al fondo derecho.",
+ "juego": "Los 6 rojos hacen 8 pases seguidos y atacan la portería derecha contra los 3 azules del fondo. Si el azul roba, pasa a un compañero de fuera y gana el punto.",
+ "punto": "Gol 2 puntos; robo y pase fuera 1; 8 pases sin gol 1 (propuesta).",
+ "consigna": "Ocho pases y a portería ya.",
+ "variantes": {
+  "facil": "Cuadrado de 18 × 18 m y 6 pases (propuesta).",
+  "dificil": "2 toques y 4 pases tras el robo para marcar (propuesta)."
+ },
+ "adaptacion": "En 12–13 años 5v3 y cuadrado de 18 m; en 14–15 el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "Reel de Instagram (@coach_3h)",
+  "titulo_original": "Rondo 6v3 que termina a portería",
+  "ref": "instagram.com/reel/DePFKUbCzfZ/"
+ },
+ "completado": "La descripción del reel da 6v3 hasta completar 8 pases y atacar la portería; si los defensores recuperan pasan a los jugadores centrales y conectan con sus compañeros que descansan (1 punto); quien pierde presiona. «3 equipos de 6 + 2 PT» se adapta a 12 jugadores (2 equipos de 6) + 2 PT; medidas, dónde esperan los 3 azules, puntuación de gol y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   16
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -3,
+   "ymax": 19
+  },
+  "porterias": [
+   {
+    "x": 0,
+    "y": 8,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 40,
+    "y": 8,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     12.5,
+     2,
+     27.5,
+     14
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "B",
+    "x": 14.5,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 2.8,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 25.5,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 14.5,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 13.2,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 25.5,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14.5,
+     4
+    ],
+    "b": [
+     20,
+     2.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     2.8
+    ],
+    "b": [
+     25.5,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     25.5,
+     4
+    ],
+    "b": [
+     39,
+     6.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 6,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    20,
+    -1.2,
+    "RONDO 6v3 (ESQUEMA)",
+    "middle"
+   ],
+   [
+    33,
+    15.2,
+    "DESCANSAN",
+    "middle"
+   ]
+  ],
+  "tag": "44 × 30 m (esquema)"
+ },
+ "top": "",
+ "probado": false
+}

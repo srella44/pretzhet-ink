@@ -1,0 +1,183 @@
+{
+ "id": "TLC-0791",
+ "bloque": "Finalización",
+ "titulo": "Ruptura desde segunda línea",
+ "formato": "3+3 + PT",
+ "edad": "14–15 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug. + PT",
+ "espacio": "36 × 32 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min; 1 min de pausa y se rotan los roles del trío (propuesta).",
+ "objetivo": "Coordinar tiempos entre medio centro, delantero y extremo: pase en profundidad, descarga limpia, pase elevado al espacio y ruptura a la espalda de la línea defensiva. Mecanizar el movimiento del último tercio por ambos perfiles.",
+ "montaje": "Medio campo con portería y PT. Una línea de 8 muñecos o conos, a 10 m de la portería, hace de defensa. Dos tríos en los bordes del área, uno por perfil: medio centro, delantero y extremo.",
+ "juego": "El medio centro pasa al delantero, que descarga al extremo. El extremo controla y lanza un pase elevado al hueco entre dos muñecos. El medio centro rompe tras la línea y remata. Sale el trío del otro perfil.",
+ "punto": "Gol 2 puntos; remate a puerta 1; ruptura fuera de tiempo 0. Gana el perfil con más puntos (propuesta).",
+ "consigna": "Rompe cuando el delantero descarga.",
+ "variantes": {
+  "facil": "Pase final raso y sin límite de toques (propuesta).",
+  "dificil": "Un defensor activo corrige la ruptura y el delantero descarga a un toque (fuente)."
+ },
+ "adaptacion": "En 14 años pase final raso y 25 m de ancho; en 15 años pase picado (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (leeds united)",
+  "titulo_original": "BIELSA FINALIZACIÓN RUPTURA SEGUNDA LÍNEA",
+  "ref": "toplidercoach.com/bielsa-finalizacion-ruptura-segunda-linea/"
+ },
+ "completado": "Fuente 16+ adaptada a 14–15 años. La web da 2 tríos por perfil, secuencia medio centro–delantero–extremo–pase elevado–ruptura, muñecos como línea defensiva y alternancia de perfiles; distancias, hueco entre muñecos, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   32,
+   15
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 34.5,
+   "ymin": -3,
+   "ymax": 18
+  },
+  "porterias": [
+   {
+    "x": 32,
+    "y": 7.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    21,
+    1
+   ],
+   [
+    21,
+    2.85
+   ],
+   [
+    21,
+    4.7
+   ],
+   [
+    21,
+    6.55
+   ],
+   [
+    21,
+    8.4
+   ],
+   [
+    21,
+    10.25
+   ],
+   [
+    21,
+    12.1
+   ],
+   [
+    21,
+    13.95
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 11.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 13.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     11.5
+    ],
+    "b": [
+     13,
+     8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     13,
+     8
+    ],
+    "b": [
+     12,
+     13.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     12,
+     13.5
+    ],
+    "b": [
+     26,
+     9.3
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     4,
+     11.5
+    ],
+    "b": [
+     25,
+     9.3
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 12,
+    "s1": 6,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    21,
+    -1.2,
+    "MUÑECOS (LÍNEA DEFENSIVA)",
+    "middle"
+   ],
+   [
+    12,
+    2.5,
+    "EL OTRO TRÍO ESPERA AQUÍ",
+    "middle"
+   ]
+  ],
+  "tag": "36 × 32 m (esquema)"
+ },
+ "top": "",
+ "probado": false
+}

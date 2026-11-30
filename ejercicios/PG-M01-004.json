@@ -1,0 +1,223 @@
+{
+ "id": "PG-M01-004",
+ "bloque": "Calentamiento",
+ "titulo": "Escalera y conducción",
+ "formato": "Circuito",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–16 jug.",
+ "espacio": "30 × 12 m",
+ "duracion": "12 min",
+ "series": "4 vueltas por jugador, 20 s de pausa entre vueltas (propuesta).",
+ "objetivo": "Unir frecuencia de pasos con dominio del balón: pies rápidos en la escalera, equilibrio, conducción cerca del pie y aceleración tras el eslalon. Se premia la calidad del gesto antes que la velocidad. Corrige: pisar los listones, conducir lejos, frenar al final.",
+ "montaje": "Circuito de 30 × 12 m: escalera de 5 m, balón a 2 m, eslalon de 5 conos y puerta de meta de 2 conos. Dos filas, un circuito por fila.",
+ "juego": "El jugador pasa la escalera con pies rápidos, coge el balón, hace el eslalon con control y, al pasar la puerta de meta, acelera 5 m. Vuelve trotando y sale el siguiente.",
+ "punto": "Gana la fila con menos fallos: cada cono derribado o listón pisado suma 1. Se juegan 4 vueltas (propuesta).",
+ "consigna": "Pies rápidos y balón cerca.",
+ "variantes": {
+  "facil": "Escalera con un pie en cada hueco y eslalon más abierto (propuesta).",
+  "dificil": "Pierna débil, eslalon más cerrado y aceleración con cambio de dirección (fuente)."
+ },
+ "adaptacion": "En 8–9 años escalera de 4 m, 4 conos y sin puntuación por fallos; en 12–13 años el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Coordination into Ball Carrying",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 004"
+ },
+ "completado": "La fuente (en inglés) da circuito con escalera de agilidad y slalom, paso por la escalera, recogida del balón, conducción entre conos y aceleración final; variantes con pierna débil, slalom más cerrado y cambio de dirección. Medidas del circuito, puntuación por fallos, rotación y series son (propuesta). Posible mismo ejercicio que FB-099 (allí solo hay título): comprobar si sobra uno. Diagrama dibujado de cero (el del PDF es genérico).",
+ "diagrama": {
+  "field": [
+   30,
+   12
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -2.5,
+   "ymax": 14.5
+  },
+  "lines": [
+   [
+    [
+     1,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    "1 0"
+   ],
+   [
+    [
+     1,
+     8
+    ],
+    [
+     6,
+     8
+    ],
+    "1 0"
+   ],
+   [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     8
+    ],
+    "1 0"
+   ],
+   [
+    [
+     2.7,
+     4
+    ],
+    [
+     2.7,
+     8
+    ],
+    "1 0"
+   ],
+   [
+    [
+     4.4,
+     4
+    ],
+    [
+     4.4,
+     8
+    ],
+    "1 0"
+   ],
+   [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     8
+    ],
+    "1 0"
+   ]
+  ],
+  "cones": [
+   [
+    12,
+    3
+   ],
+   [
+    15,
+    9
+   ],
+   [
+    18,
+    3
+   ],
+   [
+    21,
+    9
+   ],
+   [
+    24,
+    3
+   ],
+   [
+    28,
+    3
+   ],
+   [
+    28,
+    9
+   ]
+  ],
+  "balls": [
+   [
+    9,
+    6
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": -1,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": -1.2,
+    "y": 10,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     -1,
+     6
+    ],
+    "b": [
+     7,
+     6
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     6
+    ],
+    "b": [
+     26,
+     6
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     6
+    ],
+    "b": [
+     31,
+     6
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 6,
+    "s1": 4,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    3.5,
+    2.3,
+    "ESCALERA",
+    "middle"
+   ],
+   [
+    26,
+    11.5,
+    "META",
+    "middle"
+   ]
+  ],
+  "tag": "30 × 12 m"
+ },
+ "top": "",
+ "probado": false
+}

@@ -1,0 +1,223 @@
+{
+ "id": "TLC-0785",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Salida por dos sectores",
+ "formato": "4v3 + 4v3",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "16 jug.",
+ "espacio": "40 × 40 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min; 1 min de pausa e intercambio de papeles (propuesta).",
+ "objetivo": "Mantener la posesión con superioridad en cada banda, respetar anchura y alturas y decidir cuándo atraer presión. El equipo sin balón trabaja el repliegue coordinado como acción de grupo.",
+ "montaje": "Campo de 40 × 40 m partido en dos sectores de 20 m. Ataque: 10 jug., 4 por sector y 2 esperando en la línea. Defensa: 6 jug., 3 por sector. En cada sector se juega 4v3.",
+ "juego": "Los atacantes pasan a 1–2 toques hasta completar 6 pases en su sector; los 3 defensores intentan tocarlo. Si no, corren en repliegue hasta el fondo.",
+ "punto": "6 pases = 1 punto. Si el balón se roba antes, 2 puntos para la defensa (propuesta).",
+ "consigna": "Ancho y alto; pasa rápido.",
+ "variantes": {
+  "facil": "Pasar a 3 toques y completar solo 5 pases (propuesta).",
+  "dificil": "Solo un toque, 8 pases, y tras el repliegue los defensores atacan a una minimeta (fuente)."
+ },
+ "adaptacion": "En 12–13 años 3 toques y 5 pases; en 14–15 el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (chelsea)",
+  "titulo_original": "TUCHEL, SALIDA DOS SECTORES",
+  "ref": "toplidercoach.com/tuchel-salida-dos-sectores/"
+ },
+ "completado": "Fuente 16+ adaptada a 12–15 años. La web da campo partido en dos franjas, central del medio y delantero centro fuera de la franja activa, 4×3 en cada sector, 1–2 toques, 6–8 pases y repliegue simulado como castigo; medidas, reparto de jugadores, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   16
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 38.5,
+   "ymin": -2.8,
+   "ymax": 18.8
+  },
+  "lines": [
+   [
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     16
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 2,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 2,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 14,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 13,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 6,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 11,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 8.5,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "C",
+    "x": 18,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 18,
+    "y": 12.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     2
+    ],
+    "b": [
+     14,
+     2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     2
+    ],
+    "b": [
+     14,
+     13
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     13
+    ],
+    "b": [
+     5,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    9,
+    -1.2,
+    "SECTOR 1 · 4v3",
+    "middle"
+   ],
+   [
+    27,
+    -1.2,
+    "SECTOR 2 · 4v3",
+    "middle"
+   ]
+  ],
+  "tag": "40 × 40 m (esquema)"
+ },
+ "top": "",
+ "probado": false
+}

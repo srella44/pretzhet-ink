@@ -1,0 +1,197 @@
+{
+ "id": "TLC-0795",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Rueda en Y con dos balones",
+ "formato": "Rueda de 5",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "5 jug.",
+ "espacio": "30 × 24 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; 30 s de pausa y se cambia el sentido de giro (propuesta).",
+ "objetivo": "Concentración, precisión de pase y sincronización: dos balones circulan a la vez y los jugadores no deben coincidir en el mismo espacio. Se cuida el perfil de recepción orientado y se empieza a ritmo medio, subiendo despacio.",
+ "montaje": "Cuatro conos forman una Y: base, centro y dos brazos a 10 m. Cinco jugadores: base, centro, un brazo cada uno y uno libre. Un balón en la base y otro en un brazo.",
+ "juego": "El balón de la base pasa al centro, de ahí a un brazo y vuelve a la base. El 2.º balón sale de un brazo, alternando cada vuelta. Tras pasar, cada uno ocupa el puesto al que pasó.",
+ "punto": "Cada vuelta limpia de los dos balones, 1 punto; balón que coincide o se cae, resta 1. Meta: 8 puntos (propuesta).",
+ "consigna": "Pasa y ocupa el hueco; no cruces.",
+ "variantes": {
+  "facil": "Un balón y 3 toques hasta que la secuencia salga (fuente).",
+  "dificil": "Dos balones a 1–2 toques, paredes en un brazo y giro invertido (fuente)."
+ },
+ "adaptacion": "En 12–13 años brazos de 8 m y 3 toques; en 14–15 el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (argentina national team)",
+  "titulo_original": "SCALONI RUEDA DE PASES «Y»",
+  "ref": "toplidercoach.com/rueda-de-pases-y-dos-balones2/"
+ },
+ "completado": "Fuente 16+ adaptada a 12–15 años. La web da estructura en Y, un balón desde la base y otro alterno desde los brazos, rotación a la posición indicada y prioridad a la fluidez; distancias, nº exacto de jugadores por posición, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   28,
+   16
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 30.5,
+   "ymin": -3.2,
+   "ymax": 19.2
+  },
+  "cones": [
+   [
+    14,
+    14
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    23,
+    2
+   ]
+  ],
+  "lines": [
+   [
+    [
+     14,
+     14
+    ],
+    [
+     14,
+     8
+    ],
+    "4 4"
+   ],
+   [
+    [
+     14,
+     8
+    ],
+    [
+     5,
+     2
+    ],
+    "4 4"
+   ],
+   [
+    [
+     14,
+     8
+    ],
+    [
+     23,
+     2
+    ],
+    "4 4"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 14,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 8,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 2,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 9,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     14
+    ],
+    "b": [
+     14,
+     8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     8
+    ],
+    "b": [
+     5,
+     2
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     23,
+     2
+    ],
+    "b": [
+     14,
+     8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    14,
+    17.6,
+    "BASE",
+    "middle"
+   ],
+   [
+    5,
+    -1.2,
+    "BRAZO IZQ.",
+    "middle"
+   ],
+   [
+    23,
+    -1.2,
+    "BRAZO DER.",
+    "middle"
+   ]
+  ],
+  "tag": "Y de 30 × 24 m"
+ },
+ "top": "",
+ "probado": false
+}

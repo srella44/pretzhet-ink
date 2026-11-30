@@ -1,0 +1,153 @@
+{
+ "id": "PG-M01-012",
+ "bloque": "Rondos",
+ "titulo": "Rondo 5v2 con presión suave",
+ "formato": "5v2",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "7 jug. por cuadrado",
+ "espacio": "12 × 12 m",
+ "duracion": "12 min",
+ "series": "4 rondas de 3 min; 30 s de pausa (propuesta).",
+ "objetivo": "Activar ángulos de apoyo y decisiones rápidas con presión suave: los defensores buscan el balón sin entrar con fuerza. Se enseña a mirar antes de recibir, crear líneas de pase claras y mover el balón con rapidez. Corrige: apoyos cerrados, pasar sin mirar, balón parado.",
+ "montaje": "Cuadrado de 12 × 12 m con conos en las esquinas. Cinco atacantes en el borde y dos defensores dentro. Un balón.",
+ "juego": "Los 5 atacantes se pasan el balón, máx. 2 toques. Los dos defensores presionan con intensidad media. Si roban o hay error claro, el culpable se cambia con un defensor.",
+ "punto": "Cada 5 pases seguidos, 1 punto al grupo. A 8 puntos se rota (propuesta).",
+ "consigna": "Mira antes de recibir y ábrete.",
+ "variantes": {
+  "facil": "3 toques y cuadrado de 14 × 14 m (propuesta).",
+  "dificil": "Un toque tras 5 pases y cuadrado de 10 × 10 m (fuente)."
+ },
+ "adaptacion": "En 8–9 años cuadrado de 14 m y 3 toques; en 12–13 años un toque a partir del 5.º pase (propuesta).",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Light 5v2 Rondo",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 012"
+ },
+ "completado": "La fuente (en inglés) da cuadrado de 12 × 12 m con cinco atacantes y dos defensores ligeros, mantener el balón con presión controlada y rotar defensores tras robo o error claro; variantes con dos toques y un toque tras 5 pases. Puntuación por 5 pases, número de toques base y series son (propuesta). Posible parecido con otros rondos 5v2 del banco. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   12,
+   12
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 14.5,
+   "ymin": -2.5,
+   "ymax": 14.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    0,
+    12
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 0,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 12,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 0,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 0,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 5,
+    "f": -45
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 8,
+    "f": 135
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     0
+    ],
+    "b": [
+     12,
+     4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     4
+    ],
+    "b": [
+     9,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     5,
+     5
+    ],
+    "b": [
+     3,
+     2
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "tag": "12 × 12 m"
+ },
+ "top": "",
+ "probado": false
+}

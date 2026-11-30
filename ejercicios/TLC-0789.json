@@ -1,0 +1,201 @@
+{
+ "id": "TLC-0789",
+ "bloque": "Finalización",
+ "titulo": "Rueda de pases con tiro",
+ "formato": "6 + 2 + PT",
+ "edad": "14–15 años",
+ "nivel": "Medio",
+ "jugadores": "9–10 jug.",
+ "espacio": "40 × 40 m",
+ "duracion": "15 min",
+ "series": "3 series de 4 min; 1 min de pausa y el portero y los asistentes rotan (propuesta).",
+ "objetivo": "Mantener calidad de pase en la rueda y rematar dos veces seguidas tras un esfuerzo corto. Se trabaja el perfil corporal en la recepción, la rapidez mental entre el primer y el segundo tiro y la salida en ventaja.",
+ "montaje": "Cuadrado de 40 × 40 m con portería a un lado. Dos filas de 3 en el centro, a 12 m. Dos asistentes con balones en las esquinas del lado de tiro. Un tramo de 3 aros y una pica cerca del área.",
+ "juego": "Las filas se pasan el balón. A la señal, un jugador sale, salta los aros y recibe un pase del asistente de su lado para tirar. Gira la pica, recibe un 2.º balón y tira otra vez. Vuelve a la fila.",
+ "punto": "Gol 1 punto; 2.º tiro en menos de 10 s, 1 más. Meta: 10 puntos (propuesta).",
+ "consigna": "Pase firme, tiro con la cabeza arriba.",
+ "variantes": {
+  "facil": "Sin aros y un solo tiro (propuesta).",
+  "dificil": "El segundo tiro con la pierna no dominante y un defensor con pica en el área (fuente)."
+ },
+ "adaptacion": "En 14 años 35 × 35 m y aros bajos; en 15 años el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern munich)",
+  "titulo_original": "TUCHEL RUEDA DE PASES TIRO",
+  "ref": "toplidercoach.com/finalizacion-balon-central-y-cuatro-esquinas/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 14–15 años. La web da rueda central de 2 filas de 3, jugadores con balón en las esquinas, trabajo físico corto, dos finalizaciones seguidas y giro de una pica; número de aros, distancias, señal, puntuación y series son (propuesta). Se usa un solo portero; la web habla de dos. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   34,
+   15
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 36.5,
+   "ymin": -3,
+   "ymax": 18
+  },
+  "porterias": [
+   {
+    "x": 34,
+    "y": 7.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "discs": [
+   [
+    17,
+    12
+   ],
+   [
+    19.5,
+    12
+   ],
+   [
+    22,
+    12
+   ]
+  ],
+  "cones": [
+   [
+    31,
+    5
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 3.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 11.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 7.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 11.5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 27,
+    "y": 13.5,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 27,
+    "y": 1.5,
+    "f": 180,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     11.5
+    ],
+    "b": [
+     14,
+     7.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     11.5
+    ],
+    "b": [
+     23.5,
+     12
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 12,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     27,
+     13.5
+    ],
+    "b": [
+     24.5,
+     11
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     24.5,
+     11
+    ],
+    "b": [
+     33,
+     8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 4,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    19.5,
+    14.3,
+    "AROS",
+    "middle"
+   ],
+   [
+    31,
+    7.2,
+    "PICA",
+    "middle"
+   ]
+  ],
+  "tag": "40 × 40 m (esquema)"
+ },
+ "top": "",
+ "probado": false
+}

@@ -1,0 +1,232 @@
+{
+ "id": "TLC-0783",
+ "bloque": "Técnica y duelos",
+ "titulo": "Cuatro pasillos 6v6",
+ "formato": "6v6 (4+2)",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min; 1 min de pausa y se cambian los equipos de lado (propuesta).",
+ "objetivo": "Filtrar el pase entre líneas al jugador libre a la espalda de la defensa rival y cerrar líneas de pase interiores antes de saltar a presionar. El receptor se perfila y juega a un toque; el compañero finaliza sin conducir de más.",
+ "montaje": "Campo de 40 × 30 m en 4 pasillos de 7,5 m. Cada equipo (6): 4 en línea, uno por pasillo, y 2 libres detrás de la línea rival. Dos minimetas en cada fondo.",
+ "juego": "La línea de 4 mueve el balón (máx. 2 toques) hasta filtrar un pase entre dos rivales al libre. Este lo toca a un toque al segundo, que tira a minimeta. Los 4 rivales cierran líneas sin salir de su pasillo.",
+ "punto": "Gol 1 punto; pase filtrado con buen control, 1 más (propuesta). Pérdida: cambian los roles.",
+ "consigna": "Cierra el pase antes de saltar.",
+ "variantes": {
+  "facil": "Línea de 4 a 3 toques y defensores sin poder salir del pasillo hasta que el balón cruce la línea (propuesta).",
+  "dificil": "La línea de 4 debe cambiar de orientación antes de filtrar y un defensor puede saltar a presionar (fuente)."
+ },
+ "adaptacion": "En 12–13 años campo de 35 × 28 m y 3 toques; en 14–15 el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (atletico madrid)",
+  "titulo_original": "SIMEONE CUATRO PASILLOS",
+  "ref": "toplidercoach.com/simeone-cuatro-pasillos/"
+ },
+ "completado": "Fuente 16+ adaptada a 12–15 años. La web da dos equipos 4+2, pase filtrado a la espalda de la línea rival, un toque del receptor y remate rápido en porterías pequeñas; medidas, nº de pasillos de 7,5 m, puntuación, series y ritmo de rotación son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   15
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 38.5,
+   "ymin": -2.8,
+   "ymax": 17.8
+  },
+  "lines": [
+   [
+    [
+     0,
+     3.75
+    ],
+    [
+     36,
+     3.75
+    ],
+    "3 5"
+   ],
+   [
+    [
+     0,
+     7.5
+    ],
+    [
+     36,
+     7.5
+    ],
+    "3 5"
+   ],
+   [
+    [
+     0,
+     11.25
+    ],
+    [
+     36,
+     11.25
+    ],
+    "3 5"
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    5,
+    "L"
+   ],
+   [
+    0,
+    10,
+    "L"
+   ],
+   [
+    36,
+    5,
+    "R"
+   ],
+   [
+    36,
+    10,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "B",
+    "x": 11,
+    "y": 1.9,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 11,
+    "y": 5.6,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 11,
+    "y": 9.4,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 11,
+    "y": 13.1,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 31,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 31,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 1.9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 5.6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 9.4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 13.1,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 4,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 11,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11,
+     13.1
+    ],
+    "b": [
+     30,
+     10.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     31,
+     10
+    ],
+    "b": [
+     31,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     31,
+     4
+    ],
+    "b": [
+     36,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 4,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    18,
+    -1.2,
+    "4 PASILLOS · ESQUEMA",
+    "middle"
+   ]
+  ],
+  "tag": "40 × 30 m (esquema)"
+ },
+ "top": "",
+ "probado": false
+}
