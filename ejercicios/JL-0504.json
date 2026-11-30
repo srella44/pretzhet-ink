@@ -1,0 +1,112 @@
+{
+ "id": "JL-0504",
+ "bloque": "Finalización",
+ "titulo": "1v1 + 1 a portería lateral",
+ "formato": "1v1 + 1",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "3 jug. + portero",
+ "espacio": "24 × 16 m",
+ "duracion": "8 min",
+ "series": "6 series de 1 min con 30 s de pausa; el comodín y el portero rotan cada 2 series (propuesta). Gana quien sume más puntos.",
+ "objetivo": "Desbordar y finalizar ante dos defensores (1v2) y portero: elegir entre regate, tiro o pase al espacio. Cómo explicarlo: «mira al portero y al comodín antes de decidir». Errores típicos: conducir sin cambio de ritmo, tirar de lejos. Qué observar: el cambio de dirección y la calidad del tiro (propuesta).",
+ "montaje": "Campo de 24 × 16 m con una portería de 5 m y portero en el lado derecho. Un amarillo con balón en la mitad izquierda, un rojo a 6 m de él y el comodín blanco, junto a la portería.",
+ "juego": "El amarillo ataca la portería contra el rojo, que defiende con ayuda del comodín (1v2). Si el rojo recupera, puede tirar a la misma portería. Cada 1 min cambia el comodín. Tras el tiro saca el portero.",
+ "punto": "Gol = 1; tras regate, 2.",
+ "consigna": "Mira y decide: regate o tiro.",
+ "variantes": {
+  "facil": "Comodín solo ayuda al cruce (no sale de su zona).",
+  "dificil": "Comodín libre y 5 s máximo para tirar."
+ },
+ "adaptacion": "Benjamín (8–9): 18 × 12 m. Alevín (10–11): 24 × 16 m. Infantil (12–13): 24 × 16 m con portería de 4 m.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 1:1+1 | entrada 504",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 114"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado): juego 1:1 + 1 comodín que va con el jugador que defiende (cada 1 min cambiar el comodín); se coloca en el campo una portería lateral en la que se puede finalizar. (propuesta): medidas, colocación, portero, rotación, puntuación, series, variantes, adaptación y edad. Parecido a JL-0463 (1v1 a una portería).",
+ "diagrama": {
+  "field": [
+   24,
+   16
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 29.5,
+   "ymin": -2.9,
+   "ymax": 18.9
+  },
+  "tag": "24 × 16 m · portería lateral 5 m",
+  "porterias": [
+   {
+    "x": 24,
+    "y": 8,
+    "lado": "R",
+    "ancho": 5
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 11,
+    "f": -30,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 14,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 18.5,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "G",
+    "x": 24.6,
+    "y": 8,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8.6,
+     10.6
+    ],
+    "b": [
+     20,
+     6.4
+    ],
+    "k": "cond",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     6.2
+    ],
+    "b": [
+     23.4,
+     7.4
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 4,
+    "s1": 4,
+    "n": 2
+   }
+  ]
+ }
+}

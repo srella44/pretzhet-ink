@@ -1,0 +1,161 @@
+{
+ "id": "JL-0485",
+ "bloque": "Finalización",
+ "titulo": "5v5 con zona de tiro",
+ "formato": "5v5",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug. + 2 porteros",
+ "espacio": "48 × 32 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 1 min 30 s de pausa; cada serie, rotación de porteros (propuesta). Gana quien sume más puntos.",
+ "objetivo": "Jugar y finalizar en zona de tiro obligatoria: orden en el juego colectivo, ocupación del espacio y tiro en el momento justo. Cómo explicarlo: «solo hay tiro desde la zona, así que llega a ella con ventaja». Errores típicos: salir de la zona, tirar desde fuera, no ocupar los pasillos. Qué observar: la distancia entre líneas y el tiro tras la 2.ª jugada (propuesta).",
+ "montaje": "Campo de 48 × 32 m con portería de 7 m y portero en cada fondo. Zona central marcada de 24 × 24 m: solo se juega y se tira desde dentro. 5 amarillos contra 5 rojos.",
+ "juego": "El balón que sale de la zona pasa al rival. Cada equipo ataca una portería y defiende la otra. Tras gol o parada saca el portero. Sin fuera de juego.",
+ "punto": "Gol = 1; tras 5 pases o más, 2.",
+ "consigna": "Llega a la zona y tira.",
+ "variantes": {
+  "facil": "Zona de 30 × 28 m y dos toques libres.",
+  "dificil": "Zona de 20 × 20 m y máximo 3 toques por jugador."
+ },
+ "adaptacion": "Infantil (12–13): zona de 20 × 22 m. Cadete (14–15): zona de 24 × 24 m. Con 8 jugadores: 4v4 en zona de 20 × 20 m.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 5:5 | entrada 485",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 110"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado): juego 5:5 con una zona central marcada desde cuyo interior hay que finalizar, sin permitirse el juego fuera de la zona. (propuesta): medidas, porterías con portero, saques, puntuación, series, variantes, adaptación y edad. Puede ser variante de JL-0462 (2v2) con más jugadores. El gráfico del PDF no se ha consultado. En el diagrama se dibujan solo 3 jugadores por equipo para que se vea bien.",
+ "diagrama": {
+  "field": [
+   48,
+   32
+  ],
+  "extent": {
+   "xmin": -3.2,
+   "xmax": 51.2,
+   "ymin": -2.9,
+   "ymax": 34.9
+  },
+  "tag": "48 × 32 m · zona 24 × 24 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     12,
+     4,
+     36,
+     28
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 16,
+    "lado": "L",
+    "ancho": 7
+   },
+   {
+    "x": 48,
+    "y": 16,
+    "lado": "R",
+    "ancho": 7
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 15,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 29,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 29,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 34,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "G",
+    "x": 0.4,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "G",
+    "x": 47.6,
+    "y": 16,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15.6,
+     9.4
+    ],
+    "b": [
+     21.4,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     22.8,
+     16
+    ],
+    "b": [
+     47.4,
+     15
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.6,
+    "s0": 10,
+    "s1": 4,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    24,
+    3,
+    "ZONA DE TIRO",
+    "middle"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "id": "IG-DgAZXH0sSG6",
+ "bloque": "Finalización",
+ "titulo": "2v1, 2v2 y 3v2 seguidos",
+ "formato": "2v1 → 2v2 → 3v2",
+ "edad": "10–11 años",
+ "nivel": "Medio",
+ "jugadores": "5 jug. + 2 porteros",
+ "espacio": "40 × 25 m",
+ "duracion": "14 min",
+ "series": "6 rondas de 1 min con 40 s de pausa; en cada ronda se cambia el puesto de salida (propuesta). Gana quien sume más puntos.",
+ "objetivo": "Fijar al defensor con un 2v1, reconocer quién defiende la vuelta y decidir rápido en tres fases seguidas sin que el balón pare. Cómo explicarlo: «tras tu tiro ya estás defendiendo». Errores típicos: quedarse mirando el tiro, no ocupar la línea de pase, atacar sin ancho. Qué observar: quién cierra primero tras perder o tirar y la velocidad de la entrada del siguiente jugador (propuesta).",
+ "montaje": "Campo de 40 × 25 m con portería de 6 m y portero en cada fondo. Dos amarillos con balón frente a un rojo. El 2.º rojo, con balón, espera fuera abajo; el blanco, arriba.",
+ "juego": "1) Amarillos atacan 2v1 y tiran. 2) Entra el 2.º rojo con balón: 2v2 de los rojos hacia el fondo contrario. 3) Al acabar, entra el blanco con balón y se une a los amarillos: 3v2 final.",
+ "punto": "Gol = 1 punto; en el 3v2 final, 2 (propuesta).",
+ "consigna": "Tras tirar, vuelve a defender.",
+ "variantes": {
+  "facil": "El 2.º rojo y el blanco entran con 2 s de retraso (más tiempo para colocarse).",
+  "dificil": "Cada fase dura máximo 6 s y la entrada del siguiente jugador es inmediata."
+ },
+ "adaptacion": "Alevín (10–11): 36 × 22 m y porterías de 5 m. Con 4 jugadores: 2v1 y 2v2 sin la tercera fase.",
+ "fuente": {
+  "autor": "@tareasfutbolbase (Instagram)",
+  "titulo_original": "De fijar en pareja a defender la vuelta",
+  "ref": "https://www.instagram.com/tareasfutbolbase/reel/DgAZXH0sSG6/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (descripción pública del autor @tareasfutbolbase): dos atacan a uno; tras el tiro entra otro defensor con balón y ambos atacan en sentido contrario en igualdad; la entrada de un quinto jugador abre el último ataque en 3 contra 2; observación: reconocer quién defiende la vuelta antes de que salga la nueva pelota. (propuesta): medidas, colocación, tiempos, puntuación, rotaciones, series, variantes y adaptación.",
+ "diagrama": {
+  "field": [
+   40,
+   25
+  ],
+  "extent": {
+   "xmin": -3.2,
+   "xmax": 43.2,
+   "ymin": -2.9,
+   "ymax": 27.9
+  },
+  "porterias": [
+   {
+    "x": 0,
+    "y": 12.5,
+    "lado": "L",
+    "ancho": 6
+   },
+   {
+    "x": 40,
+    "y": 12.5,
+    "lado": "R",
+    "ancho": 6
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 27,
+    "y": 27.2,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 9,
+    "y": -1.8,
+    "f": 90
+   },
+   {
+    "r": "G",
+    "x": 40.6,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "G",
+    "x": -0.6,
+    "y": 12.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12.6,
+     7.4
+    ],
+    "b": [
+     16,
+     17.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     18.6
+    ],
+    "b": [
+     39.4,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.45,
+    "s0": 12,
+    "s1": 4,
+    "n": 2
+   },
+   {
+    "a": [
+     27,
+     26.2
+    ],
+    "b": [
+     24,
+     15
+    ],
+    "k": "run",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 12,
+    "s1": 8,
+    "n": 3
+   }
+  ]
+ }
+}

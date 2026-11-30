@@ -1,0 +1,153 @@
+{
+ "id": "JL-0508",
+ "bloque": "Finalización",
+ "titulo": "3v3 + 1 comodín defensor",
+ "formato": "3v3 + 1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "7 jug.",
+ "espacio": "40 × 24 m",
+ "duracion": "10 min",
+ "series": "5 series de 1 min con 30 s de pausa; en cada serie el comodín es otro jugador (propuesta). Gana quien sume más puntos.",
+ "objetivo": "Atacar en inferioridad (3v4) y tirar desde la zona central con ángulo, con solo 1 min de juego por serie. Cómo explicarlo: «llega a la zona rápido y decide antes de que cierren». Errores típicos: pisar fuera de la zona, atacar sin ancho. Qué observar: la velocidad de la circulación y el tiro (propuesta).",
+ "montaje": "Campo de 40 × 24 m con miniportería de 3 m (sin portero) en cada fondo y zona central marcada de 16 × 18 m. 3 amarillos contra 3 rojos y 1 comodín blanco con el que defiende.",
+ "juego": "Solo se juega y se tira desde dentro de la zona. El comodín juega con el equipo sin balón (4 contra 3). Cada 1 min cambia el comodín. Tras gol o salida, saca el equipo contrario.",
+ "punto": "Gol = 1; sin tocar el comodín, 2.",
+ "consigna": "Llega a la zona y tira.",
+ "variantes": {
+  "facil": "Comodín defensor a 1 toque y zona de 20 × 20 m.",
+  "dificil": "Zona de 12 × 14 m y máximo 3 toques por jugador."
+ },
+ "adaptacion": "Infantil (12–13): zona de 14 × 16 m. Cadete (14–15): zona de 16 × 18 m. Con 5 jugadores: 2v2 + 1.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 3:3 + 1 | entrada 508",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 114"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado): juego 3:3 + 1 comodín que va con el equipo que defiende (cada 1 min cambiar el comodín); zona central marcada desde cuyo interior hay que finalizar. (propuesta): medidas, miniporterías sin portero, reglas de toques, puntuación, series, variantes, adaptación y edad.",
+ "diagrama": {
+  "field": [
+   40,
+   24
+  ],
+  "extent": {
+   "xmin": -3.6,
+   "xmax": 43.6,
+   "ymin": -2.9,
+   "ymax": 26.9
+  },
+  "tag": "40 × 24 m · zona 16 × 18 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     12,
+     3,
+     28,
+     21
+    ]
+   }
+  ],
+  "goals": [
+   [
+    0,
+    12,
+    "L"
+   ],
+   [
+    40,
+    12,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 25,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 29,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 22.5,
+    "y": 12,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12.6,
+     7.4
+    ],
+    "b": [
+     16.6,
+     11.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     17.6,
+     12.6
+    ],
+    "b": [
+     39,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.6,
+    "s0": 10,
+    "s1": 4,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    20,
+    2.2,
+    "ZONA",
+    "middle"
+   ]
+  ]
+ }
+}

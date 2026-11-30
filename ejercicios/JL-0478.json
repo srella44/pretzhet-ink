@@ -1,0 +1,143 @@
+{
+ "id": "JL-0478",
+ "bloque": "Finalización",
+ "titulo": "3v3 a portería central",
+ "formato": "3v3 + 1 portero",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug. + portero",
+ "espacio": "30 × 22 m",
+ "duracion": "10 min",
+ "series": "4 series de 2 min con 1 min de pausa; cambia el portero cada serie (propuesta). Gana quien sume más puntos.",
+ "objetivo": "Crear superioridad en el entorno de la portería y tirar con ángulo, atacando por delante y por detrás. Cómo explicarlo: «cambia de lado de la portería para sorprender». Errores típicos: amontonarse en un lado, no mirar el portero. Qué observar: el cambio de lado y el pase atrás para el tiro (propuesta).",
+ "montaje": "Campo de 30 × 22 m con una portería de 7 m (2 conos) en el centro, abierta por los dos lados, y portero neutral. 3 amarillos contra 3 rojos, cada equipo a un lado.",
+ "juego": "Los dos equipos atacan la misma portería. Hay que tirar antes del 4.º pase o se cede el balón. Si el portero atrapa, saca a mano al equipo que no ha tirado. Tras gol, saca quien lo encaja.",
+ "punto": "Gol = 1; tras cambiar de lado de portería, 2.",
+ "consigna": "Cambia de lado y tira.",
+ "variantes": {
+  "facil": "Límite de 6 pases y portería de 8 m.",
+  "dificil": "Límite de 3 pases; solo vale el gol de la 2.ª jugada."
+ },
+ "adaptacion": "Infantil (12–13): 28 × 20 m. Cadete (14–15): 30 × 22 m. Con 4 jugadores: 2v2.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos para el entrenamiento de la técnica",
+  "titulo_original": "Juego técnico 3:3 | entrada 478",
+  "ref": "1.380 juegos para el entrenamiento de la técnica · pág. 109"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente (texto cortado): juego 3:3; cada equipo ataca y defiende una portería neutral (ver gráfico); el equipo con balón tiene que tirar antes del 4.º pase. (propuesta): medidas, portero neutral, saques, puntuación, series, variantes, adaptación y edad. Parecido a JL-0470 y JL-0471.",
+ "diagrama": {
+  "field": [
+   30,
+   22
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -2.9,
+   "ymax": 24.9
+  },
+  "tag": "30 × 22 m · portería central 7 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     14.8,
+     7.5,
+     15.2,
+     14.5
+    ]
+   }
+  ],
+  "cones": [
+   [
+    15,
+    7.5
+   ],
+   [
+    15,
+    14.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "G",
+    "x": 15,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 19,
+    "y": 11,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6.6,
+     6.4
+    ],
+    "b": [
+     10.4,
+     10.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "nt": 0.5,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     11.6,
+     11.4
+    ],
+    "b": [
+     14.2,
+     12.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "nt": 0.5,
+    "s0": 8,
+    "s1": 4,
+    "n": 2
+   }
+  ]
+ }
+}
