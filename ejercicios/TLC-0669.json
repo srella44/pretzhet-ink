@@ -1,0 +1,242 @@
+{
+ "id": "TLC-0669",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pirámide físico-técnica",
+ "formato": "3 fases en 4 equipos",
+ "edad": "13–16 años",
+ "nivel": "Alto",
+ "jugadores": "16 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "16 min",
+ "series": "4 rondas de 4 min, rotando de fase (propuesta).",
+ "objetivo": "Alternar un trabajo técnico en posta, carreras de 10-20-30 m y un partido corto, sin parar entre fases.",
+ "montaje": "Zona de 40 × 30 m con 4 equipos de 4. Un equipo hace postas (cuadrado de conos con pases), otro hace las carreras, dos juegan un 4v4 con 2 miniporterías.",
+ "juego": "Fase 1: posta de 25 s con pases y movimientos. Fase 2: tres carreras de 10, 20 y 30 m. Fase 3: 4v4 de 90 s. Al sonar el silbato, todos pasan a la fase siguiente.",
+ "punto": "Posta sin fallo, 1; carrera en tiempo, 1; gol, 2. Gana el equipo con más puntos.",
+ "consigna": "Intensidad y buena técnica en cada fase.",
+ "variantes": {
+  "facil": "Carreras de 10-20 m y partido de 1 min (propuesta).",
+  "dificil": "30 m, partido de 2 min y 2 toques (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 13–16 años (propuesta). En 12–13 años, carreras de 10-15 m, 3 equipos de 4 y partido de 1 min (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (hoffenheim)",
+  "titulo_original": "PELLEGRINO MATARAZZO FÍSICO TÉCNICO EN PIRÁMIDE",
+  "ref": "toplidercoach.com/fisico-tecnico-en-piramide/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da tres fases: trabajo en postas de 20–30 s, carreras de 10-20-30 m y un partido corto de 1 a 1,5 min, en un espacio de unos 40 × 30 m con 2 a 4 equipos de 4; medidas, puntuación, series y reparto de jugadores no indicados son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   62.4,
+   20.0
+  ],
+  "tag": "posta + carrera + partido",
+  "extent": {
+   "xmin": -3.9000000000000004,
+   "xmax": 66.3,
+   "ymin": -2.0,
+   "ymax": 22.0
+  },
+  "cones": [
+   [
+    1.3,
+    2.0
+   ],
+   [
+    11.7,
+    2.0
+   ],
+   [
+    1.3,
+    18.0
+   ],
+   [
+    11.7,
+    18.0
+   ]
+  ],
+  "lines": [
+   [
+    [
+     23.4,
+     0.0
+    ],
+    [
+     23.4,
+     20.0
+    ],
+    "6 5"
+   ],
+   [
+    [
+     33.8,
+     0.0
+    ],
+    [
+     33.8,
+     20.0
+    ],
+    "6 5"
+   ],
+   [
+    [
+     44.2,
+     0.0
+    ],
+    [
+     44.2,
+     20.0
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    62.4,
+    6.0,
+    "R"
+   ],
+   [
+    62.4,
+    14.0,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3.9,
+    "y": 5.0,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10.4,
+    "y": 5.0,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3.9,
+    "y": 14.0,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10.4,
+    "y": 14.0,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 52.0,
+    "y": 6.0,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 52.0,
+    "y": 14.0,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 57.2,
+    "y": 8.0,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 57.2,
+    "y": 12.0,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3.9,
+     5.0
+    ],
+    "b": [
+     10.4,
+     5.0
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     10.4,
+     14.0
+    ],
+    "b": [
+     3.9,
+     14.0
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     15.6,
+     10.0
+    ],
+    "b": [
+     44.2,
+     10.0
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 4,
+    "s1": 4,
+    "n": 2
+   },
+   {
+    "a": [
+     52.0,
+     6.0
+    ],
+    "b": [
+     59.8,
+     9.0
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    6.5,
+    0.5,
+    "POSTA",
+    "middle"
+   ],
+   [
+    33.8,
+    0.5,
+    "CARRERA 10-20-30",
+    "middle"
+   ],
+   [
+    53.3,
+    0.5,
+    "4v4",
+    "middle"
+   ]
+  ]
+ }
+}

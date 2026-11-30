@@ -1,0 +1,229 @@
+{
+ "id": "TLC-0644",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Rueda de pases competitiva",
+ "formato": "2 circuitos",
+ "edad": "13–16 años",
+ "nivel": "Medio",
+ "jugadores": "14 jug.",
+ "espacio": "50 × 20 m",
+ "duracion": "12 min",
+ "series": "5 carreras de 90 s; los equipos cambian de circuito (propuesta).",
+ "objetivo": "Hacer una secuencia de pases rápida y limpia bajo presión de tiempo, acabando con un pase de precisión a portería.",
+ "montaje": "Dos circuitos paralelos de 50 m, con 4 jugadores en sus puestos y una miniportería al final. Dos equipos de 7.",
+ "juego": "A la señal, los dos equipos hacen la misma secuencia de pases y desmarques hasta el último, que da un pase de precisión a la miniportería. Gana quien termine antes. Rotan los 4 que la hacen.",
+ "punto": "Primero, 2; pase final a portería, 1; error técnico, −1. Gana quien llegue a 8.",
+ "consigna": "Rápido pero limpio.",
+ "variantes": {
+  "facil": "Sin cronómetro y con un solo circuito (propuesta).",
+  "dificil": "Con la secuencia a un toque y 30 s de límite (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 13–16 años (propuesta). En 12–13 años, secuencias de 3 pasadores y portería de 3 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (borussia_dortmund)",
+  "titulo_original": "EDIN TERZIC , RUEDA DE PASES COMPETICIÓN",
+  "ref": "toplidercoach.com/edin-terzic-rueda-de-pases-competicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da dos circuitos idénticos con un equipo de al menos 4 en cada uno, carrera por completar la secuencia, pase final a portería y puntos por rapidez, acierto y errores; medidas, puntuación, series y reparto de jugadores no indicados son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   20
+  ],
+  "tag": "2 circuitos paralelos",
+  "extent": {
+   "xmin": -3,
+   "xmax": 53,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "goals": [
+   [
+    50,
+    5,
+    "R"
+   ],
+   [
+    50,
+    15,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 39,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 3,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 15,
+    "y": 17.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 27,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 39,
+    "y": 17,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     5
+    ],
+    "b": [
+     15,
+     2.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     15,
+     2.5
+    ],
+    "b": [
+     27,
+     7.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     27,
+     7.5
+    ],
+    "b": [
+     39,
+     3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     39,
+     3
+    ],
+    "b": [
+     49,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 0,
+    "n": 4
+   },
+   {
+    "a": [
+     3,
+     15
+    ],
+    "b": [
+     15,
+     17.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     15,
+     17.5
+    ],
+    "b": [
+     27,
+     12.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     27,
+     12.5
+    ],
+    "b": [
+     39,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     39,
+     17
+    ],
+    "b": [
+     49,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 0,
+    "n": 4
+   }
+  ]
+ }
+}

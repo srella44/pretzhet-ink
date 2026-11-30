@@ -1,0 +1,229 @@
+{
+ "id": "TLC-0636",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Rueda de pases posicional",
+ "formato": "10 jug. en 2 perfiles",
+ "edad": "13–16 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug.",
+ "espacio": "56 × 24 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min, cambiando el sentido cada serie (propuesta).",
+ "objetivo": "Automatizar la circulación por posiciones: apoyo, fijación y progresión, con ambos perfiles a la vez.",
+ "montaje": "Medio campo estrecho de 56 × 24 m. 10 jugadores en simetría: 2 centrales, 2 laterales, 2 interiores, 2 extremos y 2 delanteros. Balón en cada central.",
+ "juego": "Cada perfil hace la misma secuencia: central a lateral, lateral a interior, interior abre al extremo y este sirve al delantero, que remata a puerta o devuelve. Al terminar, se rota un puesto y se cambia el sentido.",
+ "punto": "Secuencia completa sin fallo, 1 punto. Meta: 8 en 3 min.",
+ "consigna": "Recibe de cara y pasa tenso.",
+ "variantes": {
+  "facil": "Sin delanteros y con pases a 2 toques (propuesta).",
+  "dificil": "Un toque, o con un comodín de tercer hombre (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 13–16 años (propuesta). En 12–13 años, 8 jugadores y 2 toques libres (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (aston_villa)",
+  "titulo_original": "EMERY RUEDA DE PASES POSICIONAL",
+  "ref": "toplidercoach.com/emery-rueda-de-pases-posicional/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da una rueda de pases con estructura simétrica, apoyo, desmarque, fijación y progresión, con un perfil en cada sentido; medidas, puntuación, series y reparto de jugadores no indicados son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   56,
+   24
+  ],
+  "tag": "rueda posicional",
+  "extent": {
+   "xmin": -3,
+   "xmax": 59,
+   "ymin": -2,
+   "ymax": 26
+  },
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 48,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 48,
+    "y": 15,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     9
+    ],
+    "b": [
+     16,
+     3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     3
+    ],
+    "b": [
+     26,
+     9
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     9
+    ],
+    "b": [
+     36,
+     3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     36,
+     3
+    ],
+    "b": [
+     48,
+     9
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   },
+   {
+    "a": [
+     6,
+     15
+    ],
+    "b": [
+     16,
+     21
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     21
+    ],
+    "b": [
+     26,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     15
+    ],
+    "b": [
+     36,
+     21
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     36,
+     21
+    ],
+    "b": [
+     48,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

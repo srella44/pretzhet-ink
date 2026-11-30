@@ -1,0 +1,178 @@
+{
+ "id": "TLC-0653",
+ "bloque": "Calentamiento",
+ "titulo": "Carrera en 8 y regate",
+ "formato": "2 equipos en fila",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug. + portero",
+ "espacio": "50 × 20 m",
+ "duracion": "12 min",
+ "series": "5 rondas, cada una con la mitad del equipo; 30 s de pausa (propuesta).",
+ "objetivo": "Competir con carrera, pase, regate y tiro para activar el cuerpo y la precisión.",
+ "montaje": "Dos filas de 4–5 jugadores. Un circuito en 8 con 4 conos, un apoyo, una fila de 4 conos para regatear y una portería con portero.",
+ "juego": "A la señal sale el primero de cada equipo: da una vuelta en 8, pasa al apoyo y recibe. Regatea los conos y tira a puerta. El primer equipo que marca en la ronda gana el punto.",
+ "punto": "Gol, 1 punto para quien marque antes. Gana quien llegue a 5.",
+ "consigna": "Explosivo, pasa y tira con precisión.",
+ "variantes": {
+  "facil": "Con 2 conos y tiro sin portero (propuesta).",
+  "dificil": "Con pase a un toque y regate con la pierna mala (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 12–15 años (propuesta). En 12–13 años, circuito más corto y portería de 6 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (oporto)",
+  "titulo_original": "SERGIO CONCEIÇAO FÍSICO TÉCNICO VELOCIDAD EQUIPOS",
+  "ref": "toplidercoach.com/fisico-tecnico-velocidad/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da dos equipos en fila, carrera en forma de 8, pase rápido con un compañero, regate de conos y tiro a portería con portero; medidas, puntuación, series y reparto de jugadores no indicados son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   20
+  ],
+  "tag": "circuito en 8",
+  "extent": {
+   "xmin": -3,
+   "xmax": 53,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "porterias": [
+   {
+    "x": 50,
+    "y": 10,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    8,
+    5
+   ],
+   [
+    8,
+    15
+   ],
+   [
+    14,
+    5
+   ],
+   [
+    14,
+    15
+   ],
+   [
+    30,
+    6
+   ],
+   [
+    34,
+    12
+   ],
+   [
+    38,
+    6
+   ],
+   [
+    42,
+    12
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     10
+    ],
+    "b": [
+     8,
+     5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     8,
+     5
+    ],
+    "b": [
+     14,
+     15
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     15
+    ],
+    "b": [
+     21,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     10
+    ],
+    "b": [
+     26,
+     9
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 0,
+    "n": 3
+   },
+   {
+    "a": [
+     26,
+     9
+    ],
+    "b": [
+     44,
+     10
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 0,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

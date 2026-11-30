@@ -1,0 +1,186 @@
+{
+ "id": "TLC-0665",
+ "bloque": "Finalización",
+ "titulo": "Físico-técnico y centro",
+ "formato": "circuito de 9 jug.",
+ "edad": "14–17 años",
+ "nivel": "Alto",
+ "jugadores": "9 jug. + portero",
+ "espacio": "56 × 30 m",
+ "duracion": "14 min",
+ "series": "5 oleadas de 3 jugadores, 90 s de pausa; se rota (propuesta).",
+ "objetivo": "Rematar con calidad tras esfuerzos: carrera, slalom, centro y llegada de segunda línea.",
+ "montaje": "Medio campo de 56 × 30 m con portería y portero. Un central con balón, un lateral, 4 picas en slalom en la banda, un mediapunta, un delantero y 2 mediocentros.",
+ "juego": "El central sprinta y cambia de orientación al lateral. Este corre al slalom y centra. Mediapunta y delantero atacan primer y segundo palo; los mediocentros llegan al rechace.",
+ "punto": "Gol, 3; remate a puerta, 1; llegada de segunda línea, +1.",
+ "consigna": "Velocidad máxima y centro preciso.",
+ "variantes": {
+  "facil": "Slalom con 3 picas y sin cambio de orientación (propuesta).",
+  "dificil": "Con defensa pasiva y 12 s para toda la secuencia (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–17 años (propuesta). En 12–13 años, sin sprint inicial y centro raso (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (fc_barcelona)",
+  "titulo_original": "XAVI HERNANDEZ FÍSICO TÉCNICO FINALIZACIÓN",
+  "ref": "toplidercoach.com/fisico-tecnico-finalizacion-posicional/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da salida del central con sprint, cambio de orientación al lateral, carrera y slalom, y llegada al área de mediapunta, delantero y mediocentros; medidas, puntuación, series y reparto de jugadores no indicados son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   56.0,
+   25.5
+  ],
+  "tag": "medio campo (recorte)",
+  "extent": {
+   "xmin": -3.0,
+   "xmax": 59.0,
+   "ymin": -1.7,
+   "ymax": 27.2
+  },
+  "porterias": [
+   {
+    "x": 56.0,
+    "y": 12.75,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    20.0,
+    3.4
+   ],
+   [
+    24.0,
+    5.95
+   ],
+   [
+    28.0,
+    3.4
+   ],
+   [
+    32.0,
+    5.95
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6.0,
+    "y": 12.75,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14.0,
+    "y": 22.1,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34.0,
+    "y": 11.9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 36.0,
+    "y": 17.0,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24.0,
+    "y": 13.6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24.0,
+    "y": 18.7,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6.0,
+     12.75
+    ],
+    "b": [
+     14.0,
+     22.1
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     14.0,
+     22.1
+    ],
+    "b": [
+     34.0,
+     22.1
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     34.0,
+     22.1
+    ],
+    "b": [
+     48.0,
+     12.75
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     34.0,
+     11.9
+    ],
+    "b": [
+     50.0,
+     10.2
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   },
+   {
+    "a": [
+     36.0,
+     17.0
+    ],
+    "b": [
+     50.0,
+     15.3
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

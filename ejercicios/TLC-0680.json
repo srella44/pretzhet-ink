@@ -1,0 +1,212 @@
+{
+ "id": "TLC-0680",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Salida por banda",
+ "formato": "6v2 y 4v2 en bandas",
+ "edad": "14–17 años",
+ "nivel": "Alto",
+ "jugadores": "15 jug. + portero",
+ "espacio": "56 × 32 m",
+ "duracion": "16 min",
+ "series": "4 bloques de 4 min; cambian los equipos (propuesta).",
+ "objetivo": "Salir del bloque alto del rival atrayendo con el rondo y superando por banda con el lateral y el medio centro.",
+ "montaje": "Zona inicial de 22 × 16 m con 6 atacantes contra 2 delanteros rivales. Dos franjas laterales de 34 × 12 m con 2 atacantes y 2 defensas cada una y portería al fondo.",
+ "juego": "Los 6 atacantes sacan el balón con un pase limpio a una banda. En esa franja entran el lateral y el medio centro: 4v2. Si el rival roba, todos pueden contraatacar a portería.",
+ "punto": "Gol, 3; entrada limpia a la franja, 1; robo, 2.",
+ "consigna": "Atrae por dentro y sal por fuera.",
+ "variantes": {
+  "facil": "Con 3 delanteros rivales pasivos (propuesta).",
+  "dificil": "Con 2 delanteros y un tercero presionando tras 5 s (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 14–17 años (propuesta). En 12–13 años, 5v2 y 3v2 en bandas con campo más corto (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (liverpool)",
+  "titulo_original": "KLOPP, SALIDA DE BALÓN SECTOR EXTERIOR",
+  "ref": "toplidercoach.com/klopp-salida-de-balon-sector-exterior/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da salida de balón ante presión alta de dos delanteros, un 6x2 inicial, progresión a las bandas, 4x2 por salto del lateral y del medio centro y transición tras pérdida; medidas, puntuación, series y reparto de jugadores no indicados son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   56.0,
+   27.2
+  ],
+  "tag": "salida + 2 franjas",
+  "extent": {
+   "xmin": -3.0,
+   "xmax": 59.0,
+   "ymin": -1.7,
+   "ymax": 28.9
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     22.0,
+     0.0,
+     56.0,
+     8.5
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     22.0,
+     18.7,
+     56.0,
+     27.2
+    ]
+   }
+  ],
+  "goals": [
+   [
+    56.0,
+    4.25,
+    "R"
+   ],
+   [
+    56.0,
+    22.95,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3.0,
+    "y": 11.9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3.0,
+    "y": 18.7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10.0,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10.0,
+    "y": 22.1,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18.0,
+    "y": 11.05,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18.0,
+    "y": 19.55,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 8.0,
+    "y": 15.3,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14.0,
+    "y": 15.3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30.0,
+    "y": 22.95,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 40.0,
+    "y": 24.65,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 36.0,
+    "y": 21.25,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 44.0,
+    "y": 25.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     18.0,
+     19.55
+    ],
+    "b": [
+     10.0,
+     22.1
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     10.0,
+     22.1
+    ],
+    "b": [
+     30.0,
+     22.95
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     30.0,
+     22.95
+    ],
+    "b": [
+     40.0,
+     24.65
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     40.0,
+     24.65
+    ],
+    "b": [
+     55.0,
+     22.95
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 0,
+    "n": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "id": "TLC-0674",
+ "bloque": "Calentamiento",
+ "titulo": "Velocidad y tiro por parejas",
+ "formato": "parejas",
+ "edad": "13–16 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. + portero",
+ "espacio": "36 × 18 m",
+ "duracion": "10 min",
+ "series": "5 rondas por pareja y 30 s de pausa (propuesta).",
+ "objetivo": "Acelerar 20 m, girar en una pica y rematar rápido tras un pase, compitiendo por puntos.",
+ "montaje": "Dos equipos de 4. Cada pareja, frente a una pica de giro a 20 m y una zona de remate con miniportería de 3 m. Cada pareja se pasa el balón en la salida.",
+ "juego": "A la señal, los dos aceleran, rodean la pica y uno recibe el balón del otro, controla y remata dentro de la zona. Gana el equipo que sume más puntos tras todas las rondas.",
+ "punto": "Tirar primero, 0,5; gol además, 1,5 en total. Gana el equipo con más puntos.",
+ "consigna": "Sprint, giro abierto y remate rápido.",
+ "variantes": {
+  "facil": "Pica a 15 m y sin portero (propuesta).",
+  "dificil": "Pase de primeras y remate sin controlar (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 18+; se propone 13–16 años (propuesta). En 12–13 años, 15 m y sprint al 80% (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (borussia_dortmund)",
+  "titulo_original": "EDIN TERZIC COMPETICIÓN VELOCIDAD",
+  "ref": "toplidercoach.com/edin-terzic-competicion-velocidad/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da dos equipos con parejas que aceleran unos 20 m, giran en una pica, un jugador recibe el balón y remata dentro de una zona, con 0,5 puntos por tirar primero y 1,5 si hay gol; medidas, puntuación, series y reparto de jugadores no indicados son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   54.0,
+   16.2
+  ],
+  "tag": "sprint + remate",
+  "extent": {
+   "xmin": -4.5,
+   "xmax": 58.5,
+   "ymin": -1.8,
+   "ymax": 18.0
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     39.0,
+     2.7,
+     54.0,
+     13.5
+    ]
+   }
+  ],
+  "goals": [
+   [
+    54.0,
+    8.1,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3.0,
+    "y": 6.3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3.0,
+    "y": 9.9,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 3.0,
+    "y": 2.7,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 3.0,
+    "y": 13.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3.0,
+     6.3
+    ],
+    "b": [
+     24.0,
+     4.5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     3.0,
+     9.9
+    ],
+    "b": [
+     24.0,
+     11.7
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     24.0,
+     11.7
+    ],
+    "b": [
+     36.0,
+     7.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     36.0,
+     7.2
+    ],
+    "b": [
+     52.5,
+     8.1
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 0,
+    "n": 3
+   }
+  ],
+  "cones": [
+   [
+    24.0,
+    4.5
+   ],
+   [
+    24.0,
+    11.7
+   ]
+  ]
+ }
+}

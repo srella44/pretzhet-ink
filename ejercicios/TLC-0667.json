@@ -1,0 +1,200 @@
+{
+ "id": "TLC-0667",
+ "bloque": "Finalización",
+ "titulo": "Rondo y ataque por banda",
+ "formato": "2 rondos 6v2 + 1v2",
+ "edad": "13–16 años",
+ "nivel": "Alto",
+ "jugadores": "18 jug.",
+ "espacio": "60 × 28 m",
+ "duracion": "16 min",
+ "series": "4 bloques de 4 min; los equipos cambian de rondo (propuesta).",
+ "objetivo": "Mantener el balón con criterio y convertir la posesión en un centro y un remate.",
+ "montaje": "Dos rondos de 12 × 12 m (6 atacantes y 2 defensas) a los lados de un campo de 60 × 28 m. Al centro, una portería con portero y 2 defensas. 1 extremo por equipo.",
+ "juego": "El equipo del rondo da entre 6 y 10 pases (2 toques). Entonces su extremo sale por banda y centra, y entra 1 delantero a rematar contra 2 defensas. Si falla o pierde el rondo, empieza el otro.",
+ "punto": "Gol, 3; remate, 1; secuencia de pases completa, 1.",
+ "consigna": "Primero la posesión, luego el centro.",
+ "variantes": {
+  "facil": "Con 6 pases y toques libres (propuesta).",
+  "dificil": "10 pases, un toque y 2 delanteros en el área (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 13–16 años (propuesta). En 12–13 años, rondos de 5v2 y 6 pases (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real_madrid)",
+  "titulo_original": "ANCELOTTI FINALIZACIÓN ATAQUES POR BANDA",
+  "ref": "toplidercoach.com/finalizacion-centros-y-remates-2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da dos rondos 6×2, una secuencia de 6–10 pases, un extremo que centra y un delantero que remata contra 2 defensas, con rotaciones; medidas, puntuación, series y reparto de jugadores no indicados son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   60.0,
+   25.2
+  ],
+  "tag": "2 rondos + área",
+  "extent": {
+   "xmin": -3.0,
+   "xmax": 63.0,
+   "ymin": -1.8,
+   "ymax": 27.0
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     2.0,
+     7.2,
+     14.0,
+     18.0
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 30.0,
+    "y": 0.0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3.0,
+    "y": 8.1,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8.0,
+    "y": 8.1,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13.0,
+    "y": 8.1,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13.0,
+    "y": 17.1,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8.0,
+    "y": 17.1,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3.0,
+    "y": 17.1,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6.0,
+    "y": 11.7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10.0,
+    "y": 14.4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18.0,
+    "y": 23.4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 32.0,
+    "y": 10.8,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 28.0,
+    "y": 5.4,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 34.0,
+    "y": 5.4,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3.0,
+     8.1
+    ],
+    "b": [
+     13.0,
+     8.1
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     13.0,
+     17.1
+    ],
+    "b": [
+     18.0,
+     23.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     18.0,
+     23.4
+    ],
+    "b": [
+     42.0,
+     21.6
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     42.0,
+     21.6
+    ],
+    "b": [
+     32.0,
+     9.9
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ]
+ }
+}

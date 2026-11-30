@@ -1,0 +1,121 @@
+{
+ "id": "TLC-0661",
+ "bloque": "Finalización",
+ "titulo": "Centros y llegadas",
+ "formato": "parejas centrador-rematador",
+ "edad": "13–16 años",
+ "nivel": "Medio",
+ "jugadores": "14 jug.",
+ "espacio": "50 × 30 m",
+ "duracion": "14 min",
+ "series": "6 secuencias de 1 min por pareja, cambiando de lado (propuesta).",
+ "objetivo": "Sincronizar el centro con la llegada al área y atacar primer palo, segundo palo y penalti.",
+ "montaje": "Doble área de 50 × 30 m con portería y portero. Parejas: un lateral en banda con balones y un delantero en el borde del área. Se cambia de banda.",
+ "juego": "El lateral centra (raso, tenso o largo). El delantero ataca el primer palo, segundo palo o penalti en el momento justo y remata. El lateral cambia al otro perfil y repite sin pausa.",
+ "punto": "Gol, 3; remate a puerta, 1; pierna mala, +1. Meta: 10 puntos.",
+ "consigna": "Centra a tiempo y llega con decisión.",
+ "variantes": {
+  "facil": "Centro raso y sin portero (propuesta).",
+  "dificil": "Con defensa pasiva y remate de primeras (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 13–16 años (propuesta). En 12–13 años, solo centros rasos y portería de 6 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (liverpool)",
+  "titulo_original": "KLOPP FINALIZACIÓN PAREJAS",
+  "ref": "toplidercoach.com/klopp-finalizacion-parejas-2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da centros por ambos perfiles, delantero que ataca primer palo, segundo palo o penalti y cambio rápido de perfil del jugador de banda; medidas, puntuación, series y reparto de jugadores no indicados son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50.0,
+   25.5
+  ],
+  "tag": "doble área (recorte)",
+  "extent": {
+   "xmin": -3.0,
+   "xmax": 53.0,
+   "ymin": -1.7,
+   "ymax": 27.2
+  },
+  "porterias": [
+   {
+    "x": 50.0,
+    "y": 12.75,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 34.0,
+    "y": 2.55,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 34.0,
+    "y": 22.95,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22.0,
+    "y": 12.75,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     34.0,
+     2.55
+    ],
+    "b": [
+     44.0,
+     11.9
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     22.0,
+     12.75
+    ],
+    "b": [
+     44.0,
+     11.05
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     44.0,
+     11.9
+    ],
+    "b": [
+     50.0,
+     12.75
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 0,
+    "s1": 0,
+    "n": 2
+   }
+  ]
+ }
+}

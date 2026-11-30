@@ -1,0 +1,145 @@
+{
+ "id": "TLC-0659",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Rueda de pases cruzada",
+ "formato": "2 filas de 6",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug.",
+ "espacio": "44 × 20 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; cambia el sentido cada serie (propuesta).",
+ "objetivo": "Mejorar el pase corto, las paredes y la conducción orientada con dos balones cruzándose a la vez.",
+ "montaje": "Dos filas paralelas de 6 a 40 m, a distinta altura para que se crucen. Un balón en el primero de cada fila.",
+ "juego": "Los dos primeros conducen en diagonal hacia la fila contraria y se cruzan. Cada uno pasa a un compañero de la otra fila y siguen paredes cortas hasta el último, que cambia de orientación. Se rota.",
+ "punto": "Ronda sin balón perdido, 1 punto. Meta: 10 rondas en 3 min.",
+ "consigna": "Mira antes de cruzar y pasa tenso.",
+ "variantes": {
+  "facil": "Con un solo balón y paredes a 2 toques (propuesta).",
+  "dificil": "Con 3 balones y a un toque (propuesta)."
+ },
+ "adaptacion": "Edad de la fuente 16+/18+; se propone 12–15 años (propuesta). En 12–13 años, filas de 4 y distancia de 30 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real_madrid)",
+  "titulo_original": "ANCELOTTI RUEDA DE PASES BALÓN CRUZADO",
+  "ref": "toplidercoach.com/rueda-de-pases-balon-cruzado/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da dos filas paralelas de 6, dos balones a la vez, conducción en diagonal, pase a la otra fila y paredes hasta un cambio de orientación final; medidas, puntuación, series y reparto de jugadores no indicados son propuesta (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   44,
+   20
+  ],
+  "tag": "2 filas de 6",
+  "extent": {
+   "xmin": -3,
+   "xmax": 47,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 41,
+    "y": 16,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 41,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 41,
+    "y": 3,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     4
+    ],
+    "b": [
+     24,
+     10
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     41,
+     16
+    ],
+    "b": [
+     20,
+     10
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     24,
+     10
+    ],
+    "b": [
+     41,
+     8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     10
+    ],
+    "b": [
+     3,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "n": 2
+   }
+  ]
+ }
+}
