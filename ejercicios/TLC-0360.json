@@ -1,0 +1,179 @@
+{
+ "id": "TLC-0360",
+ "bloque": "Rondos",
+ "titulo": "Rondo 9v3 con finalización",
+ "formato": "9v3",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "15 jug. + 2 porteros",
+ "espacio": "40 × 33 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min con 1 min de pausa (propuesta).",
+ "objetivo": "Mantener el balón en superioridad con pases rápidos y, como defensor, robar y finalizar. Cómo explicarlo: «9 contra 3, 10 pases; si robas, tira». Errores típicos: pasar sin ritmo, bajar la intensidad al defender, no apoyar tras el robo. Qué observar: velocidad del pase, presión coordinada del trío y transición tras robo.",
+ "montaje": "Campo de 40 × 33 m con una portería con portero en cada extremo. En el centro, 9 amarillos contra 3 azules. Otros 3 azules esperan en una banda. Un balón.",
+ "juego": "Los amarillos hacen 10 pases seguidos. Si lo logran, los 3 azules salen y entran los que esperaban. Si los azules roban, atacan cualquier portería con toque libre.",
+ "punto": "Cada trío debe hacer 5 robos; un gol tras robo descuenta 2.",
+ "consigna": "Diez pases; si robas, tira.",
+ "variantes": {
+  "facil": "Con 7 pases y 8 amarillos (propuesta).",
+  "dificil": "Con 12 pases y 2 toques para los amarillos (propuesta)."
+ },
+ "adaptacion": "12–13 años: campo de 34 × 28 m y 8 pases. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (villarreal)",
+  "titulo_original": "JAVI CALLEJA RONDO FINALIZACIÓN",
+  "ref": "toplidercoach.com/javi-calleja-rondo-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da un 9×3 en un espacio de doble área con zonas laterales de espera, secuencia de 10–12 pases, relevo del trío defensor y tiro a portería tras robo, con descuento de 2 robos si hay gol; se concretan medidas y puntos. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   33
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -5,
+   "ymax": 36
+  },
+  "tag": "doble área 40 × 33 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     40,
+     5.5
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     5.5
+    ],
+    [
+     40,
+     5.5
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 19,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6.2,
+    "y": 12.48,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15.4,
+    "y": 27.42,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25.75,
+    "y": 13.62,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34.95,
+    "y": 25.12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28.05,
+    "y": 32,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11.95,
+    "y": 19.38,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 21.15,
+    "y": 22.82,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 29.2,
+    "y": 19.38,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8.5,
+    "y": 1,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 20.0,
+    "y": 1,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 31.5,
+    "y": 1,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3.9,
+     11.32
+    ],
+    "b": [
+     15.4,
+     26.27
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     15.4,
+     26.27
+    ],
+    "b": [
+     24.6,
+     13.62
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "id": "TLC-0346",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 5v5+5 en dos zonas",
+ "formato": "5v5+5",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "15 jug. + 2 porteros",
+ "espacio": "40 × 24 m",
+ "duracion": "18 min",
+ "series": "3 series de 5 min con 1,5 min de pausa; rotan los 3 equipos (propuesta).",
+ "objetivo": "Mantener la posesión con apoyos exteriores y finalizar tras una secuencia. Cómo explicarlo: «mantengo, apoyo y tiro». Errores típicos: tirar con prisa, olvidar a los apoyos, no transicionar al perder. Qué observar: movilidad, amplitud, velocidad en la decisión y comunicación con los comodines.",
+ "montaje": "Campo de 40 × 24 m en 2 zonas, con una portería y portero en cada fondo. Amarillos y azules: 2v2 en la zona 1 y 3v3 en la zona 2. 4 rojos son comodines (1 dentro, 3 fuera).",
+ "juego": "Mantienen el balón; tras 5–6 pases pueden atacar cualquier portería. Los comodines solo juegan con quien tiene balón. Tras pérdida, el que roba ataca la portería contraria.",
+ "punto": "1 punto por gol. Las funciones rotan cada 5 min.",
+ "consigna": "Aguanta, apoya, finaliza.",
+ "variantes": {
+  "facil": "Con 4 pases mínimos y porterías más grandes (propuesta).",
+  "dificil": "Con 8 pases, 2 toques para comodines y gol solo a 1 toque (propuesta)."
+ },
+ "adaptacion": "12–13 años: campo de 34 × 20 m y 4 pases. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester_city)",
+  "titulo_original": "GUARDIOLA POSESIÓN 5X5+5",
+  "ref": "toplidercoach.com/guardiola-posesion-5x55/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da 3 equipos de 5, 2 zonas con portería cada una, 2×2 + 4 comodines en una y 3×3 + comodines en la otra, finalización tras 5–6 pases y transición inmediata tras pérdida; se concretan medidas, puntuación y rotaciones. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   24
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 43.5,
+   "ymin": -3,
+   "ymax": 27
+  },
+  "tag": "2 zonas · 40 × 24 m",
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     24
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 12,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3.2,
+    "y": 12.0,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5.6,
+    "y": 19.2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 8.0,
+    "y": 12.0,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5.6,
+    "y": 6.0,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 12.8,
+    "y": 12.0,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 14,
+    "y": -1.8,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 14,
+    "y": 25.8,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 29.6,
+    "y": 14.4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 36.8,
+    "y": 8.4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 30.8,
+    "y": 9.6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 35.6,
+    "y": 15.6,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5.6,
+     19.2
+    ],
+    "b": [
+     12.8,
+     12.0
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12.8,
+     12.0
+    ],
+    "b": [
+     14,
+     -1.8
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     -1.8
+    ],
+    "b": [
+     3.2,
+     12.0
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

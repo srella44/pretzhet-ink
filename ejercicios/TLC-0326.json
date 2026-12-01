@@ -1,0 +1,189 @@
+{
+ "id": "TLC-0326",
+ "bloque": "Rondos",
+ "titulo": "Rondo de 5-4-3-2 pases",
+ "formato": "4v2",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "4 zonas de 10 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min con 1 min de pausa; cambian los 2 defensores (propuesta).",
+ "objetivo": "Progresar de zona en zona sin perder el ritmo y con menos pases cada vez. Cómo explicarlo: «cada zona, un pase menos». Errores típicos: pasar tarde de zona, avanzar sin completar los pases, defender sin cerrar líneas. Qué observar: concentración y movimiento en espacios cada vez más cortos.",
+ "montaje": "Campo de 40 × 16 m con 4 zonas de 10 × 16 m en fila: 5, 4, 3 y 2 pases. 6 amarillos y 2 azules: en la primera zona juegan 4v2 y los otros 2 amarillos esperan en la siguiente.",
+ "juego": "Empiezan en la zona de 5 pases. Al completarlos pasan a la de 4 y juegan otro 4v2, y así hasta la de 2. Si los azules roban, juegan allí 4v2 a su favor en sentido inverso.",
+ "punto": "1 punto por completar la zona de 2 pases.",
+ "consigna": "Cada zona, un pase menos.",
+ "variantes": {
+  "facil": "Con 6, 5, 4 y 3 pases en las zonas (propuesta).",
+  "dificil": "Con toque libre en las 2 primeras zonas y 1 toque en las dos últimas (propuesta)."
+ },
+ "adaptacion": "12–13 años: zonas de 12 × 16 m y 6-5-4-3 pases. 14–15: 5-4-3-2 pases (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (wolfsburgo)",
+  "titulo_original": "NIKO KOVAC RONDO PASES",
+  "ref": "toplidercoach.com/niko-kovac-rondo-pases/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da cuatro zonas consecutivas con 5, 4, 3 y 2 pases, 4×2 en cada una y reinicio a favor del defensor si roba, avanzando en sentido contrario; se concretan medidas, puntos y series. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   16
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 42.5,
+   "ymin": -2.5,
+   "ymax": 18.5
+  },
+  "tag": "4 zonas de 10 × 16 m",
+  "lines": [
+   [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     30,
+     0
+    ],
+    [
+     30,
+     16
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 4,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6.5,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 13,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     3
+    ],
+    "b": [
+     8,
+     3
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     8,
+     3
+    ],
+    "b": [
+     12,
+     3
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    5,
+    -1.5,
+    "5 pases",
+    "middle"
+   ],
+   [
+    15,
+    -1.5,
+    "4 pases",
+    "middle"
+   ],
+   [
+    25,
+    -1.5,
+    "3 pases",
+    "middle"
+   ],
+   [
+    35,
+    -1.5,
+    "2 pases",
+    "middle"
+   ]
+  ]
+ }
+}

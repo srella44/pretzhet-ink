@@ -1,0 +1,181 @@
+{
+ "id": "TLC-0328",
+ "bloque": "Rondos",
+ "titulo": "Rondo, centro y remate",
+ "formato": "2 rondos + remate",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "11 jug.",
+ "espacio": "40 × 24 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min con 1 min de pausa; se rota cada 5 acciones (propuesta).",
+ "objetivo": "Combinar esfuerzo intenso con calidad técnica: carrera, centro y remate. Cómo explicarlo: «toca, toca, centra». Errores típicos: no tocar el balón del rondo, centrar sin levantar la cabeza, rematar sin atacar el primer palo. Qué observar: intensidad del sprint y precisión del centro. Material: 10 conos y 8 balones.",
+ "montaje": "Campo de 40 × 24 m con portería en el fondo. 2 rondos de 3 amarillos (cuadrados de 8 m). 1 corredor rojo y 2 delanteros amarillos en el borde del área. Balones en la banda.",
+ "juego": "El corredor sprinta, toca el balón de cada rondo y recibe en carrera para centrar. Los 2 delanteros rematan y regresan. Luego combinan en paredes y tiran a mini-portería.",
+ "punto": "1 punto por remate y 1 por gol. Rota el corredor.",
+ "consigna": "Toca, toca, centra.",
+ "variantes": {
+  "facil": "Con 4 rondos de 3 y centro sin presión (propuesta).",
+  "dificil": "Con 1 toque en el remate y 6 s de límite desde el sprint (propuesta)."
+ },
+ "adaptacion": "12–13 años: sprint de 15 m y centro de balón parado. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (liverpool)",
+  "titulo_original": "KLOPP FÍSICO TÉCNICO RONDO Y ACCIÓN COMBINATIVA",
+  "ref": "toplidercoach.com/klopp-fisico-tecnico-rondo-y-accion-combinativa/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da dos equipos de 8 + portero con rondos de 3, un exterior que sprinta, toca el balón de los dos rondos y centra, dos delanteros que rematan y vuelven, y una secuencia de paredes final con tiro a portería pequeña; aquí se reduce a 11 jugadores. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   24
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 44,
+   "ymin": -3,
+   "ymax": 27
+  },
+  "tag": "40 × 24 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     2,
+     12.5,
+     10,
+     20.5
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     14,
+     12.5,
+     22,
+     20.5
+    ]
+   }
+  ],
+  "goals": [],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 13.2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3.2,
+    "y": 18.8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8.8,
+    "y": 18.8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 13.2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15.2,
+    "y": 18.8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20.8,
+    "y": 18.8,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": -1.5,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 19,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     -1.5,
+     9
+    ],
+    "b": [
+     6,
+     16.6
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     16.6
+    ],
+    "b": [
+     18,
+     16.6
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     18,
+     16.6
+    ],
+    "b": [
+     33,
+     12
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 12,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}

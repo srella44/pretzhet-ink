@@ -1,0 +1,185 @@
+{
+ "id": "TLC-0332",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Rondo posicional 8v3",
+ "formato": "8v3",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "11 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "15 min",
+ "series": "4 series de 4 min con 1 min de pausa; rotan los 3 presionadores (propuesta).",
+ "objetivo": "Ocupar las franjas según el sistema y encontrar el hombre libre ante una presión de 3. Cómo explicarlo: «amplitud, un hombre por franja». Errores típicos: juntarse todos en una franja, pasar sin mirar la presión, no cambiar de lado. Qué observar: ocupación de espacios y movimientos de ayuda interiores.",
+ "montaje": "Campo de 30 × 20 m con 3 franjas verticales de 10 m. 8 amarillos según su sistema (defensas, medios y delanteros) y 3 azules que presionan. Un balón. Saca un amarillo.",
+ "juego": "Los amarillos mantienen el balón con amplitud, ocupando las franjas para crear superioridad donde está el balón. Los azules cierran líneas. Tras pérdida, el entrenador repone balón o cambian los roles.",
+ "punto": "1 punto por 8 pases con cambio de lado; 1 azul por robo.",
+ "consigna": "Amplitud, ocupa tu franja.",
+ "variantes": {
+  "facil": "Con 9 amarillos y 3 azules con solo 2 pueden robar (propuesta).",
+  "dificil": "Con 7 amarillos y 3 toques máximo por jugador (propuesta)."
+ },
+ "adaptacion": "12–13 años: 7v3 en 26 × 18 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester_united)",
+  "titulo_original": "TEN HAG RONDO POSICIONAL",
+  "ref": "toplidercoach.com/ten-hag-rondo-posicional/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da un espacio con tres franjas verticales, equipo en posesión colocado según el sistema (1-4-3-3 o 1-4-2-3-1) contra una presión de 3 jugadores; aquí se reduce a 8v3 y se concretan reglas y puntos. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 32.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "tag": "3 franjas · 30 × 20 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     10,
+     0,
+     20,
+     20
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     20
+    ],
+    "6 5"
+   ],
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1,
+    "y": 10.0,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6.25,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 10.0,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 17.5,
+    "y": 17.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26.25,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7.5,
+    "y": 10.0,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 16.25,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 21.25,
+    "y": 11.25,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12.5,
+     10.0
+    ],
+    "b": [
+     17.5,
+     17.5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     17.5,
+     17.5
+    ],
+    "b": [
+     29,
+     12.5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     29,
+     12.5
+    ],
+    "b": [
+     26.25,
+     2.5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

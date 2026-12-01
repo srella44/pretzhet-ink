@@ -1,0 +1,186 @@
+{
+ "id": "TLC-0322",
+ "bloque": "Rondos",
+ "titulo": "Rondo continuo a 1 toque",
+ "formato": "5v3 + cambio",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "8 jug.",
+ "espacio": "2 cuadrados de 15 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 1 min de pausa (propuesta).",
+ "objetivo": "Presionar al perder, jugar a un toque y cambiar de rol sin parar. Cómo explicarlo: «pierdes, presionas; robas, cambias de cuadrado». Errores típicos: protestar tras perder, dejar pasar el primer segundo, controlar de más. Qué observar: velocidad de reacción y movilidad sin balón.",
+ "montaje": "Dos cuadrados de 15 × 15 m separados 6 m. En uno, 5 amarillos con balón y 3 azules presionando. Saca un amarillo.",
+ "juego": "Los 5 amarillos juegan a 1 toque. Si los azules roban, sacan al otro cuadrado y se intercambian los papeles: los que perdieron presionan. El juego a 1 toque no se detiene.",
+ "punto": "1 punto por 8 pases a 1 toque; 1 punto azul por robo. Gana quien más sume.",
+ "consigna": "Pierdes, presionas ya.",
+ "variantes": {
+  "facil": "Con 2 toques para todos y 2 azules (propuesta).",
+  "dificil": "Con 1 toque obligatorio y 4 azules en el cuadrado de presión (propuesta)."
+ },
+ "adaptacion": "12–13 años: cuadrados de 12 × 12 m y 2 toques. 14–15: 1 toque (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (brighton)",
+  "titulo_original": "DE ZERBI RONDO CONTINUO",
+  "ref": "toplidercoach.com/de-zerbi-rondo-continuo/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da dos espacios (cuadrados 15×15 o rectángulos 20×15) separados unos metros, 6 jugadores ofensivos a pocos toques, cambio inmediato de rol tras pérdida y reinicio en el otro sector; aquí se concreta con 8 jugadores. El diagrama dibuja el estado inicial. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   15,
+   15
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 36,
+   "ymin": -3,
+   "ymax": 18
+  },
+  "tag": "2 cuadrados de 15 × 15 m",
+  "lines": [
+   [
+    [
+     21,
+     0
+    ],
+    [
+     36,
+     0
+    ],
+    "6 5"
+   ],
+   [
+    [
+     36,
+     0
+    ],
+    [
+     36,
+     15
+    ],
+    "6 5"
+   ],
+   [
+    [
+     36,
+     15
+    ],
+    [
+     21,
+     15
+    ],
+    "6 5"
+   ],
+   [
+    [
+     21,
+     15
+    ],
+    [
+     21,
+     0
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 2.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7.5,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": -1.6,
+    "y": 7.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.5,
+     2.5
+    ],
+    "b": [
+     7.5,
+     8
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     7.5,
+     8
+    ],
+    "b": [
+     12.5,
+     2.5
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     12.5,
+     12.5
+    ],
+    "b": [
+     28,
+     7.5
+    ],
+    "k": "cond",
+    "s0": 10,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    28.5,
+    -1.5,
+    "OTRO SECTOR",
+    "middle"
+   ]
+  ]
+ }
+}

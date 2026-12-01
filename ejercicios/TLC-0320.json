@@ -1,0 +1,214 @@
+{
+ "id": "TLC-0320",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Lado débil: 4v4+1 y 2v1",
+ "formato": "4v4+1",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "11 jug.",
+ "espacio": "25 × 20 m (3 carriles)",
+ "duracion": "15 min",
+ "series": "4 series de 3 min con 1 min de pausa; rotan roles (propuesta).",
+ "objetivo": "Salir de la zona congestionada, girar el juego y atacar la banda en superioridad. Cómo explicarlo: «cinco pases por dentro, libero uno y giro». Errores típicos: girar sin haber atraído presión, no liberar al jugador, llegar a la banda sin apoyo. Qué observar: lectura del lado débil y calidad del pase al exterior.",
+ "montaje": "Campo de 25 × 20 m: carril central de 9 m y 2 bandas de 5,5 m. 4 amarillos + 1 comodín contra 4 azules en el centro. 1 amarillo y 1 azul esperan en cada banda.",
+ "juego": "Mantienen el balón en el centro. Tras 6 pases giran a una banda, donde se juega un 2v1 (amarillo de banda y quien pasa, contra el azul de banda) a mini-portería. Se reinicia desde el centro.",
+ "punto": "1 punto por 6 pases; 2 si el 2v1 acaba en gol.",
+ "consigna": "Atrae por dentro, termina por fuera.",
+ "variantes": {
+  "facil": "Con 5 pases para girar y azules a media presión (propuesta).",
+  "dificil": "Con 8 pases, 2 toques y 2v1 a 5 segundos (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4 pases y campo de 22 × 18 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (arsenal)",
+  "titulo_original": "ARTETA POSESIÓN Y ATAQUE DEL LADO DÉBIL",
+  "ref": "toplidercoach.com/arteta-posesion-y-ataque-del-lado-debil/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da un 4×4 + 1 comodín en unos 25×20 m, secuencia de 5–6 pases en el carril central, giro a banda para un 2×1 y posible llegada de más jugadores; aquí se reduce a 11 jugadores sin porteros y se concretan puntos y reinicio. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   25,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 27.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "tag": "25 × 20 m · 3 carriles",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     25,
+     5.5
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     14.5,
+     25,
+     20
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     5.5
+    ],
+    [
+     25,
+     5.5
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     14.5
+    ],
+    [
+     25,
+     14.5
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6.65,
+    "y": 6.75,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14.45,
+    "y": 10.0,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20.95,
+    "y": 13.25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10.55,
+    "y": 13.9,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 17.05,
+    "y": 7.4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9.25,
+    "y": 10.0,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17.05,
+    "y": 13.9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 23.55,
+    "y": 8.05,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 2.75,
+    "y": 12.6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22.25,
+    "y": 1,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 2.2,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6.65,
+     6.75
+    ],
+    "b": [
+     17.05,
+     7.4
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     17.05,
+     7.4
+    ],
+    "b": [
+     22.25,
+     1
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     22.25,
+     1
+    ],
+    "b": [
+     24,
+     1
+    ],
+    "k": "run",
+    "s0": 10,
+    "s1": 4,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    12.5,
+    -1.6,
+    "BANDA: 2v1",
+    "middle"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "id": "TLC-0358",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión en hexágono",
+ "formato": "4v4+4",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "Hexágono de 30 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min con 1 min de pausa; rotan los 3 equipos (propuesta).",
+ "objetivo": "Jugar por dentro con apoyos exteriores, progresar hasta finalizar y presionar tras pérdida. Cómo explicarlo: «6 pases, minipuerta; pierdo, presiono». Errores típicos: tirar sin los pases, no mover los apoyos, no presionar en los primeros 5 s. Qué observar: ocupación de espacios, uso de apoyos y reacción tras pérdida.",
+ "montaje": "Hexágono de unos 30 m con 2 minipuertas en los fondos. 4 amarillos contra 4 azules dentro. 4 rojos comodines fuera, en 4 lados, sin presión y a 1–2 toques. Saca un amarillo.",
+ "juego": "Los amarillos hacen 6 pases con interiores y comodines. Después pueden tirar a cualquier minipuerta. Si pierden, presionan 5 s para robar.",
+ "punto": "1 punto por gol; 2 si llega tras robar en 5 s.",
+ "consigna": "Seis pases, tira; pierdes, presiona.",
+ "variantes": {
+  "facil": "Con 4 pases y sin límite de toques (propuesta).",
+  "dificil": "Con 8 pases y 1 toque para los comodines (propuesta)."
+ },
+ "adaptacion": "12–13 años: hexágono de 24 m y 4 pases. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (germany_national_team)",
+  "titulo_original": "NAGELSMANN POSESIÓN HEXÁGONO",
+  "ref": "toplidercoach.com/nagelsmann-posesion-hexagono/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da 2 equipos en igualdad en el interior de un hexágono, un tercer equipo de comodines en 4 lados, número de pases antes de finalizar y press tras pérdida; aquí se concretan medidas, minipuertas y puntos. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   26
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 34,
+   "ymin": -3.5,
+   "ymax": 29.5
+  },
+  "nofield": true,
+  "tag": "hexágono de 30 m",
+  "lines": [
+   [
+    [
+     8,
+     0
+    ],
+    [
+     22,
+     0
+    ],
+    "6 5"
+   ],
+   [
+    [
+     22,
+     0
+    ],
+    [
+     30,
+     13
+    ],
+    "6 5"
+   ],
+   [
+    [
+     30,
+     13
+    ],
+    [
+     22,
+     26
+    ],
+    "6 5"
+   ],
+   [
+    [
+     22,
+     26
+    ],
+    [
+     8,
+     26
+    ],
+    "6 5"
+   ],
+   [
+    [
+     8,
+     26
+    ],
+    [
+     0,
+     13
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     13
+    ],
+    [
+     8,
+     0
+    ],
+    "6 5"
+   ]
+  ],
+  "cones": [
+   [
+    13.5,
+    0
+   ],
+   [
+    16.5,
+    0
+   ],
+   [
+    13.5,
+    26
+   ],
+   [
+    16.5,
+    26
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7.2,
+    "y": 13.0,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15.0,
+    "y": 6.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20.2,
+    "y": 16.9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12.4,
+    "y": 14.3,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17.6,
+    "y": 10.4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11.1,
+    "y": 20.8,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": -1.8,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 31.8,
+    "y": 5.5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": -1.8,
+    "y": 20.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 31.8,
+    "y": 20.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7.2,
+     13.0
+    ],
+    "b": [
+     15.0,
+     6.5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     15.0,
+     6.5
+    ],
+    "b": [
+     31.8,
+     5.5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     31.8,
+     5.5
+    ],
+    "b": [
+     15.0,
+     6.5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

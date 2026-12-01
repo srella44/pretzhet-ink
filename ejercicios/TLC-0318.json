@@ -1,0 +1,165 @@
+{
+ "id": "TLC-0318",
+ "bloque": "Rondos",
+ "titulo": "Rondo 3v1 con filtro",
+ "formato": "3v1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug.",
+ "espacio": "20 × 20 m",
+ "duracion": "12 min",
+ "series": "4 series de 2 min con 1 min de pausa (propuesta).",
+ "objetivo": "Circular a 1–2 toques y elegir el momento de filtrar al otro sector. Cómo explicarlo: «ritmo y, cuando toca, al otro lado». Errores típicos: controlar de más, filtrar sin mirar, quedarse quieto tras el pase. Qué observar: perfil corporal, líneas de pase por delante del balón y rapidez en el cambio de roles.",
+ "montaje": "20 × 20 m en 2 sectores de 10 × 20. 3 equipos de 3. En un sector, 3 amarillos contra 1 azul; los otros 2 azules y los 3 rojos esperan en el otro. Saca un amarillo.",
+ "juego": "3v1 a 1–2 toques. Tras 5 pases pueden filtrar al otro sector, donde otro trío juega otro 3v1. Quien pierde el balón pasa a defender y el que roba, a poseedor.",
+ "punto": "1 punto por cada filtro tras 5 pases. Gana quien más sume.",
+ "consigna": "Ritmo, filtra al otro sector.",
+ "variantes": {
+  "facil": "Con 4 pases para filtrar y toque libre (propuesta).",
+  "dificil": "Con 7 pases, 1 toque y el defensor que roba pasa antes al otro sector (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4 pases y 2 toques. 14–15: 5–7 pases y 1 toque (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (aston_villa)",
+  "titulo_original": "EMERY RONDO 3X1",
+  "ref": "toplidercoach.com/emery-rondo-3x1/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da 3 equipos de 3 en un espacio de dos sectores, con 3×1 en uno, número de pases ajustable antes de filtrar al otro sector y cambio de rol inmediato al perder. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "tag": "2 sectores de 10 × 20 m",
+  "lines": [
+   [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 4.5,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 15,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 14,
+    "y": 16,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     4
+    ],
+    "b": [
+     5,
+     10
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     5,
+     10
+    ],
+    "b": [
+     8,
+     16
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     8,
+     16
+    ],
+    "b": [
+     15,
+     16
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    5,
+    -1.4,
+    "3v1",
+    "middle"
+   ],
+   [
+    15,
+    -1.4,
+    "ESPERA",
+    "middle"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "id": "TLC-0350",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 3v3+4 con 4 puertas",
+ "formato": "3v3+4",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug.",
+ "espacio": "25 × 25 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min con 1 min de pausa; se rotan los roles (propuesta).",
+ "objetivo": "Mantener el balón por dentro y usar los apoyos exteriores sin perder la paciencia antes de finalizar. Cómo explicarlo: «apoyo, pase dentro, ahora puerta». Errores típicos: abusar del comodín, tirar sin pasar dentro, no moverse sin balón. Qué observar: paciencia, movilidad y toques de los apoyos.",
+ "montaje": "Cuadrado de 25 × 25 m con 2 minipuertas en cada línea de fondo. Dentro, 3 amarillos contra 3 azules. 4 comodines rojos fuera, uno por lado, a 1–2 toques. Saca un amarillo.",
+ "juego": "Los amarillos hacen 6 pases dentro para poder atacar una minipuerta. Tras usar un comodín, hacen al menos 1 pase interior antes de tirar o volver a un apoyo. Los comodines no se pasan entre sí. Si pierden, cambian roles.",
+ "punto": "1 punto por gol.",
+ "consigna": "Pasa dentro, apoya.",
+ "variantes": {
+  "facil": "Con 4 pases previos y 3 comodines con toque libre (propuesta).",
+  "dificil": "Con 8 pases previos y 1 toque para los comodines (propuesta)."
+ },
+ "adaptacion": "12–13 años: campo de 22 × 22 m y 4 pases. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (germany_national_team)",
+  "titulo_original": "NAGELSMANN POSESIÓN 3X3+4",
+  "ref": "toplidercoach.com/nagelsmann-posesion-3x34/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da un 3×3 interior con 4 comodines exteriores a 1–2 toques que no pueden pasarse entre sí, número de pases para atacar 4 porterías en los fondos y regla de al menos un pase interior tras usar un comodín. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   25,
+   25
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 28.5,
+   "ymin": -3.5,
+   "ymax": 28.5
+  },
+  "tag": "25 × 25 m · 4 minipuertas",
+  "cones": [
+   [
+    7.0,
+    0
+   ],
+   [
+    9.0,
+    0
+   ],
+   [
+    16.0,
+    0
+   ],
+   [
+    18.0,
+    0
+   ],
+   [
+    7.0,
+    25
+   ],
+   [
+    9.0,
+    25
+   ],
+   [
+    16.0,
+    25
+   ],
+   [
+    18.0,
+    25
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6.65,
+    "y": 10.55,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 17.05,
+    "y": 6.65,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18.35,
+    "y": 18.35,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11.85,
+    "y": 13.15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7.95,
+    "y": 18.35,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19.65,
+    "y": 11.85,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 12.5,
+    "y": -2.2,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 27.2,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 12.5,
+    "y": 27.2,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": -2.2,
+    "y": 12.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6.65,
+     10.55
+    ],
+    "b": [
+     17.05,
+     6.65
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     17.05,
+     6.65
+    ],
+    "b": [
+     12.5,
+     -2.2
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     12.5,
+     -2.2
+    ],
+    "b": [
+     6.65,
+     10.55
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

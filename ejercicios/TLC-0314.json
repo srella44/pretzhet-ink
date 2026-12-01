@@ -1,0 +1,183 @@
+{
+ "id": "TLC-0314",
+ "bloque": "Rondos",
+ "titulo": "Rondo 4v2 que pasa a 6v4",
+ "formato": "4v2 → 6v4",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug.",
+ "espacio": "2 cuadrados de 16 m",
+ "duracion": "15 min",
+ "series": "5 series de 2 min (propuesta); 1 min de pausa.",
+ "objetivo": "Pasar sin pausa de un rondo corto a un espacio mayor y organizarse tras robar. Cómo explicarlo: «robas, abres, juegas 6v4». Errores típicos: conectar tarde con el apoyo, no ocupar el espacio grande, perder el balón en la transición. Qué observar: rapidez del primer pase y orden de los 4 que defienden en inferioridad.",
+ "montaje": "Dos cuadrados de 16 × 16 m, a 10 m uno del otro. En el primero juegan 4 amarillos y 2 azules (4v2, 1–2 toques). Otros 4 azules esperan fuera, uno por lado. Un balón.",
+ "juego": "Los amarillos pasan sin que roben. Si los 2 azules roban, pasan a un apoyo azul exterior y todos van al otro cuadrado: 6 azules contra 4 amarillos. Tras robar o 1 min, nuevo 4v2.",
+ "punto": "1 punto amarillo por 6 pases; 1 azul por 8 pases en el 6v4.",
+ "consigna": "Robas, abres y juegas 6v4.",
+ "variantes": {
+  "facil": "Con 5 amarillos en el 4v2 y 1 solo azul (propuesta).",
+  "dificil": "Con 1 toque en el 4v2 y 2 toques en el 6v4 (propuesta)."
+ },
+ "adaptacion": "12–13 años: cuadrados de 12 × 12 m y toque libre. 14–15: 1–2 toques (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (psg)",
+  "titulo_original": "LUIS ENRIQUE, RONDO 4X2 Y 6X4",
+  "ref": "toplidercoach.com/luis-enrique-rondo-4x2-y-6x4/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da un 4×2 con 4 defensores esperando fuera; al robar, los 2 recuperadores conectan con ellos y el juego pasa a un 6×4 en un espacio mayor, con toques ajustados por el entrenador. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   16,
+   16
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 46,
+   "ymin": -3,
+   "ymax": 19
+  },
+  "nofield": false,
+  "tag": "4v2 → 6v4",
+  "lines": [
+   [
+    [
+     26,
+     0
+    ],
+    [
+     42,
+     0
+    ],
+    "6 5"
+   ],
+   [
+    [
+     42,
+     0
+    ],
+    [
+     42,
+     16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     42,
+     16
+    ],
+    [
+     26,
+     16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     26,
+     16
+    ],
+    [
+     26,
+     0
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6.5,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": -1.8,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17.8,
+    "y": 8,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6.5,
+     8
+    ],
+    "b": [
+     17.8,
+     8
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     17.8,
+     8
+    ],
+    "b": [
+     30,
+     8
+    ],
+    "k": "cond",
+    "s0": 10,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    34,
+    -1.6,
+    "ESPACIO 6v4",
+    "middle"
+   ]
+  ]
+ }
+}

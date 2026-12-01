@@ -1,0 +1,202 @@
+{
+ "id": "TLC-0307",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión multiporterías",
+ "formato": "5v5",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug.",
+ "espacio": "36 × 28 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min con 1 min de pausa (propuesta).",
+ "objetivo": "Circular rápido por dentro y leer a qué puerta atacar. Cómo explicarlo: «primero por dentro, luego la puerta». Errores típicos: mirar solo una puerta, tirar sin pase interior previo, defender todas las puertas con todos juntos. Qué observar: cambios de orientación, basculación del equipo que defiende y la distancia entre líneas.",
+ "montaje": "Campo de 36 × 28 m con 6 puertas de 2 m (2 conos) en distintas direcciones. 5 amarillos contra 5 azules y un balón. Saca el entrenador desde el centro.",
+ "juego": "Juego continuo 5v5. Antes de intentar puerta, al menos 1 pase interior (entre compañeros). Gol: pasar por una puerta a un compañero que recibe al otro lado. Si sale el balón, el entrenador mete otro.",
+ "punto": "1 punto por puerta válida. Gana quien más sume en la serie.",
+ "consigna": "Mira todas las puertas, cambia de lado.",
+ "variantes": {
+  "facil": "Con 6v4 a favor del equipo con balón y sin la regla del pase interior (propuesta).",
+  "dificil": "Con 2 toques máximo y obligación de cambiar de puerta cada gol (propuesta)."
+ },
+ "adaptacion": "12–13 años: campo de 30 × 24 m y 4v4 con 5 puertas. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayer_leverkusen)",
+  "titulo_original": "XABI ALONSO POSESIÓN MULTIPORTERÍAS",
+  "ref": "toplidercoach.com/posesion-multiporterias/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da posesión con varias porterías pequeñas repartidas (al menos una más que jugadores por equipo), gol válido solo si el balón pasa por una portería y lo recibe un compañero al otro lado, y al menos un pase interior antes de cada intento. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   28
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -2,
+   "ymax": 30
+  },
+  "tag": "campo 36 × 28 m · 6 puertas",
+  "cones": [
+   [
+    8,
+    6.0
+   ],
+   [
+    8,
+    8.0
+   ],
+   [
+    17.0,
+    4
+   ],
+   [
+    19.0,
+    4
+   ],
+   [
+    28,
+    6.0
+   ],
+   [
+    28,
+    8.0
+   ],
+   [
+    8,
+    20.0
+   ],
+   [
+    8,
+    22.0
+   ],
+   [
+    17.0,
+    24
+   ],
+   [
+    19.0,
+    24
+   ],
+   [
+    28,
+    20.0
+   ],
+   [
+    28,
+    22.0
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 10.8,
+    "y": 14.0,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20.4,
+    "y": 5.84,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 35,
+    "y": 5.6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 13.2,
+    "y": 23.6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 16.2,
+    "y": 11.6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 25.2,
+    "y": 10.4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 21.6,
+    "y": 18.8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8.4,
+    "y": 18.8,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10.8,
+     14.0
+    ],
+    "b": [
+     20.4,
+     5.84
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     20.4,
+     5.84
+    ],
+    "b": [
+     35,
+     5.6
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     35,
+     5.6
+    ],
+    "b": [
+     27.6,
+     21.2
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    18,
+    1.6,
+    "PUERTA",
+    "middle"
+   ]
+  ]
+ }
+}

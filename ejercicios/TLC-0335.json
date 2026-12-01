@@ -1,0 +1,206 @@
+{
+ "id": "TLC-0335",
+ "bloque": "Rondos",
+ "titulo": "Pasillos exteriores",
+ "formato": "4v2 ×2 + 3",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "15 jug.",
+ "espacio": "40 × 24 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min con 1 min de pausa; rotan los 3 del centro (propuesta).",
+ "objetivo": "Progresar por banda, aprovechar la superioridad exterior y cambiar de lado por fuera o por dentro. Cómo explicarlo: «salgo por mi pasillo y cambio». Errores típicos: forzar el pase por dentro, esperar demasiado, no acompañar al pase. Qué observar: decisión entre pasar por fuera o atravesar la franja central.",
+ "montaje": "Campo de 40 × 24 m: 2 pasillos de 12 m y franja central de 16 m. En cada pasillo, 4 amarillos contra 2 azules; en el centro, 3 rojos defienden. Un balón.",
+ "juego": "Los amarillos mantienen el balón en su pasillo y buscan cambiar al otro: por pase exterior largo o por el centro entre los rojos. Quien pierde el balón cambia el papel con el que roba.",
+ "punto": "1 punto por cambio de pasillo. Gana quien más sume.",
+ "consigna": "Sal por fuera, cambia de lado.",
+ "variantes": {
+  "facil": "Con 5 amarillos por pasillo y solo 2 rojos en el centro (propuesta).",
+  "dificil": "Con 2 toques máximo y los rojos pueden salir al pasillo (propuesta)."
+ },
+ "adaptacion": "12–13 años: pasillos de 10 m y 5v2. 14–15: 4v2 (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (napoles)",
+  "titulo_original": "SPALLETTI RONDO PASILLOS EXTERIORES",
+  "ref": "toplidercoach.com/rondo-pasillos-exteriores/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+ adaptada a 12–15 años. La web da un espacio con dos pasillos exteriores y franja central, 5×2 en cada pasillo, 3 defensores interiores y cambio de orientación por fuera o por dentro; aquí se ajusta a 15 jugadores (8 amarillos, 4 azules, 3 rojos) y se concretan medidas, puntos y rotaciones. Todo lo que no figura en la web (medidas, puntuación, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   24
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 42.5,
+   "ymin": -2.5,
+   "ymax": 26.5
+  },
+  "tag": "3 pasillos · 40 × 24 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     12,
+     24
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     28,
+     0,
+     40,
+     24
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     24
+    ],
+    "6 5"
+   ],
+   [
+    [
+     28,
+     0
+    ],
+    [
+     28,
+     24
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9.5,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 33.5,
+    "y": 13,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     5
+    ],
+    "b": [
+     9,
+     12
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     12
+    ],
+    "b": [
+     31,
+     8
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     31,
+     8
+    ],
+    "b": [
+     36,
+     18
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

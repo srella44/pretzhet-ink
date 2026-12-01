@@ -1,0 +1,187 @@
+{
+ "id": "TLC-0352",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Porterías invertidas 7v3",
+ "formato": "7v3 + cambio",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "15 jug.",
+ "espacio": "36 × 28 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min con 1 min de pausa; rota el comodín (propuesta).",
+ "objetivo": "Convertir la posesión en ataque con finalización y cambiar de orientación al recuperar. Cómo explicarlo: «aguanto, finalizo; robo, cambio de lado». Errores típicos: tirar sin la secuencia, no abrir el campo tras el robo, tardar en reorganizarse. Qué observar: movilidad interior, lectura del cambio de rol y velocidad de la transición.",
+ "montaje": "Campo de 36 × 28 m en 2 mitades, con 4 minipuertas en la línea central (2 mirando a cada mitad). En una mitad, 7 amarillos + comodín contra 3 azules. Los otros 4 azules esperan en la otra.",
+ "juego": "Los amarillos mantienen el balón; tras 8 pases pueden marcar en las 2 minipuertas de su mitad. Si los azules roban, cambian a la otra mitad: sus 4 que esperaban se unen y juegan contra 3 amarillos.",
+ "punto": "1 punto por gol. Gana quien más sume.",
+ "consigna": "Aguanta, finaliza, cambia de lado.",
+ "variantes": {
+  "facil": "Con 6 pases antes de finalizar (propuesta).",
+  "dificil": "Con 10 pases y 2 toques (propuesta)."
+ },
+ "adaptacion": "12–13 años: campo de 30 × 24 m y 6 pases. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (liverpool)",
+  "titulo_original": "STEVEN GERRARD POSESIÓN PORTERÍAS INVERTIDAS",
+  "ref": "toplidercoach.com/steven-gerrard-posesion-porterias-invertidas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da dos equipos de 7 + 1 comodín, 2 mitades con 4 porterías pequeñas en la línea divisoria, 7×3 en una mitad, finalización tras una secuencia de pases y cambio de orientación al recuperar; los detalles de la rotación se concretan aquí. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   28
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 38.5,
+   "ymin": -2.5,
+   "ymax": 30.5
+  },
+  "tag": "2 mitades · 36 × 28 m",
+  "lines": [
+   [
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     28
+    ],
+    "6 5"
+   ]
+  ],
+  "cones": [
+   [
+    18,
+    8.0
+   ],
+   [
+    18,
+    10.0
+   ],
+   [
+    18,
+    18.0
+   ],
+   [
+    18,
+    20.0
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2.4,
+    "y": 14.0,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8.4,
+    "y": 4.4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8.4,
+    "y": 23.6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13.2,
+    "y": 14.0,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 1,
+    "y": 4.4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7.2,
+    "y": 12.8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12.0,
+    "y": 8.0,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12.0,
+    "y": 20.0,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 27.6,
+    "y": 5.6,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 32.4,
+    "y": 21.2,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3.6,
+     14.0
+    ],
+    "b": [
+     8.4,
+     4.4
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     8.4,
+     4.4
+    ],
+    "b": [
+     13.2,
+     12.8
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     13.2,
+     12.8
+    ],
+    "b": [
+     18.0,
+     8.0
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

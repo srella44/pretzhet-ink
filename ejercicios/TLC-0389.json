@@ -1,0 +1,174 @@
+{
+ "id": "TLC-0389",
+ "bloque": "Rondos",
+ "titulo": "Rondos múltiples 4v2",
+ "formato": "4v2 × 3",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "3 sectores de 12 × 12 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min con 1 min de pausa; los 3 equipos rotan (propuesta).",
+ "objetivo": "Crear 4v2 con buena ocupación y movilidad, y presionar de inmediato tras perder. Cómo explicarlo: «paso al apoyo y el rondo cambia de sitio». Errores típicos: pasar al apoyo demasiado pronto, no abrir amplitud tras el robo, no presionar tras pérdida. Qué observar: rapidez al formar el nuevo rondo y press tras pérdida.",
+ "montaje": "3 sectores de 12 × 12 m, a 4 m uno de otro. 3 equipos de 4. En el sector 1, amarillos 4v2 contra 2 azules; los otros 2 azules esperan en los otros sectores. 4 rojos fuera, de apoyo.",
+ "juego": "Los amarillos hacen 6 pases y pasan a un apoyo rojo. En el sector al que va el balón se forma un nuevo 4v2: los rojos poseen y los 2 amarillos defienden. Los azules pasan a apoyos.",
+ "punto": "1 punto por 6 pases y conexión. Gana quien más sume.",
+ "consigna": "Paso al apoyo y cambia.",
+ "variantes": {
+  "facil": "Con 5 pases y 3 apoyos rojos (propuesta).",
+  "dificil": "Con 8 pases y 2 toques (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4 pases y sectores de 10 × 10 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (germany_national_team)",
+  "titulo_original": "NAGELSMANN RONDOS MULTIPLES",
+  "ref": "toplidercoach.com/nagelsmann-rondos-multiples/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da 3 equipos: uno juega 4×2, otro presiona con 2 dentro y 1 en cada sector libre, y el tercero reparte sus 4 apoyos fuera; tras un número de pases se conecta con un apoyo, se forma otro 4×2 y el que presionaba pasa a apoyo. La rotación exacta es interpretación propia. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   44,
+   12
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 47,
+   "ymin": -4.5,
+   "ymax": 16.5
+  },
+  "nofield": true,
+  "tag": "3 sectores de 12 × 12 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     12,
+     12
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     16,
+     0,
+     28,
+     12
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     32,
+     0,
+     44,
+     12
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2.3,
+    "y": 2.3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9.7,
+    "y": 2.3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2.3,
+    "y": 9.7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9.7,
+    "y": 9.7,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 5,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 7.5,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 38,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": -2.2,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 38,
+    "y": -2.2,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": 14.2,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": 38,
+    "y": 14.2,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9.7,
+     2.3
+    ],
+    "b": [
+     22,
+     -2.2
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   }
+  ],
+  "labels": [
+   [
+    22,
+    16.4,
+    "NUEVO 4v2",
+    "middle"
+   ]
+  ]
+ }
+}
