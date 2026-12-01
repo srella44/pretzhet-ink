@@ -1,0 +1,166 @@
+{
+ "id": "TLC-0716",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Galtier: zig-zag de 6",
+ "formato": "Rueda de pases",
+ "edad": "12–15 años",
+ "nivel": "Fácil",
+ "jugadores": "6 jug.",
+ "espacio": "10 × 12 m",
+ "duracion": "12 min",
+ "series": "4 series de 2 min con 1 min de pausa (propuesta).",
+ "objetivo": "Automatizar pase corto, perfil corporal y control orientado en una rueda en zig-zag. Cómo explicarlo: «me perfilo, controlo con la pierna alejada y juego a la siguiente línea». Errores típicos: recibir parado, control muerto, rueda sin ritmo. Qué observar: escaneo previo y calidad del pase con interior (propuesta).",
+ "montaje": "Dos columnas de 3 jugadores, a 10 m una de otra y 5 m entre compañeros. Un balón en el primero de la izquierda.",
+ "juego": "El balón sube en zig-zag: izquierda 1, derecha 1, izquierda 2, derecha 2, izquierda 3. Cada uno se perfila, controla con la pierna alejada y pasa con interior. Tras pasar, ocupa el puesto del receptor.",
+ "punto": "Cada vuelta sin fallo suma 1; 8 = ronda ganada.",
+ "consigna": "Perfil previo y control orientado.",
+ "variantes": {
+  "facil": "A 3 toques y 8 m de separación (propuesta).",
+  "dificil": "A 1 toque y cambio de sentido a la voz (propuesta)."
+ },
+ "adaptacion": "12–13 años: 2 toques y 8 m. 14–15: 1 toque con comodín móvil (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (psg)",
+  "titulo_original": "GALTIER RUEDA DE PASES",
+  "ref": "toplidercoach.com/galtier-rueda-de-pases/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el objetivo, los roles, los puntos clave y las variantes; la web da el texto genérico de rueda de pase (perfil, pierna alejada, interior); la forma en zig-zag con 6 jugadores es (propuesta); edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   10,
+   12
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 13,
+   "ymin": -3,
+   "ymax": 15
+  },
+  "tag": "10 × 12 m",
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    12
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    12
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1,
+    "y": 1,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 1,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 11,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     9,
+     1
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     1
+    ],
+    "b": [
+     1,
+     6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     1,
+     6
+    ],
+    "b": [
+     9,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     9,
+     6
+    ],
+    "b": [
+     1,
+     11
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "id": "TLC-0738",
+ "bloque": "Finalización",
+ "titulo": "Xavi: tercer hombre y tiro",
+ "formato": "Rueda + finalización",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "7 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min con 1 min de pausa; se alternan los dos perfiles (propuesta).",
+ "objetivo": "Encontrar al tercer hombre y al segundo hombre oculto para progresar y acabar con un tiro preciso. Cómo explicarlo: «el primer control orienta hacia la solución, no hacia el problema». Errores típicos: aparecer demasiado pronto o tarde, pase sin tensión, tiro sin cabeza arriba. Qué observar: visión del hombre oculto y la precisión del remate (propuesta).",
+ "montaje": "Campo de 40 × 30 m con 3 porterías en el lado derecho (1 central y 2 pequeñas). 7 jugadores: portero, 2 apoyos, 1 oculto, 2 terceros hombres y 1 finalizador. Balón con el portero.",
+ "juego": "El portero pasa a un apoyo, que juega al oculto; este activa al tercer hombre, que deja de cara al finalizador, y este tira. Se repite por el perfil contrario. Tras el tiro, se rotan los puestos.",
+ "punto": "Gol = 2; tiro a puerta = 1.",
+ "consigna": "Orienta el control y llega a tiempo.",
+ "variantes": {
+  "facil": "Sin portería marcada y 3 toques (propuesta).",
+  "dificil": "Finalización a 1 toque y defensor pasivo (propuesta)."
+ },
+ "adaptacion": "12–13 años: 2 porterías y 3 toques. 14–15: 3 porterías y 1–2 toques (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (fc_barcelona)",
+  "titulo_original": "XAVI HERNÁNDEZ RUEDA DE PASES CON FINALIZACIÓN",
+  "ref": "toplidercoach.com/xavi-hernandez-rueda-de-pases-con-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el objetivo, los roles, los puntos clave y las variantes; las 3 porterías, el portero que inicia, el tercer hombre, el hombre oculto y el tiro final vienen de la web; edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 46,
+   "ymin": -4,
+   "ymax": 34
+  },
+  "tag": "40 × 30 m",
+  "porterias": [
+   {
+    "x": 40,
+    "y": 15,
+    "lado": "R",
+    "ancho": 5,
+    "portero": false
+   },
+   {
+    "x": 30,
+    "y": 0,
+    "lado": "T",
+    "ancho": 4,
+    "portero": false
+   },
+   {
+    "x": 30,
+    "y": 30,
+    "lado": "B",
+    "ancho": 4,
+    "portero": false
+   }
+  ],
+  "players": [
+   {
+    "r": "G",
+    "x": 2,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 15,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     15
+    ],
+    "b": [
+     9,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     5
+    ],
+    "b": [
+     17,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     17,
+     15
+    ],
+    "b": [
+     23,
+     25
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     23,
+     25
+    ],
+    "b": [
+     31,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

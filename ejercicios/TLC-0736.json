@@ -1,0 +1,141 @@
+{
+ "id": "TLC-0736",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Tuchel: partidillo hexagonal",
+ "formato": "5v5 hexágono",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug.",
+ "espacio": "40 × 34 m",
+ "duracion": "14 min",
+ "series": "6 series de 1 min 30 s con 1 min de pausa, para trabajar intensidad (propuesta).",
+ "objetivo": "Jugar a alta intensidad con muchos cambios de dirección y decisiones rápidas en poco espacio. Cómo explicarlo: «recupero y ataco antes de que se reorganicen». Errores típicos: no presionar tras pérdida, reposiciones lentas, campo mal usado. Qué observar: aceleraciones y frenadas, y la carga física (propuesta).",
+ "montaje": "Hexágono de unos 40 × 34 m (bandas recortadas). 2 equipos de 5. Una minimeta de 3 m en cada fondo y balones de reserva en cada una.",
+ "juego": "Partido continuo 5v5: cada equipo defiende su minimeta y ataca la contraria. Si el balón sale, se repone al instante. Tras robar, hay que finalizar en menos de 8 s. Series de 1 min 30 s a ritmo máximo.",
+ "punto": "Gol = 1; gol en menos de 8 s tras robo = 2.",
+ "consigna": "Recupera y ataca rápido.",
+ "variantes": {
+  "facil": "4v4, series de 1 min y 8 s sin límite (propuesta).",
+  "dificil": "5v5, 2 toques y 5 s tras robo (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4v4 y series cortas. 14–15: 5v5 con toques limitados (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (chelsea)",
+  "titulo_original": "TUCHEL PARTIDILLO HEXAGONAL",
+  "ref": "toplidercoach.com/tuchel-partidillo-hexagonal/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el objetivo, los roles, los puntos clave y las variantes; el hexágono, los 4v4 o 5v5, el juego continuo y las condiciones vienen de la web; las minimetas y la puntuación son (propuesta). Edad, medidas, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 18+ adaptada a 12–15 años. Diagrama dibujado de cero con muestra reducida de jugadores (4 contra 4 de los 5 por equipo).",
+ "diagrama": {
+  "field": [
+   40,
+   34
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -3,
+   "ymax": 37
+  },
+  "dashed": true,
+  "tag": "hexágono ≈ 40 × 34 m",
+  "goals": [
+   [
+    0,
+    17,
+    "L"
+   ],
+   [
+    40,
+    17,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 27,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 28,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 19,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     27
+    ],
+    "b": [
+     25,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     25,
+     12
+    ],
+    "b": [
+     36,
+     17
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 10,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "id": "TLC-0712",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Galtier: salir de la presión",
+ "formato": "7v4 + 2 porterías",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "11 jug. + 2 porteros",
+ "espacio": "50 × 34 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min con 1 min de pausa; se rota el equipo que presiona (propuesta).",
+ "objetivo": "Salir limpio ante la presión alta con calma y criterio, y reaccionar al robo con una transición rápida. Cómo explicarlo: «no fuerzo el pase interior; amplitud y apoyos». Errores típicos: acumularse, pases interiores arriesgados, presión sin coordinar. Qué observar: movilidad de los medios y comunicación (propuesta).",
+ "montaje": "Campo de 50 × 34 m con portería y portero en cada fondo. 7 atacantes (4 defensas y 3 medios) contra 4 presionadores. Si estos roban, atacan la portería del fondo contrario.",
+ "juego": "Los 4 defensas inician y progresan con pases y cambios de orientación sin perder el balón, hasta tirar. Si los 4 azules recuperan, transitan rápido y tiran. Tras gol o robo, se cambian los roles.",
+ "punto": "Gol = 2; superar a los 4 presionadores con un pase = 1.",
+ "consigna": "Calma, amplitud y apoyos.",
+ "variantes": {
+  "facil": "Presionadores a 3 y solo hasta el centro (propuesta).",
+  "dificil": "Atacantes a 3 toques y presionadores a 5 (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4 presionadores en zona. 14–15: presión libre y 3 toques (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (psg)",
+  "titulo_original": "GALTIER JUEGO DE POSICIÓN",
+  "ref": "toplidercoach.com/galtier-juego-de-posicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el objetivo, los roles, los puntos clave y las variantes; el 4+3 contra 4 que presiona, la portería grande y la transición tras robo vienen de la web; edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   34
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 55,
+   "ymin": -3,
+   "ymax": 37
+  },
+  "tag": "50 × 34 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 17,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 50,
+    "y": 17,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 13,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 29,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 26,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 24,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 31,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     13
+    ],
+    "b": [
+     8,
+     21
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     8,
+     21
+    ],
+    "b": [
+     22,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     17
+    ],
+    "b": [
+     22,
+     26
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     22,
+     26
+    ],
+    "b": [
+     44,
+     19
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

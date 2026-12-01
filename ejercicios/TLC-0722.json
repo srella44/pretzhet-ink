@@ -1,0 +1,140 @@
+{
+ "id": "TLC-0722",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Pochettino: rombo 2 balones",
+ "formato": "Rueda en rombo",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "16 × 10 m",
+ "duracion": "12 min",
+ "series": "4 series de 2 min con 1 min de pausa; 2 jugadores por punta (propuesta).",
+ "objetivo": "Coordinar pases, paredes y perfil corporal en un rombo con dos balones. Cómo explicarlo: «la punta corta aparece justo cuando el balón llega a la larga». Errores típicos: aparecer antes o después del pase, perfil cerrado, balones que se cruzan. Qué observar: tempo de la pared y primer control orientado (propuesta).",
+ "montaje": "Rombo con 2 puntas largas a 16 m y 2 cortas a 10 m. 2 jugadores por punta (uno juega, otro espera). Dos balones, uno en cada punta corta.",
+ "juego": "Corta pasa a larga; larga pasa a la otra larga. La corta se desmarca de apoyo y hace pared con la larga del mismo lado. El balón vuelve a la corta. Se repite al lado contrario y se rota.",
+ "punto": "Cada secuencia sin fallo suma 1; 12 = ronda ganada.",
+ "consigna": "Aparece a tiempo y perfílate.",
+ "variantes": {
+  "facil": "1 balón y 3 toques (propuesta).",
+  "dificil": "2 balones a 2 toques y cambio de lado a la voz (propuesta)."
+ },
+ "adaptacion": "12–13 años: rombo de 12 × 8 m, 1 balón. 14–15: rombo completo con 2 balones (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (psg)",
+  "titulo_original": "POCHETINO RUEDA DE PASES DOS BALONES",
+  "ref": "toplidercoach.com/pochetino-rueda-de-pases-dos-balones/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el objetivo, los roles, los puntos clave y las variantes; el rombo con 2 puntas largas y 2 cortas, la pared y la secuencia simétrica vienen de la web; edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   16,
+   10
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 19,
+   "ymin": -4,
+   "ymax": 14
+  },
+  "tag": "16 × 10 m",
+  "nofield": true,
+  "cones": [
+   [
+    0,
+    5
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    16,
+    5
+   ],
+   [
+    8,
+    10
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 0,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 0,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 10,
+    "f": -90,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     0
+    ],
+    "b": [
+     0,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     0,
+     5
+    ],
+    "b": [
+     16,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     16,
+     5
+    ],
+    "b": [
+     8,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

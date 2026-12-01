@@ -1,0 +1,128 @@
+{
+ "id": "TLC-0730",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Rueda en Y, dos balones",
+ "formato": "Rueda en Y",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "5 jug.",
+ "espacio": "20 × 16 m",
+ "duracion": "12 min",
+ "series": "4 series de 2 min con 1 min de pausa; cambio de sentido en cada serie (propuesta).",
+ "objetivo": "Entrenar atención y memoria de la acción anterior con giros, perfiles y pases en distintos sentidos. Cómo explicarlo: «devuelvo siempre al lado contrario del último pase». Errores típicos: devolver al mismo lado, perder el turno de apoyo, no hablar. Qué observar: concentración del jugador de la posición 2 (propuesta).",
+ "montaje": "5 jugadores en Y: base (1), vértice (2) y 3 arriba (izquierda, centro, derecha), a 6 m entre posiciones. 2 balones: uno en la base y otro arriba a la derecha.",
+ "juego": "1 pasa a 2; 2 devuelve el balón al lado contrario al de la acción anterior y sale en apoyo al otro lado. Se encadenan las dos rotaciones, en ambos sentidos. El entrenador cambia el sentido con una señal.",
+ "punto": "3 pases sin fallo = 1; 12 = serie ganada.",
+ "consigna": "Devuelve al lado contrario.",
+ "variantes": {
+  "facil": "Un solo balón y sentido fijo (propuesta).",
+  "dificil": "Sentido que cambia a la voz y 2 toques (propuesta)."
+ },
+ "adaptacion": "12–13 años: 1 balón y sentido fijo. 14–15: 2 balones y cambios (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real_sociedad)",
+  "titulo_original": "RUEDA DE PASES «Y» DOS BALONES(3)",
+  "ref": "toplidercoach.com/rueda-de-pases-y-dos-balones/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el objetivo, los roles, los puntos clave y las variantes; la rueda en Y desde 5 jugadores, el rol de la posición 2 y el cambio de sentido vienen de la web; las distancias son (propuesta); edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   20,
+   16
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 23,
+   "ymin": -3,
+   "ymax": 19
+  },
+  "tag": "20 × 16 m",
+  "cones": [],
+  "players": [
+   {
+    "r": "A",
+    "x": 10,
+    "y": 14,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 8,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 1,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 3,
+    "f": 180,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10,
+     14
+    ],
+    "b": [
+     10,
+     8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     8
+    ],
+    "b": [
+     2,
+     3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     8
+    ],
+    "b": [
+     15,
+     6
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

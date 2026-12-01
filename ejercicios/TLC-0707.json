@@ -1,0 +1,219 @@
+{
+ "id": "TLC-0707",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Simeone: hexágono con apoyos",
+ "formato": "4v4 + 6 apoyos",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "14 jug.",
+ "espacio": "40 × 34 m",
+ "duracion": "18 min",
+ "series": "4 series de 3 min con 1 min 30 s de pausa; se cambia de equipo (propuesta).",
+ "objetivo": "Practicar el juego de posición de un equipo con 3 centrales: paciencia, fijar, descargar y acelerar. Cómo explicarlo: «los apoyos de fuera son mis tres centrales». Errores típicos: jugadores interiores quietos, pases planos, apoyos sin comunicar. Qué observar: movilidad de los interiores y cuándo se acelera (propuesta).",
+ "montaje": "Hexágono de unos 40 × 34 m. 2 equipos de 4 dentro. 6 comodines (blancos) en los lados, con el equipo que tiene balón. 2 minimetas de 3 m en cada fondo; se ataca las del fondo contrario.",
+ "juego": "Los interiores compiten por el balón y usan a los comodines para fijar, descargar y acelerar hacia las minimetas. Si pierden, pasan a defender. Reinicio rápido desde un comodín.",
+ "punto": "Gol = 1; gol con 2 o más apoyos exteriores = 2.",
+ "consigna": "Fija, descarga y acelera.",
+ "variantes": {
+  "facil": "Comodines a toques libres y 2 minimetas solo (propuesta).",
+  "dificil": "Comodines a 1 toque; gol solo tras usar 2 apoyos (propuesta)."
+ },
+ "adaptacion": "12–13 años: 3v3 y comodines libres. 14–15: 4v4 con 1–2 toques (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (atletico_madrid)",
+  "titulo_original": "SIMEONE JUEGO DE POSICIÓN",
+  "ref": "toplidercoach.com/simeone-juego-de-posicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el objetivo, los roles, los puntos clave y las variantes; el hexágono, los 3 apoyos por equipo y la lógica de los centrales vienen de la web; las minimetas son (propuesta); edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   34
+  ],
+  "extent": {
+   "xmin": -5,
+   "xmax": 45,
+   "ymin": -6,
+   "ymax": 40
+  },
+  "dashed": true,
+  "tag": "hexágono ≈ 40 × 34 m",
+  "goals": [
+   [
+    0,
+    12,
+    "L"
+   ],
+   [
+    0,
+    22,
+    "L"
+   ],
+   [
+    40,
+    12,
+    "R"
+   ],
+   [
+    40,
+    22,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 10,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 26,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 27,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 12,
+    "y": -3,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 28,
+    "y": -3,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 12,
+    "y": 37,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": 28,
+    "y": 37,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": -3,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 43,
+    "y": 17,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10,
+     10
+    ],
+    "b": [
+     12,
+     -3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     -3
+    ],
+    "b": [
+     18,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     18,
+     17
+    ],
+    "b": [
+     26,
+     26
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     26,
+     26
+    ],
+    "b": [
+     38,
+     23
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

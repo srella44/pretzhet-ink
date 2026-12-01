@@ -1,0 +1,181 @@
+{
+ "id": "TLC-0714",
+ "bloque": "Finalización",
+ "titulo": "Sarri: centros laterales",
+ "formato": "Centro + remate",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "13 jug. + portero",
+ "espacio": "36 × 24 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min con 1 min de pausa; el trío de relevo entra tras cada serie (propuesta).",
+ "objetivo": "Practicar el centro lateral y el remate con oposición, y defender el centro con colocación y temporización. Cómo explicarlo: «el que centra busca zona; los de dentro llegan en tiempo». Errores típicos: atacantes que entran a la vez, defensores mirando solo al balón, centros sin dirección. Qué observar: timing de llegada y comunicación con el portero (propuesta).",
+ "montaje": "Medio campo de 36 × 24 m con portería y portero. 3 tríos en el centro (1 ataca, 1 defiende, 1 espera) y 2 parejas en bandas. El portero tiene el balón.",
+ "juego": "El portero saca a la banda al jugador alejado; este deja de cara a su pareja, que centra. Los 3 atacantes rematan y los 3 defensores defienden. Luego se ataca por la banda contraria.",
+ "punto": "Gol = 2; despeje o intercepción defensiva = 1.",
+ "consigna": "Llega en tiempo y centra a zona.",
+ "variantes": {
+  "facil": "Sin defensores y centro raso (propuesta).",
+  "dificil": "Centro a 1 toque y remate a 1 toque (propuesta)."
+ },
+ "adaptacion": "12–13 años: centro raso y 2 defensores. 14–15: centro aéreo y 3 defensores (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (napoles)",
+  "titulo_original": "SARRI CENTROS LATERALES",
+  "ref": "toplidercoach.com/sarri-centros-laterales/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el objetivo, los roles, los puntos clave y las variantes; los 3 tríos, las 2 parejas en bandas, el saque del portero y la rotación de lado vienen de la web; edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   24
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 42,
+   "ymin": -3,
+   "ymax": 27
+  },
+  "tag": "36 × 24 m",
+  "porterias": [
+   {
+    "x": 36,
+    "y": 12,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 13,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 12,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     36,
+     12
+    ],
+    "b": [
+     14,
+     3
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 8,
+    "nt": 0.45,
+    "n": 1
+   },
+   {
+    "a": [
+     13,
+     2
+    ],
+    "b": [
+     25,
+     2
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     25,
+     2
+    ],
+    "b": [
+     30,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     19,
+     12
+    ],
+    "b": [
+     28,
+     12
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

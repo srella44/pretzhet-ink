@@ -1,0 +1,142 @@
+{
+ "id": "TLC-0724",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Luis Enrique: rueda de 4",
+ "formato": "Rueda de pases",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "4 jug.",
+ "espacio": "28 × 16 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min con 1 min de pausa; se puede hacer con 2 ruedas de 4 (propuesta).",
+ "objetivo": "Mejorar la calidad del pase, el control orientado y la conducción intensa en una rueda continua de 4 posiciones. Cómo explicarlo: «conduzco a tope, paso y ocupo el siguiente puesto». Errores típicos: conducción lenta, control sin orientar, pase flojo. Qué observar: la carga recae en la posición 1 (propuesta).",
+ "montaje": "Rectángulo de 28 × 16 m con un jugador en cada esquina (posiciones 1 a 4, en sentido contrario a las agujas del reloj). Cono a 8 m de la posición 1. El balón empieza en la 1.",
+ "juego": "1 conduce a tope hasta el cono y pasa a 2; 2 controla orientado y pasa a 3; 3 pasa a 4; 4 pasa a 1. Tras pasar, cada uno ocupa el puesto de su receptor. Rotación continua, sin parar.",
+ "punto": "Cada vuelta sin fallo suma 1; 10 = serie ganada.",
+ "consigna": "Conduce a tope y pasa tenso.",
+ "variantes": {
+  "facil": "Conducción a ritmo medio y 3 toques (propuesta).",
+  "dificil": "A 2 toques y conducción de 12 m (propuesta)."
+ },
+ "adaptacion": "12–13 años: cuadrado de 16 m, conducción 6 m. 14–15: 22 m y 8 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (spain_national_team)",
+  "titulo_original": "LUIS ENRIQUE RUEDA DE PASES",
+  "ref": "toplidercoach.com/luis-enrique-rueda-de-pases/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el objetivo, los roles, los puntos clave y las variantes; las 4 posiciones, el sentido contrario a las agujas y el reparto del esfuerzo vienen de la web; edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   28,
+   16
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 31,
+   "ymin": -3,
+   "ymax": 19
+  },
+  "tag": "28 × 16 m",
+  "cones": [
+   [
+    11,
+    14
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 14,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 14,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 2,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 2,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     14
+    ],
+    "b": [
+     10,
+     14
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     11,
+     14
+    ],
+    "b": [
+     25,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     25,
+     14
+    ],
+    "b": [
+     25,
+     2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     25,
+     2
+    ],
+    "b": [
+     3,
+     2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

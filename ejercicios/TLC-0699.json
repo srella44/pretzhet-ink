@@ -1,0 +1,208 @@
+{
+ "id": "TLC-0699",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Solskjaer: salida con pivote",
+ "formato": "5v5 + minimetas",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min con 1 min de pausa; los grupos rotan cada serie (propuesta).",
+ "objetivo": "Salir jugando desde la línea defensiva con un pivote como organizador: encontrar al hombre libre, ocupar bien los espacios y reaccionar rápido tras pérdida. Cómo explicarlo: «los centrales juegan fuera, con tiempo; el pivote manda». Errores típicos: pase interior forzado, laterales pegados al pivote, repliegue lento. Qué observar: perfil del central y comunicación del pivote (propuesta).",
+ "montaje": "Campo de 40 × 30 m en 3 franjas. 5 atacantes: 2 centrales fuera de la banda, 2 laterales y 1 pivote. 5 defensores guardan 2 minimetas de 3 m al fondo; los atacantes guardan otras 2 a su espalda.",
+ "juego": "Los centrales salen con balón y circulan con calma hasta hallar al hombre libre y marcar. Si pierden, los 5 corren a proteger sus minimetas. Si roban, los defensores atacan las contrarias.",
+ "punto": "Gol = 1; gol tras pasar por el pivote = 2.",
+ "consigna": "Hombre libre, sin pase interior forzado.",
+ "variantes": {
+  "facil": "Defensores a 3 en vez de 5 y centrales sin presión (propuesta).",
+  "dificil": "Un central puede entrar al espacio interior a 2 toques (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4 defensores y 3 toques. 14–15: 5 defensores y libre (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester_united)",
+  "titulo_original": "SOLSKJAER JUEGO DE POSICIÓN",
+  "ref": "toplidercoach.com/solskjaer-juego-de-posicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el objetivo, los roles, los puntos clave y las variantes; el pivote, los 2 centrales fuera y las 2 porterías pequeñas vienen de la web; edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 44,
+   "ymin": -6,
+   "ymax": 36
+  },
+  "tag": "40 × 30 m",
+  "goals": [
+   [
+    40,
+    9,
+    "R"
+   ],
+   [
+    40,
+    21,
+    "R"
+   ]
+  ],
+  "lines": [
+   [
+    [
+     0,
+     10
+    ],
+    [
+     40,
+     10
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     20
+    ],
+    [
+     40,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": -3.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 33.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 18,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     -3.5
+    ],
+    "b": [
+     12,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     5
+    ],
+    "b": [
+     17,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     17,
+     15
+    ],
+    "b": [
+     12,
+     25
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     12,
+     25
+    ],
+    "b": [
+     24,
+     27
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "id": "TLC-0705",
+ "bloque": "Finalización",
+ "titulo": "Arteta: pase, sprint y remate",
+ "formato": "Circuito + remate",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. + portero",
+ "espacio": "30 × 24 m",
+ "duracion": "15 min",
+ "series": "4 series de 2 min con 1 min 30 s de pausa; 2 jugadores por estación (propuesta).",
+ "objetivo": "Mantener la calidad del pase y del remate con ritmo alto y algo de fatiga. Cómo explicarlo: «pasa y corre al puesto del compañero, sin parar». Errores típicos: pases flojos por cansancio, control sin orientar, disparo sin levantar la cabeza. Qué observar: precisión del último gesto y orden en las rotaciones (propuesta).",
+ "montaje": "Cuadrado de 16 × 16 m con 4 estaciones (conos), 2 jugadores en cada una; el primero de cada estación juega. Portería con portero a 10 m de la estación 4. Balón en la 1.",
+ "juego": "1 pasa a 2 y corre a su puesto; 2 pasa a 3; 3 pasa a 4. Cada uno pasa y sprinta a la estación del receptor. 4 controla, avanza y remata. Quien remata recoge el balón y va a la 1.",
+ "punto": "Gol = 2; tiro a puerta = 1. Gana la pareja con más puntos.",
+ "consigna": "Pasa, sprinta y remata con la cabeza arriba.",
+ "variantes": {
+  "facil": "Sin sprint (trote) y 3 toques (propuesta).",
+  "dificil": "Pases a 1 toque y remate a 1 toque (propuesta)."
+ },
+ "adaptacion": "12–13 años: cuadrado de 12 m y 2 series. 14–15: 16 m y 4 series (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (arsenal)",
+  "titulo_original": "ARTETA FÍSICO TÉCNICO FINALIZACIÓN",
+  "ref": "toplidercoach.com/arteta-fisico-tecnico-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el objetivo, los roles, los puntos clave y las variantes; las 4 posiciones, los pases encadenados y la finalización vienen de la web; edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   24
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 36,
+   "ymin": -3,
+   "ymax": 27
+  },
+  "tag": "cuadrado 16 × 16 m",
+  "cones": [
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    20
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    20,
+    4
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 30,
+    "y": 12,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 4,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 20,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 4,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     4
+    ],
+    "b": [
+     4,
+     20
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     4,
+     20
+    ],
+    "b": [
+     20,
+     20
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     20
+    ],
+    "b": [
+     20,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     20,
+     4
+    ],
+    "b": [
+     28,
+     11
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

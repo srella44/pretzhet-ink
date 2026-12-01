@@ -1,0 +1,144 @@
+{
+ "id": "TLC-0734",
+ "bloque": "Finalización",
+ "titulo": "Nagelsmann: dos sectores",
+ "formato": "3 + 1 contra portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. + portero",
+ "espacio": "44 × 26 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 1 min de pausa; 2 grupos de 4 que se alternan (propuesta).",
+ "objetivo": "Leer el timing del pase y del desmarque para llegar en ventaja a un 1v1 con el portero. Cómo explicarlo: «apoyo para jugar de cara o rompo; si ya está el compañero, cruzo». Errores típicos: desmarque antes del pase, recepción de frente, tiro sin mirar al portero. Qué observar: perfil de recepción y decisión de finalizar (propuesta).",
+ "montaje": "Campo de 44 × 26 m con portería y portero. 1 centrocampista con balón a 12 m del área y 3 atacantes a distintas alturas: uno de apoyo, uno en el centro y uno que rompe.",
+ "juego": "El centrocampista pasa a un atacante; los demás se desmarcan de apoyo, rompen o cruzan. Se busca el pase que deje un 1v1 con el portero y se define. Tras la jugada, rotan los roles.",
+ "punto": "Gol = 2; tiro a puerta = 1.",
+ "consigna": "Lee el pase, rompe y define.",
+ "variantes": {
+  "facil": "Sin cruce y pase directo al que rompe (propuesta).",
+  "dificil": "Defensor pasivo y definición a 1 toque (propuesta)."
+ },
+ "adaptacion": "12–13 años: pase directo y 12 m de carrera. 14–15: cruces y defensor (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern_munich)",
+  "titulo_original": "NAGELSMANN FINALIZACIÓN DOS SECTORES",
+  "ref": "toplidercoach.com/nagelsmann-finalizacion-dos-sectores/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el objetivo, los roles, los puntos clave y las variantes; el centrocampista iniciador, los 3 atacantes, los desmarques y el 1v1 final vienen de la web; el segundo grupo es (propuesta); edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   44,
+   26
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 50,
+   "ymin": -3,
+   "ymax": 29
+  },
+  "tag": "44 × 26 m",
+  "porterias": [
+   {
+    "x": 44,
+    "y": 13,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 13,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 21,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     13
+    ],
+    "b": [
+     20,
+     13
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     13
+    ],
+    "b": [
+     31,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     21
+    ],
+    "b": [
+     30,
+     18
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     31,
+     6
+    ],
+    "b": [
+     40,
+     12
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

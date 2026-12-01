@@ -1,0 +1,181 @@
+{
+ "id": "TLC-0728",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Guardiola: interiores rompen",
+ "formato": "9v6 + portero",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "16 jug.",
+ "espacio": "44 × 30 m",
+ "duracion": "18 min",
+ "series": "4 series de 3 min con 1 min 30 s de pausa; se rotan roles (propuesta).",
+ "objetivo": "Trabajar la ruptura de los interiores y la reacción inmediata tras pérdida en un 7v6 posicional con 2 extremos abiertos. Cómo explicarlo: «el interior rompe cuando el balón puede llegarle; si perdemos, todos presionan». Errores típicos: ruptura sin timing, extremos que no abren, repliegue lento. Qué observar: el timing de los interiores (propuesta).",
+ "montaje": "Campo de 44 × 30 m con portería y portero. 7 amarillos dentro, 2 extremos en las bandas (a 1 toque) y 6 azules defendiendo.",
+ "juego": "Los amarillos circulan buscando que un interior rompa en profundidad y finalice. Si pierden, presionan 5 s para recuperar. Si los azules recuperan, salen a las bandas.",
+ "punto": "Gol = 2; recuperar en menos de 5 s = 1.",
+ "consigna": "Rompe a tiempo y presiona tras pérdida.",
+ "variantes": {
+  "facil": "Defensores a 4 y extremos a toques libres (propuesta).",
+  "dificil": "Defensores a 6 y portero que sale jugando (propuesta)."
+ },
+ "adaptacion": "12–13 años: 7v5, ruptura sin presión. 14–15: 9v6 completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester_city)",
+  "titulo_original": "GUARDIOLA JUEGO DE POSICIÓN",
+  "ref": "toplidercoach.com/guardiola-juego-de-posicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el objetivo, los roles, los puntos clave y las variantes; la superioridad en espacio reducido, los extremos a 1 toque y la reacción tras pérdida vienen de la web (11×6 reducido a 9×6 + portero). Edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 18+ adaptada a 12–15 años. Diagrama dibujado de cero con muestra reducida de jugadores (6 de 9 amarillos y 4 de 6 azules).",
+ "diagrama": {
+  "field": [
+   44,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 50,
+   "ymin": -7,
+   "ymax": 37
+  },
+  "tag": "44 × 30 m",
+  "porterias": [
+   {
+    "x": 44,
+    "y": 15,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 20,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": -3.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 37,
+    "y": 6,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     20
+    ],
+    "b": [
+     19,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     19,
+     15
+    ],
+    "b": [
+     27,
+     8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     27,
+     8
+    ],
+    "b": [
+     31,
+     -3.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     31,
+     -3.5
+    ],
+    "b": [
+     38,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.55,
+    "n": 4
+   }
+  ]
+ }
+}

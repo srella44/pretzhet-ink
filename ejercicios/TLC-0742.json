@@ -1,0 +1,168 @@
+{
+ "id": "TLC-0742",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Ten Hag: 3v3 con apoyos",
+ "formato": "3v3 + 4 apoyos",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug.",
+ "espacio": "32 × 20 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min con 1 min de pausa; los apoyos cambian cada serie (propuesta).",
+ "objetivo": "Jugar el centro del campo con marcas individuales: liberarse, atraer y soltar al rival usando a los centrales como apoyo. Cómo explicarlo: «me muevo para soltarme; el central me ayuda a descansar con balón». Errores típicos: jugadores quietos, no usar el apoyo, duelos sin intensidad. Qué observar: movilidad y comunicación (propuesta).",
+ "montaje": "Campo de 32 × 20 m con minimetas de 3 m en los fondos. 3v3 dentro con marca individual. 2 apoyos (centrales) por equipo fuera, en las bandas largas, a 2 toques.",
+ "juego": "Cada atacante lleva su marca. Los equipos progresan y finalizan en las minimetas usando los apoyos para atraer y soltar. Si hay pérdida, se defiende. El balón que sale se repone al instante.",
+ "punto": "Gol = 1; gol tras usar un apoyo exterior = 2.",
+ "consigna": "Muévete para soltarte y usa el apoyo.",
+ "variantes": {
+  "facil": "Sin marcas individuales y apoyos libres (propuesta).",
+  "dificil": "Interiores a 2 toques y gol solo tras usar el apoyo (propuesta)."
+ },
+ "adaptacion": "12–13 años: 3v3 con apoyos libres. 14–15: marca individual y 2 toques (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester_united)",
+  "titulo_original": "ERIK TEN HAG PARTIDILLO JUEGO INTERIOR",
+  "ref": "toplidercoach.com/erik-ten-hag-partidillo-juego-interior/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el objetivo, los roles, los puntos clave y las variantes; el 3v3 interior, los centrales como apoyo fuera, las marcas individuales y las porterías vienen de la web; las minimetas y la puntuación son (propuesta); edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   32,
+   20
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 35,
+   "ymin": -6,
+   "ymax": 26
+  },
+  "tag": "32 × 20 m",
+  "goals": [
+   [
+    0,
+    10,
+    "L"
+   ],
+   [
+    32,
+    10,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": -3.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 26,
+    "y": -3.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": 23.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 26,
+    "y": 23.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     5
+    ],
+    "b": [
+     6,
+     -3.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     -3.5
+    ],
+    "b": [
+     20,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     9,
+     5
+    ],
+    "b": [
+     20,
+     8
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}
