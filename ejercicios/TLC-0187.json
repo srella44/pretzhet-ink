@@ -1,0 +1,228 @@
+{
+ "id": "TLC-0187",
+ "bloque": "Rondos",
+ "titulo": "Rondo 6v3 en dos zonas",
+ "formato": "6v3 + 6 + 3",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "18 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "18 min",
+ "series": "4 series de 4 min con 1′ de pausa; los 3 equipos rotan los papeles (propuesta).",
+ "objetivo": "Posesión y presión con transiciones: el equipo del medio presiona en una zona y corre a la otra tras el cambio. Cómo explicarlo: «cambia de zona antes de que lleguen». Errores típicos: cambio lento o sin atraer, presión de uno solo, sin comunicación entre los 3 del medio. Qué observar: perfiles corporales y reacción tras pérdida.",
+ "montaje": "Campo de 40 × 30 m: 2 zonas de 16 m y una franja de 8 m, con miniporterías en las 4 esquinas. 3 equipos de 6: A a la izquierda, B a la derecha y 3 D en el medio.",
+ "juego": "6 A juegan contra 3 D. Tras 8 pases (1), cambian de zona (2); los 3 D corren a presionar a B (3). Tras 8 pases de B (4), pueden chutar a cualquier miniportería.",
+ "punto": "Gol: 1 punto. Cada 5 robos de los D, se cambian los papeles.",
+ "consigna": "Cambia de zona antes de que lleguen.",
+ "variantes": {
+  "facil": "Con 6 pases y franja de 10 m (propuesta).",
+  "dificil": "Con 2 toques máximo y franja de 6 m (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, 5v3 y zonas de 14 m. Con 14–15 años, 6v3 con 8 pases (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester united)",
+  "titulo_original": "RUBEN AMORIM, RONDO 6 vs 3 Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/ruben-amorim-rondo-6-vs-3-y-finalizacion/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da 3 equipos de 6, 2 zonas amplias + franja central, 6v3 con cambio de zona, 4 miniporterías en los vértices y rotación por robos (ej. 5). La medida de la web (30 × 20) era muy pequeña para 18 jugadores; se propone 40 × 30 m. Pases, puntuación y series son (propuesta).",
+ "diagrama": {
+  "field": [
+   34,
+   11
+  ],
+  "tag": "40 × 30 m en 3 franjas (esquema)",
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 36.5,
+   "ymin": -2.0,
+   "ymax": 13.0
+  },
+  "lines": [
+   [
+    [
+     13,
+     0
+    ],
+    [
+     13,
+     11
+    ],
+    "6 5"
+   ],
+   [
+    [
+     21,
+     0
+    ],
+    [
+     21,
+     11
+    ],
+    "6 5"
+   ]
+  ],
+  "labels": [
+   [
+    17,
+    5.8,
+    "FRANJA",
+    "middle"
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    2.5,
+    "L"
+   ],
+   [
+    0,
+    8.5,
+    "L"
+   ],
+   [
+    34,
+    2.5,
+    "R"
+   ],
+   [
+    34,
+    8.5,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 2.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 7.5,
+    "y": 7.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 25,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 31,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 25,
+    "y": 8.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 31,
+    "y": 8.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 28,
+    "y": 5.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     2.5
+    ],
+    "b": [
+     10,
+     2.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     2.5
+    ],
+    "b": [
+     25,
+     2.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 2
+   },
+   {
+    "a": [
+     7.5,
+     7.5
+    ],
+    "b": [
+     23,
+     7.5
+    ],
+    "k": "run",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 3
+   },
+   {
+    "a": [
+     25,
+     2.5
+    ],
+    "b": [
+     31,
+     2.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 4
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

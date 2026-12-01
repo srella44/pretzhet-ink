@@ -1,0 +1,207 @@
+{
+ "id": "TLC-0106",
+ "bloque": "Rondos",
+ "titulo": "Salida del portero en rondo",
+ "formato": "8v8 con porteros",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "16 jug.",
+ "espacio": "Medio campo",
+ "duracion": "18 min",
+ "series": "4 series de 4 min con 1′ de pausa; rotan los de presión y los comodines (propuesta).",
+ "objetivo": "Salida de balón con el portero como jugador más, superar la presión con comodines y conectar con el tercer hombre. Cómo explicarlo: partir de la salida y marcar las 3 zonas. Errores típicos: el portero pasa sin mirar, los comodines no se mueven tras el pase, no se orienta el cuerpo antes de recibir. Qué observar: movilidad tras pase y perfiles corporales.",
+ "montaje": "Medio campo en 3 zonas de 17 m. Portero con balón y 4 A contra 3 D en la zona de inicio; 2 comodines en la media; en la final, 4 A, 1 D, portero y portería. Más de 10 balones.",
+ "juego": "El portero saca a un A (1). Circulan bajo presión (2) y conectan con un comodín de la zona media (3). Este abre al tercer hombre, que remata en la zona final (4).",
+ "punto": "Gol: 2 puntos. Llegar a la zona final con pase limpio: 1. Robo de los D: 1 y sacan el portero rival.",
+ "consigna": "Portero juega, comodín enlaza.",
+ "variantes": {
+  "facil": "Sin presión en la zona de inicio y 3 toques (propuesta).",
+  "dificil": "Sin comodines: los interiores ocupan la zona media y todo a 2 toques (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, 3v2 por zona. Con 14–15 años, el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern munich)",
+  "titulo_original": "KOMPANY,RONDOS POSICIONALES Y TRANSICIÓN",
+  "ref": "toplidercoach.com/kompanyrondos-posicionales-y-transicion/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da rondo posicional con porteros en la zona de inicio, comodines en zonas intermedias, tercer hombre o pase vertical + apoyo y finalización en zona de gol; 16 jugadores, 2 porteros, 3 colores y 4 muñecos. Reparto por zonas, puntuación y series son (propuesta); el dibujo no muestra a los 16.",
+ "diagrama": {
+  "field": [
+   34,
+   11
+  ],
+  "tag": "medio campo en 3 zonas (esquema)",
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 36.5,
+   "ymin": -2.0,
+   "ymax": 13.0
+  },
+  "lines": [
+   [
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     11
+    ],
+    "6 5"
+   ],
+   [
+    [
+     23,
+     0
+    ],
+    [
+     23,
+     11
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 5.5,
+    "lado": "L",
+    "ancho": 5,
+    "portero": true
+   },
+   {
+    "x": 34,
+    "y": 5.5,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "balls": [
+   [
+    1.6,
+    5.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 8.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30.5,
+    "y": 5.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.8,
+     5.5
+    ],
+    "b": [
+     5,
+     2
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 12,
+    "side": 1,
+    "n": 1
+   },
+   {
+    "a": [
+     5,
+     2
+    ],
+    "b": [
+     17,
+     2.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 2
+   },
+   {
+    "a": [
+     17,
+     2.5
+    ],
+    "b": [
+     28,
+     3
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 3
+   },
+   {
+    "a": [
+     28,
+     3
+    ],
+    "b": [
+     34,
+     5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 6,
+    "side": 1,
+    "n": 4
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

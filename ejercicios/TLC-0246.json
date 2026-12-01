@@ -1,0 +1,191 @@
+{
+ "id": "TLC-0246",
+ "bloque": "Rondos",
+ "titulo": "Rondo 4v4+3 a 3 porterías",
+ "formato": "4v4+3",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "11 jug.",
+ "espacio": "Medio campo (40 × 30 m)",
+ "duracion": "16 min",
+ "series": "4 series de 4 min con 1′ de pausa; rotan los comodines (propuesta).",
+ "objetivo": "Conservar con amplitud y profundidad y orientar el juego hacia zonas de gol reales. Cómo explicarlo: «cada portería es una posición de ataque». Errores típicos: el comodín interior no se ofrece, los laterales se juntan, se tira sin haber movido al rival. Qué observar: el comodín interior como conector.",
+ "montaje": "Espacio de 40 × 30 m con 3 miniporterías en el fondo (extremos y mediapunta). 4 A + 3 comodines (1 interior, 2 laterales) contra 4 D. El equipo A juega con superioridad 7v4.",
+ "juego": "A conserva con ayuda de los comodines (1, 2). Cuando ve el hueco, progresa (3) y chuta a una de las 3 miniporterías (4). Si los D roban, salen hacia la línea de medio campo.",
+ "punto": "Gol: 1 punto. Cada 8 pases seguidos: 1. Robo del D y pase al comodín: 1.",
+ "consigna": "Amplitud, centro y gol.",
+ "variantes": {
+  "facil": "Sin presión de los D y tiros libres (propuesta).",
+  "dificil": "2 toques y un D más (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, 3v3 + 3. Con 14–15 años, 4v4 + 3 (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (juventus)",
+  "titulo_original": "THIAGO MOTTA, RONDO POSICIONAL 4X4+3",
+  "ref": "toplidercoach.com/thiago-motta-rondo-posicional-4x43/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da 4×4 con 3 comodines (1 interior y 2 laterales), porterías que simulan las posiciones adelantadas del sistema y rotación de comodines; espacio «campo entero» y 4 muñecos. Medidas, nº de porterías (3), puntuación y series son (propuesta).",
+ "diagrama": {
+  "field": [
+   34,
+   11
+  ],
+  "tag": "40 × 30 m (esquema)",
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 36.5,
+   "ymin": -2.0,
+   "ymax": 13.0
+  },
+  "goals": [
+   [
+    34,
+    2,
+    "R"
+   ],
+   [
+    34,
+    5.5,
+    "R"
+   ],
+   [
+    34,
+    9,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 5.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 7.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 9.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 8,
+    "y": -1.4,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 8,
+    "y": 12.4,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     5.5
+    ],
+    "b": [
+     12,
+     2
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     2
+    ],
+    "b": [
+     17,
+     5.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 2
+   },
+   {
+    "a": [
+     17,
+     5.5
+    ],
+    "b": [
+     24,
+     9
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 3
+   },
+   {
+    "a": [
+     24,
+     9
+    ],
+    "b": [
+     34,
+     9
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 6,
+    "side": -1,
+    "n": 4
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

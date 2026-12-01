@@ -1,0 +1,140 @@
+{
+ "id": "TLC-0166",
+ "bloque": "Rondos",
+ "titulo": "Rondo por pasillos",
+ "formato": "2 + 2 + 2",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug.",
+ "espacio": "20 × 15 m",
+ "duracion": "12 min",
+ "series": "4 series de 2′ de juego con 30″ de pausa; rotan los pares al acabar cada serie (propuesta).",
+ "objetivo": "Conservar fuera del rondo con pases rápidos entre pasillos; la pareja del centro presiona coordinada y cierra líneas. Cómo explicarlo: «cada pasillo tiene su dueño». Errores típicos: salirse del pasillo, balones flotados, presión de uno solo. Qué observar: movilidad dentro del pasillo y orientación abierta para pasar al fondo.",
+ "montaje": "Rectángulo de 20 × 15 m con un rectángulo central de 10 × 7 m donde juegan 2 D. Un A fijo en cada fondo (arriba y abajo) y un A en cada carril lateral, sin salir de él.",
+ "juego": "Los 4 A pasan por fuera del rondo entre fondos y carriles (1, 2, 3). Los 2 D cortan líneas de pase y roban. Tras robo o balón fuera del rondo, cambian los roles.",
+ "punto": "1 punto por cada 8 pases seguidos de los A. Robo de los D: 1 punto para ellos.",
+ "consigna": "Tu pasillo, pase tenso.",
+ "variantes": {
+  "facil": "Carriles de 4 m de ancho y sin límite de toques (propuesta).",
+  "dificil": "Máximo 2 toques y carriles de 2 m (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, rectángulo central de 12 × 9 m. Con 14–15 años, 10 × 7 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (fc barcelona)",
+  "titulo_original": "HANSI FLICK RONDO PASILLOS",
+  "ref": "toplidercoach.com/hansi-flick-rondo-pasillos/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da 3 parejas (2 en fondos, 2 en carriles exteriores, 2 defensores en el interior), pases solo por fuera y cambio de roles tras robo según regla. Medidas del rondo, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   11
+  ],
+  "tag": "20 × 15 m (esquema)",
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 32.5,
+   "ymin": -1.8,
+   "ymax": 12.8
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     10,
+     2.5,
+     20,
+     8.5
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 15,
+    "y": 0.8,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 5.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 10.2,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 5.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15,
+     0.8
+    ],
+    "b": [
+     27,
+     5.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 1
+   },
+   {
+    "a": [
+     27,
+     5.5
+    ],
+    "b": [
+     15,
+     10.2
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 2
+   },
+   {
+    "a": [
+     15,
+     10.2
+    ],
+    "b": [
+     3,
+     5.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 3
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

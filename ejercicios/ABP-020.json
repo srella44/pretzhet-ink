@@ -1,0 +1,215 @@
+{
+ "id": "ABP-020",
+ "bloque": "Balón parado",
+ "titulo": "Córner con cruce en el área",
+ "formato": "6v5+P",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "11–12 jug.",
+ "espacio": "Área + banda (40 × 24 m)",
+ "duracion": "15 min",
+ "series": "3 series de 6 córners (3 por banda) con 1′ de pausa; en cada serie el cruce lo hacen otros dos atacantes (propuesta).",
+ "objetivo": "Jugada ensayada de córner con señal: dos atacantes se cruzan para descolocar las marcas y un tercero llega desde atrás al hueco. Cómo explicarla: se ensaya en lento y sin defensa; después con marca pasiva y por último a ritmo de partido. Errores típicos: el cruce se hace antes de la señal, los dos atacantes se tapan, el centro sale cuando A4 aún no ha arrancado. Qué observar: la sincronía entre cruce, carrera y servicio.",
+ "montaje": "Córner derecho. A1 con balón en la esquina; A2 en el primer palo y A3 en el punto de penalti. A4 en la frontal y A5 en el segundo palo. 5 defensores marcan a hombre y portero en la portería.",
+ "juego": "A1 levanta el brazo (señal). A2 y A3 se cruzan: A2 al centro (1) y A3 al primer palo (2). A4 arranca desde la frontal (3) y A1 sirve tenso al punto de penalti (4). A4 remata de primeras.",
+ "punto": "Gol: 2 puntos. Tiro entre palos: 1. Si el defensor despeja o roba, 1 para la defensa.",
+ "consigna": "Señal, cruce y llegada desde atrás.",
+ "variantes": {
+  "facil": "Los defensores no se mueven hasta que el balón sale (propuesta).",
+  "dificil": "Defensa mixta (3 en zona y 2 al hombre) y servicio con dos opciones de remate (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): 4 atacantes y 3 defensores. Infantil (12–13): jugada completa (propuesta).",
+ "fuente": {
+  "autor": "AFOPRO · 25 acciones a balón parado",
+  "titulo_original": "SAQUE DE ESQUINA 9",
+  "ref": "25-jugadas-ensayadas.pdf · p. 26"
+ },
+ "completado": "La fuente es solo un esquema gráfico sin texto y la página no está en el repositorio: la jugada concreta (cruce, señal y llegada desde atrás), la colocación, puntuación, series, variantes y adaptación son (propuesta) a partir del nombre. Revisar con el dibujo de AFOPRO.",
+ "diagrama": {
+  "field": [
+   40,
+   17
+  ],
+  "tag": "área y córner derecho",
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -3.2,
+   "ymax": 18.5
+  },
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     16.5
+    ],
+    [
+     40,
+     16.5
+    ],
+    "6 5"
+   ],
+   [
+    [
+     10.8,
+     0
+    ],
+    [
+     10.8,
+     5.5
+    ]
+   ],
+   [
+    [
+     10.8,
+     5.5
+    ],
+    [
+     29.2,
+     5.5
+    ]
+   ],
+   [
+    [
+     29.2,
+     5.5
+    ],
+    [
+     29.2,
+     0
+    ]
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 39,
+    "y": 1,
+    "f": 135,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 5,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 11,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 16,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 9,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 6,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 9,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 11,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     27,
+     5
+    ],
+    "b": [
+     19,
+     9
+    ],
+    "k": "run",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "n": 1
+   },
+   {
+    "a": [
+     21,
+     11
+    ],
+    "b": [
+     27,
+     6
+    ],
+    "k": "run",
+    "s0": 10,
+    "s1": 10,
+    "side": -1,
+    "n": 2
+   },
+   {
+    "a": [
+     24,
+     16
+    ],
+    "b": [
+     21,
+     12.5
+    ],
+    "k": "run",
+    "s0": 11,
+    "s1": 11,
+    "side": 1,
+    "n": 3
+   },
+   {
+    "a": [
+     39,
+     1
+    ],
+    "b": [
+     20.5,
+     11
+    ],
+    "k": "pass",
+    "s0": 11,
+    "s1": 11,
+    "side": -1,
+    "n": 4
+   }
+  ],
+  "labels": []
+ },
+ "top": "",
+ "probado": false
+}

@@ -1,0 +1,228 @@
+{
+ "id": "LU-P183",
+ "bloque": "Balón parado",
+ "titulo": "Córner con doble bloqueo",
+ "formato": "7v5+P",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "12–13 jug.",
+ "espacio": "Área + banda (40 × 24 m)",
+ "duracion": "15 min",
+ "series": "3 series de 6 córners (3 por banda) con 1′ de pausa; rotan los cuatro protagonistas entre series (propuesta).",
+ "objetivo": "Córner ofensivo al primer palo con dos bloqueos: el primero libera al que prolonga el balón y el segundo libera al rematador. Cómo explicarlo: numerar a los 4 protagonistas y ensayar el orden en lento, sin defensa. Errores típicos: bloquear con las manos (falta), salir antes de la señal, prolongar demasiado fuerte o sin ver a J4. Qué observar: que el bloqueo ocurra antes de recibir y que J4 llegue en carrera.",
+ "montaje": "Córner derecho. A1 con balón. J1 y J2 en el primer palo; J3 y J4 en el área. 5 defensores marcan a hombre (D2 a J2, D4 a J4) y portero. A1 marca la señal levantando el brazo.",
+ "juego": "A1 marca la señal y saca al primer palo. J1 bloquea a la marca de J2 (1). J2, libre, prolonga el balón de cabeza o con el pie hacia el segundo palo (2). J3 bloquea la marca de J4 (1). J4, libre, remata (3).",
+ "punto": "Gol: 2 puntos. Tiro entre palos: 1. Defensa que despeja o roba: 1.",
+ "consigna": "Bloquea, prolonga y remata.",
+ "variantes": {
+  "facil": "Sin defensa y con balón raso al primer palo (propuesta).",
+  "dificil": "Defensa con 2 jugadores en zona y balón a la altura de la cabeza (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): sin salto, prolongación con el pie. Infantil (12–13): prolongación de cabeza (propuesta).",
+ "fuente": {
+  "autor": "Level Up Coach",
+  "titulo_original": "ABP OFENSIVA - SAQUE DE ESQUINA OFENSIVO 9",
+  "ref": "300-Ejercicios-base-de-datos-Level-Up-Coach.pdf · p. 183"
+ },
+ "completado": "La fuente da la secuencia (bloqueo, prolongación hacia el segundo palo, bloqueo y remate) pero no medidas ni número de jugadores: colocación exacta, defensores, puntuación, series, variantes y adaptación son (propuesta).",
+ "diagrama": {
+  "field": [
+   40,
+   17
+  ],
+  "tag": "área y córner derecho",
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -3.2,
+   "ymax": 18.5
+  },
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     16.5
+    ],
+    [
+     40,
+     16.5
+    ],
+    "6 5"
+   ],
+   [
+    [
+     10.8,
+     0
+    ],
+    [
+     10.8,
+     5.5
+    ]
+   ],
+   [
+    [
+     10.8,
+     5.5
+    ],
+    [
+     29.2,
+     5.5
+    ]
+   ],
+   [
+    [
+     29.2,
+     5.5
+    ],
+    [
+     29.2,
+     0
+    ]
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 39,
+    "y": 1,
+    "f": 135,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 8,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 5,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 11,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 3,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 14.5,
+    "y": 8.5,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 11,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     29,
+     8
+    ],
+    "b": [
+     26.5,
+     5.8
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     11
+    ],
+    "b": [
+     15.5,
+     9.5
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 8,
+    "side": -1,
+    "n": 1
+   },
+   {
+    "a": [
+     39,
+     1
+    ],
+    "b": [
+     23,
+     5
+    ],
+    "k": "pass",
+    "s0": 11,
+    "s1": 11,
+    "side": -1,
+    "n": 2
+   },
+   {
+    "a": [
+     23,
+     5
+    ],
+    "b": [
+     12.5,
+     6
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    23,
+    2.2,
+    "J2",
+    "middle"
+   ],
+   [
+    12,
+    3.5,
+    "J4",
+    "middle"
+   ]
+  ]
+ },
+ "top": "",
+ "probado": false
+}

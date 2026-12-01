@@ -1,0 +1,162 @@
+{
+ "id": "TLC-0235",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 5v5 con comodines",
+ "formato": "5v5 + 5",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "15 jug.",
+ "espacio": "Área grande (36 × 24 m)",
+ "duracion": "16 min",
+ "series": "4 series de 4 min con 1′ de pausa; rotan los comodines (propuesta).",
+ "objetivo": "Conservar con apoyos exteriores e interior, y transitar tras robo pasando antes por un comodín. Cómo explicarlo: «recuperas, enlaza, y después ataca». Errores típicos: el comodín exterior no da línea de pase, el que roba chuta sin pasar por el comodín, poca amplitud. Qué observar: ritmo de circulación y precisión bajo presión.",
+ "montaje": "Área grande con portería y portero. 2 equipos de 5 (A y B). El 3.er equipo hace de comodines: 4 fuera, en las 4 bandas del área, y 1 dentro con quien tiene el balón. Balones de repuesto en la portería.",
+ "juego": "El equipo con balón hace 6 pases con apoyo de los comodines (1, 2) y puede buscar la portería (3). Si el contrario roba, antes de atacar debe conectar con un comodín (4), interior o exterior.",
+ "punto": "Gol: 2 puntos. Recuperación y pase al comodín: 1. Cada 6 pases: 1.",
+ "consigna": "Recupera, enlaza y ataca.",
+ "variantes": {
+  "facil": "Sin portero y con portería de 2 miniporterías (propuesta).",
+  "dificil": "Con 2 toques para todos y pase obligatorio al comodín interior (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, 4v4 + 4. Con 14–15 años, 5v5 + 5 (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern munich)",
+  "titulo_original": "KOMPANY, POSESIÓN 5X5X5",
+  "ref": "toplidercoach.com/kompany-posesion-5x5x5/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da 2 equipos de 5, 4 comodines exteriores y 1 interior, secuencia de pases para buscar gol y pase obligatorio a un comodín tras recuperar; área grande, 15 jugadores, 1 portero. Medidas, nº de pases, puntuación y series son (propuesta).",
+ "diagrama": {
+  "field": [
+   34,
+   11
+  ],
+  "tag": "área grande (esquema)",
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 36.5,
+   "ymin": -2.0,
+   "ymax": 13.0
+  },
+  "porterias": [
+   {
+    "x": 34,
+    "y": 5.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 3.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 5.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 7.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 6.5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 10,
+    "y": -1.4,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 24,
+    "y": 12.4,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": -2,
+    "y": 6,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     3
+    ],
+    "b": [
+     10,
+     -1.4
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     -1.4
+    ],
+    "b": [
+     20,
+     3.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     3.5
+    ],
+    "b": [
+     34,
+     5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 6,
+    "side": 1,
+    "n": 3
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

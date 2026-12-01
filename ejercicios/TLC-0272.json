@@ -1,0 +1,195 @@
+{
+ "id": "TLC-0272",
+ "bloque": "Rondos",
+ "titulo": "Rondo de 4 cuadrados",
+ "formato": "7v4 por zonas",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "13 jug.",
+ "espacio": "20 × 20 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 1′ de pausa; tras cada serie cambian los papeles (propuesta).",
+ "objetivo": "Ocupar bien los espacios por zonas y reaccionar al instante tras la pérdida. Cómo explicarlo: «cada uno guarda su cuadrado». Errores típicos: salir de la zona, pases flotados, no presionar tras perder. Qué observar: coordinación entre los de dentro y los apoyos externos.",
+ "montaje": "Cuadrado de 20 × 20 m partido en 4 zonas de 10 × 10 m. En cada zona, 1 A y 1 D fijos. En el centro, 1 neutro con el balón. Fuera, 2 A y 2 D como apoyos externos. Los A juegan 7v4.",
+ "juego": "A conserva con pases entre zonas (1, 2) y apoyos externos o el neutro (3). Los D no pueden salir de su zona. Si un D roba, los A que pierden pasan a defender y los D pasan a atacar.",
+ "punto": "Cada 6 pases seguidos: 1 punto. Si los D roban: 2 puntos para ellos.",
+ "consigna": "Tu zona, rápido y preciso.",
+ "variantes": {
+  "facil": "Sin presión del D en 2 zonas (propuesta).",
+  "dificil": "Con 2 toques y 1 solo apoyo externo (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, 24 × 24 m y 5 pases. Con 14–15 años, 20 × 20 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern munich)",
+  "titulo_original": "TUCHEL, RONDO 4 CUADRADOS",
+  "ref": "toplidercoach.com/tuchel-rondo-4-cuadrados/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da cuadrado en 4 zonas con 1 jugador de cada equipo fijo por zona, 2 de cada equipo fuera como apoyos externos, 1 neutro central y posesión 7×4 con cambio de roles tras robo. Puntuación, series y distribución de los 4 equipos son (propuesta).",
+ "diagrama": {
+  "field": [
+   11,
+   11
+  ],
+  "tag": "20 × 20 m en 4 zonas (esquema)",
+  "extent": {
+   "xmin": -6,
+   "xmax": 17,
+   "ymin": -1.8,
+   "ymax": 12.8
+  },
+  "lines": [
+   [
+    [
+     5.5,
+     0
+    ],
+    [
+     5.5,
+     11
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     5.5
+    ],
+    [
+     11,
+     5.5
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.4,
+    "y": 1.6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 3.8,
+    "y": 3.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9.6,
+    "y": 1.6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 7.2,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1.4,
+    "y": 9.4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 3.8,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9.6,
+    "y": 9.4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 7.2,
+    "y": 7.5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 5.5,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": -3,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 5.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 5.5,
+    "y": -1.1,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 5.5,
+    "y": 12.1,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.4,
+     1.6
+    ],
+    "b": [
+     9.6,
+     1.6
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 1
+   },
+   {
+    "a": [
+     9.6,
+     1.6
+    ],
+    "b": [
+     14,
+     5.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     5.5
+    ],
+    "b": [
+     5.5,
+     5.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 3
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

@@ -1,0 +1,215 @@
+{
+ "id": "ABP-014",
+ "bloque": "Balón parado",
+ "titulo": "Córner corto y centro raso",
+ "formato": "5v4+P",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "10–11 jug.",
+ "espacio": "Área + banda (40 × 24 m)",
+ "duracion": "15 min",
+ "series": "3 series de 6 córners (3 por cada banda) con 1′ de pausa; tras cada serie, 2 atacantes y 2 defensores cambian de papel (propuesta).",
+ "objetivo": "Jugada ensayada de córner corto: sacar a un compañero cercano, entrar con el balón y servir raso al punto de penalti, donde llega un atacante libre. Cómo explicarla: primero andando, sin defensa; luego con 2 defensores y por último con los 4. Errores típicos: el primer pase sale fuerte, A2 conduce hacia fuera, el centro llega alto o a los pies del defensor. Qué observar: que A3 llegue a la carrera y no parado y que A4 y A5 sigan el rechace.",
+ "montaje": "Córner derecho. A1 con balón en la esquina; A2 a 6 m, junto a la banda. A3 en la frontal, A4 en el punto de penalti y A5 en el segundo palo. 4 defensores y portero dentro del área.",
+ "juego": "A1 saca corto a A2 (1). A2 conduce 5 m hacia dentro (2) mientras A3 se desmarca al punto de penalti (3). A2 centra raso a A3 (4), que remata de primeras. A4 y A5 atacan el rechace.",
+ "punto": "Gol: 2 puntos. Tiro entre palos: 1. Despeje o balón del portero: 1 para la defensa.",
+ "consigna": "Saca corto, entra y sirve raso.",
+ "variantes": {
+  "facil": "Sin defensores y con balón parado hasta que el movimiento salga solo (propuesta).",
+  "dificil": "Defensa con un hombre que sale a A2 y un señuelo extra de ataque en el primer palo (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): balón n.º 4 y córner a 8 m de la portería. Infantil (12–13): campo reglamentario y centro raso a una toque (propuesta).",
+ "fuente": {
+  "autor": "AFOPRO · 25 acciones a balón parado",
+  "titulo_original": "SAQUE DE ESQUINA 3",
+  "ref": "25-jugadas-ensayadas.pdf · p. 20"
+ },
+ "completado": "La fuente es solo un esquema gráfico sin texto y la página no está en el repositorio: colocación, movimientos, puntuación, series, variantes y adaptación son (propuesta) a partir del nombre de la jugada. Revisar con el dibujo de AFOPRO.",
+ "diagrama": {
+  "field": [
+   40,
+   17
+  ],
+  "tag": "área y córner derecho",
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -3.2,
+   "ymax": 18.5
+  },
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     16.5
+    ],
+    [
+     40,
+     16.5
+    ],
+    "6 5"
+   ],
+   [
+    [
+     10.8,
+     0
+    ],
+    [
+     10.8,
+     5.5
+    ]
+   ],
+   [
+    [
+     10.8,
+     5.5
+    ],
+    [
+     29.2,
+     5.5
+    ]
+   ],
+   [
+    [
+     29.2,
+     5.5
+    ],
+    [
+     29.2,
+     0
+    ]
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 39,
+    "y": 1,
+    "f": 135,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 15,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 14,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 9,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 7,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 4,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 12,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     39,
+     1
+    ],
+    "b": [
+     33,
+     5
+    ],
+    "k": "pass",
+    "s0": 11,
+    "s1": 11,
+    "side": -1,
+    "n": 1
+   },
+   {
+    "a": [
+     33,
+     5
+    ],
+    "b": [
+     30,
+     9
+    ],
+    "k": "cond",
+    "s0": 11,
+    "s1": 11,
+    "side": 1,
+    "n": 2
+   },
+   {
+    "a": [
+     16,
+     15
+    ],
+    "b": [
+     19.5,
+     11.5
+    ],
+    "k": "run",
+    "s0": 11,
+    "s1": 11,
+    "side": 1,
+    "n": 3
+   },
+   {
+    "a": [
+     30,
+     9
+    ],
+    "b": [
+     20.5,
+     11
+    ],
+    "k": "pass",
+    "s0": 11,
+    "s1": 11,
+    "side": -1,
+    "n": 4
+   }
+  ],
+  "labels": []
+ },
+ "top": "",
+ "probado": false
+}

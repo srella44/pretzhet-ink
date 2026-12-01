@@ -1,0 +1,162 @@
+{
+ "id": "TLC-0022",
+ "bloque": "Superioridades",
+ "titulo": "Persecución y 2v1 a portería",
+ "formato": "1v1 → 2v1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "14 min",
+ "series": "4 rondas de 5 salidas por pareja con 40″ de pausa entre salidas; después se cambia de pareja (propuesta).",
+ "objetivo": "Velocidad en el ataque y decisión rápida: ganar la carrera, buscar al compañero libre y acabar a portería. Cómo explicarlo: «escapa antes de que te cace». Errores típicos: esperar al defensor, pasar tarde, no temporizar cuando el defensor llega. Qué observar: aceleración del atacante y salida del defensor con el cuerpo orientado.",
+ "montaje": "Medio campo reducido con portería y portero. A1 con balón a 25 m de la portería; D1 a 3 m detrás de él. A2 espera a 8 m a un lado. En fila, otras parejas (A3–A4) y los defensores D2–D3.",
+ "juego": "A1 arranca y D1 lo persigue (1, 2). A los 10 m entra A2 (3) y se forma un 2v1: pase (4) y finalización (5). Si D1 roba, ataca una de las 2 miniporterías laterales.",
+ "punto": "Gol: 1 punto. Robo del defensor y gol en miniportería: 2. Máximo 6 s desde la salida hasta el remate.",
+ "consigna": "Escapa, pasa y acaba rápido.",
+ "variantes": {
+  "facil": "Defensor sale a 5 m de distancia y tiempo límite de 8 s (propuesta).",
+  "dificil": "Defensor sale pegado y A2 entra solo con la señal del entrenador (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, 20 m a portería y 7 s. Con 14–15 años, 25 m y 6 s (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (liverpool)",
+  "titulo_original": "KLOPP VELOCIDAD Y DUELOS 2X1",
+  "ref": "toplidercoach.com/klopp-velocidad-y-duelos-2x1/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da el 1v1 «aparente» con defensor que persigue desde atrás, paso a 2v1 según quién gane, portería y tiempo límite 5–6 s. Distancias, quién entra y cuándo, puntuación, series y número de salidas son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   34,
+   11
+  ],
+  "tag": "medio campo reducido 30 × 30 m (esquema)",
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 36.5,
+   "ymin": -2.0,
+   "ymax": 13.0
+  },
+  "porterias": [
+   {
+    "x": 34,
+    "y": 5.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "goals": [
+   [
+    0,
+    2.5,
+    "L"
+   ],
+   [
+    0,
+    8.5,
+    "L"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 4,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 10,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     4
+    ],
+    "b": [
+     18,
+     4
+    ],
+    "k": "cond",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "n": 1
+   },
+   {
+    "a": [
+     4,
+     7.5
+    ],
+    "b": [
+     15,
+     6
+    ],
+    "k": "run",
+    "s0": 10,
+    "s1": 10,
+    "side": -1,
+    "n": 2
+   },
+   {
+    "a": [
+     13,
+     10
+    ],
+    "b": [
+     22,
+     8
+    ],
+    "k": "run",
+    "s0": 10,
+    "s1": 10,
+    "side": 1,
+    "n": 3
+   },
+   {
+    "a": [
+     18,
+     4
+    ],
+    "b": [
+     23,
+     6.5
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 10,
+    "side": -1,
+    "n": 4
+   },
+   {
+    "a": [
+     23,
+     7
+    ],
+    "b": [
+     34,
+     5.5
+    ],
+    "k": "pass",
+    "s0": 10,
+    "s1": 6,
+    "side": -1,
+    "n": 5
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

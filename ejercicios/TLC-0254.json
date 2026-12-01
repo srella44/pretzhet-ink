@@ -1,0 +1,181 @@
+{
+ "id": "TLC-0254",
+ "bloque": "Rondos",
+ "titulo": "Rondo circular 3v3+4",
+ "formato": "3v3+4",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug.",
+ "espacio": "Círculo de 24 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 1′ de pausa; rotan los de apoyo y el comodín (propuesta).",
+ "objetivo": "Circulación rápida y ritmo alto con cambios de ritmo, y finalizar en porterías libres tras una secuencia. Cómo explicarlo: «5 pases y a por una puerta libre». Errores típicos: pasar sin ver las puertas, el comodín pasivo, cargar el trabajo en los mismos. Qué observar: movilidad sin balón y control de la carga.",
+ "montaje": "Círculo de 24 m con 12 conos. 3 A + 1 comodín (con el poseedor) contra 3 D. En el borde, 3 apoyos que ayudan al balón. 3 porterías de 2 m repartidas por la circunferencia. Más de 10 balones.",
+ "juego": "A conserva con el comodín y los apoyos (1, 2). Tras 5 pases, puede marcar en cualquiera de las 3 puertas libres. Si los D roban, salen en transición a la puerta más lejana.",
+ "punto": "Gol en puerta libre: 1 punto. Cada 6 robos de los D, cambian de equipo.",
+ "consigna": "5 pases y a una puerta libre.",
+ "variantes": {
+  "facil": "Con 4 pases y círculo de 28 m (propuesta).",
+  "dificil": "Con 2 toques y 2 puertas cerradas (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, círculo de 28 m y 4 pases. Con 14–15 años, 24 m y 5 pases (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (psg)",
+  "titulo_original": "LUIS ENRIQUE, RONDO 3X3+4",
+  "ref": "toplidercoach.com/luis-enrique-rondo-3x34/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da círculo con 2 equipos de 3, comodín interior neutral, 3 apoyos en el perímetro, secuencia de pases (ej. 5), porterías repartidas, rotación de comodines y más de 10 balones. Diámetro, nº de puertas, puntuación y series son (propuesta).",
+ "diagrama": {
+  "field": [
+   34,
+   11
+  ],
+  "tag": "círculo de 24 m (esquema)",
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 36.5,
+   "ymin": -2.0,
+   "ymax": 13.0
+  },
+  "nofield": true,
+  "zones": [
+   {
+    "t": "circle",
+    "x": 17,
+    "y": 5.5,
+    "r": 5.0
+   }
+  ],
+  "discs": [
+   [
+    21.938441702975688,
+    4.717827674798846
+   ],
+   [
+    21.938441702975688,
+    6.282172325201154
+   ],
+   [
+    15.2081602522735,
+    10.16790213248601
+   ],
+   [
+    13.853398044750813,
+    9.385729807284855
+   ],
+   [
+    13.853398044750811,
+    1.6142701927151473
+   ],
+   [
+    15.208160252273496,
+    0.8320978675139923
+   ]
+  ],
+  "labels": [
+   [
+    24.4,
+    5.9,
+    "PUERTA",
+    "start"
+   ],
+   [
+    11.4,
+    12.3,
+    "PUERTA",
+    "middle"
+   ],
+   [
+    11.4,
+    -1.0,
+    "PUERTA",
+    "middle"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 13.6,
+    "y": 4.2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20.4,
+    "y": 6.8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15.2,
+    "y": 7.6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19.2,
+    "y": 3.6,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": -1.0,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 11.2,
+    "y": 8.9,
+    "f": -30
+   },
+   {
+    "r": "C",
+    "x": 22.8,
+    "y": 8.9,
+    "f": 210
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     13.6,
+     4.2
+    ],
+    "b": [
+     17,
+     -1.0
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 1
+   },
+   {
+    "a": [
+     17,
+     -1.0
+    ],
+    "b": [
+     20.4,
+     6.8
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 2
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

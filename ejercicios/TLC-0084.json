@@ -1,0 +1,217 @@
+{
+ "id": "TLC-0084",
+ "bloque": "Rondos",
+ "titulo": "Rondo, duelo y centro",
+ "formato": "4v4+3 → 2v1",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "15 jug.",
+ "espacio": "Medio campo",
+ "duracion": "18 min",
+ "series": "4 series de 4 min con 1′ de pausa; rotan delanteros y defensor central (propuesta).",
+ "objetivo": "Juego de posición con superioridad, progresión hacia el delantero y remate tras centro. Cómo explicarlo: dos fases, primero el rondo y después el remate. Errores típicos: pasar al delantero con prisa, centrar sin llegada, olvidar los balones de repuesto. Qué observar: pocos toques en la posesión, delantero que se mueve antes del centro y centro al espacio, no a los pies.",
+ "montaje": "Medio campo. Rondo de 20 × 20 m: 4 A y 4 B con 3 neutrales que ayudan a quien tiene el balón. Al lado, 2 delanteros y 1 defensor central, junto a una portería con portero. 6–10 balones.",
+ "juego": "El equipo con balón hace 8 pases (1) y conecta con el delantero (2). Un neutral corre a la banda y centra (3). Los delanteros rematan con el defensor central en contra (4).",
+ "punto": "Gol: 2 puntos. Tiro entre palos: 1. Cada 8 pases completados: 1 punto.",
+ "consigna": "Posesión corta y centro al espacio.",
+ "variantes": {
+  "facil": "Sin defensor central y el centro llega a pie parado (propuesta).",
+  "dificil": "Defensor central + 1 defensor más, y centro a 1 toque (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, 3 neutrales y 6 pases. Con 14–15 años, 8 pases y centro aéreo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (liverpool)",
+  "titulo_original": "ARNE SLOT, RONDO POSICIONAL+ DUELO Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/arne-slot-rondo-posicional-duelo-y-finalizacion/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da posesión en superioridad con 3 neutrales, conexión con el delantero tras una secuencia de pases, duelo con defensor que sale de la zona central y centros laterales; 2 conos, 2 porterías y 6–10 balones. Reparto de jugadores, medidas, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   34,
+   11
+  ],
+  "tag": "medio campo (esquema)",
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 36.5,
+   "ymin": -2.0,
+   "ymax": 13.0
+  },
+  "lines": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    "4 3"
+   ],
+   [
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     11
+    ],
+    "4 3"
+   ],
+   [
+    [
+     14,
+     11
+    ],
+    [
+     0,
+     11
+    ],
+    "4 3"
+   ],
+   [
+    [
+     0,
+     11
+    ],
+    [
+     0,
+     0
+    ],
+    "4 3"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 34,
+    "y": 5.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 8,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 3.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     2
+    ],
+    "b": [
+     12,
+     2
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     2
+    ],
+    "b": [
+     19,
+     5.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 2
+   },
+   {
+    "a": [
+     8,
+     9.5
+    ],
+    "b": [
+     24,
+     10.5
+    ],
+    "k": "run",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 3
+   },
+   {
+    "a": [
+     24,
+     10.5
+    ],
+    "b": [
+     30,
+     6
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 4
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

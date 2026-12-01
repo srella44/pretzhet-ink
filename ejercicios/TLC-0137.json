@@ -1,0 +1,178 @@
+{
+ "id": "TLC-0137",
+ "bloque": "Rondos",
+ "titulo": "Rondo doble y miniporterías",
+ "formato": "4v2 / 2v2 + relevo",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min con 1′ de pausa; tras cada serie, los equipos cambian de zona (propuesta).",
+ "objetivo": "Cambiar de zona con intención para progresar y reaccionar rápido tras perder. Cómo explicarlo: «mueve al rival y juega por el lado libre». Errores típicos: cambios de orientación sin atraer antes, quedarse mirando tras perder, atacar sin ordenar el equipo. Qué observar: apoyos escalonados y perfil abierto en el pase de cambio.",
+ "montaje": "Campo de 40 × 30 m en 2 zonas de 15 m con miniporterías al fondo. Equipos A y B de 6. Zona 1: 4 A contra 2 B. Zona 2: 2 A contra 2 B; los otros 2 B esperan junto a su miniportería.",
+ "juego": "A hace 5 pases en la zona 1 (1) y cambia de zona con un pase largo (2). Si B roba, ataca una miniportería (3) y A repliega a defender (4).",
+ "punto": "Cambio de zona: 1 punto. Gol de B en miniportería: 2. Cada 4 min, se cambian los equipos.",
+ "consigna": "Atrae, cambia y reacciona.",
+ "variantes": {
+  "facil": "Con 5v3 en la zona 1 y sin límite de tiempo (propuesta).",
+  "dificil": "Cambio válido solo si cruza dos líneas y gol a 2 toques (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, 4v3 y miniporterías más anchas. Con 14–15 años, 4v2 y 5 pases (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester city)",
+  "titulo_original": "GUARDIOLA RONDO DOBLE CON TRANSICIÓN",
+  "ref": "toplidercoach.com/guardiola-rondo-doble-con-transicion/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da campo en 2 zonas longitudinales, porterías pequeñas al fondo, superioridad en una zona con cambio de orientación y transición tras pérdida; 12 jugadores, 4 muñecos. Reparto 4v2 / 2v2, nº de pases, puntuación y series son (propuesta).",
+ "diagrama": {
+  "field": [
+   34,
+   12
+  ],
+  "tag": "40 × 30 m en 2 zonas (esquema)",
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 36.5,
+   "ymin": -1.8,
+   "ymax": 13.8
+  },
+  "lines": [
+   [
+    [
+     0,
+     6
+    ],
+    [
+     34,
+     6
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    9.5,
+    "L"
+   ],
+   [
+    34,
+    2.5,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 1.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 3.8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 1.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 2.3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 8,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     1.5
+    ],
+    "b": [
+     12,
+     3.8
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     3.8
+    ],
+    "b": [
+     27,
+     10
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     8.5
+    ],
+    "b": [
+     2,
+     9.5
+    ],
+    "k": "run",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 3
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

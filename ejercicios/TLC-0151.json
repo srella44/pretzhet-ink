@@ -1,0 +1,174 @@
+{
+ "id": "TLC-0151",
+ "bloque": "Rondos",
+ "titulo": "Salida 5v3 y cambio a 6v3",
+ "formato": "5v3 → 6v3",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "14 jug.",
+ "espacio": "40 × 33 m",
+ "duracion": "18 min",
+ "series": "4 series de 4 min con 1′ de pausa; rotan portero, presionantes y apoyos (propuesta).",
+ "objetivo": "Salir jugando desde el portero en superioridad, pasar al siguiente cuadrado y estabilizar la posesión; transición rápida del que presiona. Cómo explicarlo: «sal del portero, cambia y mantén». Errores típicos: pasar al cuadrado vacío, pocos apoyos, no cerrar el pase al portero. Qué observar: 2–3 líneas de pase reales y pocos toques.",
+ "montaje": "Rectángulo de 40 × 33 m en 2 cuadrados. En el derecho hay portería, 5 A (portero, 2 centrales, 2 laterales) y 3 D que presionan. En el izquierdo esperan 2 A de apoyo. 14 jugadores con relevos.",
+ "juego": "Los 5 A salen desde el portero (1) y superan la presión con perfilado y apoyos (2). Tras 6 pases conectan con el cuadrado izquierdo, que pasa a 6v3 (3). Si los D roban, chutan a la portería (4).",
+ "punto": "10 pases en el 2.º cuadrado: 1 punto. Gol de los D: 2. Tras gol o fuera, saca el portero.",
+ "consigna": "Sal del portero, cambia y conserva.",
+ "variantes": {
+  "facil": "Con 5 pases y 4 presionantes pasivos (propuesta).",
+  "dificil": "Con 2 toques máximo y un cuarto presionante en el 2.º cuadrado (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, 4v3 y 5 pases. Con 14–15 años, 5v3 y 6 pases (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (atletico madrid)",
+  "titulo_original": "SIMEONE RONDO JUEGO DE POSICIÓN Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/simeone-rondo-juego-de-posicion-y-finalizacion/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da 2 cuadrados, salida con portero + 2 centrales + 2 laterales (5v3), paso al 2.º cuadrado en 6v3 con nº de pases y gol del que roba en la portería del cuadrado de inicio. Medidas, rotaciones, puntuación y series son (propuesta).",
+ "diagrama": {
+  "field": [
+   34,
+   11
+  ],
+  "tag": "40 × 33 m en 2 cuadrados (esquema)",
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 36.5,
+   "ymin": -2.0,
+   "ymax": 13.0
+  },
+  "lines": [
+   [
+    [
+     17,
+     0
+    ],
+    [
+     17,
+     11
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 34,
+    "y": 5.5,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 28,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 5.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 2,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 30.5,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 8.5,
+    "f": 0
+   }
+  ],
+  "balls": [
+   [
+    32.4,
+    5.5
+   ]
+  ],
+  "arrows": [
+   {
+    "a": [
+     32.5,
+     5.5
+    ],
+    "b": [
+     28.5,
+     9
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 12,
+    "side": -1,
+    "n": 1
+   },
+   {
+    "a": [
+     28,
+     9
+    ],
+    "b": [
+     22,
+     5.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     5.5
+    ],
+    "b": [
+     12,
+     5.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 3
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

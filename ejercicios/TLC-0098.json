@@ -1,0 +1,214 @@
+{
+ "id": "TLC-0098",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Posesión 5v2 y cambio de sector",
+ "formato": "5v2 → 5v4",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "20 jug.",
+ "espacio": "Campo entero",
+ "duracion": "18 min",
+ "series": "4 series de 4 min con 1′ de pausa; los papeles rotan en cada serie (propuesta).",
+ "objetivo": "Posesión en superioridad, cambio de sector superando a los interceptores y transición inmediata tras pérdida. Cómo explicarlo: tres tareas seguidas (posesión, cambio, ataque). Errores típicos: forzar el cambio con los interceptores a la vista, quedarse mirando el balón tras perderlo. Qué observar: perfil abierto para el pase largo y reacción de los 5 atacantes tras perder.",
+ "montaje": "Campo entero en 3 zonas: 2 sectores de 17 m y franja central de 14 m con 2 interceptores. Sector 1: 5 A contra 2 D y portero. Sector 2: 4 D con portero y portería.",
+ "juego": "5 A hacen 6 pases (1) y lanzan un pase largo al sector 2 sin que lo corten (2). Un A cruza y atacan 5v4 (3, 4). Si pierden antes, defienden 5v6 en su sector.",
+ "punto": "Gol en sector 2: 2 puntos. Cambio de sector sin intercepción: 1. Intercepción: 1 para los D.",
+ "consigna": "Posesión, cambio y ataque con intención.",
+ "variantes": {
+  "facil": "Franja central con 1 interceptor y 5 pases (propuesta).",
+  "dificil": "3 interceptores y ataque limitado a 10 s tras el cambio (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, 4v2 en el sector y 4 pases. Con 14–15 años, el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern munich)",
+  "titulo_original": "KOMPANY,POSESIÓN POSICIONAL 5X2 Y TRANSICIÓN",
+  "ref": "toplidercoach.com/kompanyposesion-posicional-5x2-y-transicion/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da el 5×2 con nº de pases (6–8), cambio de sector evitando interceptores, ataque 5×4 y defensa 5×6 tras pérdida; campo entero, 20 jugadores y 2 porteros. Medidas, puntuación, series y reparto de los jugadores son (propuesta); el dibujo no muestra a los 20.",
+ "diagrama": {
+  "field": [
+   34,
+   11
+  ],
+  "tag": "campo entero en 3 zonas (esquema)",
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 36.5,
+   "ymin": -2.0,
+   "ymax": 13.0
+  },
+  "lines": [
+   [
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     11
+    ],
+    "6 5"
+   ],
+   [
+    [
+     23,
+     0
+    ],
+    [
+     23,
+     11
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 5.5,
+    "lado": "L",
+    "ancho": 5,
+    "portero": true
+   },
+   {
+    "x": 34,
+    "y": 5.5,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5.5,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 7.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 6.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 6.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 8.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     2
+    ],
+    "b": [
+     9,
+     2
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     2
+    ],
+    "b": [
+     26,
+     5.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 2
+   },
+   {
+    "a": [
+     9,
+     9
+    ],
+    "b": [
+     24,
+     9
+    ],
+    "k": "run",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 3
+   },
+   {
+    "a": [
+     26,
+     5.5
+    ],
+    "b": [
+     34,
+     5.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 6,
+    "side": 1,
+    "n": 4
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

@@ -1,0 +1,176 @@
+{
+ "id": "TLC-0224",
+ "bloque": "Rondos",
+ "titulo": "Doble rondo 3v1 con cambio",
+ "formato": "3v1 + 3v1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "Dos cuadrados de 10 × 10 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min con 30″ de pausa; los defensores rotan tras cada secuencia completa (propuesta).",
+ "objetivo": "Conservación en superioridad y cambio de orientación entre dos rondos con pase intencionado. Cómo explicarlo: «juega aquí, mira al otro rondo». Errores típicos: pase al otro rondo sin que el receptor esté mirando, tocar mucho tiempo, balón flotado. Qué observar: comunicación entre los dos grupos y pase largo tenso.",
+ "montaje": "Dos cuadrados de 10 × 10 m separados 8 m. En cada uno, 3 A y 1 D. Un balón en el cuadrado de la izquierda. Los 2 D se rotan tras cada secuencia completa.",
+ "juego": "Los 3 A del cuadrado izquierdo hacen 4–5 pases (1, 2, 3). Después cambian de orientación con un pase al otro cuadrado (4). El grupo receptor controla, hace otra secuencia limpia y devuelve.",
+ "punto": "Cada cambio de cuadrado tras 4 pases limpios: 1 punto. Balón robado o fuera: se pierde el turno.",
+ "consigna": "Juega aquí, cambia allí.",
+ "variantes": {
+  "facil": "Con 3 pases y toques libres (propuesta).",
+  "dificil": "Con 2 toques, 2.º balón a la vez y cambio solo a pase raso (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, cuadrados de 8 × 8 m y 3 pases. Con 14–15 años, 10 × 10 m y 5 pases (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real sociedad)",
+  "titulo_original": "LOPETEGUI,RONDOS 3X1",
+  "ref": "toplidercoach.com/lopeteguirondos-3x1/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da doble rondo 3×1 en dos espacios cercanos, secuencia mínima de 4–5 pases, cambio de orientación al otro rondo y un 2.º balón en progresión. Medidas, puntuación, rotación y series son (propuesta). El campo de 40 × 40 de la web se reduce a 2 cuadrados.",
+ "diagrama": {
+  "field": [
+   30,
+   12
+  ],
+  "tag": "2 cuadrados de 10 × 10 m",
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -3,
+   "ymax": 15
+  },
+  "nofield": true,
+  "cones": [
+   [
+    1,
+    1
+   ],
+   [
+    11,
+    1
+   ],
+   [
+    11,
+    11
+   ],
+   [
+    1,
+    11
+   ],
+   [
+    19,
+    1
+   ],
+   [
+    29,
+    1
+   ],
+   [
+    29,
+    11
+   ],
+   [
+    19,
+    11
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 2.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9.5,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 5.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 20.5,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27.5,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 5.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.5,
+     2.5
+    ],
+    "b": [
+     9.5,
+     2.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 1
+   },
+   {
+    "a": [
+     9.5,
+     2.5
+    ],
+    "b": [
+     6,
+     9.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 2
+   },
+   {
+    "a": [
+     6,
+     9.5
+    ],
+    "b": [
+     20.5,
+     2.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 3
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

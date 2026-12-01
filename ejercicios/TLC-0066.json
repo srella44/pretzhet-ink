@@ -1,0 +1,208 @@
+{
+ "id": "TLC-0066",
+ "bloque": "Rondos",
+ "titulo": "Rondo lateral y ataque rápido",
+ "formato": "3v3+2 → 4v4",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "16 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "18 min",
+ "series": "4 series de 4 min con 1′ de pausa; rotan los papeles entre series (propuesta).",
+ "objetivo": "Posesión en banda con orden posicional, localizar al medio centro y atacar a toda velocidad tras el pase a banda. Cómo explicarlo: primero la fase del rondo, luego añadir el ataque. Errores típicos: el medio centro está tapado, el pase a banda llega tarde, el equipo que roba no sale rápido. Qué observar: el rol de cada comodín y el tempo del pase al medio centro.",
+ "montaje": "Medio campo 40 × 30 m. Rondo de 3 A + 2 comodines contra 3 D en el sector izquierdo; un medio centro A libre dentro. A la derecha, portería con portero y 4 D. 3 miniporterías en el rondo.",
+ "juego": "El rondo hace 6 pases (1) y conecta con el medio centro (2), que abre a banda (3). Juegan 4v4 hasta rematar (4). Si los D roban, chutan a una miniportería.",
+ "punto": "Gol: 1 punto (también el de los D en miniportería). Rotan cada 4 min.",
+ "consigna": "Rondo ordenado y ataque rápido.",
+ "variantes": {
+  "facil": "Con 4 pases y sin presión sobre el medio centro (propuesta).",
+  "dificil": "El ataque se juega a 8 s máximo y el medio centro solo recibe a 1–2 toques (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, 3v3 sin comodín lateral y 4 pases. Con 14–15 años, el ejercicio completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (sporting cp)",
+  "titulo_original": "RUI BORGES RONDO ATAQUE Y TRANSICIÓN",
+  "ref": "toplidercoach.com/rui-borges-rondo-ataque-y-transicion/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da el rondo 3×3 + 2 comodines en el sector lateral, nº de pases (ej. 6), pase al medio centro, ataque rápido 4×4 y 3 miniporterías para el que roba. Medidas, distribución de los 16 jugadores, puntuación y series son (propuesta); en el dibujo faltan algunos de los 16 jugadores. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   34,
+   11
+  ],
+  "tag": "medio campo 40 × 30 m (esquema)",
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 36.5,
+   "ymin": -2.0,
+   "ymax": 13.0
+  },
+  "lines": [
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     11
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 34,
+    "y": 5.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "goals": [
+   [
+    0,
+    2.5,
+    "L"
+   ],
+   [
+    0,
+    8.5,
+    "L"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 5.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 13,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 1.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 9.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 8.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     2
+    ],
+    "b": [
+     11,
+     2
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 1
+   },
+   {
+    "a": [
+     11,
+     2
+    ],
+    "b": [
+     19,
+     5.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 2
+   },
+   {
+    "a": [
+     19,
+     5.5
+    ],
+    "b": [
+     26,
+     1.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 3
+   },
+   {
+    "a": [
+     26,
+     1.5
+    ],
+    "b": [
+     34,
+     5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 6,
+    "side": 1,
+    "n": 4
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

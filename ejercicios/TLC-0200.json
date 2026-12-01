@@ -1,0 +1,156 @@
+{
+ "id": "TLC-0200",
+ "bloque": "Rondos",
+ "titulo": "Rondo con presión creciente",
+ "formato": "5v1 → 5v5",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 45″ de pausa; rotan los papeles entre series (propuesta).",
+ "objetivo": "Conservar la posesión bajo presión creciente y transitar al robar. Cómo explicarlo: «cada pase suma un defensor». Errores típicos: perder el perfil abierto, pases con prisa al llegar el 3.º defensor, el que roba no ataca de inmediato. Qué observar: movilidad sin balón y control orientado.",
+ "montaje": "Cuadrado de 30 × 30 m. 5 A en los lados y 1 D dentro; los otros 4 D esperan fuera, 1 por lado. 2 miniporterías en el lado opuesto al balón, a 4 m entre sí. 4 muñecos o conos para marcar las esquinas.",
+ "juego": "Los A pasan y mueven (1, 2, 3). Cada 5 pases entra otro D desde fuera (4). Si un D roba, el equipo D chuta a una miniportería y A defiende. Con los 5 D dentro, todos juegan libres.",
+ "punto": "1 punto por cada 10 pases seguidos. 2 puntos para los D si marcan en miniportería.",
+ "consigna": "Cada pase suma un defensor.",
+ "variantes": {
+  "facil": "Entra un D cada 8 pases y A con toque libre (propuesta).",
+  "dificil": "A con 2 toques y entra un D cada 4 pases (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, toques libres y entra uno cada 6 pases. Con 14–15 años, 2 toques (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (fc barcelona)",
+  "titulo_original": "HANSI FLICK, RONDO PRESIÓN PROGRESIVA",
+  "ref": "toplidercoach.com/hansi-flick-rondo-presion-progresiva/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da rondo 5×1 con defensores que se suman de uno en uno cada determinada secuencia de pases (ej. 5), transición del que roba hacia porterías pequeñas, 40 × 40, 10 jugadores y 4 muñecos. Medidas, puntuación, series y reparto exacto son (propuesta).",
+ "diagrama": {
+  "field": [
+   24,
+   11
+  ],
+  "tag": "30 × 30 m (esquema)",
+  "extent": {
+   "xmin": -4,
+   "xmax": 28,
+   "ymin": -1.8,
+   "ymax": 12.8
+  },
+  "goals": [
+   [
+    24,
+    3,
+    "R"
+   ],
+   [
+    24,
+    8,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 1.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": -1.6,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     1.5
+    ],
+    "b": [
+     21,
+     3
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 1
+   },
+   {
+    "a": [
+     21,
+     3
+    ],
+    "b": [
+     20,
+     9.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     9.5
+    ],
+    "b": [
+     5,
+     9.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 3
+   },
+   {
+    "a": [
+     12,
+     -1.6
+    ],
+    "b": [
+     12,
+     3
+    ],
+    "k": "run",
+    "s0": 10,
+    "s1": 10,
+    "side": -1,
+    "n": 4
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}

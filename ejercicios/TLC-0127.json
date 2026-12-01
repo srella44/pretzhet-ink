@@ -1,0 +1,176 @@
+{
+ "id": "TLC-0127",
+ "bloque": "Rondos",
+ "titulo": "Rondo 5v2 con portero y cambio",
+ "formato": "5v2 + portero",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug. + 2 portero",
+ "espacio": "40 × 33 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min con 1′ de pausa; cambian los 2 defensores de cada sector (propuesta).",
+ "objetivo": "Cambiar de sector con intención usando al portero como jugador de campo y finalizar tras una segunda secuencia. Cómo explicarlo: primero 5v2 libre y después las secuencias. Errores típicos: pase de cambio sin ver la línea de pase, portero que no participa, no reaccionar tras perder. Qué observar: perfil corporal orientado al cambio y velocidad de circulación.",
+ "montaje": "Doble área de 40 × 33 m partida en 2 sectores, una portería con portero en cada fondo. Equipo A de 5 + su portero; equipo B de 5, con 2 defensores en cada sector y 1 de relevo. Balón en el sector 1 para A.",
+ "juego": "A juega 5v2 con su portero y hace 6 pases (1). Cambia al sector 2 (2), hace otros 4 pases y chuta a cualquiera de las 2 porterías (3). Si B roba, ataca la portería contraria.",
+ "punto": "Gol: 2 puntos. Cambio de sector: 1. Si B roba y marca: 2.",
+ "consigna": "Cambia de lado con el portero como apoyo.",
+ "variantes": {
+  "facil": "Pases libres y 1 defensor por sector (propuesta).",
+  "dificil": "Cambio solo por el portero y tercer defensor (propuesta)."
+ },
+ "adaptacion": "Con 12–13 años, 4 y 3 pases. Con 14–15 años, 6 y 4 pases (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (girona)",
+  "titulo_original": "MICHEL RONDO TRANSICIÓN",
+  "ref": "toplidercoach.com/michel-rondo-transicion/"
+ },
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da 4+2 que evoluciona a 5+2 con portero, secuencia de pases, cambio de sector, segunda secuencia, habilitar las 2 porterías y transición del que roba; doble área 40 × 33, 12 jugadores y 2 porteros. Nº de pases, reparto, puntuación y series son (propuesta).",
+ "diagrama": {
+  "field": [
+   34,
+   11
+  ],
+  "tag": "doble área 40 × 33 m (esquema)",
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 36.5,
+   "ymin": -2.0,
+   "ymax": 13.0
+  },
+  "lines": [
+   [
+    [
+     17,
+     0
+    ],
+    [
+     17,
+     11
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 5.5,
+    "lado": "L",
+    "ancho": 5,
+    "portero": true
+   },
+   {
+    "x": 34,
+    "y": 5.5,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9.5,
+    "y": 6.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 5.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 8.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     2
+    ],
+    "b": [
+     12,
+     2
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": -1,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     2
+    ],
+    "b": [
+     28,
+     5.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 12,
+    "side": 1,
+    "n": 2
+   },
+   {
+    "a": [
+     28,
+     5.5
+    ],
+    "b": [
+     34,
+     5.5
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 6,
+    "side": -1,
+    "n": 3
+   }
+  ]
+ },
+ "top": "",
+ "probado": false
+}
