@@ -1,0 +1,243 @@
+{
+ "id": "TLC-0071",
+ "bloque": "Rondos",
+ "titulo": "Rondo 4v3 y contra 5v4",
+ "formato": "4v3 + 5v4",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "13–14 jug.",
+ "espacio": "40 × 20 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min con 1′30″ de pausa; los grupos rotan de papel (propuesta).",
+ "objetivo": "Convertir el robo en ataque: tras ganar el balón en el rondo, los azules enlazan con sus dos apoyos y atacan una portería defendida por 4. Cómo explicarlo: «robas, miras, salto de zona, 5 contra 4». Errores típicos: robar y quedarse parado, no mirar al apoyo antes de pasar, los amarillos que pierden no vuelven. Qué observar: la reacción en los 3 primeros segundos, la ocupación de amplitud y profundidad y la comunicación. Versión simplificada de la fuente (que usa dos rondos y 19 jugadores).",
+ "montaje": "Campo de 40 × 20 m: rondo de 14 × 14 m a la izquierda (4 amarillos contra 3 azules), franja de 8 m con 2 apoyos azules y, a la derecha, 4 rojos fijos ante una portería con portero.",
+ "juego": "Los amarillos hacen 6 pases (1, 2). Si los azules roban, pasan a un apoyo (3) y atacan 5v4 (4). Los amarillos corren a ayudar y entran al pisar la franja. Acaba al tirar o perder.",
+ "punto": "Gol: 3. 6 pases en el rondo: 1. Salir del rondo con éxito: 1.",
+ "consigna": "Roba, mira y ataca rápido.",
+ "variantes": {
+  "facil": "Con un rondo de 4v2 y 5 pases y sólo 3 defensores en la portería (propuesta).",
+  "dificil": "Los defensores fijos pueden salir a presionar y los amarillos entran en 2 s, no 4 (propuesta)."
+ },
+ "adaptacion": "12–13 años: rondo de 12 × 12 m, 4 defensores fijos y 5 pases. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (argentina_national_team)",
+  "titulo_original": "SCALONI, RONDO 5X3 Y TRANSICIÓN 5X4",
+  "ref": "toplidercoach.com/scaloni-rondo-5x3-y-transicion-5x4-2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da dos zonas con 4v3, una franja intermedia con 2 apoyos, una línea de 4 defensores en la frontal y el robo que lleva al contraataque 5v4. Aquí se simplifica a una sola zona de rondo con 13–14 jugadores y se concretan medidas, puntos y series. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "tag": "40 × 20 m",
+  "lines": [
+   [
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     20
+    ],
+    "6 5"
+   ],
+   [
+    [
+     24,
+     0
+    ],
+    [
+     24,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8.5,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 31,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 31,
+    "y": 7.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 31,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 31,
+    "y": 17.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.5,
+     3
+    ],
+    "b": [
+     12.5,
+     4
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12.5,
+     4
+    ],
+    "b": [
+     2.5,
+     17
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     8.5,
+     6
+    ],
+    "b": [
+     20,
+     4
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.55
+   },
+   {
+    "a": [
+     20,
+     4
+    ],
+    "b": [
+     30,
+     3
+    ],
+    "k": "cond",
+    "n": 4,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    8,
+    21,
+    "RONDO 4v3",
+    "middle"
+   ],
+   [
+    20,
+    21.3,
+    "APOYOS",
+    "middle"
+   ],
+   [
+    31,
+    -0.9,
+    "4 FIJOS",
+    "middle"
+   ]
+  ]
+ }
+}

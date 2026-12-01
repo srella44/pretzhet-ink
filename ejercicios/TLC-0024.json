@@ -1,0 +1,141 @@
+{
+ "id": "TLC-0024",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Transición 3v2 tras pérdida",
+ "formato": "3v2 tras pérdida",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6–8 jug.",
+ "espacio": "30 × 20 m con portería",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 1 min de pausa; los tríos intercambian los papeles entre series (propuesta).",
+ "objetivo": "Reaccionar bien tras un error: el defensa que pierde el balón debe volver a la línea a máxima velocidad, mientras sus dos compañeros ganan tiempo y evitan el remate. Cómo explicarlo: «tras el error, no te quedes lamentando; sprint y vuelve». Errores típicos: los dos defensores se lanzan a presionar a la vez, el que pierde se queda mirando, no hablan. Qué observar: temporización (no entrar a la desesperada), comunicación y esfuerzo del que se equivoca.",
+ "montaje": "Medio campo de 30 × 20 m con portería y portero. 3 azules en línea; el C1 conduce el balón. 3 amarillos esperan de cara a 8 m. Balones de reserva junto a la portería.",
+ "juego": "C1 da un pase flojo a un amarillo (1). Los 3 amarillos atacan la portería (2) contra los 2 azules de la línea. C1 gira y corre hacia atrás (3) para ayudar y los demás ganan tiempo.",
+ "punto": "Gol: 2. Si los azules recuperan o pasan 10 s sin tiro: 1 azul.",
+ "consigna": "Tras el error, corre y vuelve.",
+ "variantes": {
+  "facil": "Con el error provocado más lejos, de modo que C1 sólo tenga que recorrer 8 m para volver (propuesta).",
+  "dificil": "Con un 4º atacante que sale 3 s después del pase; C1 debe volver sin dejar disparar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 25 × 16 m y 10 m de distancia para volver. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (milan)",
+  "titulo_original": "STEFANO PIOLI TRANSICIONES 3X2",
+  "ref": "toplidercoach.com/stefano-pioli-transiciones-3x2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da dos tríos, un defensa que conduce y pierde el balón por un pase erróneo, ataque 3×2 contra los dos que quedan y el que pierde corre más lejos, con giro previo, para volver a la línea; aquí se concretan campo, portería, tiempos y puntos. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -1.5,
+   "ymax": 21.5
+  },
+  "tag": "medio campo 30 × 20 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "D",
+    "x": 7,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 16.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 17,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     13,
+     16.5
+    ],
+    "b": [
+     18.2,
+     12
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     19,
+     11
+    ],
+    "b": [
+     12,
+     10
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     13,
+     16.5
+    ],
+    "b": [
+     8.5,
+     17.5
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

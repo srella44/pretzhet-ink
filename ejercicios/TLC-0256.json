@@ -1,0 +1,229 @@
+{
+ "id": "TLC-0256",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 3v2 en tres zonas",
+ "formato": "3v2 en 3 zonas",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10–12 jug.",
+ "espacio": "36 × 14 m con miniportería",
+ "duracion": "15 min",
+ "series": "4 series de 3 min con 1 min de pausa; los defensores de cada zona se rotan cada serie (propuesta).",
+ "objetivo": "Progresar por zonas con balón cumpliendo una condición (pases mínimos en cada zona) antes de poder finalizar. Cómo explicarlo: «completa los pases de cada zona y avanza; si llegas sin cumplir, no vale». Errores típicos: pasar de zona sin completar los pases, comodines inmóviles, tirar sin condición cumplida. Qué observar: visión de juego, cambios de orientación y la movilidad de los comodines.",
+ "montaje": "Campo de 36 × 14 m en 3 zonas de 12 m con miniportería al final. 3 amarillos con balón en la primera. 2 azules fijos por zona y 2 comodines blancos fuera, uno por banda, a 1 toque.",
+ "juego": "En la zona 1 juegan 3v2 y hacen 4 pases (1, 2). Pasan a la zona 2 (3) y hacen 3 pases. En la zona 3, con la condición cumplida, tiran a la miniportería (4). Si roban, otro trío.",
+ "punto": "Gol con condición: 3. Zona superada: 1. Tiro sin condición: 0.",
+ "consigna": "Pases de cada zona y avanza.",
+ "variantes": {
+  "facil": "Con 3 pases en la zona 1 y 2 en la zona 2, y los comodines libres de toques (propuesta).",
+  "dificil": "Con 5 y 4 pases, toques limitados a 2 y 10 s por zona (propuesta)."
+ },
+ "adaptacion": "12–13 años: zonas de 10 m y 3 pases. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern_munich)",
+  "titulo_original": "KOMPANY, POSESIÓN 4 ESPACIOS",
+  "ref": "toplidercoach.com/kompany-posesion-4-espacios/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da un espacio dividido en 3–4 zonas conectadas, situaciones de 3×2 con comodines y condiciones de pase mínimo y haber conectado en 2–3 zonas antes de finalizar en portería; aquí se concreta en 3 zonas en línea con 4 + 3 pases y miniportería, con puntos y series. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   14
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 40,
+   "ymin": -3.5,
+   "ymax": 17.5
+  },
+  "tag": "3 zonas de 12 m",
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     14
+    ],
+    "6 5"
+   ],
+   [
+    [
+     24,
+     0
+    ],
+    [
+     24,
+     14
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    36,
+    7,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9.5,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9.5,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": -1.7,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 18,
+    "y": 15.7,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.5,
+     3
+    ],
+    "b": [
+     7,
+     7
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     7,
+     7
+    ],
+    "b": [
+     2.5,
+     11
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     7,
+     7
+    ],
+    "b": [
+     18,
+     7
+    ],
+    "k": "cond",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.55
+   },
+   {
+    "a": [
+     18,
+     7
+    ],
+    "b": [
+     36,
+     7
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.6
+   }
+  ],
+  "labels": [
+   [
+    6,
+    15.6,
+    "ZONA 1",
+    "middle"
+   ],
+   [
+    18,
+    -1.2,
+    "ZONA 2",
+    "middle"
+   ],
+   [
+    30,
+    15.6,
+    "ZONA 3",
+    "middle"
+   ]
+  ]
+ }
+}

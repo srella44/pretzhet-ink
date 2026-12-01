@@ -1,0 +1,231 @@
+{
+ "id": "TLC-0086",
+ "bloque": "Superioridades",
+ "titulo": "Progresión 3v1, 3v2 y 3v2",
+ "formato": "3v1+3v2+3v2",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10–13 jug.",
+ "espacio": "44 × 22 m con 2 porterías",
+ "duracion": "15 min",
+ "series": "4 series de 3 min con 1 min de pausa; cambian los defensores cada serie y se juega en los dos sentidos (propuesta).",
+ "objetivo": "Progresar por tres zonas aprovechando siempre la superioridad: salir de atrás con un 3v1, avanzar en la zona central 3v2 y finalizar en la zona final 3v2. Cómo explicarlo: «una zona, una ventaja; no pases a la siguiente sin ventaja». Errores típicos: entrar a la zona siguiente sin esperar a tener superioridad, bajar el ritmo en la zona central. Qué observar: la paciencia, la amplitud y la salida desde el portero.",
+ "montaje": "Campo de 44 × 22 m en 3 zonas: salida (15 m), central (14 m, más estrecha) y final (15 m con portería y portero). Salida: 3 amarillos y 1 azul; central y final: 2 azules cada una.",
+ "juego": "El portero saca a un amarillo (1) y juegan 3v1. Pasan a la central (2) y 3v2. Pasan a la final (3) y 3v2 hasta tirar. Hay que pisar las tres zonas antes de finalizar.",
+ "punto": "Gol: 3. Zona superada: 1. Pérdida: 0 y sale otro trío.",
+ "consigna": "Una zona, una ventaja.",
+ "variantes": {
+  "facil": "Con la zona central de 4 m más ancha y sólo 1 defensor en la zona final (propuesta).",
+  "dificil": "Sin portero que saque, con los defensores que pueden saltar de zona y 10 s para finalizar (propuesta)."
+ },
+ "adaptacion": "12–13 años: campo de 36 × 18 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (aston_villa)",
+  "titulo_original": "EMERY, JUEGO DE POSICIÓN Y SUPERIORIDADES",
+  "ref": "toplidercoach.com/emery-juego-de-posicion-y-superioridades/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da campo en tres zonas (central más estrecha), 3×1 en salida, 3×2 en zona intermedia y 3×2 en zona de finalización, con obligación de pasar por las tres zonas y variante en los dos sentidos con inferioridad al volver; aquí se concretan medidas, defensores por zona, puntos y series. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   44,
+   22
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 48,
+   "ymin": -1.5,
+   "ymax": 24
+  },
+  "tag": "3 zonas",
+  "lines": [
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     22
+    ],
+    "6 5"
+   ],
+   [
+    [
+     29,
+     0
+    ],
+    [
+     29,
+     22
+    ],
+    "6 5"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     15,
+     0,
+     29,
+     4
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     15,
+     18,
+     29,
+     22
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 11,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 44,
+    "y": 11,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 13.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11.5,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 37,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 37,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 31.5,
+    "y": 11,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     5
+    ],
+    "b": [
+     9,
+     13.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     9,
+     13.5
+    ],
+    "b": [
+     18,
+     11
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     18,
+     11
+    ],
+    "b": [
+     31,
+     11
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    7.5,
+    23.2,
+    "3v1",
+    "middle"
+   ],
+   [
+    22,
+    23.2,
+    "3v2",
+    "middle"
+   ],
+   [
+    36.5,
+    23.2,
+    "3v2",
+    "middle"
+   ]
+  ]
+ }
+}

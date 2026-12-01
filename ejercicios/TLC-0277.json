@@ -1,0 +1,227 @@
+{
+ "id": "TLC-0277",
+ "bloque": "Rondos",
+ "titulo": "Rondo 4v2 con cambio de zona",
+ "formato": "4v2 + 3",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "11 jug.",
+ "espacio": "34 × 16 m (3 zonas)",
+ "duracion": "15 min",
+ "series": "5 series de 3 min con 1 min de pausa; los 4 azules intercambian de papel cuando roban (propuesta).",
+ "objetivo": "Circular rápido en superioridad y cambiar de orientación a la otra zona lateral cruzando la central estrecha, con presión inmediata tras pérdida. Cómo explicarlo: «amplitud, cuenta tus pases y cruza la zona estrecha». Errores típicos: cambiar de orientación sin amplitud, pase flojo que se queda en la zona central, no moverse al nuevo lado. Qué observar: el momento del cambio (ni precipitado ni tardío) y el movimiento de los comodines.",
+ "montaje": "Campo de 34 × 16 m: lateral de 14 m, central de 6 m y lateral de 14 m. 4 amarillos con balón contra 2 azules; otros 2 azules esperan al otro lado. 3 comodines blancos, uno por zona.",
+ "juego": "Los amarillos dan 4 pases (1, 2) y envían el balón a un comodín del otro lateral (3) cruzando la central. Todos corren allí (4) y repiten el 4v2 contra los otros 2 azules.",
+ "punto": "Cambio de zona: 2. 4 pases: 1. Robo azul: 1.",
+ "consigna": "Pasa, cruza y cambia de lado.",
+ "variantes": {
+  "facil": "Con zona central de 8 m y 3 pases antes del cambio (propuesta).",
+  "dificil": "Con zona central de 4 m, toques limitados a 2 y 6 pases mínimos (propuesta)."
+ },
+ "adaptacion": "12–13 años: laterales de 12 m y 3 pases. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real_sociedad)",
+  "titulo_original": "IMANOL ALGUACIL, RONDO CONTINUO 4X4 +3",
+  "ref": "toplidercoach.com/imanol-alguacil-rondo-continuo-4x4-3/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da 3 zonas (2 laterales amplias y una central estrecha), 2 equipos de 4 y 3 comodines ofensivos, 4v2 en una lateral con cambio de orientación cruzando la zona central y relevo de papeles tras robo; aquí se concretan medidas, rotaciones, puntos y series. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   34,
+   16
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 36,
+   "ymin": -2,
+   "ymax": 18.5
+  },
+  "tag": "2 laterales + central",
+  "lines": [
+   [
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     16
+    ],
+    "6 5"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     14,
+     0,
+     20,
+     16
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 7,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 31,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": 8,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     3
+    ],
+    "b": [
+     7,
+     8
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     7,
+     8
+    ],
+    "b": [
+     12,
+     13
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     13
+    ],
+    "b": [
+     31,
+     8
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     3
+    ],
+    "b": [
+     24,
+     4
+    ],
+    "k": "run",
+    "n": 4,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    7,
+    17.5,
+    "4v2",
+    "middle"
+   ],
+   [
+    27,
+    17.5,
+    "SIGUIENTE 4v2",
+    "middle"
+   ]
+  ]
+ }
+}

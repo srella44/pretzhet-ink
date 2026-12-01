@@ -1,0 +1,211 @@
+{
+ "id": "TLC-0248",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión con 2 comodines",
+ "formato": "5v5 + 2",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "44 × 24 m (2 sectores)",
+ "duracion": "16 min",
+ "series": "4 series de 4 min con 1′30″ de pausa; los comodines rotan cada serie (propuesta).",
+ "objetivo": "Tarea de posesión con mucha carga física: moverse sin balón, cambiar de sector de forma ordenada y decidir rápido bajo presión de tiempo. Cómo explicarlo: «después del comodín, pase por dentro; máximo 4 pases y cambia». Errores típicos: devolver al comodín sin pasar por dentro, superar los 4 pases, defensores que no cambian de sector. Qué observar: la intensidad sostenida y la ocupación racional del espacio.",
+ "montaje": "Campo de 44 × 24 m en 2 sectores de 22 m. 5 amarillos contra 5 rojos y 2 comodines blancos, uno por banda, fuera. Amarillos con balón en el sector 1; los rojos defienden en los dos.",
+ "juego": "Tras usar un comodín, el siguiente pase es interior (1, 2). Máximo 4 pases: luego cambian de sector por el comodín del otro lado (3). Los defensores cruzan al nuevo sector (4).",
+ "punto": "Cambio correcto: 2. Más de 4 pases o comodín seguido: −1.",
+ "consigna": "Interior después del comodín y cambia.",
+ "variantes": {
+  "facil": "Con 3–4 pases, comodines libres y los defensores sin restricción al cambiar (propuesta).",
+  "dificil": "Con 3 pases máximo, toques limitados a 2 y 3.er comodín interior (propuesta)."
+ },
+ "adaptacion": "12–13 años: sectores de 18 × 20 m y 4v4. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (fc_barcelona)",
+  "titulo_original": "HANSI FLICK, POSESIÓN FÍSICO TÉCNICA",
+  "ref": "toplidercoach.com/hansi-flick-posesion-fisico-tecnica/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da dos sectores iguales, equipos de igual número con 2 comodines (uno por banda), pase interior obligatorio tras usar al comodín, máximo 3–4 pases antes del cambio de sector por el comodín contrario y obligación de que los defensores cambien de sector; aquí se concretan medidas, puntos y series con 5v5 + 2. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   44,
+   24
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 46,
+   "ymin": -3.5,
+   "ymax": 27.5
+  },
+  "tag": "2 sectores de 22 m",
+  "lines": [
+   [
+    [
+     22,
+     0
+    ],
+    [
+     22,
+     24
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 7,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 7,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 14,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 14,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 9,
+    "y": -1.7,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 35,
+    "y": 25.7,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     4
+    ],
+    "b": [
+     11,
+     12
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     11,
+     12
+    ],
+    "b": [
+     17,
+     19
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     17,
+     19
+    ],
+    "b": [
+     35,
+     25.7
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     20,
+     12
+    ],
+    "b": [
+     28,
+     12
+    ],
+    "k": "run",
+    "n": 4,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    11,
+    26.4,
+    "SECTOR 1",
+    "middle"
+   ],
+   [
+    33,
+    -1.2,
+    "SECTOR 2",
+    "middle"
+   ]
+  ]
+ }
+}

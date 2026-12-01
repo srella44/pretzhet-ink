@@ -1,0 +1,191 @@
+{
+ "id": "LU-P301",
+ "bloque": "Balón parado",
+ "titulo": "Falta frontal con señuelo",
+ "formato": "5v4+P",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "9–10 jug.",
+ "espacio": "Medio campo",
+ "duracion": "15 min",
+ "series": "3 series de 6 lanzamientos (3 por cada lado del balón) con 1′30″ de pausa; rotan lanzadores y rematadores entre series (propuesta).",
+ "objetivo": "Falta frontal ensayada con engaño: A1 pisa el balón para que se mueva y sale corriendo al segundo palo como si fuera a rematar; los lanzadores se acercan a la pelota y uno de ellos la envía justo donde llegan A1 y A4. Cómo explicarla: primero andando y sin barrera; después a ritmo real. Errores típicos: A1 sale antes de pisar el balón (el árbitro lo vería como un saque mal hecho), el lanzador duda sobre quién golpea, el centro llega antes que los rematadores. Qué observar: el momento de la carrera de A1 y el timing de A4. Material: 1 portería, 10 balones, conos y petos.",
+ "montaje": "Falta frontal a 20 m con portería y portero. Barrera de 2 azules a 9 m. A1 junto al balón; A2 y A3 a 4 m a cada lado. A4 y A5 en el área, marcados por D4 y D5.",
+ "juego": "A1 pisa el balón para moverlo 0,5 m y sale al segundo palo (1). A2 y A3 se acercan a la vez (2). A2 golpea y cuelga al segundo palo (3), donde llegan A1 y A4 (4).",
+ "punto": "Gol: 2. Tiro: 1. Despeje: 1 defensa. Salir antes de pisar: −1.",
+ "consigna": "Pisa, simula y cuelga.",
+ "variantes": {
+  "facil": "Sin barrera y con una sola marca en el área; el balón sale raso al segundo palo (propuesta).",
+  "dificil": "Los dos lanzadores simulan por turnos y la defensa no sabe quién golpea; un defensor vigila el segundo palo (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): 16–18 m y balón n.º 4. Infantil (12–13): 20 m, balón n.º 5 y centro alto (propuesta).",
+ "fuente": {
+  "autor": "Level Up Coach",
+  "titulo_original": "ABP OFENSIVA - FALTA FRONTAL 3",
+  "ref": "300-Ejercicios-base-de-datos-Level-Up-Coach.pdf · p. 301"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente da la secuencia (el jugador 1 pisa el balón y corre al segundo palo; los asociados al 2 se acercan al balón y lo envían a la zona donde llegan los jugadores 1 y 3) pero no medidas ni número de jugadores: colocación, barrera, puntuación, series, variantes y adaptación son (propuesta). Muy parecida a LU-P178 (que usa bloqueos); aquí el engaño va en la carrera del jugador 1. Gráfico dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   14
+  ],
+  "tag": "medio campo",
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -1.5,
+   "ymax": 15.5
+  },
+  "porterias": [
+   {
+    "x": 0,
+    "y": 7,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 19,
+    "y": 9,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 5.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 7.4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 9.6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 11.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 8.5,
+    "y": 4.8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5.5,
+    "y": 3,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     19,
+     9
+    ],
+    "b": [
+     8,
+     1
+    ],
+    "k": "run",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     19,
+     12.5
+    ],
+    "b": [
+     19.3,
+     10.4
+    ],
+    "k": "run",
+    "n": 2,
+    "side": -1,
+    "s0": 5,
+    "s1": 5,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     19,
+     5.5
+    ],
+    "b": [
+     19.3,
+     7.6
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 5,
+    "s1": 5,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     19,
+     9
+    ],
+    "b": [
+     4,
+     2.5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 10,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     8,
+     11.5
+    ],
+    "b": [
+     4.5,
+     6.6
+    ],
+    "k": "run",
+    "n": 4,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

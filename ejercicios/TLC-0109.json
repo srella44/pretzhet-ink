@@ -1,0 +1,184 @@
+{
+ "id": "TLC-0109",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Oleadas 3v2 y repliegue",
+ "formato": "3v2 + 3v2",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10–12 jug.",
+ "espacio": "34 × 20 m con portería",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 1 min de pausa; cada serie cambian los dos defensores (propuesta).",
+ "objetivo": "Oleadas de ataque 3v2 con repliegue inmediato: los dos defensores deben cerrar espacios interiores y tras la acción se activa un segundo ataque con tres atacantes nuevos. Cómo explicarlo: «tres atacan, dos defienden, tras el tiro entra el siguiente trío». Errores típicos: los atacantes pierden tiempo en la salida, los defensores no basculan, el siguiente trío entra antes de que acabe el primero. Qué observar: la intensidad, la basculación y el tiempo entre ataques.",
+ "montaje": "Espacio de 34 × 20 m con portería y portero. Trío 1 amarillo con balón a 22 m de la portería; 2 azules defienden delante. El trío 2 y la pareja azul de relevo esperan al lado.",
+ "juego": "El trío 1 ataca 3v2 (1, 2, 3) hasta tirar, robo o balón fuera. Entra el trío 2 con otro balón para un segundo 3v2 contra los mismos azules. Tras 2 ataques entra otra pareja azul.",
+ "punto": "Gol: 2. Tiro entre palos: 1. Robo o despeje azul: 1.",
+ "consigna": "Ataca rápido y cierra por dentro.",
+ "variantes": {
+  "facil": "Con 8 s de margen entre los dos ataques y un 3v1 en el primero (propuesta).",
+  "dificil": "Limitado a 8 s por ataque y con el segundo trío saliendo apenas acabe el primero (propuesta)."
+ },
+ "adaptacion": "12–13 años: 28 × 16 m y balón n.º 4. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (olimpiakos)",
+  "titulo_original": "MENDILIBAR, OLEADAS 3X2 ATAQUE + DEFENSA",
+  "ref": "toplidercoach.com/mendilibar-oleadas-3x2-ataque-defensa/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da un espacio de doble área de penalti, un 3v2 seguido de un segundo ataque inmediato con nuevos atacantes y la misma pareja defensiva, que se renueva tras dos ataques; aquí se concretan medidas, tiempos y puntos. Parecida a TLC-0140, que incluye bandas y centro con rematador. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   34,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 36,
+   "ymin": -1.5,
+   "ymax": 21.5
+  },
+  "tag": "doble área",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "D",
+    "x": 7,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 10,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 4,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 8,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 6,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 14.5,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 18,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     21,
+     10
+    ],
+    "b": [
+     22,
+     14
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     22,
+     6
+    ],
+    "b": [
+     12,
+     4.5
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     22,
+     14
+    ],
+    "b": [
+     13,
+     5.5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    31.5,
+    -0.8,
+    "2.º TRÍO",
+    "middle"
+   ],
+   [
+    31,
+    20.6,
+    "RELEVO",
+    "middle"
+   ]
+  ]
+ }
+}

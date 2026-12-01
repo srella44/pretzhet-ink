@@ -1,0 +1,201 @@
+{
+ "id": "TLC-0226",
+ "bloque": "Rondos",
+ "titulo": "Rondo 6v2 en dos sectores",
+ "formato": "6v2 + cambio",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug.",
+ "espacio": "34 × 18 m (2 sectores)",
+ "duracion": "15 min",
+ "series": "5 series de 3 min con 1 min de pausa; los tres equipos de 4 rotan de papel en cada serie (propuesta).",
+ "objetivo": "Trabajar la circulación entre líneas y el cambio de orientación entre sectores con superioridad 6v2, y reajustar las posiciones al nuevo sector tras el cambio. Cómo explicarlo: «5 pases, mira el lado débil y cambia». Errores típicos: cambiar de sector sin completar los pases, no moverse al nuevo sector, comodines pegados a los compañeros. Qué observar: perfil corporal de centrales y medios y movilidad de los exteriores.",
+ "montaje": "Campo de 34 × 18 m en 2 sectores de 17 m. Amarillos (4) con balón; blancos (2 comodines fuera, 2 descansan); azules (2 presionan y 2 esperan en el otro sector).",
+ "juego": "Los amarillos juegan 6v2 y hacen 5 pases (1, 2). Cambian de orientación con un pase largo (3) y todos corren al otro sector (4), donde los otros 2 azules defienden.",
+ "punto": "Cambio tras 5 pases: 2. Robo azul: 1 y cambian de papel.",
+ "consigna": "Cinco pases y cambia al lado débil.",
+ "variantes": {
+  "facil": "Con 4 pases y los defensores a un 70 % de intensidad (propuesta).",
+  "dificil": "Con 7 pases, dos toques y 12 s por sector (propuesta)."
+ },
+ "adaptacion": "12–13 años: sectores de 14 × 16 m y 4 pases. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern_munich)",
+  "titulo_original": "KOMPANY RONDO 4x4x4",
+  "ref": "toplidercoach.com/kompany-rondo-4x4x4/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da 3 equipos de 4, 2 zonas separadas por la mitad, 6×2 con 4 jugadores en posesión, 2 comodines y 2 presionantes, secuencia de 5–6 pases y cambio de orientación con reajuste de los exteriores; aquí se concretan medidas, reparto de roles, puntos y series. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   34,
+   18
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 36,
+   "ymin": -3,
+   "ymax": 21
+  },
+  "tag": "2 sectores de 17 × 18 m",
+  "lines": [
+   [
+    [
+     17,
+     0
+    ],
+    [
+     17,
+     18
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 8.5,
+    "y": -1.7,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 8.5,
+    "y": 19.7,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 8,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 10,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     3
+    ],
+    "b": [
+     8.5,
+     -1.7
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     8.5,
+     -1.7
+    ],
+    "b": [
+     14,
+     15
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     14,
+     15
+    ],
+    "b": [
+     27,
+     3
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     14,
+     3
+    ],
+    "b": [
+     24,
+     5
+    ],
+    "k": "run",
+    "n": 4,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    8.5,
+    20.7,
+    "6v2",
+    "middle"
+   ],
+   [
+    26,
+    20.7,
+    "SIGUIENTE SECTOR",
+    "middle"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "id": "TLC-0102",
+ "bloque": "Superioridades",
+ "titulo": "Banda 3v2 y centro al área",
+ "formato": "3v2 + remate",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10–11 jug.",
+ "espacio": "Medio campo (36 × 20 m)",
+ "duracion": "15 min",
+ "series": "4 series de 3 min por banda con 1 min de pausa; se cambia de banda en cada serie (propuesta).",
+ "objetivo": "Atacar por banda con verticalidad y centrar en el momento justo, mientras los delanteros sincronizan su llegada al área con el centro. Cómo explicarlo: «primero el hueco, después el centro; el delantero sale cuando el balón sale». Errores típicos: los delanteros llegan antes que el centro, el extremo centra sin levantar la cabeza, no ocupan primer palo, penalti y segundo palo. Qué observar: el tempo del desmarque y la comunicación banda–área.",
+ "montaje": "Medio campo con portería y portero. En la banda derecha (10 m de ancho): 3 amarillos (A1 con balón) contra 2 azules. En el área: 3 delanteros amarillos contra 2 centrales azules. 8–10 balones.",
+ "juego": "A1, A2 y A3 combinan en banda (1, 2) hasta línea de fondo (3) y centran (4). Los delanteros salen con el centro: primer palo, penalti y segundo palo.",
+ "punto": "Gol: 2. Tiro entre palos: 1. Robo azul en banda: 1.",
+ "consigna": "Llega a línea de fondo y centra.",
+ "variantes": {
+  "facil": "Con 2v1 en banda y los delanteros sin oposición (propuesta).",
+  "dificil": "Con un tercer defensor en el área y 10 s para completar la jugada (propuesta)."
+ },
+ "adaptacion": "12–13 años: banda de 10 m y centro raso. 14–15: formato completo con centro alto (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (psg)",
+  "titulo_original": "LUIS ENRIQUE, 3X2 EXTERIOR Y CENTRO LATERAL",
+  "ref": "toplidercoach.com/luis-enrique-3x2-exterior-y-centro-lateral/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da superioridad 3×2 o 2×1 en banda, progresión vertical hasta la línea de fondo o zona óptima, pase al espacio que habilita al que centra y movimientos coordinados de los delanteros (primer palo, segundo palo y zona de penalti) en función del tempo del centro; aquí se concretan medidas, defensores en el área, puntos y series. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -1.5,
+   "ymax": 21.5
+  },
+  "tag": "medio campo",
+  "lines": [
+   [
+    [
+     14,
+     13
+    ],
+    [
+     36,
+     13
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 34,
+    "y": 15.5,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 19.2,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 14.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 7.5,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7.5,
+    "y": 11,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     34,
+     15.5
+    ],
+    "b": [
+     28,
+     19.2
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     28,
+     19.2
+    ],
+    "b": [
+     26,
+     14.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     26,
+     14.5
+    ],
+    "b": [
+     3,
+     15
+    ],
+    "k": "cond",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     3,
+     15
+    ],
+    "b": [
+     8,
+     8.5
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12.5,
+     3.5
+    ],
+    "b": [
+     6,
+     5
+    ],
+    "k": "run",
+    "n": 4,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

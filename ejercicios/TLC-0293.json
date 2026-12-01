@@ -1,0 +1,166 @@
+{
+ "id": "TLC-0293",
+ "bloque": "Rondos",
+ "titulo": "Rondo 3v3+2 con 4 porterías",
+ "formato": "3v3 + 2",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "20 × 16 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min con 1 min de pausa; cada serie, un comodín distinto (propuesta).",
+ "objetivo": "Conservar con fluidez en espacio reducido y usar los comodines como tercer hombre para ganar derecho a tirar a cualquiera de las 4 miniporterías. Cómo explicarlo: «sin comodín, no hay gol». Errores típicos: tirar sin pasar por el comodín, comodín que se queda pegado a la banda, pérdida por intentar demasiado. Qué observar: movilidad para ofrecer líneas de pase y la lectura del defensor que cierra al comodín.",
+ "montaje": "Rectángulo de 20 × 16 m con una miniportería en cada esquina. 3 amarillos contra 3 rojos dentro y 2 comodines blancos en los lados largos, siempre con el equipo con balón.",
+ "juego": "El equipo con balón juega 3v3 (1) y conecta con un comodín (2) antes de tirar a cualquiera de las 4 miniporterías (3). Tras pérdida, el rival busca igual su comodín. Comodín a 2 toques.",
+ "punto": "Gol tras comodín: 2. Tras los dos: 3. Sin comodín: no vale.",
+ "consigna": "Pasa por el comodín y tira.",
+ "variantes": {
+  "facil": "Con 1 solo comodín obligatorio y los defensores pasivos (propuesta).",
+  "dificil": "Con 2 toques, los dos comodines obligatorios y 10 s para tirar (propuesta)."
+ },
+ "adaptacion": "12–13 años: campo de 18 × 14 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (aston_villa)",
+  "titulo_original": "EMERY RONDO 3X3+2",
+  "ref": "toplidercoach.com/emery-rondo-3x32/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da un rectángulo con 4 miniporterías en las esquinas, dos equipos equilibrados dentro y 1–2 comodines ofensivos, obligación de conectar con los comodines antes de finalizar y variantes en las reglas; aquí se concretan medidas, puntos y series. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   20,
+   16
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 23.5,
+   "ymin": -3.5,
+   "ymax": 19.5
+  },
+  "tag": "20 × 16 m",
+  "goals": [
+   [
+    0,
+    3,
+    "L"
+   ],
+   [
+    0,
+    13,
+    "L"
+   ],
+   [
+    20,
+    3,
+    "R"
+   ],
+   [
+    20,
+    13,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 7,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 12,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 16,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 8,
+    "y": -1.7,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 14,
+    "y": 17.7,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     5
+    ],
+    "b": [
+     10,
+     12
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     10,
+     12
+    ],
+    "b": [
+     14,
+     17.7
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     14,
+     17.7
+    ],
+    "b": [
+     13,
+     6
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

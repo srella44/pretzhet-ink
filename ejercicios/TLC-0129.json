@@ -1,0 +1,183 @@
+{
+ "id": "TLC-0129",
+ "bloque": "Superioridades",
+ "titulo": "Superar líneas 3v2",
+ "formato": "3v2 en 3 franjas",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "9–10 jug.",
+ "espacio": "42 × 20 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 1 min de pausa; se rotan los defensores de cada franja (propuesta).",
+ "objetivo": "Mover el balón con paciencia hasta encontrar el espacio que permite avanzar, por conducción o pase, y aprender a cerrar líneas y temporizar sin que el rival progrese. Cómo explicarlo: «atrae para soltar; avanza sólo si hay ventaja». Errores típicos: forzar el pase entre líneas sin hueco, conducir sin cambiar de ritmo, defensas que se lanzan antes de tiempo. Qué observar: la circulación rápida y con intención y el timing de la conducción.",
+ "montaje": "Campo de 42 × 20 m en 3 franjas de 14 m con portería y portero en la última. 3 amarillos con balón en la primera. En cada franja, 2 azules que no salen de su zona.",
+ "juego": "Los amarillos circulan (1) hasta ver espacio y avanzan por conducción (2) o pase que rompe línea (3). Cada franja supera a 2 azules. En la tercera tiran; si pierden, otro trío.",
+ "punto": "Gol: 3. Franja superada: 1. Pérdida: 0.",
+ "consigna": "Mueve, atrae y avanza sólo con ventaja.",
+ "variantes": {
+  "facil": "Con 1 solo defensor en la primera franja y progresión libre (propuesta).",
+  "dificil": "Los defensores pueden pasar a la franja siguiente tras robar y los atacantes tienen 12 s por franja (propuesta)."
+ },
+ "adaptacion": "12–13 años: franjas de 11 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (psg)",
+  "titulo_original": "LUIS ENRIQUE 3X2 SUPERAR LÍNEAS",
+  "ref": "toplidercoach.com/luis-enrique-3x2-superar-lineas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da 3 franjas con 2 defensores cada una, equipo ofensivo que circula hasta encontrar el momento de progresar por conducción, pase que rompe línea o combinación, y finalización o sello en la tercera; aquí se concretan medidas, número de atacantes, puntos y series. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   42,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 46,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "tag": "3 franjas de 14 m",
+  "lines": [
+   [
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     20
+    ],
+    "6 5"
+   ],
+   [
+    [
+     28,
+     0
+    ],
+    [
+     28,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 42,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 35,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 35,
+    "y": 14,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     4
+    ],
+    "b": [
+     10,
+     10
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     10,
+     10
+    ],
+    "b": [
+     18,
+     10
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     18,
+     10
+    ],
+    "b": [
+     26,
+     12
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

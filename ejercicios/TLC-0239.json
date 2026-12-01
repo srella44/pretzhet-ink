@@ -1,0 +1,237 @@
+{
+ "id": "TLC-0239",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 6v2 de 4 equipos",
+ "formato": "6v2 en 2 zonas",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "16 jug.",
+ "espacio": "30 × 15 m (2 zonas)",
+ "duracion": "16 min",
+ "series": "4 series de 4 min con 1 min de pausa; cada serie, un equipo distinto hace de defensor (propuesta).",
+ "objetivo": "Mover el balón entre sectores y decidir cuándo conservar y cuándo cambiar de orientación, con superioridad 6v2 y amplitud. Cómo explicarlo: «cuenta tus 5 pases y cambia». Errores típicos: cambio sin amplitud, pases flojos en el cambio, defensores que no se mueven al otro sector. Qué observar: la comunicación entre sectores, el perfil corporal y la transición inmediata a defender tras pérdida.",
+ "montaje": "2 zonas de 15 × 15 m. 4 equipos de 4: 3 atacan con 2 de cada uno en cada zona (6 por zona) y el cuarto, azul, defiende con 2 por zona; los de la zona sin balón esperan.",
+ "juego": "En la zona del balón, los 6 hacen 5 pases (1, 2, 3). Luego cambian de orientación a la otra zona (4), donde los 2 azules pasan a defender. Si los azules roban, cambian de papel.",
+ "punto": "5 pases + cambio: 2. Robo azul: 1 y se invierten.",
+ "consigna": "Cinco pases y cambia de zona.",
+ "variantes": {
+  "facil": "Con 4 pases y los azules a la mitad de intensidad en la zona de partida (propuesta).",
+  "dificil": "Con 6 pases, 2 toques y 10 s por zona (propuesta)."
+ },
+ "adaptacion": "12–13 años: zonas de 12 × 12 m y 4 pases. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (olimpic_marsella)",
+  "titulo_original": "DE ZERBI, POSESIÓN 4 EQUIPOS DOS ZONAS",
+  "ref": "toplidercoach.com/de-zerbi-posesion-4-equipos-dos-zonas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da 4 equipos de 4, un espacio dividido (aquí en 2 zonas), 3 equipos en fase ofensiva con 2 jugadores por sector y el cuarto defendiendo en parejas, secuencia de 5 pases y cambio de orientación al sector contiguo; aquí se concretan zonas, puntos y series. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   15
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -2,
+   "ymax": 17.5
+  },
+  "tag": "2 zonas de 15 × 15 m",
+  "lines": [
+   [
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     15
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 7.5,
+    "y": 1.5,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 7.5,
+    "y": 13.5,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 6.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9.5,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 28,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 28,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 22.5,
+    "y": 1.5,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 22.5,
+    "y": 13.5,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 6.5,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 24.5,
+    "y": 8.5,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     3
+    ],
+    "b": [
+     7.5,
+     1.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     7.5,
+     1.5
+    ],
+    "b": [
+     13,
+     3
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     13,
+     3
+    ],
+    "b": [
+     13,
+     12
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     13,
+     12
+    ],
+    "b": [
+     17,
+     12
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    7.5,
+    16.6,
+    "ZONA 1",
+    "middle"
+   ],
+   [
+    22.5,
+    16.6,
+    "ZONA 2",
+    "middle"
+   ]
+  ]
+ }
+}

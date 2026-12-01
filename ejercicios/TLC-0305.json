@@ -1,0 +1,238 @@
+{
+ "id": "TLC-0305",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Posesión 8v4 en octógono",
+ "formato": "8v4",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug.",
+ "espacio": "28 × 18 m (octógono)",
+ "duracion": "15 min",
+ "series": "4 series de 3 min con 1 min de pausa; los 4 defensores cambian cada serie (propuesta).",
+ "objetivo": "Mover el balón por dentro y usar los 4 apoyos exteriores con una regla que obliga a combinar juego interior y exterior: tras un apoyo, al menos un pase entre interiores. Cómo explicarlo: «apoyo, interior; apoyo, interior». Errores típicos: abusar del apoyo, no moverse dentro, pase de vuelta al mismo jugador. Qué observar: movilidad de los interiores, el 1 toque de los apoyos y la conducción para fijar y liberar.",
+ "montaje": "Octógono de 28 × 18 m (esquinas cortadas). 4 amarillos y 4 azules dentro. 4 apoyos amarillos fuera, uno por lado, a 1 toque y sin presión. Los interiores juegan libres.",
+ "juego": "Los amarillos juegan 4v4 + 4 apoyos (8v4). Punto: un interior pasa a un apoyo (1), que devuelve a otro interior (2). Tras un apoyo, hay al menos un pase entre interiores (3).",
+ "punto": "Combinación válida: 1. Robo azul: 2 y cambian de papel.",
+ "consigna": "Apoyo, interior, apoyo.",
+ "variantes": {
+  "facil": "Con 2 toques para los apoyos y sólo 3 defensores (propuesta).",
+  "dificil": "Con 1 toque para todos los interiores salvo una conducción permitida por poseedor y 4 pases mínimos (propuesta)."
+ },
+ "adaptacion": "12–13 años: octógono de 22 × 16 m y 3 pases. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern_munich)",
+  "titulo_original": "TUCHEL POSESIÓN OCTOGONAL",
+  "ref": "toplidercoach.com/posesion-octogonal/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da posesión 8×4 con 4 interiores contra 4 defensores y 4 apoyos exteriores a 1 toque sin presión fuera de los límites, la regla de que un interior conecte con un apoyo y éste devuelva a otro jugador distinto, y la obligación de pasar entre interiores tras usar un apoyo; aquí se concretan medidas, puntos y series. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   28,
+   18
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 31.5,
+   "ymin": -3,
+   "ymax": 21
+  },
+  "tag": "octógono 28 × 18 m",
+  "zones": [
+   {
+    "t": "poly",
+    "pts": [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      0,
+      4
+     ]
+    ]
+   },
+   {
+    "t": "poly",
+    "pts": [
+     [
+      28,
+      0
+     ],
+     [
+      24,
+      0
+     ],
+     [
+      28,
+      4
+     ]
+    ]
+   },
+   {
+    "t": "poly",
+    "pts": [
+     [
+      0,
+      18
+     ],
+     [
+      4,
+      18
+     ],
+     [
+      0,
+      14
+     ]
+    ]
+   },
+   {
+    "t": "poly",
+    "pts": [
+     [
+      28,
+      18
+     ],
+     [
+      24,
+      18
+     ],
+     [
+      28,
+      14
+     ]
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 3.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 14.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 6.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 6.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 11.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 11.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": -1.7,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 29.7,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 19.7,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": -1.7,
+    "y": 9,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     9
+    ],
+    "b": [
+     14,
+     3.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     14,
+     3.5
+    ],
+    "b": [
+     14,
+     -1.7
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     14,
+     -1.7
+    ],
+    "b": [
+     23,
+     9
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "id": "TLC-0202",
+ "bloque": "Rondos",
+ "titulo": "Rondo 3v3+3 con 2 porterías",
+ "formato": "4v2 + neutros",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "9–10 jug.",
+ "espacio": "34 × 22 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 1 min de pausa; los tres equipos rotan de papel en cada serie (propuesta).",
+ "objetivo": "Conservar el balón en espacio reducido y progresar con dirección, buscando al jugador alejado del otro campo para que finalice a un toque. Cómo explicarlo: «si hay hueco, juega al lejano; si no, conserva». Errores típicos: pasar al lejano sin mirar, finalizar con dos toques, los neutros se quedan quietos. Qué observar: la movilidad del jugador alejado y la precisión del pase largo.",
+ "montaje": "Campo de 34 × 22 m con una línea central y 2 porterías de 3 m sobre ella (4 picas). Zona inicial: 3 amarillos y 1 neutro blanco contra 2 rojos. Zona lejana: 2 neutros y 1 rojo.",
+ "juego": "Los amarillos con el neutro conservan (1, 2) y buscan a un neutro lejano (3). Éste tira a cualquier portería de 1 toque (4) sin controlar. El rojo lejano intenta interceptar.",
+ "punto": "Gol a 1 toque: 3. 5 pases: 1. Intercepción roja: 2.",
+ "consigna": "Conserva y busca al lejano.",
+ "variantes": {
+  "facil": "Con 5v2 en la zona inicial y el jugador alejado sin oposición (propuesta).",
+  "dificil": "Con 2 toques para todos, un portero en la línea central y 8 s para encontrar al lejano (propuesta)."
+ },
+ "adaptacion": "12–13 años: campo de 28 × 18 m y 2 toques para finalizar. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (fc_barcelona)",
+  "titulo_original": "HANSI FLICK, RONDO 3X3+3",
+  "ref": "toplidercoach.com/30143-2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da un espacio dividido en dos mitades con 2 porterías (4 picas) en la línea central que permiten marcar por ambos lados, 3 jugadores neutrales y dos equipos enfrentados, 4 contra 2 en la zona inicial y pase al jugador alejado para finalizar a un toque; aquí se concretan reparto de jugadores, puntos y series. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   34,
+   22
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 36,
+   "ymin": -2,
+   "ymax": 24
+  },
+  "tag": "34 × 22 m",
+  "lines": [
+   [
+    [
+     17,
+     0
+    ],
+    [
+     17,
+     22
+    ],
+    "6 5"
+   ]
+  ],
+  "cones": [
+   [
+    17,
+    6.5
+   ],
+   [
+    17,
+    9.5
+   ],
+   [
+    17,
+    12.5
+   ],
+   [
+    17,
+    15.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 17,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 13,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 8,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 8,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 28,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 28,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 24,
+    "y": 5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     17
+    ],
+    "b": [
+     9,
+     20
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     9,
+     20
+    ],
+    "b": [
+     13,
+     11
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     13,
+     11
+    ],
+    "b": [
+     28,
+     11
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     28,
+     11
+    ],
+    "b": [
+     17.6,
+     8.2
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 9,
+    "s1": 4,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    17,
+    -0.8,
+    "PORTERÍAS",
+    "middle"
+   ]
+  ]
+ }
+}

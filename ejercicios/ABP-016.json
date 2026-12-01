@@ -1,0 +1,218 @@
+{
+ "id": "ABP-016",
+ "bloque": "Balón parado",
+ "titulo": "Córner escalonado",
+ "formato": "5v4+P",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "10–11 jug.",
+ "espacio": "Área + banda (40 × 24 m)",
+ "duracion": "15 min",
+ "series": "3 series de 6 córners (3 por cada banda) con 1′ de pausa; tras cada serie, 2 atacantes y 2 defensores cambian de papel (propuesta).",
+ "objetivo": "Jugada ensayada de córner con tres salidas escalonadas: cada atacante arranca un segundo después del anterior para que la defensa no sepa dónde caerá el balón. Cómo explicarla: primero andando y sin defensa, contando «uno, dos, tres» en voz alta; luego con 2 defensores y por último con los 4. Errores típicos: salir los tres a la vez, centrar antes de que A3 llegue al punto de penalti, un centro alto que supera a todos. Qué observar: el orden de salida, que A3 llegue lanzado y no parado, y que A5 esté siempre pendiente del rechace.",
+ "montaje": "Córner derecho. A1 con balón en la esquina. A2 en el primer palo, A3 en el punto de penalti, A4 en el segundo palo y A5 en la frontal. 4 defensores a hombre en el área y portero.",
+ "juego": "A1 da la señal. Salen con 1 s entre cada uno: A2 al primer palo (1), A3 al punto de penalti (2) y A4 al segundo palo (3). A1 centra cerrado al penalti (4); A5 recoge el rechace.",
+ "punto": "Gol: 2. Tiro entre palos: 1. Despeje o parada: 1 defensa.",
+ "consigna": "Sal tarde y centra al hueco.",
+ "variantes": {
+  "facil": "Sin defensores y con el balón parado en el aire (A1 lo deja caer con la mano) hasta que el orden salga solo (propuesta).",
+  "dificil": "Cada defensor marca a un atacante y A5 simula una salida corta para atraer a un defensor extra (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): balón n.º 4 y córner a 8 m de la portería, con 3 atacantes y 3 defensores. Infantil (12–13): campo reglamentario y balón n.º 5 (propuesta).",
+ "fuente": {
+  "autor": "AFOPRO · 25 acciones a balón parado",
+  "titulo_original": "SAQUE DE ESQUINA 5",
+  "ref": "25-jugadas-ensayadas.pdf · p. 22"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente es solo un esquema gráfico sin texto y no se pudo ver la página: colocación, movimientos, puntuación, series, variantes y adaptación son (propuesta) a partir del nombre de la jugada. Revisar con el dibujo de AFOPRO.",
+ "diagrama": {
+  "field": [
+   40,
+   17
+  ],
+  "tag": "área y córner derecho",
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -3.2,
+   "ymax": 18.5
+  },
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     16.5
+    ],
+    [
+     40,
+     16.5
+    ],
+    "6 5"
+   ],
+   [
+    [
+     10.8,
+     0
+    ],
+    [
+     10.8,
+     5.5
+    ]
+   ],
+   [
+    [
+     10.8,
+     5.5
+    ],
+    [
+     29.2,
+     5.5
+    ]
+   ],
+   [
+    [
+     29.2,
+     5.5
+    ],
+    [
+     29.2,
+     0
+    ]
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 39,
+    "y": 1,
+    "f": 135,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 11,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 3.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 14,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 6,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 5.5,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 6,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 8.5,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     28,
+     3
+    ],
+    "b": [
+     24.5,
+     1.8
+    ],
+    "k": "run",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     19,
+     11
+    ],
+    "b": [
+     20.5,
+     8
+    ],
+    "k": "run",
+    "n": 2,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     3.5
+    ],
+    "b": [
+     15.5,
+     2.8
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     39,
+     1
+    ],
+    "b": [
+     21,
+     8
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 11,
+    "s1": 11,
+    "nt": 0.5
+   }
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "id": "TLC-0016",
+ "bloque": "Rondos",
+ "titulo": "Rondo 3v1 en dos sectores",
+ "formato": "3v1+3v1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–10 jug.",
+ "espacio": "24 × 12 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 1 min de pausa; los azules que no defienden descansan y entran al cambiar de rol (propuesta).",
+ "objetivo": "Aprender a decidir cuándo conservar y cuándo progresar: no se cambia de sector hasta completar los pases exigidos y, para disparar, hay que enlazar dos sectores seguidos. Cómo explicarlo: empezar con 3 pases y subir a 4–6. Errores típicos: conducir de más, cambiar de sector sin completar los pases, comodín quieto. Qué observar: movilidad del comodín, orientación del cuerpo antes de recibir y avisos de voz («solo», «cambio»).",
+ "montaje": "Dos cuadrados de 12 × 12 m juntos y una miniportería en cada extremo. En cada cuadrado: 2 amarillos y 1 comodín blanco fuera contra 1 azul. Los otros 2 azules esperan junto a las porterías.",
+ "juego": "Cada trío da 4 pases (1, 2) y cambia al otro cuadrado con un pase (3). Con 4 pases en dos cuadrados seguidos, tira a cualquier portería. Si el azul roba, cambia de papel con quien perdió.",
+ "punto": "Gol: 3. Cuadrado superado: 1. Cambio sin pases: −1.",
+ "consigna": "Cuenta tus pases y cambia a tiempo.",
+ "variantes": {
+  "facil": "Con 3 pases por cuadrado y comodines que pueden jugar a dos toques (propuesta).",
+  "dificil": "Con 6 pases, a dos toques y el azul activo desde el pase 3 (propuesta)."
+ },
+ "adaptacion": "12–13 años: cuadrados de 10 × 10 m y 3 pases. 14–15: formato completo y 5–6 pases (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern_munich)",
+  "titulo_original": "TUCHEL RONDO SUPERIORIDADES",
+  "ref": "toplidercoach.com/tuchel-rondo-superioridades/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. La web da 2 equipos de 4 con un jugador de cada equipo por espacio y 2 comodines, 3v1 en cada sector, secuencia de 4–6 pases para cambiar de sector, finalización en cualquiera de las dos porterías tras conectar 2 o 3 sectores y cambio de rol al robar; aquí se concreta en 2 cuadrados con 4 pases, 3 puntos por gol y 1 punto por sector, con 8–10 jugadores. Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes, adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   24,
+   12
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 27,
+   "ymin": -3.5,
+   "ymax": 15.5
+  },
+  "tag": "2 cuadrados de 12 × 12 m",
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     12
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    6,
+    "L"
+   ],
+   [
+    24,
+    6,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": -1.7,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 6.5,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 18,
+    "y": 13.7,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 6,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     3
+    ],
+    "b": [
+     9,
+     9
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     9,
+     9
+    ],
+    "b": [
+     6,
+     -1.7
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     9,
+     9
+    ],
+    "b": [
+     15,
+     3
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ],
+  "labels": [
+   [
+    6,
+    14.6,
+    "SECTOR 1",
+    "middle"
+   ],
+   [
+    18,
+    -2,
+    "SECTOR 2",
+    "middle"
+   ]
+  ]
+ }
+}
