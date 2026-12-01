@@ -1,0 +1,147 @@
+{
+ "id": "TLC-0508",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Lorenzo: rueda doble balón",
+ "formato": "3 filas + 2 balones",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6–9 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "10 min",
+ "series": "4 series de 2 min, cambio de sentido en cada una; 30 s de descanso (propuesta).",
+ "objetivo": "Pasar y controlar con precisión y ritmo mientras circulan dos balones a la vez. Cómo explicarlo: «paso, sigo mi pase y me coloco al final de la otra fila». Errores típicos: control largo, pase sin mirar, dos balones que llegan a la vez a la misma fila. Qué observar: orientación del cuerpo antes de recibir y sincronización entre las filas.",
+ "montaje": "30 × 20 m. Tres filas de 2–3 jugadores en triángulo: dos abajo (esquinas) y una arriba al centro. Dos balones, uno en cada fila de abajo.",
+ "juego": "Se pasa a la fila siguiente en círculo (izq. → arriba → der.) con control orientado y 2 toques. Quien pasa corre al final de la fila receptora. Los dos balones no se cruzan.",
+ "punto": "Reto: 30 pases seguidos sin fallo; si cae un balón, a 0.",
+ "consigna": "Control orientado, pase firme.",
+ "variantes": {
+  "facil": "Un solo balón y 3 toques por jugador (propuesta).",
+  "dificil": "Pared obligatoria en cada pase, o invertir un balón con pase de primeras (propuesta)."
+ },
+ "adaptacion": "12–13 años: un balón o los dos con 3 toques. 14–15: dos balones a 1–2 toques y la pared (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (colombia_national_team)",
+  "titulo_original": "NESTOR LORENZO, RUEDA DE PASES",
+  "ref": "toplidercoach.com/nestor-lorenzo-rueda-de-pases/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da tres filas, dos balones desde esquinas opuestas y rotación con pared opcional. Las medidas, el sentido de giro, la puntuación y las series son (propuesta). Fuente 16+/18+ adaptada a fútbol base (12–15 años). Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 31.5,
+   "ymin": -1.5,
+   "ymax": 21.5
+  },
+  "tag": "30 × 20 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 18,
+    "f": -60,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 14.5,
+    "f": -60
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 18,
+    "f": -120,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 14.5,
+    "f": -120
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 4,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 7.5,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     18
+    ],
+    "b": [
+     15,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     26,
+     18
+    ],
+    "b": [
+     5,
+     18
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     15,
+     4
+    ],
+    "b": [
+     26,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "cones": [
+   [
+    4,
+    18
+   ],
+   [
+    26,
+    18
+   ],
+   [
+    15,
+    3
+   ]
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "id": "TLC-0523",
+ "bloque": "Finalización",
+ "titulo": "Fábregas: tres fases",
+ "formato": "slalom + 1v1 + centro",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "4 jug. + portero",
+ "espacio": "40 × 34 m",
+ "duracion": "15 min",
+ "series": "4 rondas de 5 turnos; se rota atacante → defensor → centrador (propuesta).",
+ "objetivo": "Encadenar tres acciones de gol: tiro tras pared, 1 contra 1 y remate a un centro. Cómo explicarlo: «tres retos seguidos, cada uno cuenta». Errores típicos: control largo tras la pared, regate sin objetivo, llegar tarde al centro. Qué observar: orientación del primer toque y transición entre fases.",
+ "montaje": "40 × 34 m con portería y portero. Slalom de 3 conos a 12 m del área; defensor de frente a 6 m; zona de 1v1 de 12 × 8 m; centrador en la banda con balones.",
+ "juego": "1) Slalom, pase al defensor, devolución y tiro. 2) Sin pausa, 1 contra 1 con ese defensor en la zona. 3) El atacante entra al área a rematar el centro; el defensor también defiende ese centro.",
+ "punto": "Gol 2; tiro a puerta 1; ganar el 1 contra 1, +1.",
+ "consigna": "Tres fases sin parar.",
+ "variantes": {
+  "facil": "Defensor pasivo en el 1 contra 1 y centro raso (propuesta).",
+  "dificil": "Zona de 1v1 más pequeña, 5 s para resolver y centro aéreo (propuesta)."
+ },
+ "adaptacion": "12–13 años: 2 conos y defensor semiactivo. 14–15: formato completo con tiempo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (como)",
+  "titulo_original": "CESC FÁBREGAS, FINALIZACIÓN",
+  "ref": "toplidercoach.com/cesc-fabregas-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el slalom, pase al defensor y devolución con tiro, 1 contra 1 con el mismo defensor y centro lateral al que entra también el defensor. Medidas, puntos y series son (propuesta). Fuente 16+/18+ adaptada a fútbol base (12–15 años). Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   34
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 41.5,
+   "ymin": -4,
+   "ymax": 35.5
+  },
+  "tag": "40 × 34 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 31,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 19,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 37,
+    "y": 13,
+    "f": 180,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     30
+    ],
+    "b": [
+     11,
+     20
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 9,
+    "s1": 2,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     11,
+     20
+    ],
+    "b": [
+     15,
+     19
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     13,
+     19
+    ],
+    "b": [
+     20,
+     3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 4,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     37,
+     13
+    ],
+    "b": [
+     23,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    8,
+    27
+   ],
+   [
+    11,
+    24
+   ],
+   [
+    8,
+    22
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     12,
+     14,
+     26,
+     22
+    ]
+   }
+  ],
+  "labels": [
+   [
+    19,
+    12.6,
+    "ZONA 1V1",
+    "middle"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "id": "TLC-0551",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Gasperini: defender centro",
+ "formato": "3v3 con repliegue",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "6 jug. + portero",
+ "espacio": "40 × 34 m",
+ "duracion": "12 min",
+ "series": "4 series de 5 intentos; se rota por roles; 1 min de descanso (propuesta).",
+ "objetivo": "Replegar tras pérdida y defender un centro lateral sin ventaja inicial, repartiendo marcas y zonas. Cómo explicarlo: «hablo, reparto y cierro el área». Errores típicos: mirar solo el balón, dejar solo el segundo palo, el medio que llega tarde. Qué observar: comunicación y perfil corporal al repliegue.",
+ "montaje": "40 × 34 m con portería y portero. 2 centrales en el área y 1 medio que repliega desde 12 m atrás. 3 atacantes con balón en la banda derecha.",
+ "juego": "A la señal, los 3 atacantes contraatacan por banda y centran en 6 s. Los centrales cierran primer palo y penalti; el medio corre al segundo palo. Hablan para repartir marcas.",
+ "punto": "Gol 2 ataque; despeje o fallo = 1 defensa.",
+ "consigna": "Hablo, reparto y cierro el área.",
+ "variantes": {
+  "facil": "Se da 3 s de ventaja a la defensa antes de salir (propuesta).",
+  "dificil": "Entra un cuarto atacante (4 contra 3) y 5 s (propuesta)."
+ },
+ "adaptacion": "14 años: ventaja de 3 s y centro raso. 15 años: sin ventaja y 4 contra 3 (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (atalanta)",
+  "titulo_original": "GASPERINI, CONTRAATAQUE Y CENTRO LATERAL",
+  "ref": "toplidercoach.com/gasperini-contraataque-y-centro-lateral/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 3 atacantes que llegan a línea de fondo para centrar y 2 centrales con 1 medio que repliegan en inferioridad. La ventaja inicial, el tiempo, los puntos y las series son (propuesta). Fuente 16+/18+ adaptada a fútbol base (12–15 años). Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   34
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 41.5,
+   "ymin": -4,
+   "ymax": 35.5
+  },
+  "tag": "40 × 34 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 37,
+    "y": 29,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 25,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 27,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 9,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 9,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 21,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     37,
+     29
+    ],
+    "b": [
+     37,
+     11
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 9,
+    "s1": 2,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     37,
+     10
+    ],
+    "b": [
+     22,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     27,
+     25
+    ],
+    "b": [
+     21,
+     8
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     30,
+     21
+    ],
+    "b": [
+     30,
+     12
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}

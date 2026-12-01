@@ -1,0 +1,160 @@
+{
+ "id": "TLC-0515",
+ "bloque": "Finalización",
+ "titulo": "Luis Enrique: tríos banda",
+ "formato": "2 tríos + portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 + 6 en espera",
+ "espacio": "50 × 36 m",
+ "duracion": "15 min",
+ "series": "6 turnos por lado × 2 series; 1 min de descanso (propuesta).",
+ "objetivo": "Automatizar una combinación rápida que acabe en centro y remate de dos compañeros del trío. Cómo explicarlo: «tres juegan, uno centra y dos rematan». Errores típicos: combinar sin velocidad, que los dos rematadores lleguen juntos al mismo palo, centro sin perfil. Qué observar: sincronía de la llegada y calidad del centro.",
+ "montaje": "Medio campo 50 × 36 m con portería y portero. Un trío por banda, a 18 m del fondo; el resto espera detrás. Balones en el trío derecho.",
+ "juego": "El trío combina (pared o tercer hombre, máx. 3 toques) y abre a la banda; el exterior centra y los otros dos rematan, uno al primer palo y otro al segundo. Después sale el trío izquierdo.",
+ "punto": "Gol 2, a puerta 1; gana el lado con más en 6 turnos.",
+ "consigna": "Combino, abro y entro.",
+ "variantes": {
+  "facil": "Centro raso y sin límite de toques (propuesta).",
+  "dificil": "Los tres llegan al área, 1 defensor activo y centro de primeras (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4 toques y centro raso. 14–15: 3 toques, defensor en el área y tres rematadores (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (psg)",
+  "titulo_original": "LUIS ENRIQUE, FINALIZACIÓN LATERAL POR TRIOS",
+  "ref": "toplidercoach.com/luis-enrique-finalizacion-lateral-por-trios/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da dos tríos, una combinación rápida, centro y llegada de dos del trío. Medidas, puntos y series son (propuesta). Fuente 16+/18+ adaptada a fútbol base (12–15 años). Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   36
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 51.5,
+   "ymin": -4,
+   "ymax": 37.5
+  },
+  "tag": "50 × 36 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 39,
+    "y": 31,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 44,
+    "y": 25,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 22,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 31,
+    "f": -90,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 25,
+    "f": -90,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 22,
+    "f": -90,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     39,
+     31
+    ],
+    "b": [
+     35,
+     23
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     34,
+     22
+    ],
+    "b": [
+     44,
+     17
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     44,
+     24
+    ],
+    "b": [
+     27,
+     8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     39,
+     28
+    ],
+    "b": [
+     22,
+     9
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "porterias": [
+   {
+    "x": 25,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}

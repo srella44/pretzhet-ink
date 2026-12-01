@@ -1,0 +1,156 @@
+{
+ "id": "TLC-0510",
+ "bloque": "Finalización",
+ "titulo": "Bielsa: 1v1 y tiro",
+ "formato": "atacante + defensor + servidor",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "4 jug. (3 + portero)",
+ "espacio": "40 × 24 m",
+ "duracion": "12 min",
+ "series": "3 rondas de 6 intentos; se rota atacante → defensor → servidor; 1 min de pausa (propuesta).",
+ "objetivo": "Rematar a un toque eligiendo la portería libre y, sin pausa, volver a rematar a la portería grande tras girar. Cómo explicarlo: «miro antes de recibir, elijo y pego». Errores típicos: control de más, tiro a la portería tapada por el defensor, giro lento. Qué observar: primer toque, orientación del cuerpo y calidad del golpeo.",
+ "montaje": "40 × 24 m: portería con portero a la derecha y 3 miniporterías de 2 m a la izquierda. Atacante al centro; servidor abajo; defensor arriba, a 8 m.",
+ "juego": "El servidor pasa y el atacante remata a un toque a la miniportería libre; el defensor entra a cortar. Luego gira y recibe 2 balones para chutar a la portería grande.",
+ "punto": "Mini 1; gol 2. Gana quien más puntos hace en 6 intentos.",
+ "consigna": "Primer toque y elijo la libre.",
+ "variantes": {
+  "facil": "Defensor que solo se mueve sin cortar y 4 miniporterías (propuesta).",
+  "dificil": "Defensor activo también en los tiros a portería y primer pase aéreo (propuesta)."
+ },
+ "adaptacion": "12–13 años: pase raso y defensor pasivo. 14–15: pase aéreo y defensor activo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (uruguay_national_team)",
+  "titulo_original": "BIELSA, FINALIZACIÓN 1 vs 1",
+  "ref": "toplidercoach.com/bielsa-finalizacion-1-vs-1/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da una portería grande, tres miniporterías, un atacante, un defensor que entra, el primer remate a un toque y los dos balones siguientes a la portería grande. Medidas, puntos y series son (propuesta). Fuente 16+/18+ adaptada a fútbol base (12–15 años). Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   24
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 41.5,
+   "ymin": -1.5,
+   "ymax": 25.5
+  },
+  "tag": "40 × 24 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 20,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 26,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 3,
+    "f": 135
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     20,
+     26
+    ],
+    "b": [
+     20,
+     13.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     12
+    ],
+    "b": [
+     2,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     28,
+     3
+    ],
+    "b": [
+     22,
+     9
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     20,
+     12
+    ],
+    "b": [
+     37,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "goals": [
+   [
+    0,
+    5,
+    "L"
+   ],
+   [
+    0,
+    12,
+    "L"
+   ],
+   [
+    0,
+    19,
+    "L"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 12,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}

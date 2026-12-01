@@ -1,0 +1,166 @@
+{
+ "id": "TLC-0519",
+ "bloque": "Calentamiento",
+ "titulo": "Allegri: rueda en Y",
+ "formato": "6 jug. en Y",
+ "edad": "12–15 años",
+ "nivel": "Fácil",
+ "jugadores": "6 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "8 min",
+ "series": "4 series de 2 min, cambiando de lado cada serie; 30 s de descanso (propuesta).",
+ "objetivo": "Activar con control orientado y pared a ritmo alto. Cómo explicarlo: «controlo mirando a un lado, elijo sector y hago pared». Errores típicos: control hacia el rival imaginario, pared sin velocidad, no seguir el pase. Qué observar: perfil del cuerpo antes de recibir y timing de la pared.",
+ "montaje": "30 × 20 m con conos en Y: base, vértice central y dos extremos. 6 jugadores (2 en la base, 1 en el centro, 3 en los extremos). Un balón en la base.",
+ "juego": "La base pasa al central, que controla hacia un lado, mira y elige sector; pared con ese compañero. Cada uno sigue su pase y rota: base → centro → extremo → base. Cambiar de lado cada vuelta.",
+ "punto": "Reto: 12 rotaciones en 3 min; fallo = a 0.",
+ "consigna": "Control a un lado, miro y pared.",
+ "variantes": {
+  "facil": "Dejar 3 toques por jugador y sin contar tiempo (propuesta).",
+  "dificil": "Pared a un toque y defensor pasivo en el centro (propuesta)."
+ },
+ "adaptacion": "12–13 años: 3 toques y distancias cortas (6 m). 14–15: pared a un toque y 8–10 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (juventus)",
+  "titulo_original": "ALLEGRI, RUEDA DE PASES ACTIVACIÓN",
+  "ref": "toplidercoach.com/allegri-rueda-de-pases-activacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da formación en Y con mínimo 6 jugadores, control orientado a la espalda de un defensor imaginario, elección de sector y pared. El reto de puntos, las series y las distancias son (propuesta). Fuente 16+/18+ adaptada a fútbol base (12–15 años). Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 31.5,
+   "ymin": -1.5,
+   "ymax": 21.5
+  },
+  "tag": "30 × 20 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 15,
+    "y": 17,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 17,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 10,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 8,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15,
+     17
+    ],
+    "b": [
+     15,
+     11.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     15,
+     10
+    ],
+    "b": [
+     11,
+     8
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 4,
+    "s1": 2,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     15,
+     9
+    ],
+    "b": [
+     6.5,
+     4.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     6,
+     4
+    ],
+    "b": [
+     14,
+     8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "cones": [
+   [
+    15,
+    19
+   ],
+   [
+    15,
+    10
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    24,
+    4
+   ]
+  ]
+ }
+}

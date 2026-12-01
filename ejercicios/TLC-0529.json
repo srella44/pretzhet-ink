@@ -1,0 +1,210 @@
+{
+ "id": "TLC-0529",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Fábregas: posición",
+ "formato": "rondo 4v1 + 3v2 + remate",
+ "edad": "14–15 años",
+ "nivel": "Alto",
+ "jugadores": "13 jug. + portero",
+ "espacio": "50 × 42 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 min; se rota por zonas cada serie (propuesta).",
+ "objetivo": "Enlazar tres fases: posesión en rondo, progresión contra dos presionadores y centro con remate. Cómo explicarlo: «juego dentro, sale fuera y centro». Errores típicos: forzar el pase, 3 pasivos en el 3 contra 2, llegada tardía al área. Qué observar: decisión de cuándo progresar y orientación del cuerpo.",
+ "montaje": "50 × 42 m. Rondo 4v1 de 10 × 10 m abajo; encima, línea de 3 contra 2 delanteros rivales; arriba, 2 extremos, 1 delantero y portería.",
+ "juego": "El rondo hace 8 pases y juega a la línea de 3. Los 3 superan a los 2 delanteros y envían a un extremo, que centra al área. Si pierden, vuelven al rondo.",
+ "punto": "Gol 2; remate 1; superar a los 2 = 1. Gana quien más sume.",
+ "consigna": "Dentro, fuera y centro.",
+ "variantes": {
+  "facil": "Rondo con comodín y 2 delanteros pasivos (propuesta).",
+  "dificil": "Línea de 3 contra 3 y solo 2 toques por jugador (propuesta)."
+ },
+ "adaptacion": "14 años: 6 pases en el rondo y 3 contra 2 pasivo. 15 años: 8 pases, 3 contra 3 y centro a un toque (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (como)",
+  "titulo_original": "CESC FÁBREGAS, JUEGO DE POSICIÓN",
+  "ref": "toplidercoach.com/cesc-fabregas-juego-de-posicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da un rondo 4×1, una línea de 3 contra 2 delanteros y envío a extremos con centro y remate. Medidas, número de pases, puntos y series son (propuesta). Fuente 16+/18+ adaptada a fútbol base (12–15 años). Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   42
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 51.5,
+   "ymin": -4,
+   "ymax": 43.5
+  },
+  "tag": "50 × 42 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 21,
+    "y": 31,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 31,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 39,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 39,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 35,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 25,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 25,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 25,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 17,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 17,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 46,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 6,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     21,
+     31
+    ],
+    "b": [
+     29,
+     31
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     29,
+     31
+    ],
+    "b": [
+     25,
+     26
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     36,
+     25
+    ],
+    "b": [
+     46,
+     11
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     46,
+     10
+    ],
+    "b": [
+     26,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "porterias": [
+   {
+    "x": 25,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     20,
+     30,
+     30,
+     40
+    ]
+   }
+  ]
+ }
+}

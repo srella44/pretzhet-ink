@@ -1,0 +1,137 @@
+{
+ "id": "TLC-0504",
+ "bloque": "Finalización",
+ "titulo": "Moyes: tres finalizaciones",
+ "formato": "3 roles + centrador",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "3 + centrador + portero",
+ "espacio": "40 × 34 m",
+ "duracion": "15 min",
+ "series": "4 rondas de 3 min; cada ronda rotan los roles; 1 min de descanso (propuesta).",
+ "objetivo": "Practicar tres remates reales seguidos: a centro lateral, tras regate y tras pared con tiro de lejos. Cómo explicarlo: «cada uno tiene su gesto y su sitio». Errores típicos: delantero que llega antes que el balón, extremo que regatea sin mirar la portería, medio que dispara sin control orientado. Qué observar: timing de la entrada al área y elección de zona de remate.",
+ "montaje": "Zona 40 × 34 m con portería y portero. A 10 m del área: medio centro, delantero y extremo. Centrador con balones en la banda; muñeco a 14 m de portería.",
+ "juego": "Delantero ataca el área y remata el centro. Extremo conduce, regatea el muñeco y chuta. Medio apoya, recibe pared y chuta de fuera. Rotan: delantero → extremo → medio.",
+ "punto": "Gol 2, tiro a puerta 1; gana el trío con más en 5 rondas.",
+ "consigna": "Llego, regateo, aparezco.",
+ "variantes": {
+  "facil": "Centro raso al primer palo y el extremo regatea sin muñeco (propuesta).",
+  "dificil": "Remates a un toque y muñeco que se mueve como defensor activo (propuesta)."
+ },
+ "adaptacion": "12–13 años: centros rasos, distancias de 8 m. 14–15: remate a un toque y 5 s por acción (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (everton)",
+  "titulo_original": "DAVID MOYES. FINALIZACIÓN ATACANTES",
+  "ref": "toplidercoach.com/david-moyes-finalizacion-atacantes/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da tres roles (medio centro, delantero, extremo interior), las tres acciones, la rotación y las variantes. El centrador, el muñeco, la puntuación y las series son (propuesta). Fuente 16+/18+ adaptada a fútbol base (12–15 años). Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   34
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 41.5,
+   "ymin": -4,
+   "ymax": 35.5
+  },
+  "tag": "40 × 34 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 20,
+    "y": 23,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 27,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 30,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": 37,
+    "y": 11,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 19,
+    "f": 90,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     37,
+     11
+    ],
+    "b": [
+     22,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     8,
+     27
+    ],
+    "b": [
+     13,
+     17
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     30,
+     30
+    ],
+    "b": [
+     21,
+     24
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}

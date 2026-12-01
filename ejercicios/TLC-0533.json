@@ -1,0 +1,159 @@
+{
+ "id": "TLC-0533",
+ "bloque": "Finalización",
+ "titulo": "Moyes: pared y delantero",
+ "formato": "3 + defensor pasivo",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "4 jug. + portero",
+ "espacio": "36 × 30 m",
+ "duracion": "12 min",
+ "series": "4 series de 8 acciones; se rota por posiciones; 1 min de descanso (propuesta).",
+ "objetivo": "Combinar por dentro con tercer hombre para que el delantero reciba de espaldas, gire y remate con los dos perfiles. Cómo explicarlo: «vengo a recibir para dejar espacio atrás». Errores típicos: segundo jugador que no baja, control de espaldas sin proteger, giro lento. Qué observar: perfiles de remate.",
+ "montaje": "36 × 30 m con portería y portero. 3 atacantes (A1 con balón, A2 y delantero a 12 m de A2), 1 defensor pasivo tras el delantero y 2 muñecos para la pared.",
+ "juego": "A1 y A2 hacen pase y devolución; A1 pared con un muñeco y A2 baja a recibir. A2 pasa al delantero, que controla de espaldas, gira y chuta. Rotan A1 → A2 → delantero.",
+ "punto": "Gol 2; tiro a puerta 1; +1 si chuta con el perfil contrario.",
+ "consigna": "Vengo a recibir y dejo espacio.",
+ "variantes": {
+  "facil": "Muñecos en lugar del defensor y control libre (propuesta).",
+  "dificil": "Defensor activo que persigue al recibir el delantero (propuesta)."
+ },
+ "adaptacion": "12–13 años: defensor pasivo y 3 toques. 14–15: defensor que persigue y remate a un toque (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (everton)",
+  "titulo_original": "DAVID MOYES, FINALIZACIÓN",
+  "ref": "toplidercoach.com/david-moyes-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 3 atacantes y 1 defensor, pase y devolución, pared con objeto, pase al delantero que controla de espaldas, gira y tira, y las variantes. Medidas, puntos y rotación son (propuesta). Fuente 16+/18+ adaptada a fútbol base (12–15 años). Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   30
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 37.5,
+   "ymin": -4,
+   "ymax": 31.5
+  },
+  "tag": "36 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 26,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 27,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 14,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 10,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 20,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 22,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     26
+    ],
+    "b": [
+     19,
+     27
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     26
+    ],
+    "b": [
+     11,
+     21
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 9,
+    "s1": 2,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     27
+    ],
+    "b": [
+     18,
+     15.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     18,
+     14
+    ],
+    "b": [
+     19,
+     1
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "porterias": [
+   {
+    "x": 18,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}
