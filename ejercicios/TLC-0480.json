@@ -1,0 +1,181 @@
+{
+ "id": "TLC-0480",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Scaloni: pases y rupturas",
+ "formato": "4+4 con 2 balones",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug. (8 + 2 de relevo)",
+ "espacio": "Zona 28 × 30 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 1 min de pausa; cambia el sentido de la rotación cada serie (propuesta).",
+ "objetivo": "Combinar con el jugador lejano y el tercer hombre, y romper al otro sector manteniendo la coordinación de dos balones. Cómo explicarlo: «combino, rompo y me quedo en el otro sector». Errores típicos: chocar con la otra rueda, ruptura sin pase, balones al mismo tiempo. Qué observar: tiempos, perfil corporal y comunicación.",
+ "montaje": "Zona 28 × 30 m en 2 sectores de 14 m. En cada sector 4 jugadores en las esquinas de un rectángulo y 1 balón; 2 de relevo fuera.",
+ "juego": "En cada sector: pase corto, pase al lejano y tercer hombre. Luego un jugador de cada sector rompe al sector contrario, recibe de la posición inicial de ese sector y se queda allí. Los dos balones rotan a la vez.",
+ "punto": "Secuencia sin fallo en los dos sectores = 1 punto. Meta: 8.",
+ "consigna": "Combina, rompe y cambia.",
+ "variantes": {
+  "facil": "Solo un balón y rupturas a media velocidad (propuesta).",
+  "dificil": "Dos balones a 2 toques y un pasivo con oposición en cada sector (propuesta)."
+ },
+ "adaptacion": "12–13 años: un balón y 24 × 26 m. 14–15: dos balones y medidas completas (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (argentina_national_team)",
+  "titulo_original": "SCALONI PASES Y RUPTURAS",
+  "ref": "toplidercoach.com/scaloni-pases-y-rupturas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 2 sectores con 4 posiciones, 2 balones, juego con el jugador lejano, tercer hombre y ruptura al sector contrario con rotación. Las medidas (30 × 30 en la web), los 2 jugadores de relevo, la puntuación y las series son (propuesta). Los 8 conos de la web se sustituyen por un rectángulo. Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   28,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 31,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "28 × 30 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     28,
+     15
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     15,
+     28,
+     30
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 27,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 27,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     3
+    ],
+    "b": [
+     4,
+     12
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     4,
+     12
+    ],
+    "b": [
+     24,
+     3
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     24,
+     3
+    ],
+    "b": [
+     24,
+     12
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     24,
+     12
+    ],
+    "b": [
+     20,
+     17
+    ],
+    "k": "run",
+    "n": 4,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

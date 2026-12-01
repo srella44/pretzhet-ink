@@ -1,0 +1,156 @@
+{
+ "id": "TLC-0456",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Simeone: 2v0, 2v2 y vuelta",
+ "formato": "2v0 → 2v2 → 2v2",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug. + 2 porteros",
+ "espacio": "Medio campo 40 × 26 m",
+ "duracion": "16 min",
+ "series": "4 rondas de 3 min con 1 min de pausa; en cada ronda se rotan las parejas (propuesta).",
+ "objetivo": "Encadenar finalización rápida, duelo 2v2 y cambio de sentido sin pausa. Cómo explicarlo: «tiro, me quedo y defiendo, giro y vuelvo». Errores típicos: finalizar sin intención en el 2v0, defensor de cara al atacante, tardar en reorientarse. Qué observar: perfil corporal al defender y rapidez en el cambio de rol.",
+ "montaje": "Medio campo 40 × 26 m, portería con portero en cada lado. Pareja amarilla con balón en el centro; pareja azul en las bandas; pareja roja junto a la portería izquierda.",
+ "juego": "Los amarillos atacan 2v0 y rematan. Al instante entra la pareja azul y juegan 2v2 a la misma portería. Después el portero pasa a los azules, que juegan 2v2 contra los rojos hacia la portería contraria.",
+ "punto": "Gol = 1 punto. Se rotan las parejas cada ronda.",
+ "consigna": "Remato, defiendo, giro.",
+ "variantes": {
+  "facil": "2v2 con toque libre y 3 s de tiempo extra para finalizar (propuesta).",
+  "dificil": "2v2 con máximo 3 toques por jugador y 6 s para rematar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 30 × 22 m y porterías más anchas. 14–15: medidas completas y transición con contraataque tras robo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (atletico_madrid)",
+  "titulo_original": "SIMEONE, DUELOS Y TRANSICIÓN",
+  "ref": "toplidercoach.com/simeone-duelos-y-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 2v0 inicial, 2v2 en el mismo sentido, nuevo 2v2 en sentido contrario, parejas que alternan roles y transición opcional. Las parejas de relevo, la portería de salida del 2.º 2v2, el reparto de 12 jugadores en 6 parejas y la puntuación son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   26
+  ],
+  "extent": {
+   "xmin": -5,
+   "xmax": 45,
+   "ymin": -3,
+   "ymax": 29
+  },
+  "tag": "40 × 26 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 13,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 40,
+    "y": 13,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "labels": [
+   [
+    22,
+    1.2,
+    "2v0 → 2v2 → CAMBIO",
+    "start"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 3,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 23,
+    "f": -90
+   },
+   {
+    "r": "B",
+    "x": 4,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 4,
+    "y": 21,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     10
+    ],
+    "b": [
+     30,
+     11
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 6,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     22,
+     3
+    ],
+    "b": [
+     27,
+     9
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     22,
+     23
+    ],
+    "b": [
+     27,
+     17
+    ],
+    "k": "run",
+    "n": 3,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

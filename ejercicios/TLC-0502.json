@@ -1,0 +1,178 @@
+{
+ "id": "TLC-0502",
+ "bloque": "Finalización",
+ "titulo": "Nagelsmann: combina",
+ "formato": "5 atacantes + entrenador",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "5 jug. + entrenador + 1 portero",
+ "espacio": "Zona de área 36 × 36 m",
+ "duracion": "15 min",
+ "series": "4 series de 4 secuencias; cada serie se cambian las posiciones de los 5 (propuesta).",
+ "objetivo": "Combinar con tercer hombre, descargar, profundizar al extremo, centrar y rematar; enlazar con una segunda acción de definición rápida servida por el entrenador. Cómo explicarlo: «fijo, descargo y rompo». Errores típicos: delantero sin perfil, ruptura sin sincronía, ralentizar antes del centro. Qué observar: timing entre pase interior y profundidad.",
+ "montaje": "Zona 36 × 36 m con portería y portero arriba. 5 amarillos: mediocentro con balón, volante, delantero y 2 extremos. 3 muñecos en el área. Entrenador en el fondo.",
+ "juego": "El medio pasa al volante, que juega al delantero de espaldas; este descarga al extremo, que rompe, centra y se remata. Luego el entrenador sirve un balón raso al delantero para definir rápido.",
+ "punto": "Gol = 2 puntos. Remate a puerta = 1.",
+ "consigna": "Fijo, descargo y rompo.",
+ "variantes": {
+  "facil": "Descarga siempre al volante y centro raso (propuesta).",
+  "dificil": "El defensor activo en la 2.ª acción y 6 s para rematar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 2 secuencias por serie y centro raso. 14–15: formato completo con 2.ª acción (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern_munich)",
+  "titulo_original": "NAGELSMANN ACCIONES COMBINATIVAS CON FINALIZACIÓN",
+  "ref": "toplidercoach.com/nagelsmann-acciones-combinativas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 5 atacantes (medio centro, volante, delantero, 2 extremos), secuencia con tercer hombre, descarga, pase en profundidad, centro y remate, y una segunda acción con balón servido por el entrenador desde la línea de fondo. Los muñecos, la puntuación y las series son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   36
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 39,
+   "ymin": -5,
+   "ymax": 39
+  },
+  "tag": "36 × 36 m",
+  "porterias": [
+   {
+    "x": 18,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 18,
+    "y": 30,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 24,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 17,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 8,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 9,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 11,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "C",
+    "x": 29,
+    "y": 2,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     18,
+     30
+    ],
+    "b": [
+     11,
+     24
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     11,
+     24
+    ],
+    "b": [
+     18,
+     18
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     18,
+     17
+    ],
+    "b": [
+     32,
+     12
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     32,
+     12
+    ],
+    "b": [
+     18,
+     5
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

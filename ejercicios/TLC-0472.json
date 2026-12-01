@@ -1,0 +1,221 @@
+{
+ "id": "TLC-0472",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Guardiola: 10v6 en 2 mitades",
+ "formato": "10v6 + 4 apoyos",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "20 jug. + 2 porteros",
+ "espacio": "Campo 60 × 36 m (2 mitades)",
+ "duracion": "20 min",
+ "series": "4 bloques de 4 min con 1 min de pausa; se cambian los apoyos cada bloque (propuesta).",
+ "objetivo": "Circular con paciencia en superioridad y, tras robar, conectar con los apoyos y repetir el ataque en la otra mitad. Cómo explicarlo: «esperar el momento y salir juntos». Errores típicos: finalizar con prisa antes de que todos estén, apoyos sin ofrecer línea. Qué observar: amplitud, ritmo y reacción tras pérdida.",
+ "montaje": "Campo 60 × 36 m en 2 mitades de 30 m con portería en cada fondo. En cada mitad, 4 apoyos del equipo atacante: 2 en banda y 2 en el fondo.",
+ "juego": "10v6 en la mitad: 6 interiores + 4 apoyos contra 6 defensores. Fondos a 1 toque, bandas a 2. No se marca hasta que los 10 atacantes estén dentro. Si roban, pasan a sus apoyos y atacan la otra mitad.",
+ "punto": "Gol = 1 punto. Gol directo tras robo = 2.",
+ "consigna": "Espera a todos y ataca.",
+ "variantes": {
+  "facil": "Apoyos con toque libre y se puede marcar con 8 atacantes ya dentro (propuesta).",
+  "dificil": "Apoyos de fondo a 1 toque y 10 s para finalizar tras el último atacante (propuesta)."
+ },
+ "adaptacion": "12–13 años: 8v5 con 4 apoyos en 50 × 32 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester_city)",
+  "titulo_original": "GUARDIOLA PARTIDO TRANSICIONES",
+  "ref": "toplidercoach.com/guardiola-partido-transiciones/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da campo en dos mitades, 4 apoyos por mitad (2 en bandas y 2 en fondos), 10v6 en la mitad ofensiva, apoyos a 1 y 2 toques, y regla de 10 jugadores antes de marcar. El reparto 6+4 de cada equipo, las medidas, la puntuación y las series son (propuesta). Se dibujan 9 de 20 jugadores. Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   60,
+   36
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 64,
+   "ymin": -4,
+   "ymax": 40
+  },
+  "tag": "60 × 36 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 18,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 60,
+    "y": 18,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     30,
+     0
+    ],
+    [
+     30,
+     36
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 18,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 36,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 1,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 1,
+    "y": 30,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 26,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 48,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 48,
+    "y": 36,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 59,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 59,
+    "y": 30,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     18
+    ],
+    "b": [
+     12,
+     36
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     36
+    ],
+    "b": [
+     20,
+     25
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     6,
+     26
+    ],
+    "b": [
+     48,
+     36
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

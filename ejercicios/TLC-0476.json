@@ -1,0 +1,156 @@
+{
+ "id": "TLC-0476",
+ "bloque": "Finalización",
+ "titulo": "Kompany: 1v1 y centro",
+ "formato": "1v1 + centro + remate",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "5 jug. + 1 portero",
+ "espacio": "Sector de banda 36 × 30 m",
+ "duracion": "15 min",
+ "series": "4 series de 6 acciones por lado; entre series 1 min y se cambian los roles (propuesta).",
+ "objetivo": "Ganar el 1v1 por fuera, centrar con precisión y rematar atacando primer palo, centro o segundo palo según el espacio. Cómo explicarlo: «regate, centro y llegada con timing». Errores típicos: centrar sin levantar la cabeza, rematador que llega antes, balón que no llega a zona. Qué observar: último contacto y coordinación centro-remate.",
+ "montaje": "Sector 36 × 30 m con portería y portero arriba. 3 muñecos en el área (1.er palo, penalti y 2.º palo). Un extremo amarillo con su defensor en cada banda y 1 rematador en la frontal.",
+ "juego": "El extremo hace 1v1 contra su defensor y desborda por fuera. Al ganar la línea, centra. El rematador sale cuando se golpea el centro y ataca el hueco libre entre muñecos. Se alterna banda.",
+ "punto": "Gol = 2 puntos. Remate a puerta = 1.",
+ "consigna": "Regato, miro y centro.",
+ "variantes": {
+  "facil": "1v1 contra defensor pasivo y centro raso (propuesta).",
+  "dificil": "1v1 con defensor activo y 8 s para centrar y rematar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 28 × 26 m y centro raso; 14–15: medidas completas y centro con altura (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern_munich)",
+  "titulo_original": "KOMPANY FINALIZACIÓN TRAS CENTRO LATERAL",
+  "ref": "toplidercoach.com/kompany-finalizacion-tras-centro-lateral/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 1v1 del extremo, regate hacia fuera, centro lateral y remate atacando 1.er palo, centro o 2.º palo con 3 muñecos como referencias. La banda doble, los 5 jugadores (2 extremos, 2 defensores y 1 rematador), la puntuación y las series son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 39,
+   "ymin": -5,
+   "ymax": 33
+  },
+  "tag": "36 × 30 m",
+  "porterias": [
+   {
+    "x": 18,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 31,
+    "y": 20,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 20,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 24,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 7,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 5,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 8,
+    "f": 90,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     31,
+     20
+    ],
+    "b": [
+     34,
+     10
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 9,
+    "s1": 6,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     34,
+     10
+    ],
+    "b": [
+     14,
+     9
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     18,
+     24
+    ],
+    "b": [
+     20,
+     13
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

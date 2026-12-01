@@ -1,0 +1,227 @@
+{
+ "id": "TLC-0500",
+ "bloque": "Técnica y duelos",
+ "titulo": "Slot: 4 franjas",
+ "formato": "8v4 + equipo en espera",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "16 jug.",
+ "espacio": "Campo 40 × 30 m en 4 franjas",
+ "duracion": "20 min",
+ "series": "5 rondas de 4 min con 1 min de pausa; el equipo que defiende al final cambia de franja (propuesta).",
+ "objetivo": "Conservar con 8v4 en dos franjas, robar y conectar con la franja lejana, y rotar los roles con rapidez. Cómo explicarlo: «robo, juego largo al equipo que espera y nos movemos». Errores típicos: no mirar a la franja lejana, desplazamientos tardíos, descuidar la posesión. Qué observar: orientación del cuerpo y comunicación entre equipos.",
+ "montaje": "Campo 40 × 30 m en 4 franjas de 10 m. 4 equipos de 4: amarillo y blanco a la izquierda (8 atacan), azul en la 3.ª franja (defiende) y rojo esperando.",
+ "juego": "8v4 en las dos franjas de la izquierda. Si los azules roban, pasan al equipo rojo de la franja lejana; los que perdieron van a esa franja a defender y los azules salen a esperar.",
+ "punto": "10 pases seguidos = 1 punto. Robo y pase lejano = 1.",
+ "consigna": "Robo, largo y a cambiar.",
+ "variantes": {
+  "facil": "Franjas de 12 m y 7 pases seguidos para sumar punto (propuesta).",
+  "dificil": "8v4 con 2 toques y 15 pases para sumar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 3 equipos de 4 en 30 × 24 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (liverpool)",
+  "titulo_original": "ARNE SLOT 4 EQUIPOS 4 FRANJAS",
+  "ref": "toplidercoach.com/arne-slot-4-equipos-4-franjas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 4 franjas verticales, 4 equipos de 4, 2 equipos unidos contra otro defensor, el cuarto esperando, y rotación de roles tras robo con pase a la franja lejana. Las medidas, la puntuación, las series y el color de cada equipo son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "40 × 30 m",
+  "lines": [
+   [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     30
+    ],
+    "6 5"
+   ],
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     30
+    ],
+    "6 5"
+   ],
+   [
+    [
+     30,
+     0
+    ],
+    [
+     30,
+     30
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 11,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 13,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 13,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 17,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 25,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 33,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 37,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 33,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 37,
+    "y": 26,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7,
+     24
+    ],
+    "b": [
+     13,
+     20
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     13,
+     20
+    ],
+    "b": [
+     3,
+     17
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     27,
+     13
+    ],
+    "b": [
+     37,
+     12
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

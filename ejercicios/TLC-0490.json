@@ -1,0 +1,146 @@
+{
+ "id": "TLC-0490",
+ "bloque": "Finalización",
+ "titulo": "Röhl: giro y remate",
+ "formato": "2 delanteros + entrenador",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "2 jug. + entrenador + 1 portero",
+ "espacio": "Zona 34 × 28 m",
+ "duracion": "12 min",
+ "series": "5 series de 3 acciones (2 giros + 1 cabezazo) por delantero; cambio de roles tras cada serie (propuesta).",
+ "objetivo": "Recibir de espaldas, girar con control orientado y rematar rápido (2–3 contactos), y atacar un centro para rematar de cabeza. Cómo explicarlo: «miro antes, giro con el primer toque». Errores típicos: parar el balón, no escanear, salir tarde al centro. Qué observar: primer toque y timing de la carrera.",
+ "montaje": "Zona 34 × 28 m con portería y portero arriba. 2 delanteros en el borde del área: A de espaldas con un muñeco detrás y B con balones. El entrenador en un lateral con balones.",
+ "juego": "B pasa a A de espaldas; A controla, gira y remata. Después B sirve por el otro lado del muñeco y A repite. Tercer balón: centro del entrenador y remate de cabeza. Luego cambian de papel.",
+ "punto": "Gol = 2 puntos. Remate a puerta = 1.",
+ "consigna": "Miro, giro y remato.",
+ "variantes": {
+  "facil": "El muñeco se quita y A puede tocar 3 veces (propuesta).",
+  "dificil": "Un defensor activo en vez del muñeco y 4 s para rematar (propuesta)."
+ },
+ "adaptacion": "12–13 años: centro raso y remate con el pie. 14–15: cabezazo y 2 contactos (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (glasgow_rangers)",
+  "titulo_original": "DANNY ROHL FINALIZACIÓN",
+  "ref": "toplidercoach.com/danny-rohl-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 2 delanteros, muñeco como oposición pasiva, control orientado con giro, 2 balones por lados del muñeco, centro del entrenador para remate de cabeza y cambio de roles. El tamaño de la zona, la puntuación y las series son (propuesta). Se dibujan 2 de los 4 muñecos. Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   34,
+   28
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 37,
+   "ymin": -5,
+   "ymax": 31
+  },
+  "tag": "34 × 28 m",
+  "porterias": [
+   {
+    "x": 17,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 17,
+    "y": 14,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 24,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 11,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "C",
+    "x": 31,
+    "y": 12,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     17,
+     24
+    ],
+    "b": [
+     17,
+     15
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     17,
+     14
+    ],
+    "b": [
+     12,
+     11
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     11
+    ],
+    "b": [
+     17,
+     0
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 6,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     31,
+     12
+    ],
+    "b": [
+     20,
+     7
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

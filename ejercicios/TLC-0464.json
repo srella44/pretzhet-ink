@@ -1,0 +1,166 @@
+{
+ "id": "TLC-0464",
+ "bloque": "Técnica y duelos",
+ "titulo": "Simeone: 1v1 y carrera",
+ "formato": "1v1 + carrera",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "8 jug. (4 parejas) + 1 portero",
+ "espacio": "Zona 40 × 30 m junto a portería",
+ "duracion": "15 min",
+ "series": "3 vueltas de 6 repeticiones; descanso de 1 min entre vueltas (propuesta).",
+ "objetivo": "Ganar el 1v1 a alta intensidad y repetir el esfuerzo tras una carrera. Cómo explicarlo: «balón al centro, gano mi duelo, corro y repito». Errores típicos: defensor que se lanza, atacante sin cambio de ritmo, cortar la carrera. Qué observar: perfil defensivo, regate con cambio de ritmo y gestión del esfuerzo.",
+ "montaje": "Zona 40 × 30 m con portería y portero a la derecha. Balón en el centro; atacante amarillo a 12 m a la izquierda y defensor azul a 10 m a la derecha. 4 conos a 10 × 20 m.",
+ "juego": "A la señal disputan el balón. Quien lo gana ataca la portería (1v1). Al acabar corren una vuelta a los conos y repiten. Tras 3 repeticiones rota la pareja.",
+ "punto": "Gol = 1 punto. Robo y sacar el balón fuera = 1.",
+ "consigna": "Gana, corre, repite.",
+ "variantes": {
+  "facil": "Dos 1v1 por pareja y la carrera se hace a 3/4 de ritmo (propuesta).",
+  "dificil": "Tiempo máximo de 6 s para finalizar y segunda finalización de rechace (propuesta)."
+ },
+ "adaptacion": "12–13 años: carrera de 30 m y descanso doble. 14–15: 6 repeticiones con carrera completa (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (atletico_madrid)",
+  "titulo_original": "SIMEONE FÍSICO TÉCNICO DUELOS",
+  "ref": "toplidercoach.com/simeone-fisico-tecnico-duelos/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da disputa de balón central, 1v1 con finalización, carrera a ritmo alto alrededor de conos y rotación de parejas. El tamaño de la zona, el número de repeticiones, la puntuación y las series son (propuesta). Se dibujan 2 de las 4 parejas. Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 46,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "40 × 30 m",
+  "balls": [
+   [
+    20.5,
+    15
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 15,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    3,
+    4
+   ],
+   [
+    13,
+    4
+   ],
+   [
+    13,
+    12
+   ],
+   [
+    3,
+    12
+   ]
+  ],
+  "labels": [
+   [
+    8,
+    2.2,
+    "CARRERA",
+    "middle"
+   ],
+   [
+    10,
+    29.4,
+    "PAREJA 2 ESPERA",
+    "middle"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 26,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 26,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     15
+    ],
+    "b": [
+     19,
+     15
+    ],
+    "k": "run",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     31,
+     15
+    ],
+    "b": [
+     22,
+     15
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     22,
+     15
+    ],
+    "b": [
+     38,
+     15
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 6,
+    "nt": 0.5
+   }
+  ]
+ }
+}

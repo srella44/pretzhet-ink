@@ -1,0 +1,163 @@
+{
+ "id": "TLC-0496",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Kompany: salida y remate",
+ "formato": "2+2+2 y entrenador",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "6 jug. + entrenador + 1 portero",
+ "espacio": "Medio campo 34 × 40 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 secuencias completas; cambio de roles entre series (propuesta).",
+ "objetivo": "Encadenar salida, descarga del delantero, pase en profundidad al lateral, centro y dos remates individuales (uno suelto y otro tras pared). Cómo explicarlo: «descargo, profundidad y llegada». Errores típicos: delantero que recibe sin perfilarse, lateral que no rompe, medios que llegan tarde. Qué observar: perfil del delantero y ritmo.",
+ "montaje": "Zona 34 × 40 m con portería y portero arriba. 2 mediocentros con balones, 2 delanteros en la frontal y 2 laterales abiertos. El entrenador en el fondo.",
+ "juego": "El medio pasa a un delantero, que descarga de cara. Pase profundo al lateral, que centra. Después el entrenador sirve a un delantero para rematar solo; el otro hace pared con un medio y remata.",
+ "punto": "Gol = 2 puntos. Remate a puerta = 1.",
+ "consigna": "Descargo, profundidad, remato.",
+ "variantes": {
+  "facil": "Los laterales reciben sin presión y el centro es raso (propuesta).",
+  "dificil": "Un defensor activo en el área y 10 s para completar las 3 acciones (propuesta)."
+ },
+ "adaptacion": "12–13 años: 2 acciones por serie y 30 × 34 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern_munich)",
+  "titulo_original": "KOMPANY FINALIZACIÓN POSICIONAL",
+  "ref": "toplidercoach.com/kompany-finalizacion-posicional/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 4 defensas + 2 medios centros + 2 delanteros y laterales abiertos, salida desde los medios, descarga del delantero, profundidad al lateral, centro y 2 acciones individuales. Se reducen a 6 jugadores para el dibujo y las series, la puntuación y las medidas son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   34,
+   40
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 38,
+   "ymin": -5,
+   "ymax": 43
+  },
+  "tag": "34 × 40 m",
+  "porterias": [
+   {
+    "x": 17,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 34,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 34,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 19,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 14,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 26,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 31,
+    "y": 2,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     34
+    ],
+    "b": [
+     15,
+     20
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     15,
+     19
+    ],
+    "b": [
+     22,
+     33
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     22,
+     34
+    ],
+    "b": [
+     31,
+     19
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     31,
+     18
+    ],
+    "b": [
+     18,
+     8
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

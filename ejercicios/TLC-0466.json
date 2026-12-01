@@ -1,0 +1,211 @@
+{
+ "id": "TLC-0466",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Conte: defensa 3v6",
+ "formato": "3 vs 6 · transición",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "9 jug. + 1 portero",
+ "espacio": "Frontal del área 36 × 34 m",
+ "duracion": "16 min",
+ "series": "4 series de 8 repeticiones; entre series 1 min y se cambian los defensores (propuesta).",
+ "objetivo": "Defender en inferioridad tras pérdida: proteger el carril central, bascular y temporizar. Cómo explicarlo: «cierro dentro, gano tiempo y empujo hacia fuera». Errores típicos: dos defensores saltan al mismo balón, entrar sin cobertura, dejar el centro libre. Qué observar: comunicación y distancias entre los 3 defensores.",
+ "montaje": "Frontal de 36 × 34 m con portería y portero arriba. 3 carriles de 12 m (el central libre). 3 defensores azules cerca del área y 6 atacantes amarillos más atrás.",
+ "juego": "Un central o el mediocentro pierde el balón a propósito. Los 6 atacantes salen a portería; los 3 azules protegen el carril central, bascularán y ganan tiempo sin entrar de golpe.",
+ "punto": "Éxito azul (despeje lateral) = 1 punto. Gol amarillo = 1.",
+ "consigna": "Cierra dentro, empuja fuera.",
+ "variantes": {
+  "facil": "Los atacantes son 5 y no pueden usar el carril central en el primer pase (propuesta).",
+  "dificil": "Los atacantes son 6 y tienen 8 s para finalizar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 3 defensores contra 4 atacantes. 14–15: 3 contra 6 (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (tottenham)",
+  "titulo_original": "CONTE TRANSICIÓN DEFENSIVA",
+  "ref": "toplidercoach.com/conte-transicion-defensiva/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 3 carriles verticales, pérdida simulada de un central o del medio centro, 2 centrales y mediocentro defendiendo en inferioridad y éxito si se fuerza despeje lateral o salida a la zona rayada. El nº de atacantes (6), las medidas, la puntuación y las series son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   34
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 39,
+   "ymin": -5,
+   "ymax": 37
+  },
+  "tag": "36 × 34 m",
+  "porterias": [
+   {
+    "x": 18,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     12,
+     34
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     24,
+     0,
+     36,
+     34
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     34
+    ],
+    "6 5"
+   ],
+   [
+    [
+     24,
+     0
+    ],
+    [
+     24,
+     34
+    ],
+    "6 5"
+   ]
+  ],
+  "labels": [
+   [
+    18,
+    4.6,
+    "CARRIL CENTRAL",
+    "middle"
+   ]
+  ],
+  "players": [
+   {
+    "r": "D",
+    "x": 14,
+    "y": 9,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 9,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 15,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 24,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 22,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 24,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 28,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 28,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 31,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     18,
+     15
+    ],
+    "b": [
+     18,
+     21
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     18,
+     22
+    ],
+    "b": [
+     30,
+     24
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     22,
+     9
+    ],
+    "b": [
+     26,
+     15
+    ],
+    "k": "run",
+    "n": 3,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

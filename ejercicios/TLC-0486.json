@@ -1,0 +1,157 @@
+{
+ "id": "TLC-0486",
+ "bloque": "Finalización",
+ "titulo": "Silva: ruptura y centro",
+ "formato": "5 atacantes + 1 defensor",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "5 jug. + 1 portero",
+ "espacio": "Área y banda 36 × 30 m",
+ "duracion": "15 min",
+ "series": "4 series de 4 acciones dobles; descanso de 1 min entre series y rotación de roles (propuesta).",
+ "objetivo": "Encadenar una ruptura al espacio interior con remate sin oposición y, a continuación, un centro lateral con 2 atacantes y 1 defensor. Cómo explicarlo: «salgo cuando él golpea». Errores típicos: arrancar antes de tiempo, trote sin cambio de ritmo, centro bombeado sin intención. Qué observar: timing de la ruptura y ocupación del área.",
+ "montaje": "Zona 36 × 30 m con portería y portero arriba. 5 amarillos: mediocentro con balón, interior, extremo y 2 delanteros. 1 defensor azul en el área. 4 muñecos.",
+ "juego": "1.ª acción sin oposición: combinación, ruptura del interior, balón elevado y remate. 2.ª: apertura a banda y centro con 2 atacantes contra el defensor.",
+ "punto": "Gol = 2 puntos. Remate = 1. El defensor suma 1 si despeja.",
+ "consigna": "Rompo cuando golpea.",
+ "variantes": {
+  "facil": "Centro sin defensor en la 2.ª acción (propuesta).",
+  "dificil": "Un 2.º defensor y 7 s para completar las 2 acciones (propuesta)."
+ },
+ "adaptacion": "12–13 años: ruptura con pase raso y centro raso. 14–15: balón elevado y centro tenso (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (fulham)",
+  "titulo_original": "MARCO SILVA FINALIZACIÓN",
+  "ref": "toplidercoach.com/marco-silva-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 5 atacantes, 1 defensor, 1.ª acción sin oposición con ruptura y balón elevado, y 2.ª con apertura a banda, centro y 2 atacantes contra defensor. La puntuación, las series, los muñecos y las medidas son (propuesta). Las rotaciones también. Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 39,
+   "ymin": -5,
+   "ymax": 33
+  },
+  "tag": "36 × 30 m",
+  "porterias": [
+   {
+    "x": 18,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 18,
+    "y": 27,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 20,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 11,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 11,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 7,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     18,
+     27
+    ],
+    "b": [
+     12,
+     20
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     20
+    ],
+    "b": [
+     16,
+     10
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     18,
+     27
+    ],
+    "b": [
+     33,
+     15
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     33,
+     15
+    ],
+    "b": [
+     24,
+     8
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

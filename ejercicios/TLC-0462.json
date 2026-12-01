@@ -1,0 +1,209 @@
+{
+ "id": "TLC-0462",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Ten Hag: 5v4 y contraataque",
+ "formato": "5v4 → transición",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "19 jug. (9 + 9 + portero)",
+ "espacio": "Medio campo 50 × 34 m",
+ "duracion": "20 min",
+ "series": "4 bloques de 4 min con 1 min de pausa; cada bloque cambian los equipos de zona (propuesta).",
+ "objetivo": "Gestionar la superioridad 5v4 y, tras robar, salir rápido por los carriles exteriores superando la primera oposición. Cómo explicarlo: «si robo, salgo por fuera y con velocidad». Errores típicos: salir por dentro, no ayudar a la presión en la pérdida. Qué observar: lectura del 5v4 y decisión asegurar-atacar.",
+ "montaje": "Campo 50 × 34 m: portería con portero a la derecha y otra sin portero a la izquierda. 2 carriles exteriores de 8 m. 5 amarillos atacan a 4 azules; 1 amarillo espera en el centro.",
+ "juego": "5v4 a 3 toques. Si los azules roban, salen por un carril exterior y el amarillo del centro les presiona. Si pasan, contraatacan a la portería izquierda con los azules de relevo.",
+ "punto": "Gol amarillo = 1 punto. Gol azul tras robo = 2.",
+ "consigna": "Roba y sal por fuera.",
+ "variantes": {
+  "facil": "Sin jugador de oposición en la salida y carriles de 10 m (propuesta).",
+  "dificil": "Los amarillos pueden sumar un 2.º defensor en la salida y los azules tienen 8 s para marcar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4v3 en 40 × 30 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester_united)",
+  "titulo_original": "ERIK TEN HAG TRANSICIONES",
+  "ref": "toplidercoach.com/erik-ten-hag-transiciones/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 5v4 de ataque, transición obligada por carriles exteriores, jugador rival que presiona y contraataque a portería. La distribución de 19 jugadores (9 + 9 + portero), el tamaño de los carriles y la puntuación son (propuesta). Se dibujan 10 jugadores. Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   34
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 55,
+   "ymin": -3,
+   "ymax": 37
+  },
+  "tag": "50 × 34 m",
+  "porterias": [
+   {
+    "x": 50,
+    "y": 17,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 0,
+    "y": 17,
+    "lado": "L",
+    "ancho": 7
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     8
+    ],
+    [
+     50,
+     8
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     26
+    ],
+    [
+     50,
+     26
+    ],
+    "6 5"
+   ]
+  ],
+  "labels": [
+   [
+    3,
+    6.2,
+    "CARRIL EXTERIOR",
+    "start"
+   ],
+   [
+    3,
+    28.4,
+    "CARRIL EXTERIOR",
+    "start"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 24,
+    "y": 17,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 41,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 41,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 41,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 41,
+    "y": 26,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 17,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     24,
+     17
+    ],
+    "b": [
+     33,
+     14
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     33,
+     14
+    ],
+    "b": [
+     30,
+     6
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     41,
+     20
+    ],
+    "b": [
+     20,
+     5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "id": "TLC-0458",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Arteta: pases y duelo 1v1",
+ "formato": "1v1 tras paredes",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "7 jug. (5 atacan + 2 defensores)",
+ "espacio": "Campo 26 × 20 m con 2 minipuertas",
+ "duracion": "15 min",
+ "series": "5 rondas de 2 min con 45 s de pausa; se rota tras cada 1v1 (propuesta).",
+ "objetivo": "Habilitar a un compañero con pases rápidos y ganar el 1v1 con cambio de ritmo; reaccionar a la pérdida con contraataque inmediato. Cómo explicarlo: «paso rápido, pared y 1v1 con decisión». Errores típicos: pases blandos antes del duelo, defensor que se lanza, no cambiar de rol al perder. Qué observar: ritmo del pase y temporización del defensor.",
+ "montaje": "Campo 26 × 20 m con minipuerta en cada fondo. 5 amarillos (3 en la rueda y 2 abiertos) y 2 defensores azules, uno en cada puerta.",
+ "juego": "El amarillo con balón hace paredes hasta habilitar a un compañero frontal que queda en 1v1 contra el defensor. Si roba, contraataca a la puerta contraria.",
+ "punto": "Gol = 1 punto. Robo y gol en la otra puerta = 2. Se cambian roles tras cada 1v1.",
+ "consigna": "Pase con ritmo, duelo con decisión.",
+ "variantes": {
+  "facil": "Rueda con toque libre y 1v1 con 3 s de ventaja para el atacante (propuesta).",
+  "dificil": "Máximo 3 pases antes del 1v1 y 6 s para marcar (propuesta)."
+ },
+ "adaptacion": "12–13 años: campo de 22 × 18 m y 4 pases previos. 14–15: medidas completas y defensor que sale desde 3 m de distancia (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (arsenal)",
+  "titulo_original": "ARTETA RUEDA DE PASES Y DUELOS 1X1",
+  "ref": "toplidercoach.com/arteta-rueda-de-pases-y-duelos-1x1/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da secuencia de pases y paredes, 1v1 ante defensor, contraataque tras robo y rotaciones. El campo de 26 × 20 m (la web dice 25 × 20 aprox.), la ubicación de los 7 jugadores, la puntuación y las series son (propuesta). Los 2 porteros de la web se sustituyen por minipuertas. Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   26,
+   20
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 29,
+   "ymin": -3,
+   "ymax": 23
+  },
+  "tag": "26 × 20 m",
+  "goals": [
+   [
+    0,
+    10,
+    "L"
+   ],
+   [
+    26,
+    10,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 17,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     4
+    ],
+    "b": [
+     9,
+     10
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     9,
+     10
+    ],
+    "b": [
+     14,
+     5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     14,
+     5
+    ],
+    "b": [
+     21,
+     9
+    ],
+    "k": "cond",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 12,
+    "nt": 0.5
+   }
+  ]
+ }
+}

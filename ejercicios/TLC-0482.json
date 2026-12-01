@@ -1,0 +1,171 @@
+{
+ "id": "TLC-0482",
+ "bloque": "Técnica y duelos",
+ "titulo": "Kompany: dos delanteros",
+ "formato": "4 + 2 + remate",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. + 1 portero",
+ "espacio": "Zona de remate 36 × 30 m",
+ "duracion": "15 min",
+ "series": "4 series de 5 acciones (2 por banda y 1 por dentro); rotar en cada serie (propuesta).",
+ "objetivo": "Coordinar a los dos delanteros en centros laterales y en el juego interior, con llegada de los centrocampistas desde segunda línea. Cómo explicarlo: «uno al primero, otro al segundo, y el medio llega». Errores típicos: ocupar el mismo palo, llegar antes del centro, no apoyar. Qué observar: lectura entre atacar el centro o apoyar.",
+ "montaje": "Zona 36 × 30 m con portería y portero arriba. 2 delanteros en la frontal y 4 centrocampistas detrás en semicírculo. 2 muñecos en el área. Balones junto a los medios.",
+ "juego": "Los medios combinan y uno abre a banda. En el centro, un delantero ataca el primer palo, otro el segundo y un medio llega. En la otra acción, los delanteros se asocian con los medios y rematan.",
+ "punto": "Gol = 2 puntos. Remate a puerta = 1.",
+ "consigna": "Uno primero, otro segundo.",
+ "variantes": {
+  "facil": "Centro raso sin defensores en el área (propuesta).",
+  "dificil": "Con 2 defensores activos y 6 s para rematar (propuesta)."
+ },
+ "adaptacion": "12–13 años: centros desde zona baja y 3 acciones por serie. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern_munich)",
+  "titulo_original": "KOMPANY DOS DELANTEROS",
+  "ref": "toplidercoach.com/kompany-dos-delanteros/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 4 centrocampistas + 2 delanteros, combinación previa, centro lateral con remate a primer/segundo palo y juego interior con apoyo. Los muñecos, la puntuación, las series y las rotaciones son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 39,
+   "ymin": -5,
+   "ymax": 33
+  },
+  "tag": "36 × 30 m",
+  "porterias": [
+   {
+    "x": 18,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 13,
+    "y": 13,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 15,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 21,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 24,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 24,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 6,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 7,
+    "f": 90,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     24
+    ],
+    "b": [
+     24,
+     24
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     24,
+     24
+    ],
+    "b": [
+     33,
+     17
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     33,
+     17
+    ],
+    "b": [
+     13,
+     8
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     21,
+     15
+    ],
+    "b": [
+     21,
+     9
+    ],
+    "k": "run",
+    "n": 4,
+    "side": -1,
+    "s0": 9,
+    "s1": 9,
+    "nt": 0.5
+   }
+  ]
+ }
+}
