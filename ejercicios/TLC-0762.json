@@ -1,0 +1,202 @@
+{
+ "id": "TLC-0762",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Nagelsmann: 3 franjas",
+ "formato": "4v4+comodines",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "16–20 jug.",
+ "espacio": "40 × 40 m",
+ "duracion": "18 min",
+ "series": "4 bloques de 4 min con 1 min de pausa; cada bloque empieza en una franja distinta (propuesta).",
+ "objetivo": "Progresar por franjas con superioridad (apoyos exteriores), reorganizarse en las transiciones y presionar tras perder. Cómo explicarlo: «cumple los pases, avisa quién sube y, si pierdes, aprieta ya». Errores típicos: subir todos, olvidar quién progresa, no presionar. Qué observar: claridad de roles (propuesta).",
+ "montaje": "Campo de 40 × 40 m en 3 franjas de 13 m (final, intermedia, inicial). 16 jugadores en 2 equipos y 4 comodines: 2 en las bandas y 2 en los fondos. Empieza el 4v4+3 en la franja final.",
+ "juego": "En la franja final se juega 4v4 con comodines hasta 8 pases; entonces suben 2 de cada equipo (4v4+2). Tras otros 8 pases pasan a la última franja los 4 de la intermedia. Quien roba pasa a ser poseedor.",
+ "punto": "1 punto por franja superada; 3 si se recorre entera sin perder.",
+ "consigna": "Pases, sube el que toca y presiona.",
+ "variantes": {
+  "facil": "6 pases por franja y sin transición automática (propuesta).",
+  "dificil": "10 pases y presión inmediata de 5 s tras pérdida (propuesta)."
+ },
+ "adaptacion": "12–13 años: 2 franjas y 3v3+2 en 30 × 30 m. 14–15: 3 franjas y 4v4+4 (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern munich)",
+  "titulo_original": "NAGELSMANN JUEGO DE POSICIÓN 3 ZONAS",
+  "ref": "toplidercoach.com/nagelsmann-juego-de-posicion-3-zonas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 18+ adaptada a 12–15 años. La web da las 3 franjas, los 4 comodines (2 laterales y 2 de fondo), el 4v4+3 inicial, la progresión tras una secuencia de pases y la presión tras pérdida; el número de pases, puntos, series y edades son (propuesta). Diagrama dibujado de cero: se ve la franja final jugada y las otras con jugadores semitransparentes.",
+ "diagrama": {
+  "field": [
+   40,
+   40
+  ],
+  "extent": {
+   "xmin": -5,
+   "xmax": 45,
+   "ymin": -7,
+   "ymax": 47
+  },
+  "tag": "40 × 40 m",
+  "lines": [
+   [
+    [
+     0,
+     13.3
+    ],
+    [
+     40,
+     13.3
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     26.7
+    ],
+    [
+     40,
+     26.7
+    ],
+    "6 5"
+   ]
+  ],
+  "labels": [
+   [
+    40,
+    -4.5,
+    "FRANJA FINAL",
+    "end"
+   ],
+   [
+    40,
+    45,
+    "FRANJA INICIAL",
+    "end"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": -2,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 42,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 20,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 20,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 22,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 34,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 34,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 36,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     4
+    ],
+    "b": [
+     20,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     10
+    ],
+    "b": [
+     34,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

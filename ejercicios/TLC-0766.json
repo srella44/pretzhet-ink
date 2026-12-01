@@ -1,0 +1,154 @@
+{
+ "id": "TLC-0766",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Arteta: pared y aparecer",
+ "formato": "8 jug.",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "40 × 40 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 45 s de pausa; se cambia de esquina de salida cada serie (propuesta).",
+ "objetivo": "Coordinar conducción, desmarque y pared: el poseedor conduce para atraer, el interior aparece a tiempo y el balón sale al sector contrario. Cómo explicarlo: «conduzco, tú apareces, pared y cambio». Errores típicos: pase antes de atraer, pared sin ritmo, interior que llega tarde. Qué observar: timing entre conducción y desmarque (propuesta).",
+ "montaje": "Cuadrado de 40 × 40 m con 8 jugadores: 1 en cada esquina y 2 interiores a cada lado, a 14 m de las esquinas. 2 muñecos en el centro a 10 m. El balón sale de la esquina superior izquierda.",
+ "juego": "El de la esquina conduce 6 m hacia dentro mientras un interior se desmarca; pase, pared de vuelta y pase medio al interior del lado contrario, que pasa a la esquina de enfrente.",
+ "punto": "1 punto por rueda sin fallo; un fallo vuelve a 0. Meta: 6.",
+ "consigna": "Atrae, aparece y cambia.",
+ "variantes": {
+  "facil": "Sin muñecos y con 3 toques por jugador (propuesta).",
+  "dificil": "2 paredes seguidas antes del pase al sector contrario y a 2 toques (propuesta)."
+ },
+ "adaptacion": "12–13 años: 30 × 30 m y 2 toques. 14–15: 40 × 40 m y paredes a 1 toque (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (arsenal)",
+  "titulo_original": "ARTETA RUEDA DE PASES APARECER",
+  "ref": "toplidercoach.com/arteta-rueda-de-pases/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero. La web da el inicio desde una esquina con conducción, el interior que se desmarca, la pared y el pase medio al sector contrario, la rotación y 2 muñecos; reparto en 8, medidas, puntuación y series son (propuesta).",
+ "diagrama": {
+  "field": [
+   40,
+   40
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 44,
+   "ymin": -4,
+   "ymax": 44
+  },
+  "tag": "40 × 40 m",
+  "cones": [
+   [
+    20,
+    15
+   ],
+   [
+    20,
+    25
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": 45,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 37,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 27,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 37,
+    "y": 37,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     3
+    ],
+    "b": [
+     9,
+     9
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     9
+    ],
+    "b": [
+     14,
+     13
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 4,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     13
+    ],
+    "b": [
+     26,
+     27
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

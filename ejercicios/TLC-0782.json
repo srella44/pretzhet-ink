@@ -1,0 +1,167 @@
+{
+ "id": "TLC-0782",
+ "bloque": "Finalización",
+ "titulo": "Nagelsmann: 3 remates",
+ "formato": "6 + portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6–7 jug.",
+ "espacio": "48 × 34 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 1 min de pausa; rotación de puestos tras cada ronda (propuesta).",
+ "objetivo": "Hacer 3 finalizaciones seguidas en la misma jugada (interior, fondo y banda) a ritmo alto y con buena puntería. Cómo explicarlo: «termino y ya salgo a por el siguiente balón». Errores típicos: pausas, control largo, mal perfil en el último gesto. Qué observar: ocupación del área y concentración (propuesta).",
+ "montaje": "Medio campo de 48 × 34 m con portería de 5 m y portero a la derecha. 6 jugadores: 2 medios centros, 1 mediapunta, 1 delantero y 2 extremos. 1 balón con un medio, 1 en el fondo y 1 en la banda inferior.",
+ "juego": "Los medios combinan con el mediapunta y el delantero remata (1.º). Sin parar, un extremo corre al balón del fondo y centra para el 2.º remate; el otro recoge el de banda y centra para el 3.º.",
+ "punto": "1 punto por gol, 2 si es a 1 toque. Meta: 8.",
+ "consigna": "Termina y a por el siguiente.",
+ "variantes": {
+  "facil": "Dos finalizaciones con 10 s de pausa (propuesta).",
+  "dificil": "Tres finalizaciones a 1 toque y un defensor pasivo (propuesta)."
+ },
+ "adaptacion": "12–13 años: 2 finalizaciones y 40 m de largo. 14–15: 3 y 48 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern munich)",
+  "titulo_original": "NAGELSMANN, RUEDA FINALIZACIÓN",
+  "ref": "toplidercoach.com/nagelsmann-rueda-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero. La web da el 1-4-2-3-1, las 3 finalizaciones seguidas partiendo de los medios centros, los balones en fondo y banda y la rotación; reparto, medidas, puntuación y series son (propuesta).",
+ "diagrama": {
+  "field": [
+   48,
+   34
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 52,
+   "ymin": -4,
+   "ymax": 38
+  },
+  "tag": "48 × 34 m",
+  "balls": [
+   [
+    44,
+    3
+   ],
+   [
+    28,
+    33
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 12,
+    "y": 14,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 31,
+    "f": 0
+   }
+  ],
+  "porterias": [
+   {
+    "x": 48,
+    "y": 17,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     14
+    ],
+    "b": [
+     26,
+     24
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     26,
+     24
+    ],
+    "b": [
+     34,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     34,
+     12
+    ],
+    "b": [
+     48,
+     15
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 2,
+    "nt": 0.55,
+    "n": 3
+   },
+   {
+    "a": [
+     34,
+     3
+    ],
+    "b": [
+     44,
+     3
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

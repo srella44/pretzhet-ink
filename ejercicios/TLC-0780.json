@@ -1,0 +1,208 @@
+{
+ "id": "TLC-0780",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Tuchel: salida vs presión",
+ "formato": "10v7 + final 4v4",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "17–20 jug.",
+ "espacio": "60 × 40 m",
+ "duracion": "18 min",
+ "series": "4 bloques de 4 min con 1 min de pausa; se rota qué lado ataca (propuesta).",
+ "objetivo": "Superar la presión alta atrayendo por dentro con pase corto y cambiar de lado rápido para atacar con un 4v4 en el sector lejano. Cómo explicarlo: «junta al rival y juega donde está lejos». Errores típicos: salir por fuera pronto, cambio sin ritmo, temporizar el 4v4. Qué observar: perfiles corporales (propuesta).",
+ "montaje": "Campo de 60 × 40 m. Equipo de 10 en salida (portero, 4 defensas, 2 medios, 3 delanteros) contra 7 que presionan. En los últimos 20 m hay un 4v4 con portero. Balón al portero.",
+ "juego": "El equipo de salida circula por dentro con pase corto para atraer la presión. Cuando el rival salta, cambia al lado lejano y los 4 de ese sector atacan a 1–2 toques antes de que el rival se reorganice.",
+ "punto": "1 punto por salida superada; 2 por gol en el 4v4. Meta: 8.",
+ "consigna": "Atrae por dentro y ataca lejos.",
+ "variantes": {
+  "facil": "Presión de solo 4 rivales y sin límite de toques (propuesta).",
+  "dificil": "Mínimo 5 pases interiores antes del cambio y 2 toques (propuesta)."
+ },
+ "adaptacion": "12–13 años: 8v5 en 50 × 35 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (chelsea)",
+  "titulo_original": "TUCHEL SALIDA DE BALÓN VS PRESIÓN ALTA",
+  "ref": "toplidercoach.com/tuchel-salida-de-balon-vs-presion-alta/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+ adaptada a 12–15 años. La web da la presión alta, la circulación interior para atraer, el cambio al sector lejano y el 4v4 final con ataque rápido; reparto en 10v7+4v4, medidas, puntuación y series son (propuesta). Se dibuja el momento del cambio de orientación.",
+ "diagrama": {
+  "field": [
+   60,
+   40
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 64,
+   "ymin": -4,
+   "ymax": 44
+  },
+  "tag": "60 × 40 m",
+  "lines": [
+   [
+    [
+     40,
+     0
+    ],
+    [
+     40,
+     40
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 20,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 30,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 30,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 44,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 54,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 44,
+    "y": 33,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 47,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 47,
+    "y": 26,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 31,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 8,
+    "f": 180
+   }
+  ],
+  "porterias": [
+   {
+    "x": 60,
+    "y": 20,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     20
+    ],
+    "b": [
+     12,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     10
+    ],
+    "b": [
+     22,
+     20
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     20
+    ],
+    "b": [
+     44,
+     33
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.55,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "id": "TLC-0792",
+ "bloque": "Técnica y duelos",
+ "titulo": "Bielsa: pared y desmarque",
+ "formato": "parejas",
+ "edad": "12–15 años",
+ "nivel": "Fácil",
+ "jugadores": "4–8 jug.",
+ "espacio": "30 × 16 m",
+ "duracion": "12 min",
+ "series": "4 pasadas por pareja y 4 de descanso; luego se cambia de perfil (propuesta).",
+ "objetivo": "Mecanizar la pared y el desmarque por parejas: juntarse al rival, pasar, acelerar y recibir en ventaja. Cómo explicarlo: «me junto para atraer, paso y me separo». Errores típicos: pasar desde lejos, pase flojo, no cambiar de ritmo. Qué observar: pase tenso y cambio de ritmo (propuesta).",
+ "montaje": "Rectángulo de 30 × 16 m con 4 conos altos en una línea central, cada 6 m. Parejas en un lado largo, con 1 balón cada una. Salen cada 10 s.",
+ "juego": "La pareja corre en paralelo a la línea. El del balón conduce hasta juntarse al primer cono y pasa corto; luego acelera en desmarque y recibe la pared a 1 toque. Se repite en cada cono; se vuelve trotando.",
+ "punto": "1 punto por pared a 1 toque sin parar el balón; fallo = 0.",
+ "consigna": "Júntate, pasa y acelera.",
+ "variantes": {
+  "facil": "Pase de pared a 2 toques y sin cambio de ritmo obligatorio (propuesta).",
+  "dificil": "Todo a 1 toque y pierna no dominante en cada pasada (propuesta)."
+ },
+ "adaptacion": "12–13 años: 24 × 14 m y 2 toques. 14–15: 30 × 16 m y 1 toque (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (leeds united)",
+  "titulo_original": "BIELSA PARED Y DESMARQUE",
+  "ref": "toplidercoach.com/bielsa-pared-y-desmarque/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero. La web da el rectángulo con muñecos, las parejas en un lado largo, la conducción hasta el muñeco, el pase, el desmarque rápido y la pared de vuelta; las medidas, el reparto, puntuación y series son (propuesta). Se dibuja una pareja.",
+ "diagrama": {
+  "field": [
+   30,
+   16
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 34,
+   "ymin": -4,
+   "ymax": 20
+  },
+  "tag": "30 × 16 m",
+  "cones": [
+   [
+    6,
+    7
+   ],
+   [
+    12,
+    7
+   ],
+   [
+    18,
+    7
+   ],
+   [
+    24,
+    7
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 14,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 14,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 10,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     14
+    ],
+    "b": [
+     7,
+     10
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     7,
+     10
+    ],
+    "b": [
+     10,
+     13
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 3,
+    "s1": 7,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     2,
+     10
+    ],
+    "b": [
+     15,
+     11
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 9,
+    "s1": 5,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     10,
+     13
+    ],
+    "b": [
+     15,
+     11
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 7,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "id": "TLC-0752",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Nagelsmann: 5v5+1 a portería",
+ "formato": "5v5+1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "11–13 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min con 1 min de pausa; el comodín cambia cada serie (propuesta).",
+ "objetivo": "Atacar en superioridad 6v5 con un comodín, buscar el 1v1 y finalizar rápido. Cómo explicarlo: «si hay ventaja, ataca». Errores típicos: sobreelaborar, no usar al comodín, reponer lento. Qué observar: ritmo de circulación y decisión cerca de portería (propuesta).",
+ "montaje": "Zona de 40 × 30 m con una portería de 5 m y portero en cada lado. Dos equipos de 5 con petos y 1 comodín que juega siempre con quien tiene el balón. Balones junto a cada portería.",
+ "juego": "Juego continuo: el equipo con balón (6 con el comodín) progresa buscando 1v1, paredes y tiro. Si el defensor roba, ataca la portería contraria con el comodín. Si el balón sale, el portero repone.",
+ "punto": "1 punto por gol; 2 si llega tras 1v1 o tiro de fuera del área.",
+ "consigna": "Ataca la ventaja y tira.",
+ "variantes": {
+  "facil": "Comodín a 2 toques y los demás libres; porterías de 6 m (propuesta).",
+  "dificil": "Máximo 2 toques al equipo con balón y 4 pases mínimos antes de tirar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4v4+1 en 35 × 25 m. 14–15: 5v5+1 en 40 × 30 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern munich)",
+  "titulo_original": "NAGELSMANN 5X5+1",
+  "ref": "toplidercoach.com/nagelsmann-5x51/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 18+/16+ adaptada a 12–15 años. Diagrama dibujado de cero. La web da el 5v5 con comodín que siempre juega con el poseedor, el tiro a portería y las variantes; medidas de porterías, reparto, puntuación, series y rotación del comodín son (propuesta).",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 44,
+   "ymin": -4,
+   "ymax": 34
+  },
+  "tag": "40 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 26,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 12,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 24,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 35,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 15,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 0,
+    "y": 15,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     15
+    ],
+    "b": [
+     12,
+     15
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     15
+    ],
+    "b": [
+     24,
+     9
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     24,
+     9
+    ],
+    "b": [
+     38,
+     11
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

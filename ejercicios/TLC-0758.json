@@ -1,0 +1,185 @@
+{
+ "id": "TLC-0758",
+ "bloque": "Finalización",
+ "titulo": "Guardiola: apoyo y centro",
+ "formato": "5 + portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "5–6 jug.",
+ "espacio": "38 × 30 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min con 1 min de pausa; rotación de puestos y de banda (propuesta).",
+ "objetivo": "Coordinar apoyo y ruptura: el desmarque de apoyo libera el carril para el lateral, que centra mientras 3 compañeros ocupan primer palo, punto de penalti y segundo palo. Cómo explicarlo: «uno se ofrece para que otro corra». Errores típicos: llegar todos al mismo palo, centro sin ritmo. Qué observar: tiempos de llegada (propuesta).",
+ "montaje": "Medio campo de 38 × 30 m con portería de 5 m y portero. 5 jugadores: medio centro con balón, 2 mediapuntas, 1 delantero en la frontal y 1 lateral en la banda.",
+ "juego": "El medio centro pasa a un mediapunta, que apoya y arrastra al marcador. El lateral sube por el carril libre y centra; 3 llegan a primer palo, punto de penalti y segundo palo y rematan.",
+ "punto": "1 punto por gol; 2 si lo marca el del segundo palo.",
+ "consigna": "Apoya, rompe y llega al área.",
+ "variantes": {
+  "facil": "Centro raso y sin portero (propuesta).",
+  "dificil": "Defensor pasivo y 5 s máximo desde el pase hasta el remate (propuesta)."
+ },
+ "adaptacion": "12–13 años: centro raso, 28 m de largo. 14–15: centro aéreo y defensor activo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester city)",
+  "titulo_original": "GUARDIOLA ACCIÓN COMBINATIVA Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/guardiola-accion-combinativa-y-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 18+/16+ adaptada a 12–15 años. Diagrama dibujado de cero. La web da los 5 roles, la secuencia de apoyo, banda y centro y los desmarques cruzados a 3 zonas de remate; medidas, puntuación, series, rotación y adaptación son (propuesta).",
+ "diagrama": {
+  "field": [
+   38,
+   30
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 42,
+   "ymin": -4,
+   "ymax": 34
+  },
+  "tag": "38 × 30 m",
+  "cones": [
+   [
+    12,
+    9
+   ],
+   [
+    12,
+    21
+   ],
+   [
+    24,
+    3
+   ],
+   [
+    24,
+    27
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 2,
+    "f": 0
+   }
+  ],
+  "porterias": [
+   {
+    "x": 38,
+    "y": 15,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     15
+    ],
+    "b": [
+     16,
+     9
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     9
+    ],
+    "b": [
+     22,
+     3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     3
+    ],
+    "b": [
+     33,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     26,
+     15
+    ],
+    "b": [
+     35,
+     13
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.4,
+    "n": 4
+   },
+   {
+    "a": [
+     16,
+     21
+    ],
+    "b": [
+     34,
+     21
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.55,
+    "n": 5
+   }
+  ]
+ }
+}

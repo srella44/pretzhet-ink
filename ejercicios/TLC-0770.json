@@ -1,0 +1,184 @@
+{
+ "id": "TLC-0770",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Guardiola: tercer hombre",
+ "formato": "9 jug.",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug.",
+ "espacio": "40 × 40 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 45 s de pausa; cambia el sentido cada serie (propuesta).",
+ "objetivo": "Circular rápido con pase al tercer hombre: el segundo se muestra, el tercero devuelve de cara y el segundo cambia al más alejado. Cómo explicarlo: «el balón viaja más rápido que tú». Errores típicos: no mostrarse, devolución de espaldas, no ajustar distancias. Qué observar: sincronía entre los tres implicados (propuesta).",
+ "montaje": "Dos cuadrados concéntricos con conos: exterior de 30 × 30 m e interior de 10 × 10 m. 9 jugadores: 6 fuera y 3 dentro. 1 balón.",
+ "juego": "El exterior pasa al tercer hombre (otro exterior) mientras el segundo (interior) se muestra. El tercero devuelve de cara al segundo, que pasa al exterior más alejado. Todos cambian de hueco; se rota cada 6 pases.",
+ "punto": "1 punto por 3 pases sin fallo; un fallo vuelve a 0. Meta: 8.",
+ "consigna": "Muéstrate, devuelve y cambia.",
+ "variantes": {
+  "facil": "Interior de 14 × 14 m y 2 toques (propuesta).",
+  "dificil": "1–2 toques y un comodín extra que presiona pasivo (propuesta)."
+ },
+ "adaptacion": "12–13 años: 24 × 24 m y 2 toques. 14–15: 30 × 30 m y 1 toque (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester city)",
+  "titulo_original": "GUARDIOLA RUEDA DE PASES (3)",
+  "ref": "toplidercoach.com/guardiola-rueda-de-pases-3/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero. La web da los 2 cuadrados concéntricos, el primer pase al tercer hombre, la devolución de cara al segundo y su cambio al jugador más alejado; medidas, reparto, puntuación y series son (propuesta).",
+ "diagrama": {
+  "field": [
+   40,
+   40
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 44,
+   "ymin": -4,
+   "ymax": 44
+  },
+  "tag": "cuadrado exterior 30 m",
+  "cones": [
+   [
+    5,
+    5
+   ],
+   [
+    35,
+    5
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    5,
+    35
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    25,
+    15
+   ],
+   [
+    25,
+    25
+   ],
+   [
+    15,
+    25
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 5,
+    "f": 45,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 3,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 35,
+    "y": 5,
+    "f": 135
+   },
+   {
+    "r": "A",
+    "x": 35,
+    "y": 35,
+    "f": -135
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 37,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 35,
+    "f": -45
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 24,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     5
+    ],
+    "b": [
+     20,
+     3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     3
+    ],
+    "b": [
+     17,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     17,
+     17
+    ],
+    "b": [
+     20,
+     37
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.55,
+    "n": 3
+   }
+  ]
+ }
+}

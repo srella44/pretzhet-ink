@@ -1,0 +1,163 @@
+{
+ "id": "TLC-0750",
+ "bloque": "Finalización",
+ "titulo": "Ten Hag: rueda y remate",
+ "formato": "6 + portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "7–8 jug.",
+ "espacio": "35 × 30 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min con 1 min de pausa; cada jugador pasa por las 6 posiciones (propuesta).",
+ "objetivo": "Combinar a pocos toques, atacar el espacio entre líneas con un desmarque de ruptura y finalizar tras un pase filtrado. Cómo explicarlo: «paso, miro y el delantero arranca cuando levanto la cabeza». Errores típicos: salir antes del pase, pase sin ritmo, rematar sin perfilarse. Qué observar: sincronía entre pase y desmarque (propuesta).",
+ "montaje": "Medio campo de 35 × 30 m con portería de 5 m y portero a la derecha. 6 jugadores: 2 abiertos a la izquierda, 2 interiores, 1 central y 1 delantero en un cono a 22 m. Balones arriba.",
+ "juego": "Rueda de 3 pases a 1–2 toques: abierto, interior, central. Cuando el central mira, el delantero arranca y recibe el pase filtrado para rematar a un toque. Todos rotan un puesto.",
+ "punto": "1 punto por gol, 2 si es a un toque; 0 si sale antes.",
+ "consigna": "Pasa, mira y rompe.",
+ "variantes": {
+  "facil": "Sin desmarque: el delantero espera a que le pasen y remata a 15 m (propuesta).",
+  "dificil": "Limitar a 2 toques en la rueda y añadir un defensor pasivo entre central y portería (propuesta)."
+ },
+ "adaptacion": "12–13 años: rueda de 2 pases y remate a 20 m de la portería. 14–15: 3 pases, filtrado exigente y 1 toque (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (ajax amsterdam)",
+  "titulo_original": "ERIK TEN HAG RUEDA DE FINALIZACIÓN",
+  "ref": "toplidercoach.com/erik-ten-hag-rueda-de-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 18+/16+ adaptada a 12–15 años. Diagrama dibujado de cero. La web da las 6 posiciones, la secuencia de pases, el desmarque de ruptura, el filtrado y la rotación; medidas, reparto, series, puntos, variante fácil y edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   35,
+   30
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 39,
+   "ymin": -4,
+   "ymax": 34
+  },
+  "tag": "35 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 4,
+    "f": 30
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 26,
+    "f": -30
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 8,
+    "f": 60
+   }
+  ],
+  "porterias": [
+   {
+    "x": 35,
+    "y": 15,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    20,
+    8
+   ]
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     6
+    ],
+    "b": [
+     13,
+     4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 9,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     13,
+     4
+    ],
+    "b": [
+     15,
+     15
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     15,
+     15
+    ],
+    "b": [
+     30,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.6,
+    "n": 3
+   },
+   {
+    "a": [
+     20,
+     8
+    ],
+    "b": [
+     30,
+     10
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

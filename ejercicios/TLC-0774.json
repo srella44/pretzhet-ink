@@ -1,0 +1,186 @@
+{
+ "id": "TLC-0774",
+ "bloque": "Finalización",
+ "titulo": "Pochettino: rueda y tiros",
+ "formato": "7 + portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "40 × 34 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min con 1 min de pausa; se rota 1 puesto tras cada ronda (propuesta).",
+ "objetivo": "Pasar con precisión en media distancia y rematar dos veces seguidas: tiro a portería grande desde 20 m y a una miniportería para afinar la puntería. Cómo explicarlo: «combina, perfílate y dispara en equilibrio». Errores típicos: pase tenso mal perfilado, tiro desequilibrado. Qué observar: tempo de la rueda (propuesta).",
+ "montaje": "Medio campo de 40 × 34 m con portería de 5 m y portero a la derecha y una miniportería de 2 m arriba. 7 jugadores: 2 a la izquierda, 1 central, 2 de apoyo y 2 rematadores. Balón a la izquierda.",
+ "juego": "Rueda de 3 pases a 1–2 toques: izquierda, central, apoyo. El último pase deja al rematador un balón a 20 m para tirar. Sin parar, el apoyo recibe y dispara a la miniportería. Todos rotan un puesto.",
+ "punto": "1 punto por gol grande; 2 en la miniportería. Meta: 8.",
+ "consigna": "Combina y dispara en equilibrio.",
+ "variantes": {
+  "facil": "Sin miniportería y con 3 toques por jugador (propuesta).",
+  "dificil": "2 toques máximo y pierna no dominante en el 2.º tiro (propuesta)."
+ },
+ "adaptacion": "12–13 años: tiro desde 15 m y 2 toques. 14–15: 20 m y 1 toque (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (psg)",
+  "titulo_original": "POCHETINO,RUEDA FINALIZACION PSG",
+  "ref": "toplidercoach.com/rueda-finalizacion-psg/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero. La web da la rueda de combinaciones a pocos contactos, el tiro de media distancia y la segunda finalización a portería reducida, en continuidad; reparto, medidas, puntuación y series son (propuesta).",
+ "diagrama": {
+  "field": [
+   40,
+   34
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 44,
+   "ymin": -4,
+   "ymax": 38
+  },
+  "tag": "40 × 34 m",
+  "goals": [
+   [
+    40,
+    5,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 26,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 29,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 10,
+    "f": 0
+   }
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 22,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     8
+    ],
+    "b": [
+     16,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     17
+    ],
+    "b": [
+     24,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     24,
+     5
+    ],
+    "b": [
+     28,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     28,
+     17
+    ],
+    "b": [
+     40,
+     22
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 2,
+    "nt": 0.55,
+    "n": 4
+   },
+   {
+    "a": [
+     32,
+     10
+    ],
+    "b": [
+     40,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 2,
+    "nt": 0.5,
+    "n": 5
+   }
+  ]
+ }
+}

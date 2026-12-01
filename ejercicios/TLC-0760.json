@@ -1,0 +1,162 @@
+{
+ "id": "TLC-0760",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Nagelsmann: dos triángulos",
+ "formato": "6 jug.",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 45 s de pausa; se cambia el sentido de la rueda cada serie (propuesta).",
+ "objetivo": "Mejorar la asociación: dejar de cara, tercer hombre, paredes y conducción tras control. Cómo explicarlo: «el pase viaja más rápido que tú». Errores típicos: aparecer tarde o demasiado pronto, quedarse parado, pasar sin ritmo. Qué observar: perfil corporal y movilidad tras cada pase (propuesta).",
+ "montaje": "Dos triángulos de 3 jugadores enfrentados a 24 m, en 40 × 30 m. Entre ambos, 3 muñecos a 3 m uno de otro marcan las líneas de pase. 1 balón.",
+ "juego": "El poseedor pasa a un compañero, que lo deja de cara al tercero; este golpea entre los muñecos al otro triángulo y ocupa otro vértice. Se alternan dejada, pared y 1 conducción de 5 m.",
+ "punto": "1 punto por 4 pases sin tocar muñeco; fallo = 0. Meta: 8.",
+ "consigna": "Pasa y ocupa otro vértice.",
+ "variantes": {
+  "facil": "3 toques máximo y muñecos separados 5 m (propuesta).",
+  "dificil": "1–2 toques y pierna no dominante en la pared (propuesta)."
+ },
+ "adaptacion": "12–13 años: 20 m entre triángulos y 2 toques. 14–15: 24 m y 1 toque (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern munich)",
+  "titulo_original": "NAGELSMANN RUEDA DE PASES",
+  "ref": "toplidercoach.com/nagelsmann-rueda-de-pases/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 18+/16+ adaptada a 12–15 años. Diagrama dibujado de cero. La web da los 2 triángulos con muñecos de oposición pasiva, las acciones de dejada, tercer hombre, pared y conducción y el movimiento tras el pase; medidas, puntuación y series son (propuesta).",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 44,
+   "ymin": -4,
+   "ymax": 34
+  },
+  "tag": "40 × 30 m",
+  "cones": [
+   [
+    20,
+    9
+   ],
+   [
+    20,
+    15
+   ],
+   [
+    20,
+    21
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 35,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 24,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     15
+    ],
+    "b": [
+     11,
+     6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     11,
+     6
+    ],
+    "b": [
+     11,
+     24
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     11,
+     24
+    ],
+    "b": [
+     29,
+     24
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     11,
+     6
+    ],
+    "b": [
+     7,
+     15
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 9,
+    "s1": 7,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

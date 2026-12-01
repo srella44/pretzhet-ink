@@ -1,0 +1,205 @@
+{
+ "id": "TLC-0794",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Mourinho: cerrar pasalíneas",
+ "formato": "5 + 8",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "13 jug.",
+ "espacio": "50 × 40 m",
+ "duracion": "16 min",
+ "series": "4 bloques de 4 min con 1 min de pausa; cambian los roles cada bloque (propuesta).",
+ "objetivo": "Cerrar las líneas de pase interiores en bloque medio, basculando juntos, y atacar tras robar. Cómo explicarlo: «cierra primero las líneas, roba después». Errores típicos: ir al duelo antes de cerrar, líneas separadas, no reaccionar tras robo. Qué observar: compactación y comunicación (propuesta).",
+ "montaje": "Campo de 50 × 40 m con portería de 5 m con portero y 4 miniporterías de 2 m en el centro. 5 defensores (4 medios + 1 delantero) contra 4 atacantes y 2 delanteros.",
+ "juego": "Los 6 buscan el filtrado a sus delanteros; los 5 cierran líneas y basculan. Si roban, finalizan en una miniportería; si llega el filtrado, el delantero remata a la grande.",
+ "punto": "1 punto por gol tras robo; 2 por filtrado completado.",
+ "consigna": "Cierra líneas, roba y ataca.",
+ "variantes": {
+  "facil": "Sin miniporterías y 3 atacantes de línea (propuesta).",
+  "dificil": "El atacante a 2 toques y 6 s para completar la jugada tras robo (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4 defensores y 40 × 32 m. 14–15: 5 defensores y 50 × 40 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (benfica)",
+  "titulo_original": "MOURINHO PASALÍNEAS",
+  "ref": "toplidercoach.com/tactico-cerrar-lineas-de-pase/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+ adaptada a 12–15 años. La web da la línea de 4 centrocampistas + 1 delantero contra la línea defensiva rival, el cierre de líneas interiores, las 4 miniporterías centrales y la portería grande para el pase filtrado; reparto en 5+8, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   40
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 54,
+   "ymin": -4,
+   "ymax": 44
+  },
+  "tag": "50 × 40 m",
+  "discs": [
+   [
+    24,
+    10.8
+   ],
+   [
+    24,
+    13.2
+   ],
+   [
+    24,
+    16.8
+   ],
+   [
+    24,
+    19.2
+   ],
+   [
+    24,
+    20.8
+   ],
+   [
+    24,
+    23.2
+   ],
+   [
+    24,
+    26.8
+   ],
+   [
+    24,
+    29.2
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 14,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 35,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 14.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 24,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 33,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 41,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 41,
+    "y": 30,
+    "f": 180
+   }
+  ],
+  "porterias": [
+   {
+    "x": 50,
+    "y": 20,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     14
+    ],
+    "b": [
+     3,
+     27
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     3,
+     27
+    ],
+    "b": [
+     9,
+     35
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     9,
+     5
+    ],
+    "b": [
+     28,
+     20
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.6,
+    "n": 3
+   }
+  ]
+ }
+}

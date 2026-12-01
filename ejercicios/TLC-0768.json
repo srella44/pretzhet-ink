@@ -1,0 +1,214 @@
+{
+ "id": "TLC-0768",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Nagelsmann: 3 filas",
+ "formato": "3 filas de 5",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "15 jug.",
+ "espacio": "36 × 36 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 45 s de pausa; cada serie invierte el orden de las filas (propuesta).",
+ "objetivo": "Mejorar la dinámica de pase con 3 balones a la vez: precisión, perfil corporal y pase diagonal por alto. Cómo explicarlo: «ritmo, cabeza arriba y el pase largo cierra la rueda». Errores típicos: balones que se cruzan, pase largo sin perfil, no rotar por fuera. Qué observar: atención y comunicación entre filas (propuesta).",
+ "montaje": "Zona de 36 × 36 m con 3 filas de 5 jugadores, a 12 m entre filas y 7 m entre jugadores. 6 conos altos marcan los extremos. Cada fila empieza con 1 balón en su primer jugador: 3 balones a la vez.",
+ "juego": "Cada fila pasa en cadena y se mueve tras el pase. El último golpea un pase diagonal por alto al primero de su fila y rota por fuera de la zona para no estorbar. Los demás avanzan un puesto.",
+ "punto": "1 punto por ronda de 5 pases + diagonal sin caída. Meta: 6.",
+ "consigna": "Pasa, rota por fuera y atento.",
+ "variantes": {
+  "facil": "2 balones y diagonal raso en vez de por alto (propuesta).",
+  "dificil": "Diagonal con pierna no dominante y 1 toque en la cadena (propuesta)."
+ },
+ "adaptacion": "12–13 años: filas de 4 y 25 m. 14–15: filas de 5 y 36 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern munich)",
+  "titulo_original": "NAGELSMANN RUEDA DE PASES 3 FILAS",
+  "ref": "toplidercoach.com/rueda-de-pases-3-filas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero. La web da las 3 filas de 5, los 3 balones, el pase diagonal por alto del último al primero y la rotación por el exterior; medidas, puntuación y series son (propuesta).",
+ "diagrama": {
+  "field": [
+   36,
+   36
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 40,
+   "ymin": -4,
+   "ymax": 40
+  },
+  "tag": "36 × 36 m",
+  "cones": [
+   [
+    6,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    30,
+    0
+   ],
+   [
+    6,
+    36
+   ],
+   [
+    18,
+    36
+   ],
+   [
+    30,
+    36
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 3,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 10,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 17,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 24,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 31,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 3,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 10,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 17,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 24,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 31,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 3,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 10,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 17,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 24,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 31,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     18,
+     3
+    ],
+    "b": [
+     18,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     10
+    ],
+    "b": [
+     18,
+     17
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     31
+    ],
+    "b": [
+     18,
+     3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.35,
+    "n": 3
+   }
+  ]
+ }
+}

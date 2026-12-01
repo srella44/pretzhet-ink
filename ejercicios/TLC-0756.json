@@ -1,0 +1,202 @@
+{
+ "id": "TLC-0756",
+ "bloque": "Calentamiento",
+ "titulo": "Simeone: pases y postas",
+ "formato": "9 jug.",
+ "edad": "12–15 años",
+ "nivel": "Fácil",
+ "jugadores": "9 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "10 min",
+ "series": "3 series de 3 min con 1 min de pausa; cada serie, nueva tarea en las postas (propuesta).",
+ "objetivo": "Activar con balón: pasar de cara, buscar al tercer hombre a un toque y alternar con tareas físicas cortas en las postas. Cómo explicarlo: «paso, hago mi posta y vuelvo a tiempo». Errores típicos: pausas largas, control sin perfil, no volver a la rueda. Qué observar: concentración desde el primer minuto (propuesta).",
+ "montaje": "Cuadrado de 30 × 30 m con conos en las esquinas. Postas con discos en las esquinas (saltos, zancadas). 9 jugadores: 4 en el centro de los lados (1 con balón), 1 en el medio y 4 en las postas.",
+ "juego": "El poseedor pasa al central, que lo deja de cara a un toque al lado contiguo; este pasa al siguiente. Tras 3 pases, el pasador hace su posta en 8 s y el de la posta ocupa su sitio.",
+ "punto": "1 punto por vuelta de 12 pases sin fallo. Meta: 3.",
+ "consigna": "Pasa, mueve y vuelve.",
+ "variantes": {
+  "facil": "Postas más cortas (3 s) y pases con 2 toques (propuesta).",
+  "dificil": "Pases a 1 toque y 2 balones a la vez (propuesta)."
+ },
+ "adaptacion": "12–13 años: 24 × 24 m y 2 toques. 14–15: 30 × 30 m y 1 toque (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (atletico madrid)",
+  "titulo_original": "SIMEONE RUEDA ACTIVACIÓN",
+  "ref": "toplidercoach.com/simeone-rueda-activacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 18+/16+ adaptada a 12–15 años. Diagrama dibujado de cero. La web da el cuadrado con tareas físico-técnicas en los lados, el pase de cara y el tercer hombre a un toque; el reparto de 9, los tiempos de las postas, las vueltas y las series son (propuesta).",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 34,
+   "ymin": -4,
+   "ymax": 34
+  },
+  "tag": "30 × 30 m",
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    30,
+    0
+   ],
+   [
+    0,
+    30
+   ],
+   [
+    30,
+    30
+   ]
+  ],
+  "discs": [
+   [
+    3,
+    3
+   ],
+   [
+    27,
+    3
+   ],
+   [
+    27,
+    27
+   ],
+   [
+    3,
+    27
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 15,
+    "y": 2,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 28,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 24,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 24,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": 24,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15,
+     2
+    ],
+    "b": [
+     15,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     15,
+     14
+    ],
+    "b": [
+     28,
+     15
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     28,
+     15
+    ],
+    "b": [
+     15,
+     28
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     15,
+     2
+    ],
+    "b": [
+     6,
+     6
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 12,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

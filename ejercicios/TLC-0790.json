@@ -1,0 +1,168 @@
+{
+ "id": "TLC-0790",
+ "bloque": "Técnica y duelos",
+ "titulo": "Bielsa: ataque por banda",
+ "formato": "3 planos + 2",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10–16 jug.",
+ "espacio": "48 × 34 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min con 1 min de pausa; los grupos se turnan y rotan los planos (propuesta).",
+ "objetivo": "Ocupar los 3 planos del carril exterior: apoyo (base), intermedio (fija) y profundo (ataca la espalda), con amplitud y movilidad. Cómo explicarlo: «uno apoya, otro fija y otro rompe». Errores típicos: juntarse en el mismo plano, romper antes de tiempo. Qué observar: quién fija y quién ataca (propuesta).",
+ "montaje": "Campo de 48 × 34 m. Carril lateral inferior de 17 m de ancho. 3 jugadores en él: apoyo, intermedio y profundo. 2 rematadores en el área, con portería de 5 m y portero.",
+ "juego": "El apoyo pasa al intermedio, que fija y abre al profundo. El profundo ataca la espalda de un cono (defensor) y termina con centro, pase atrás o remate. Los 2 rematadores llegan a primer y segundo palo.",
+ "punto": "1 punto por gol; 2 si lo marca un rematador tras centro raso.",
+ "consigna": "Apoya, fija y rompe.",
+ "variantes": {
+  "facil": "Sin conos y centro raso desde 6 m (propuesta).",
+  "dificil": "Defensor activo en el carril y 5 s para finalizar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 3 jugadores y centro raso. 14–15: 4 jugadores y defensor (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (leeds united)",
+  "titulo_original": "BIELSA ATAQUE EXTERIOR",
+  "ref": "toplidercoach.com/bielsa-ataque-exterior/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+ adaptada a 12–15 años. La web da el carril lateral de 15–18 m, los 3 planos (apoyo, intermedio y profundo), la ocupación coordinada y la finalización por centro, pase atrás o remate; los rematadores, el cono defensor, puntuación y series son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   48,
+   34
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 52,
+   "ymin": -4,
+   "ymax": 38
+  },
+  "tag": "48 × 34 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     17,
+     48,
+     17
+    ]
+   }
+  ],
+  "cones": [
+   [
+    24,
+    24
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 28,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 40,
+    "y": 14,
+    "f": 0
+   }
+  ],
+  "porterias": [
+   {
+    "x": 48,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     28
+    ],
+    "b": [
+     14,
+     22
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     22
+    ],
+    "b": [
+     26,
+     19
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     19
+    ],
+    "b": [
+     36,
+     9
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     40,
+     14
+    ],
+    "b": [
+     44,
+     10
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 7,
+    "s1": 3,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "id": "TLC-0764",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Ten Hag: rueda 3+1",
+ "formato": "8 jug.",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–11 jug.",
+ "espacio": "40 × 40 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 45 s de pausa; cambia el sentido cada serie (propuesta).",
+ "objetivo": "Jugar al interior: aparecer por delante del defensor, descargar a un toque y continuar al lado contrario. Cómo explicarlo: «llega a tiempo, descarga y cambia de lado». Errores típicos: aparecer antes de tiempo, cuerpo cerrado, descarga sin ritmo. Qué observar: timing del interior y ritmo de la rueda (propuesta).",
+ "montaje": "Dos grupos de 4 enfrentados a 24 m en 40 × 40 m: 3 en línea y 1 interior adelantado a 10 m. Entre los interiores, 2 muñecos. El balón empieza arriba a la izquierda.",
+ "juego": "El lateral pasa al interior, que aparece justo antes de recibir y descarga a un toque al central de la línea. Este cambia al interior del otro grupo, que repite. Se rota por el pase.",
+ "punto": "1 punto por rueda de 6 pases sin fallo; un fallo reinicia.",
+ "consigna": "Aparece, descarga y cambia.",
+ "variantes": {
+  "facil": "2 toques para el interior y muñecos más separados (propuesta).",
+  "dificil": "1 toque en el interior y un defensor pasivo que se mueve entre los muñecos (propuesta)."
+ },
+ "adaptacion": "12–13 años: 20 m entre grupos y 2 toques. 14–15: 24 m y 1 toque (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (ajax amsterdam)",
+  "titulo_original": "ERIK TEN HAG RUEDA DE PASES 3+1",
+  "ref": "toplidercoach.com/erik-ten-hag-rueda-de-pases/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 18+/16+ adaptada a 12–15 años. Diagrama dibujado de cero. La web da los dos tríos enfrentados (8 posiciones), el interior adelantado que descarga a un contacto y la rotación por el pase; el reparto en 4+4, los muñecos, la puntuación y las series son (propuesta). «3+1» se entiende como 3 en línea + 1 interior.",
+ "diagrama": {
+  "field": [
+   40,
+   40
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 44,
+   "ymin": -4,
+   "ymax": 44
+  },
+  "tag": "40 × 40 m",
+  "cones": [
+   [
+    20,
+    14
+   ],
+   [
+    20,
+    26
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 32,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 32,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 20,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     8
+    ],
+    "b": [
+     14,
+     20
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     20
+    ],
+    "b": [
+     4,
+     20
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 7,
+    "s1": 7,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     4,
+     20
+    ],
+    "b": [
+     26,
+     20
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.55,
+    "n": 3
+   }
+  ]
+ }
+}

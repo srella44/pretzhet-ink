@@ -1,0 +1,148 @@
+{
+ "id": "TLC-0788",
+ "bloque": "Finalización",
+ "titulo": "Martínez: centro y 1v1",
+ "formato": "6 + 2 porteros",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6–8 jug.",
+ "espacio": "40 × 33 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min con 1 min de pausa; rotación de puestos y de banda (propuesta).",
+ "objetivo": "Mejorar el centro lateral, el remate en carrera y la decisión en el 1v1 posterior. Cómo explicarlo: «centro bueno, remate y encaro sin pararte». Errores típicos: centro sin ritmo, llegar tarde al área, dudar en el 1v1. Qué observar: velocidad con precisión y llegada al área (propuesta).",
+ "montaje": "Campo de 40 × 33 m con una portería de 5 m y portero en cada lado. 6 jugadores: 4 extremos (2 por banda) y 2 rematadores en el centro. Balones con los extremos de la izquierda.",
+ "juego": "2 extremos combinan y uno centra. El rematador entra al área y remata de primeras. Sin pausa, recibe otro balón del entrenador y encara un 1v1 contra el portero opuesto. Todos rotan.",
+ "punto": "1 punto por gol tras centro; 2 si el 1v1 acaba en gol.",
+ "consigna": "Centra, remata y encara.",
+ "variantes": {
+  "facil": "Sin el 1v1 y combinación de 1 pared antes del centro (propuesta).",
+  "dificil": "Los 2 lados a la vez y remate a 1 toque (propuesta)."
+ },
+ "adaptacion": "12–13 años: 30 × 28 m y centro raso. 14–15: 40 × 33 m y centro aéreo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (belgium national team)",
+  "titulo_original": "ROBERTO MARTÍNEZ, FINALIZACIÓN BÉLGICA",
+  "ref": "toplidercoach.com/finalizacion-belgica-roberto-martinez/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero. La web da la combinación de banda, el centro, el remate rápido y el 1v1 posterior, el trabajo por ambos perfiles (opcional) y la rotación; que el 1v1 sea contra el portero opuesto, medidas, puntuación y series son (propuesta).",
+ "diagrama": {
+  "field": [
+   40,
+   33
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 44,
+   "ymin": -4,
+   "ymax": 37
+  },
+  "tag": "40 × 33 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 20,
+    "f": 0
+   }
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 16.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 0,
+    "y": 16.5,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     5
+    ],
+    "b": [
+     16,
+     6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     6
+    ],
+    "b": [
+     30,
+     12
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     13
+    ],
+    "b": [
+     40,
+     15
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 2,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}
