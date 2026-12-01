@@ -1,0 +1,160 @@
+{
+ "id": "PG-M01-041",
+ "bloque": "Calentamiento",
+ "titulo": "Defensa suave en calles",
+ "formato": "1v1 suave",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–18 jug. (parejas)",
+ "espacio": "14 × 10 m",
+ "duracion": "10 min",
+ "series": "4 rondas de 2 min; 30 s de pausa y se invierten los roles (propuesta).",
+ "objetivo": "Introducir la postura defensiva y la presión controlada a baja intensidad. Pide perfil, rodillas flexionadas y no lanzarse al suelo. Errores típicos: entrar de frente, cruzar los pies al orientar y quedar a más de 2 m del atacante.",
+ "montaje": "Calles de 14 × 5 m, una por pareja. Atacante con balón en un extremo y defensor a 3 m delante. Sin contacto.",
+ "juego": "El atacante conduce a paso lento; el defensor retrocede en perfil, cierra el ángulo y lo guía a un lado sin quitar. Al final de la calle se cambian los roles y vuelven.",
+ "punto": "1 punto al defensor que mantiene al atacante en su calle sin entrar, y 1 al atacante que cruza la línea final con balón (propuesta).",
+ "consigna": "Perfil, rodillas flexionadas y no te lances.",
+ "variantes": {
+  "facil": "Atacante andando y defensor sin presionar la salida.",
+  "dificil": "Subir la velocidad a trote fuerte y añadir una puerta de 1,5 m que el defensor debe proteger."
+ },
+ "adaptacion": "8–9 años: andando y sin puntos. 12–13 años: trote y puerta a proteger.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Light Defensive Activation",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 041"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da parejas en calles cortas: el atacante conduce a ritmo andando o trotando y el defensor cierra el ángulo y lo guía sin quitar; variantes de velocidad, puerta a proteger y cambio de roles tras cada acción. Medidas, rondas y puntuación son (propuesta).",
+ "diagrama": {
+  "field": [
+   14,
+   10
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 16.5,
+   "ymin": -2.5,
+   "ymax": 12.5
+  },
+  "lines": [
+   [
+    [
+     0,
+     5
+    ],
+    [
+     14,
+     5
+    ],
+    "6 5"
+   ]
+  ],
+  "cones": [
+   [
+    14,
+    0
+   ],
+   [
+    14,
+    5
+   ],
+   [
+    14,
+    10
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 2.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 2.3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 7.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 7.7,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.5,
+     2.5
+    ],
+    "b": [
+     11,
+     3.8
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     5,
+     2.3
+    ],
+    "b": [
+     8,
+     4
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     1.5,
+     7.5
+    ],
+    "b": [
+     11,
+     6.2
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 12,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     5,
+     7.7
+    ],
+    "b": [
+     8,
+     6
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   }
+  ],
+  "tag": "14 × 10 m"
+ }
+}

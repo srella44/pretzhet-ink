@@ -1,0 +1,166 @@
+{
+ "id": "PG-M01-037",
+ "bloque": "Rondos",
+ "titulo": "Rondo con salida rápida",
+ "formato": "6v2 con transición",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–14 jug. por zona",
+ "espacio": "12 × 12 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; 30 s de pausa y cambia el par de defensores (propuesta).",
+ "objetivo": "Unir la posesión con una transición inmediata tras perder el balón. Pide reaccionar al instante, asegurar el primer pase y cambiar de rol sin discutir. Errores típicos: celebrar el robo y quedarse parado, pase de salida flojo y tardar en ocupar posiciones.",
+ "montaje": "Cuadrado de 12 × 12 m: 6 atacantes en el borde y 2 defensores dentro. Un comodín fuera es el objetivo de salida.",
+ "juego": "Los 6 se pasan el balón con 2 toques. Si los defensores lo roban, tienen 3 s para pasar al comodín. Si lo logran, cambian de rol con quien lo perdió.",
+ "punto": "1 punto a los defensores por salida completada; 1 a los atacantes por 8 pases seguidos. Gana quien llegue a 4 (propuesta).",
+ "consigna": "Roba y sal al comodín antes de tres segundos.",
+ "variantes": {
+  "facil": "Salida a 6 s y puerta de 3 m para el pase.",
+  "dificil": "Salida en 2 s, un toque tras robo y dos puertas de salida de 2 m."
+ },
+ "adaptacion": "8–9 años: 5 s y un solo comodín. 12–13 años: 2 s y comodín que se mueve.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Light Transition Rondo",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 037"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da rondo con atacantes fuera y dos defensores dentro; al robar, pase corto de salida antes del cambio de roles; variantes con límite de tiempo, dos toques y puerta objetivo. Tiempo exacto de salida, comodín y puntuación son (propuesta).",
+ "diagrama": {
+  "field": [
+   12,
+   12
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 15.5,
+   "ymin": -3.5,
+   "ymax": 15.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    0,
+    12
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 0,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 12,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 12,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 0,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 4.5,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 7,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": -2.5,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     0
+    ],
+    "b": [
+     12,
+     6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     4.5,
+     5
+    ],
+    "b": [
+     7,
+     2.4
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     7,
+     2.4
+    ],
+    "b": [
+     6,
+     -2.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 3
+   }
+  ],
+  "tag": "12 × 12 m"
+ }
+}

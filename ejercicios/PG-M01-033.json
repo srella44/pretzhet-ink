@@ -1,0 +1,137 @@
+{
+ "id": "PG-M01-033",
+ "bloque": "Calentamiento",
+ "titulo": "Pasos laterales y pase",
+ "formato": "Circuito",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–18 jug.",
+ "espacio": "18 × 10 m",
+ "duracion": "10 min",
+ "series": "3 series de 3 min por jugador; 30 s de pausa (propuesta).",
+ "objetivo": "Combinar pies rápidos laterales con un pase preciso. Pide bajar la cadera, mirar al frente y colocar los pies antes de pasar. Errores típicos: cruzar los pies, pasar con el cuerpo de espaldas y tirar fuerte sin apoyar.",
+ "montaje": "Pasillo de 12 m con 6 marcas cada 2 m. Un servidor con balón a 4 m del final del pasillo. Los jugadores, en fila en la salida.",
+ "juego": "El jugador recorre el pasillo en pasos laterales sin cruzar los pies, gira hacia el servidor, recibe raso y devuelve firme a un toque. Vuelve trotando a la fila. El servidor cambia cada 2 min.",
+ "punto": "1 punto por pasada sin pisar marcas y con pase al pie. Si falla, repite. Gana la fila con más puntos en 3 min (propuesta).",
+ "consigna": "Pies abajo, mira al frente y pasa firme.",
+ "variantes": {
+  "facil": "Marcas a 1,5 m y pase al pie sin límite de toques.",
+  "dificil": "Cambio de patrón de pies cada pasada, pierna mala y un sprint de 5 m antes de pasar."
+ },
+ "adaptacion": "8–9 años: pasos simples y pase de 3 m. 12–13 años: varios patrones, pierna mala y pase a un toque.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Lateral Coordination and Pass",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 033"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da pasillo de pies laterales junto a una estación de pase corta: moverse entre marcas, recibir de un servidor y devolver firme; variantes de patrones de pies, pierna débil y sprint previo. Medidas, rotación y puntuación son (propuesta).",
+ "diagrama": {
+  "field": [
+   18,
+   10
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 20.5,
+   "ymin": -2.5,
+   "ymax": 12.5
+  },
+  "cones": [
+   [
+    2,
+    2
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    8,
+    2
+   ],
+   [
+    10,
+    2
+   ],
+   [
+    12,
+    2
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 14.5,
+    "y": 8,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14.5,
+    "y": 4.5,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.5,
+     3.6
+    ],
+    "b": [
+     12.5,
+     3.6
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     13,
+     3.8
+    ],
+    "b": [
+     14.5,
+     4.5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     14.5,
+     8
+    ],
+    "b": [
+     14.5,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "tag": "18 × 10 m"
+ }
+}

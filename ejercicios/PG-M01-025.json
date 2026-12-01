@@ -1,0 +1,175 @@
+{
+ "id": "PG-M01-025",
+ "bloque": "Calentamiento",
+ "titulo": "Cuadrado de dos balones",
+ "formato": "Cuadrado",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–16 jug.",
+ "espacio": "12 × 12 m",
+ "duracion": "10 min",
+ "series": "3 series de 3 min; 30 s de pausa y se invierte el sentido (propuesta).",
+ "objetivo": "Trabajar la visión y la comunicación con dos balones en circulación. Pide levantar la cabeza antes de recibir y llamar al compañero por su nombre. Errores típicos: pases sin avisar, dos balones que se cruzan en el mismo jugador y mirar solo el balón.",
+ "montaje": "Cuadrado de 12 × 12 m con 8 jugadores: uno en cada esquina y uno en cada punto medio. Dos balones salen de esquinas opuestas.",
+ "juego": "Los dos balones giran en el mismo sentido con máx. 2 toques. Antes de pasar se llama al receptor por su nombre.",
+ "punto": "1 punto por vuelta completa de un balón (8 pases) sin errores. A 5 puntos, un balón cambia de sentido (propuesta).",
+ "consigna": "Llama, mira y pasa; nunca dos balones en el mismo pie.",
+ "variantes": {
+  "facil": "Un balón y, a los 90 s, entra el segundo.",
+  "dificil": "Un balón gira a la derecha y otro a la izquierda, un toque en el lado izquierdo y movimiento al centro tras pasar."
+ },
+ "adaptacion": "8–9 años: un solo balón al principio y 14 × 14 m. 12–13 años: sentidos opuestos y un toque.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Two-Ball Technical Square",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 025"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da cuadrado de 12 × 12 m, jugadores en esquinas y dos balones saliendo de esquinas opuestas, circulando sin choques; variantes con un balón invertido, un toque en un lado y movimiento por el centro. Reparto de 8 jugadores, llamada y puntuación son (propuesta).",
+ "diagrama": {
+  "field": [
+   12,
+   12
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 14.5,
+   "ymin": -2.5,
+   "ymax": 14.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    0,
+    12
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 0,
+    "y": 0,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 0,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 12,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 0,
+    "y": 12,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 0,
+    "y": 6,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     0,
+     0
+    ],
+    "b": [
+     6,
+     0
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     0
+    ],
+    "b": [
+     12,
+     0
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     12,
+     12
+    ],
+    "b": [
+     6,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     12
+    ],
+    "b": [
+     0,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   }
+  ],
+  "tag": "12 × 12 m"
+ }
+}

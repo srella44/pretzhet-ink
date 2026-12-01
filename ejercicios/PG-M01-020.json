@@ -1,0 +1,129 @@
+{
+ "id": "PG-M01-020",
+ "bloque": "Calentamiento",
+ "titulo": "Circuito técnico corto",
+ "formato": "Circuito",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–18 jug.",
+ "espacio": "26 × 12 m",
+ "duracion": "12 min",
+ "series": "3 vueltas de 3 min; el último pase de una vuelta abre la siguiente (propuesta).",
+ "objetivo": "Enlazar control, conducción y pase. Se trabaja el primer toque orientado, la conducción sin perder el balón entre los conos y la precisión del pase final. Errores típicos: control hacia atrás, tocar los conos, pase flojo o sin mirar.",
+ "montaje": "Línea de 26 m: pasador a 4 m del primero, slalom de 4 conos cada 3 m y receptor a 3 m del último cono. El resto, en fila.",
+ "juego": "El pasador da al primero; este controla abierto, conduce en slalom sin tocar conos y pasa al receptor. Rotan: pasador a la cola, primero a receptor, receptor a pasador.",
+ "punto": "1 punto por circuito sin tocar conos y con pase al pie; si toca uno, 0. Cada 3 puntos seguidos se sube el ritmo (propuesta).",
+ "consigna": "Primer toque abierto y pase al pie del compañero.",
+ "variantes": {
+  "facil": "Slalom con conos a 4 m y sin límite de toques.",
+  "dificil": "Añade un amague en el cono central, usa la pierna mala y cronometra el circuito sin perder calidad."
+ },
+ "adaptacion": "8–9 años: conos a 4 m y pase corto. 12–13 años: conos a 2 m y pase de 10 m con la pierna mala.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Short Technical Circuit",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 020"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da circuito con estación de recepción, slalom y pase final, con variantes de amague, pierna débil y cronometrar sin perder calidad. Distancias, número de conos, rotaciones y puntuación son (propuesta).",
+ "diagrama": {
+  "field": [
+   26,
+   12
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 29,
+   "ymin": -3,
+   "ymax": 15
+  },
+  "cones": [
+   [
+    10,
+    5
+   ],
+   [
+    13,
+    7
+   ],
+   [
+    16,
+    5
+   ],
+   [
+    19,
+    7
+   ]
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 1.5,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 6,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.5,
+     6
+    ],
+    "b": [
+     6,
+     6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 1
+   },
+   {
+    "a": [
+     7,
+     6
+    ],
+    "b": [
+     21,
+     6
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     21,
+     6
+    ],
+    "b": [
+     24,
+     6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "tag": "26 × 12 m"
+ }
+}

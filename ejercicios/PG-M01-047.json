@@ -1,0 +1,153 @@
+{
+ "id": "PG-M01-047",
+ "bloque": "Calentamiento",
+ "titulo": "Juego de posesión corto",
+ "formato": "4v4 + 2",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–20 jug.",
+ "espacio": "20 × 16 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; 30 s de pausa y se cambian los equipos (propuesta).",
+ "objetivo": "Acercar el calentamiento al juego real con una posesión corta. Pide amplitud, apoyo por detrás del balón y reacción inmediata a la pérdida. Errores típicos: agruparse, pasar siempre al más cercano y quedarse mirando tras perder.",
+ "montaje": "Campo de 20 × 16 m. Dos equipos de 4 (amarillo y rojo) dentro y 2 comodines fuera que apoyan al equipo con balón. Un balón.",
+ "juego": "Mantienen el balón con máx. 3 toques; los comodines juegan a 1 toque. Al perder, reaccionan al instante. El juego no se para: el balón que sale lo repone el entrenador.",
+ "punto": "1 punto por 6 pases seguidos del mismo equipo; 2 si incluyen a un comodín. Gana quien llegue a 5 (propuesta).",
+ "consigna": "Abre el campo y apoya por detrás.",
+ "variantes": {
+  "facil": "Sin límite de toques y comodines con 2 toques.",
+  "dificil": "Dos toques, 1 punto extra por cambio de orientación y minipuertas en las esquinas."
+ },
+ "adaptacion": "8–9 años: 4v4 y 24 × 20 m. 12–13 años: 6v6, dos toques y puntos por cambiar de lado.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Small Possession Game",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 047"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da posesión de 4v4 a 6v6 en un área compacta con comodines fuera, marcando por pases, puertas u objetivos; variantes de límite de toques, bonus por cambio de juego y transición a minipuertas. Medidas, reparto, puntos y comodines son (propuesta).",
+ "diagrama": {
+  "field": [
+   20,
+   16
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 23,
+   "ymin": -3,
+   "ymax": 19
+  },
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 13,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 6,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 11,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 8,
+    "y": 13,
+    "f": -90
+   },
+   {
+    "r": "B",
+    "x": 17.5,
+    "y": 9.5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 10,
+    "y": -1.7,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 10,
+    "y": 17.7,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     4
+    ],
+    "b": [
+     14,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     5
+    ],
+    "b": [
+     15,
+     13
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     15,
+     13
+    ],
+    "b": [
+     9,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "tag": "20 × 16 m"
+ }
+}

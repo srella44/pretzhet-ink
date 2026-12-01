@@ -1,0 +1,135 @@
+{
+ "id": "PG-M01-029",
+ "bloque": "Calentamiento",
+ "titulo": "Pase y cambio de puesto",
+ "formato": "Rectángulo",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–18 jug.",
+ "espacio": "16 × 10 m",
+ "duracion": "10 min",
+ "series": "4 series de 2 min; 30 s de pausa y se cambia de lado (propuesta).",
+ "objetivo": "Activar la comunicación y la rotación de posiciones. Pide avisar antes de cruzarse, mirar antes de pasar y sincronizar el movimiento con el pase. Errores típicos: chocarse en el cruce, no avisar y pasar a quien ya se ha movido.",
+ "montaje": "Rectángulo de 16 × 10 m con conos en las esquinas y un jugador en cada una. El balón sale de la esquina superior izquierda.",
+ "juego": "A pasa a B (lado largo) y, a la vez, los otros dos (C y D) cambian de esquina corriendo por fuera, cruzándose por su derecha. B pasa a quien llega a su lado y se repite.",
+ "punto": "1 punto por pase sin choques ni balón perdido; a 6 puntos se sube el ritmo. (propuesta).",
+ "consigna": "Avisa, pasa y cruza por tu derecha.",
+ "variantes": {
+  "facil": "Cambio de puesto a paso ligero y dos toques.",
+  "dificil": "Un toque, cambio al trote rápido y pase tras el cruce."
+ },
+ "adaptacion": "8–9 años: cambio andando y solo una pareja. 12–13 años: dos balones y cambio sin avisar.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Pass and Position Switch",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 029"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da cuadrado o rectángulo con posiciones de salida fijas y dos jugadores que intercambian puestos tras el pase; variantes con movimiento obligatorio, un toque y cambio libre a la señal. Quién cambia, el sentido de cruce, medidas y puntuación son (propuesta).",
+ "diagrama": {
+  "field": [
+   16,
+   10
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 18.5,
+   "ymin": -2.5,
+   "ymax": 12.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    16,
+    0
+   ],
+   [
+    16,
+    10
+   ],
+   [
+    0,
+    10
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 0,
+    "y": 0,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 0,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 10,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 0,
+    "y": 10,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     0,
+     0
+    ],
+    "b": [
+     16,
+     0
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     15,
+     8.8
+    ],
+    "b": [
+     1,
+     8.8
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     1,
+     10.6
+    ],
+    "b": [
+     15,
+     10.6
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   }
+  ],
+  "tag": "16 × 10 m"
+ }
+}

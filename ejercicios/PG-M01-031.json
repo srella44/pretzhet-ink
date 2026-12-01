@@ -1,0 +1,205 @@
+{
+ "id": "PG-M01-031",
+ "bloque": "Rondos",
+ "titulo": "Rondo de tres colores",
+ "formato": "6v2 con puertas",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–15 jug. por zona",
+ "espacio": "16 × 16 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; 30 s de pausa y cambian los 2 defensores (propuesta).",
+ "objetivo": "Mejorar la orientación y la visión en un rondo con destino. Pide mirar antes de la llamada, abrir el cuerpo hacia el color pedido y apoyar pronto. Errores típicos: no mirar el color, pasar al lado del defensor y quedarse todos pegados a una banda.",
+ "montaje": "Cuadrado de 16 × 16 m: 6 atacantes y 2 defensores dentro. Tres lados con puerta de 2 m (rojo, azul, amarillo) y un comodín fuera.",
+ "juego": "Los atacantes se pasan el balón (2 toques). Tras 4 pases el entrenador grita un color: hay que pasar por esa puerta al comodín, que devuelve. Si roban o sale, cambia quien lo tocó último.",
+ "punto": "1 punto por pase por la puerta pedida; 0 si va a otra. A 5 puntos se rota (propuesta).",
+ "consigna": "Mira antes de la llamada y abre el cuerpo.",
+ "variantes": {
+  "facil": "Un toque libre y se canta el color tras 3 pases.",
+  "dificil": "Un toque, un defensor bloquea una puerta y la llamada llega tras 6 pases."
+ },
+ "adaptacion": "8–9 años: 18 × 18 m y 3 toques. 12–13 años: 14 × 14 m y un toque.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Three-Colour Orientation Rondo",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 031"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da rondo con tres lados o colores marcados; tras un número de pases hay que jugar hacia el color llamado; variantes de dos toques, un toque y defensor que bloquea un objetivo. Puertas, comodines, nº de pases y puntos son (propuesta).",
+ "diagrama": {
+  "field": [
+   16,
+   16
+  ],
+  "extent": {
+   "xmin": -7,
+   "xmax": 25,
+   "ymin": -6,
+   "ymax": 19
+  },
+  "cones": [
+   [
+    7,
+    0
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    0,
+    7
+   ],
+   [
+    0,
+    9
+   ],
+   [
+    16,
+    10
+   ],
+   [
+    16,
+    12
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 14,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 8,
+    "y": -2,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": -2,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 18.5,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 8.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     3
+    ],
+    "b": [
+     13,
+     4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     13,
+     4
+    ],
+    "b": [
+     13,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     13,
+     12
+    ],
+    "b": [
+     18.5,
+     11
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    8,
+    -4.6,
+    "ROJO",
+    "middle"
+   ],
+   [
+    -4.6,
+    8.3,
+    "AZUL",
+    "end"
+   ],
+   [
+    20.3,
+    11.3,
+    "AMARILLO",
+    "start"
+   ]
+  ],
+  "tag": "16 × 16 m"
+ }
+}

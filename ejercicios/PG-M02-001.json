@@ -1,0 +1,150 @@
+{
+ "id": "PG-M02-001",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pasa y sigue",
+ "formato": "Cuadrado",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–18 jug.",
+ "espacio": "10 × 10 m",
+ "duracion": "12 min",
+ "series": "4 series de 2 min; 30 s de pausa y se cambia el sentido (propuesta).",
+ "objetivo": "Construir el pase raso preciso y el movimiento inmediato tras soltar el balón. Pide pase firme, cuerpo abierto y salir en cuanto el balón sale del pie. Errores típicos: mirar el pase y quedarse parado, control hacia atrás y pase flojo. Posible parecido con WEB-0978 (sin ficha todavía).",
+ "montaje": "Cuadrado de 10 × 10 m con un cono en cada vértice y 1–4 jugadores en cada cono. Un balón por cuadrado, en el cono de salida.",
+ "juego": "El jugador con balón pasa al cono de su derecha y corre a su cola. El receptor controla abierto y pasa al siguiente. El balón circula sin parar y cada 2 min se invierte el sentido.",
+ "punto": "1 punto por vuelta completa (4 pases) sin balón parado ni perdido. A 5 vueltas se acelera el ritmo (propuesta).",
+ "consigna": "Pasa firme y sal tras tu pase.",
+ "variantes": {
+  "facil": "Pase con dos toques y cuadrado de 8 × 8 m.",
+  "dificil": "Un toque, sentido contrario cada 30 s y pierna mala."
+ },
+ "adaptacion": "8–9 años: 8 m y dos toques. 12–13 años: 12 m, un toque y pierna mala.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Simple Pass and Follow",
+  "ref": "Module_2 (500 Football Training Sessions) · sesión 001"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da triángulo o cuadrado de 10–12 m con jugadores en los conos; pasar al siguiente y seguir el pase con control abierto; variantes de un toque, sentido contrario y pierna débil. Número de jugadores por cono, series y puntuación son (propuesta). Posible duplicado de WEB-0978, que aún no tiene ficha.",
+ "diagrama": {
+  "field": [
+   10,
+   10
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 12.5,
+   "ymin": -2.5,
+   "ymax": 12.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    0,
+    10
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 0,
+    "y": 0,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 0,
+    "y": 10,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     0,
+     0
+    ],
+    "b": [
+     10,
+     0
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     0,
+     1.4
+    ],
+    "b": [
+     8.6,
+     1.4
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     0
+    ],
+    "b": [
+     10,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   },
+   {
+    "a": [
+     8.6,
+     0.6
+    ],
+    "b": [
+     8.6,
+     9
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 4
+   }
+  ],
+  "tag": "10 × 10 m"
+ }
+}

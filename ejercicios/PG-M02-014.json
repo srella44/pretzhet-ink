@@ -1,0 +1,135 @@
+{
+ "id": "PG-M02-014",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "3v1 móvil",
+ "formato": "3v1",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "4 jug. por zona",
+ "espacio": "8 × 8 m",
+ "duracion": "10 min",
+ "series": "4 series de 2 min; el defensor cambia tras cada serie (propuesta).",
+ "objetivo": "Combinar el pase corto con el movimiento alrededor del portador. Pide ofrecer un ángulo sencillo y no esconderse detrás del defensor. Errores típicos: ponerse en línea con el defensor, pasar al pie de quien está tapado y quedarse mirando el balón.",
+ "montaje": "Cuadrado de 8 × 8 m con conos: 3 atacantes y 1 defensor dentro. Un balón. Varios cuadrados en paralelo, separados 3 m.",
+ "juego": "Los atacantes mantienen el balón con 2 toques. Tras pasar, el pasador cambia de lado para ofrecer otra línea. Si el defensor toca el balón o sale, el último en tocar defiende.",
+ "punto": "1 punto por 5 pases seguidos del trío; si el defensor roba, 1 punto para él. Gana quien llegue a 4 (propuesta).",
+ "consigna": "Pasa y cambia de lado, no te escondas.",
+ "variantes": {
+  "facil": "Cuadrado de 10 × 10 m y 3 toques.",
+  "dificil": "Cuadrado de 6 × 6 m, un toque tras 5 pases y un segundo defensor."
+ },
+ "adaptacion": "8–9 años: 10 m y 3 toques. 12–13 años: 6 m, un toque y 2 defensores.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Mobile 3v1 Possession",
+  "ref": "Module_2 (500 Football Training Sessions) · sesión 014"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da cuadrado de 8 × 8 m, tres atacantes contra un defensor, mantener el balón y cambiar de lado tras pasar para ofrecer un nuevo ángulo; variantes de dos toques, un toque tras cinco pases y reducir espacio. Rotación, series y puntuación son (propuesta).",
+ "diagrama": {
+  "field": [
+   8,
+   8
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 10.5,
+   "ymin": -2.5,
+   "ymax": 10.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    0,
+    8
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1,
+    "y": 1,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 1,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 3.5,
+    "y": 3.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     7,
+     1
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     1,
+     1.8
+    ],
+    "b": [
+     1,
+     6.5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     7,
+     1
+    ],
+    "b": [
+     7,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "tag": "8 × 8 m"
+ }
+}

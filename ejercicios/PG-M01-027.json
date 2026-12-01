@@ -1,0 +1,147 @@
+{
+ "id": "PG-M01-027",
+ "bloque": "Calentamiento",
+ "titulo": "Pase y tercer hombre",
+ "formato": "Tríos",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "9–18 jug. (tríos)",
+ "espacio": "22 × 16 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; el trío rota tras cada acción y 30 s de pausa (propuesta).",
+ "objetivo": "Introducir combinaciones de tres jugadores: pase, apoyo y desmarque al espacio. Pide orientar el cuerpo hacia el siguiente pase y que el tercero salga justo cuando el apoyo toca el balón. Errores típicos: salir antes de tiempo, pase al pie del corredor y no a su carrera.",
+ "montaje": "Un trío por triángulo en 22 × 16 m: A con balón, B de apoyo a 7 m y C a 10 m en diagonal. Hasta 3 tríos; conos en las posiciones.",
+ "juego": "A pasa a B, que devuelve de primeras a A (ya movido un paso). C arranca cuando B toca y A le da a su carrera. Rotan: A a B, B a C, C a A.",
+ "punto": "1 punto por combinación con pase a la carrera y control orientado. Se rota el trío hasta 6 puntos (propuesta).",
+ "consigna": "Apoya, devuelve y juega a la carrera del tercero.",
+ "variantes": {
+  "facil": "C sale por el mismo lado siempre y sin límite de toques.",
+  "dificil": "Un toque en el apoyo, C sale a la señal y cambia de lado."
+ },
+ "adaptacion": "8–9 años: C sale cuando A pasa a B y pase raso. 12–13 años: un toque y salida a la señal.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Pass and Third-Man Run",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 027"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da triángulos o rombos con apoyo central: A pasa a B, B devuelve a A y A busca a C que corre hacia delante; rotar cada acción; variantes de un toque, salida a la señal y cambio de lado. Distancias, número de tríos y puntuación son (propuesta).",
+ "diagrama": {
+  "field": [
+   22,
+   16
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 24.5,
+   "ymin": -2.5,
+   "ymax": 18.5
+  },
+  "cones": [
+   [
+    2,
+    8
+   ],
+   [
+    9,
+    8
+   ],
+   [
+    14,
+    14
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 12,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 14,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     8
+    ],
+    "b": [
+     9,
+     8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     8
+    ],
+    "b": [
+     5,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     12,
+     14
+    ],
+    "b": [
+     18,
+     8
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 10,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     5,
+     12
+    ],
+    "b": [
+     18,
+     8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 10,
+    "n": 4
+   }
+  ],
+  "tag": "22 × 16 m"
+ }
+}

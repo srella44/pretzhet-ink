@@ -1,0 +1,143 @@
+{
+ "id": "PG-M01-049",
+ "bloque": "Calentamiento",
+ "titulo": "Activación con porteros",
+ "formato": "Porteros + campo",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "10–22 jug.",
+ "espacio": "28 × 16 m",
+ "duracion": "12 min",
+ "series": "3 rondas de 4 min; los 2 porteros alternan y 30 s de pausa (propuesta).",
+ "objetivo": "Integrar a los porteros en el calentamiento con juego de pies y distribución. Pide al portero: pies en movimiento, mirar el campo, comunicar antes de jugar con los pies y servir seguro. Errores típicos: control hacia dentro, pase flojo o sin avisar al receptor.",
+ "montaje": "Campo de 28 × 16 m con portería de 6 m en cada fondo y un portero en cada una. Cuatro jugadores pasan en un cuadrado de 8 × 8 m. Dos conos junto al portero.",
+ "juego": "El portero hace pasos laterales entre los conos. A la señal recibe un pase, controla y distribuye con el pie a un jugador, que conduce y tira suave al otro portero. Luego rotan.",
+ "punto": "1 punto por distribución al pie sin salir y 1 por tiro a puerta. Gana el portero con más puntos (propuesta).",
+ "consigna": "Comunica, mira y distribuye seguro.",
+ "variantes": {
+  "facil": "Servicio con la mano y tiro desde 10 m con poca fuerza.",
+  "dificil": "Balón aéreo de servicio, distribución con volea y el portero se une a la posesión del cuadrado."
+ },
+ "adaptacion": "8–9 años: distribución con la mano y tiro lento. 12–13 años: saque con el pie y pase tenso.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Goalkeeper-Inclusive Activation",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 049"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da porteros trabajando entre acciones de portería mientras los jugadores pasan y se mueven cerca, con distribución corta, blocaje, juego de pies y tiro suave; variantes con pase tenso, servicio aéreo y portero que entra en la posesión. Reparto de zonas, señales y puntuación son (propuesta).",
+ "diagrama": {
+  "field": [
+   28,
+   16
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 31,
+   "ymin": -2.5,
+   "ymax": 18.5
+  },
+  "porterias": [
+   {
+    "x": 0,
+    "y": 8,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 28,
+    "y": 8,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    3,
+    5.5
+   ],
+   [
+    3,
+    10.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 10,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 12,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10,
+     12
+    ],
+    "b": [
+     2,
+     8.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 14,
+    "n": 1
+   },
+   {
+    "a": [
+     1.8,
+     7.5
+    ],
+    "b": [
+     10,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 14,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     4
+    ],
+    "b": [
+     26.5,
+     8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 14,
+    "n": 3
+   }
+  ],
+  "tag": "28 × 16 m"
+ }
+}

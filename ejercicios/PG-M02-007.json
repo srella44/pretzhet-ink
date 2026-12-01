@@ -1,0 +1,186 @@
+{
+ "id": "PG-M02-007",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pases por puertas",
+ "formato": "Parejas",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–20 jug. (parejas)",
+ "espacio": "25 × 20 m",
+ "duracion": "12 min",
+ "series": "4 series de 2 min; 30 s de pausa (propuesta).",
+ "objetivo": "Mejorar la precisión del pase y el movimiento alrededor de varias puertas. Pide pasar y moverse de inmediato, recibir en ángulo y ajustar la fuerza del pase. Errores típicos: pasar a la puerta ocupada, quedarse parado tras el pase y pasar demasiado fuerte.",
+ "montaje": "Área de 25 × 20 m con 5 puertas de 2 m repartidas, separadas más de 6 m. Parejas con un balón, distribuidas por la zona.",
+ "juego": "Cada pareja se coloca a ambos lados de una puerta (3 m) y pasa a través de ella. Tras el pase, los dos se mueven a otra puerta libre. No se repite puerta dos veces seguidas.",
+ "punto": "1 punto por pase que atraviesa la puerta y llega al pie del compañero. Gana la pareja con más puntos en 2 min (propuesta).",
+ "consigna": "Pasa, muévete y busca otra puerta.",
+ "variantes": {
+  "facil": "Puertas de 3 m y dos toques en la recepción.",
+  "dificil": "Puertas de 1,5 m, un toque tras controlar y pierna mala; la pareja en pie suma doble."
+ },
+ "adaptacion": "8–9 años: puertas de 3 m y sin competir. 12–13 años: un toque, puertas pequeñas y competición.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Pass Through Gates",
+  "ref": "Module_2 (500 Football Training Sessions) · sesión 007"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da varias puertas de 2 m dentro de 25 × 20 m; en parejas, 1 punto por pase a través de una puerta y cambio a otra; variantes de pierna débil, devolución a un toque y competición entre parejas. Número de puertas, series y reglas de no repetir son (propuesta).",
+ "diagrama": {
+  "field": [
+   25,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 27.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "cones": [
+   [
+    6,
+    4
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    13,
+    2
+   ],
+   [
+    15,
+    2
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    19,
+    15
+   ],
+   [
+    4,
+    15
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    11,
+    10
+   ],
+   [
+    13,
+    10
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 0.7,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 7,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 14,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     5
+    ],
+    "b": [
+     9,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     5
+    ],
+    "b": [
+     6,
+     13
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     0.7
+    ],
+    "b": [
+     14,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     17,
+     14
+    ],
+    "b": [
+     23,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   }
+  ],
+  "tag": "25 × 20 m"
+ }
+}

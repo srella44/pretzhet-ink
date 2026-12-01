@@ -1,0 +1,161 @@
+{
+ "id": "PG-M02-009",
+ "bloque": "Rondos",
+ "titulo": "Rondo 5v2 cambiando el ángulo",
+ "formato": "5v2",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "7 jug. por zona",
+ "espacio": "14 × 14 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; 30 s de pausa y cambia el par de defensores (propuesta).",
+ "objetivo": "Entrenar la visión y el cambio de ángulo de ataque. Pide mirar antes de pasar, no forzar el pase hacia la presión y apoyar en diagonal. Errores típicos: pasar siempre al mismo lado, apoyo plano y balón que llega sin ángulo.",
+ "montaje": "Cuadrado de 14 × 14 m con conos en las esquinas. Cinco atacantes por los lados y dos defensores dentro. Un balón.",
+ "juego": "Los 5 mantienen el balón con 2 toques. Tras 3 pases mínimo, se puede cambiar el ángulo con un pase largo al lado opuesto. Si roban o sale, quien lo tocó último cambia con un defensor.",
+ "punto": "1 punto por cada cambio de ángulo completado tras 3 pases. Gana quien llegue a 4 (propuesta).",
+ "consigna": "Mira antes y cambia el ángulo.",
+ "variantes": {
+  "facil": "Cuadrado de 16 × 16 m y 3 toques.",
+  "dificil": "Un comodín interior neutro, un toque para el libre y 1 punto por cada cambio de lado."
+ },
+ "adaptacion": "8–9 años: 16 m y 3 toques. 12–13 años: 12 m y un toque para el libre.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "5v2 Rondo - Change the Angle",
+  "ref": "Module_2 (500 Football Training Sessions) · sesión 009"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da cuadrado de 14 × 14 m con cinco atacantes y dos defensores, mantener el balón y cambiar el ángulo tras al menos tres pases; variantes con comodín interior neutro, un toque para el jugador libre y punto por cambio. Reglas de rotación, series y puntuación son (propuesta).",
+ "diagrama": {
+  "field": [
+   14,
+   14
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 16.5,
+   "ymin": -2.5,
+   "ymax": 16.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    0,
+    14
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 0,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 14,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 0,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 0,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 8,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     0
+    ],
+    "b": [
+     14,
+     4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     4
+    ],
+    "b": [
+     10,
+     14
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     14
+    ],
+    "b": [
+     0,
+     3
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    7,
+    16.2,
+    "CAMBIO DE ÁNGULO",
+    "middle"
+   ]
+  ],
+  "tag": "14 × 14 m"
+ }
+}

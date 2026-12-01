@@ -1,0 +1,188 @@
+{
+ "id": "PG-M01-039",
+ "bloque": "Calentamiento",
+ "titulo": "Calentamiento en Y",
+ "formato": "Tríos en Y",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "7–18 jug.",
+ "espacio": "24 × 18 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; rotación en cada acción y 30 s de pausa (propuesta).",
+ "objetivo": "Trabajar el apoyo, el pase de dentro y el desmarque con cambio de ritmo. Pide pasar al espacio y no al pie, y salir cuando el pase se da. Errores típicos: apoyar de espaldas, pasar a la rama equivocada y correr sin esperar la llamada.",
+ "montaje": "Y de conos: tronco de 7 m y dos ramas de 8 m. A con balón en la salida, B de apoyo en el cruce y un corredor en cada rama.",
+ "juego": "A pasa a B y B devuelve de primeras. El entrenador grita ARRIBA o ABAJO: el corredor de esa rama sale y A le pasa al espacio. Rotan A a B, B a rama, corredor a salida.",
+ "punto": "1 punto por pase al corredor que llega con control. (propuesta).",
+ "consigna": "Apoya, devuelve y pasa a la rama que cante el míster.",
+ "variantes": {
+  "facil": "Siempre la misma rama, sin llamada y sin tiempo.",
+  "dificil": "Un toque en el apoyo, llamada tardía y un tiro suave al final de la rama."
+ },
+ "adaptacion": "8–9 años: ramas de 6 m y pase raso. 12–13 años: un toque y finalización con tiro suave.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Y-Shaped Warm-Up",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 039"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da organización en Y con salida central y dos ramas: A pasa a B, B apoya y A pasa al corredor de la rama llamada; variantes de cambio de lado, un toque y final con tiro suave. Medidas, llamada del entrenador, rotación y puntuación son (propuesta).",
+ "diagrama": {
+  "field": [
+   24,
+   18
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 26.5,
+   "ymin": -2.5,
+   "ymax": 20.5
+  },
+  "lines": [
+   [
+    [
+     9,
+     9
+    ],
+    [
+     16,
+     3
+    ],
+    "6 5"
+   ],
+   [
+    [
+     9,
+     9
+    ],
+    [
+     16,
+     15
+    ],
+    "6 5"
+   ],
+   [
+    [
+     2,
+     9
+    ],
+    [
+     9,
+     9
+    ],
+    "6 5"
+   ]
+  ],
+  "cones": [
+   [
+    9,
+    9
+   ],
+   [
+    16,
+    3
+   ],
+   [
+    16,
+    15
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 4.5,
+    "y": 11.5,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 16.5,
+    "f": -70
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 1.5,
+    "f": 70
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     9
+    ],
+    "b": [
+     8,
+     9
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     9
+    ],
+    "b": [
+     4.5,
+     11.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     14,
+     16.5
+    ],
+    "b": [
+     16.5,
+     13.5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     4.5,
+     11.5
+    ],
+    "b": [
+     16.5,
+     13.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 10,
+    "n": 4
+   }
+  ],
+  "tag": "24 × 18 m"
+ }
+}

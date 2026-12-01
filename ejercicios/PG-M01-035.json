@@ -1,0 +1,162 @@
+{
+ "id": "PG-M01-035",
+ "bloque": "Calentamiento",
+ "titulo": "Conducir y frenar",
+ "formato": "Conducción",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–16 jug.",
+ "espacio": "24 × 10 m",
+ "duracion": "10 min",
+ "series": "3 series de 4 pasadas; 30 s de pausa y se cambia de carril (propuesta).",
+ "objetivo": "Preparar la aceleración, la frenada y el control cerca del pie. Pide bajar la cadera, acortar los pasos antes de frenar y tener el balón cerca. Errores típicos: frenar tarde, pasar la zona sin parar el balón y mirar siempre al suelo.",
+ "montaje": "Dos carriles de 20 × 4 m con zona de frenado de 3 × 4 m al final. Uno por carril sale con balón; el resto, en fila.",
+ "juego": "Conduce acelerando hasta la zona, para el balón dentro con la planta o el interior, gira en diagonal y vuelve a trote. El siguiente sale a los 10 m.",
+ "punto": "1 punto si el balón queda parado en la zona y el jugador gira sin salirse. Gana el carril con más puntos tras 4 pasadas (propuesta).",
+ "consigna": "Acorta pasos, para el balón y gira.",
+ "variantes": {
+  "facil": "Zona de 4 m y conducción a ritmo medio.",
+  "dificil": "Aceleración máxima, superficies de parada alternas y pierna mala, o parar a la señal."
+ },
+ "adaptacion": "8–9 años: frenar con la planta y zona amplia. 12–13 años: parada con exterior, pierna mala y señal.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Dribbling and Braking",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 035"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da carriles rectos o diagonales con una zona de frenado marcada; conducir aumentando velocidad, parar el balón en la zona y cambiar de dirección; variantes de superficies, pierna débil y orden del entrenador. Longitud, número de carriles y puntuación son (propuesta).",
+ "diagrama": {
+  "field": [
+   24,
+   10
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 26.5,
+   "ymin": -2.5,
+   "ymax": 12.5
+  },
+  "lines": [
+   [
+    [
+     0,
+     5
+    ],
+    [
+     24,
+     5
+    ],
+    "6 5"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     17,
+     0.3,
+     21,
+     4.7
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     17,
+     5.3,
+     21,
+     9.7
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 2.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 7.5,
+    "f": 0,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     2.5
+    ],
+    "b": [
+     18,
+     2.5
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     2.5
+    ],
+    "b": [
+     10,
+     1
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     2,
+     7.5
+    ],
+    "b": [
+     18,
+     7.5
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     7.5
+    ],
+    "b": [
+     10,
+     9
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    19,
+    -0.8,
+    "ZONA DE FRENADO",
+    "middle"
+   ]
+  ],
+  "tag": "24 × 10 m"
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "id": "PG-M02-004",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pase, apoyo y tercer hombre",
+ "formato": "Tríos",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–18 jug. (tríos)",
+ "espacio": "22 × 14 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; 30 s de pausa y se cambia el orden de rotación (propuesta).",
+ "objetivo": "Introducir el apoyo y el uso del tercer jugador. Pide calidad en el apoyo, cuerpo abierto y pase por delante del corredor. Errores típicos: apoyo cerrado de espaldas, pase al pie del tercero y no dar tiempo a rotar. Si hay muchos jugadores, usa 2–3 tríos en paralelo.",
+ "montaje": "Trío en línea con 3 conos a 8–10 m: A con balón en el primero, B de apoyo en el central y C en el tercero.",
+ "juego": "A pasa a B y B se la deja a A, que se ha movido un paso. A pasa a C. Rotan: A a B, B a C, C a A. Sin oposición; en la variante, un defensor pasivo entre B y C.",
+ "punto": "1 punto por secuencia sin perder el balón. A 8 puntos se cambia el sentido de rotación (propuesta).",
+ "consigna": "Deja de primeras y pasa a la carrera.",
+ "variantes": {
+  "facil": "Distancias de 8 m, dos toques y sin defensor.",
+  "dificil": "Un toque, defensor pasivo y cambio de ángulo en cada pase."
+ },
+ "adaptacion": "8–9 años: 8 m y dos toques. 12–13 años: 12 m, un toque y defensor.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Pass, Set and Third Player",
+  "ref": "Module_2 (500 Football Training Sessions) · sesión 004"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da grupos de tres en línea o en Y a 8–12 m: A juega con B, B se la deja a A y A encuentra a C; rotación A a B, B a C, C al inicio; variantes con dos toques, defensor pasivo y cambio de ángulos. Distancias exactas, series y puntuación son (propuesta).",
+ "diagrama": {
+  "field": [
+   22,
+   14
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 24.5,
+   "ymin": -2.5,
+   "ymax": 16.5
+  },
+  "cones": [
+   [
+    2,
+    7
+   ],
+   [
+    10,
+    7
+   ],
+   [
+    18,
+    7
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 10.5,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 1,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 1,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 1,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     7
+    ],
+    "b": [
+     10,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     7
+    ],
+    "b": [
+     5,
+     10.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 10,
+    "n": 2
+   },
+   {
+    "a": [
+     5,
+     10.5
+    ],
+    "b": [
+     18,
+     7
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "tag": "22 × 14 m"
+ }
+}
