@@ -1,0 +1,182 @@
+{
+ "id": "TLC-0425",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Tata Martino: 4v2 y ataque",
+ "formato": "4v2 + 3v2",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "11 jug. + portero",
+ "espacio": "Cuadrado 12 × 12 m + zona 24 × 28 m",
+ "duracion": "18 min",
+ "series": "4 series de 3 min con 1 min de pausa; roles rotan cada serie (propuesta).",
+ "objetivo": "Presionar tras pérdida y atacar rápido tras robar, con superioridad. Cómo explicarlo: «robo, salgo al exterior y atacamos en 3v2». Errores típicos: quedarse mirando el rondo, salida lenta, 3v2 sin amplitud. Qué observar: reacción tras pérdida y velocidad al conectar con el exterior.",
+ "montaje": "Cuadrado de 12 × 12 m con 4 amarillos y 2 azules; 2 azules exteriores fuera del cuadrado. A 20 m, 1 azul delantero y 2 amarillos defienden una portería con portero.",
+ "juego": "Los amarillos mantienen el balón en el 4v2. Si los azules lo roban, conectan con un exterior; los 2 exteriores y el delantero atacan en 3v2 contra los 2 amarillos. Los otros amarillos presionan 5 s.",
+ "punto": "Gol azul = 2 puntos. Los amarillos puntúan 1 por 8 pases seguidos en el cuadrado.",
+ "consigna": "Robo, exterior y ataque.",
+ "variantes": {
+  "facil": "Defensores amarillos solo desde la línea de área (propuesta).",
+  "dificil": "3v3 con un amarillo del rondo que repliega y 8 s para finalizar (propuesta)."
+ },
+ "adaptacion": "12–13 años: cuadrado de 14 × 14 m y toque libre. 14–15: cuadrado de 12 × 12 m y 2 toques (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (inter_miami)",
+  "titulo_original": "TATA MARTINO, 4X2 + TRANSICIÓN",
+  "ref": "toplidercoach.com/tata-martino-4x2-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el 4v2, la conexión con exteriores tras robo y la transición 3v2 hacia portería con roles rotativos. Medidas, puntuación y reparto de colores son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   28
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 44,
+   "ymin": -3,
+   "ymax": 31
+  },
+  "tag": "cuadrado 12 × 12 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     3,
+     8,
+     15,
+     20
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 14,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 19,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7,
+     12
+    ],
+    "b": [
+     9,
+     3
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     3
+    ],
+    "b": [
+     26,
+     14
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     9,
+     25
+    ],
+    "b": [
+     27,
+     20
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

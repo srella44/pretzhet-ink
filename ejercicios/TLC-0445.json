@@ -1,0 +1,196 @@
+{
+ "id": "TLC-0445",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Xavi: línea de fuera de juego",
+ "formato": "5v5",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug. + portero",
+ "espacio": "44 × 30 m",
+ "duracion": "20 min",
+ "series": "4 series de 4 min con 1 min de pausa; cada 2 series se intercambian los roles (propuesta).",
+ "objetivo": "Atacar con posesión paciente contra un bloque bajo y, al robar, salir en contraataque respetando la zona de fuera de juego. Cómo explicarlo: «ellos esperan, yo muevo; cuando roban, corro». Errores típicos: pasar sin ritmo, adelantar la línea sin comunicar, contraataque lento. Qué observar: coordinación de la línea y el timing de ruptura.",
+ "montaje": "Campo de 44 × 30 m con portería a la derecha y línea de fuera de juego a 14 m de ella. 5 amarillos con posesión salen desde su campo; 5 azules en bloque bajo.",
+ "juego": "Los amarillos juegan hasta rematar. Los azules defienden en bloque bajo y, al robar, contraatacan hacia la miniportería de la izquierda. El fuera de juego solo vale en esa zona.",
+ "punto": "Gol amarillo = 1 punto. Contragolpe azul con gol = 2 puntos. Robo y 3 pases = 1 punto.",
+ "consigna": "Pacientes y contragolpe.",
+ "variantes": {
+  "facil": "Zona de fuera de juego más pequeña y 1 comodín amarillo (propuesta).",
+  "dificil": "6 s para finalizar el contragolpe y 2 toques (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4v4 y 36 × 26 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (fc_barcelona)",
+  "titulo_original": "XAVI HERNÁNDEZ, PARTIDO 5X5 Y LÍNEA FUERA DE JUEGO",
+  "ref": "toplidercoach.com/xavi-hernandez-partido-5x5-y-linea-fuera-de-juego/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el 5v5 con portería reglamentaria, un equipo con posesión, otro en bloque bajo y contraataque, y una zona delimitada de fuera de juego. La miniportería del contragolpe, las medidas y la puntuación son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   44,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 48,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "44 × 30 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     30,
+     0,
+     44,
+     30
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     30,
+     0
+    ],
+    [
+     30,
+     30
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 44,
+    "y": 15,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "goals": [
+   [
+    0,
+    15,
+    "L"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 25,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 21,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7,
+     15
+    ],
+    "b": [
+     14,
+     5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     5
+    ],
+    "b": [
+     21,
+     10
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     21,
+     10
+    ],
+    "b": [
+     30,
+     12
+    ],
+    "k": "cond",
+    "s0": 9,
+    "s1": 4,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

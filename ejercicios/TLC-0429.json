@@ -1,0 +1,217 @@
+{
+ "id": "TLC-0429",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Arteta: 7v7v7",
+ "formato": "7v4 + 3",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "21 jug.",
+ "espacio": "58 × 30 m (2 zonas + franja)",
+ "duracion": "24 min",
+ "series": "4 turnos de 4 min (3 min de juego + 1 de pausa); relevo de equipos en cada turno (propuesta).",
+ "objetivo": "Conservar en superioridad, cambiar de zona y reaccionar tras pérdida con presión organizada. Cómo explicarlo: «paso fuera de la franja y atacamos al otro lado». Errores típicos: pase de cambio flojo, presión desordenada, olvidar a los interiores. Qué observar: pase sobre la franja y organización del press.",
+ "montaje": "2 zonas de 24 × 30 m con una franja de 10 m en medio. 3 equipos de 7. En la zona 1: 7 amarillos (4 fuera + 3 dentro) contra 4 azules. Otros 3 azules esperan en la franja y los rojos descansan.",
+ "juego": "Tras 5 pases pueden cambiar de zona con un pase sobre la franja; los 3 azules de la franja y 1 azul más presionan en la nueva zona. Si roban, tiran a 2 miniporterías laterales.",
+ "punto": "5 pases + cambio de zona = 1 punto. Gol azul tras robo = 2. Cada turno rota de equipo en descanso.",
+ "consigna": "Cambio de zona, press fresco.",
+ "variantes": {
+  "facil": "4 pases y franja de 6 m (propuesta).",
+  "dificil": "Límite de 2 toques y 3 pases en lugar de 5 para activar el cambio (propuesta)."
+ },
+ "adaptacion": "12–13 años: 6v3 y 20 × 26 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (arsenal)",
+  "titulo_original": "ARTETA, 7X7X7 Y TRANSICIÓN",
+  "ref": "toplidercoach.com/arteta-7x7x7-y-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 3 equipos de 7, 2 zonas y franja, 4 exteriores + 3 interiores contra 4 defensores, 3 defensores en la franja y miniporterías laterales tras robo. Cómo descansa el tercer equipo, la puntuación y las medidas son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   58,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 61,
+   "ymin": -3,
+   "ymax": 34
+  },
+  "tag": "2 zonas de 24 × 30 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     24,
+     0,
+     34,
+     30
+    ]
+   }
+  ],
+  "goals": [
+   [
+    0,
+    10,
+    "L"
+   ],
+   [
+    0,
+    20,
+    "L"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 27,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 23,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 22,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     21,
+     27
+    ],
+    "b": [
+     15,
+     17
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     15,
+     17
+    ],
+    "b": [
+     21,
+     3
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     21,
+     3
+    ],
+    "b": [
+     46,
+     6
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 0,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    45,
+    16,
+    "ZONA 2",
+    "middle"
+   ],
+   [
+    29,
+    -1.4,
+    "FRANJA",
+    "middle"
+   ]
+  ]
+ }
+}

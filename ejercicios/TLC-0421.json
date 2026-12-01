@@ -1,0 +1,207 @@
+{
+ "id": "TLC-0421",
+ "bloque": "Finalización",
+ "titulo": "Kovac: sprint y duelo",
+ "formato": "2 carriles + 1v1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. + portero",
+ "espacio": "40 × 28 m",
+ "duracion": "15 min",
+ "series": "4 vueltas por jugador; salen parejas de 2 con 45 s de descanso (propuesta).",
+ "objetivo": "Trabajar velocidad de carrera, cambios de dirección y finalización o defensa bajo presión. Cómo explicarlo: «sprint corto, llego primero y remato». Errores típicos: tocar los conos, salir antes de la señal, defender entrando por detrás. Qué observar: técnica de carrera, primer control y el perfil del defensor.",
+ "montaje": "2 carriles paralelos a 8 m con 3 conos cada uno, a 6 m entre sí. Balón a 12 m de la portería. 3 parejas esperan en la salida. 1 portero.",
+ "juego": "A la señal, los dos corren su carril haciendo el recorrido. Después sprintan al balón: el primero en llegar remata, el otro defiende sin entrada por detrás. Tras el remate salen los siguientes.",
+ "punto": "Primero en llegar = 1 punto; gol = 1 punto. Gana quien más puntos sume tras 4 vueltas.",
+ "consigna": "Sprint y remata.",
+ "variantes": {
+  "facil": "Un solo cono por carril y balón a 8 m de la portería (propuesta).",
+  "dificil": "Recorrido con giros, cambio de carril y estímulo de salida (propuesta)."
+ },
+ "adaptacion": "12–13 años: 10 m de recorrido. 14–15: formato completo con descansos cortos (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (borussia_dortmund)",
+  "titulo_original": "NIKO KOVAC, VELOCIDAD, DUELOS Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/niko-kovac-velocidad-duelos-y-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da los dos jugadores, el recorrido con conos, el sprint al balón y el 1v1 con finalización. Los carriles, las distancias, la puntuación y las series son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   28
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 44,
+   "ymin": -3,
+   "ymax": 31
+  },
+  "tag": "40 × 28 m",
+  "porterias": [
+   {
+    "x": 40,
+    "y": 14,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    8,
+    10
+   ],
+   [
+    14,
+    10
+   ],
+   [
+    20,
+    10
+   ],
+   [
+    8,
+    18
+   ],
+   [
+    14,
+    18
+   ],
+   [
+    20,
+    18
+   ]
+  ],
+  "lines": [
+   [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     28
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 2,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": -1.5,
+    "y": 3,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "C",
+    "x": -1.5,
+    "y": 25,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     10
+    ],
+    "b": [
+     22,
+     10
+    ],
+    "k": "run",
+    "s0": 11,
+    "s1": 11,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     2,
+     18
+    ],
+    "b": [
+     22,
+     18
+    ],
+    "k": "run",
+    "s0": 11,
+    "s1": 11,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     22,
+     10
+    ],
+    "b": [
+     29,
+     14
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     18
+    ],
+    "b": [
+     29,
+     14
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     29,
+     14
+    ],
+    "b": [
+     40,
+     14
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "balls": [
+   [
+    29,
+    14
+   ]
+  ]
+ }
+}

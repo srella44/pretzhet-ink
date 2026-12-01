@@ -1,0 +1,208 @@
+{
+ "id": "TLC-0435",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Nagelsmann: partido estrecho",
+ "formato": "6v6",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug. + 2 porteros",
+ "espacio": "25 × 45 m",
+ "duracion": "20 min",
+ "series": "4 series de 4 min con 1 min de pausa (propuesta).",
+ "objetivo": "Jugar rápido en un carril central muy denso: decisión veloz, apoyos entre líneas y transiciones frecuentes. Cómo explicarlo: «poco espacio, mucho ritmo: piensa antes de recibir». Errores típicos: controlar de espaldas sin mirar, quedarse en línea, olvidar el fuera de juego. Qué observar: perfiles y velocidad de circulación.",
+ "montaje": "Rectángulo de 25 m de ancho × 45 m de largo con una portería en cada fondo. 6 amarillos y 6 azules en 2-3-1. Una línea de fuera de juego a 12 m de cada portería, marcada con picas.",
+ "juego": "Partido libre. Respetan el fuera de juego desde las picas. Se busca marcar tras progresar por el carril central con juego rápido. Si el balón sale, saca con el pie el equipo contrario.",
+ "punto": "Gol = 1 punto; gol tras 3 pases o menos = 2. Gana el equipo con más puntos al sumar las 4 series.",
+ "consigna": "Rápido y por dentro.",
+ "variantes": {
+  "facil": "Sin fuera de juego y comodines exteriores (propuesta).",
+  "dificil": "Máximo 2 toques y 8 s para finalizar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 5v5 y 20 × 38 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (germany_national_team)",
+  "titulo_original": "NAGELSMANN,PARTIDO ESTRECHO 6X6",
+  "ref": "toplidercoach.com/nagelsmann-partido-estrecho-6x6/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el rectángulo estrecho (20 × 40 o 25 × 45 m), 6v6 con fuera de juego marcado por picas y juego libre. Línea de fuera de juego a 12 m, formación, puntuación y series son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   45,
+   25
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 49,
+   "ymin": -3,
+   "ymax": 28
+  },
+  "tag": "45 × 25 m",
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     25
+    ],
+    "6 5"
+   ],
+   [
+    [
+     33,
+     0
+    ],
+    [
+     33,
+     25
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 12.5,
+    "lado": "L",
+    "ancho": 5,
+    "portero": true
+   },
+   {
+    "x": 45,
+    "y": 12.5,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 12.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 17,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15,
+     12.5
+    ],
+    "b": [
+     19,
+     4
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     19,
+     4
+    ],
+    "b": [
+     28,
+     12.5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     28,
+     12.5
+    ],
+    "b": [
+     45,
+     12.5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 5,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "id": "TLC-0443",
+ "bloque": "Técnica y duelos",
+ "titulo": "Iraola: 1v1 a doble meta",
+ "formato": "1v1 + 2 porteros",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "2 jug. + 2 porteros + 2 ayudantes",
+ "espacio": "24 × 16 m",
+ "duracion": "15 min",
+ "series": "Series de 30 s de duelo con 30 s de descanso activo; 6 series por pareja (propuesta).",
+ "objetivo": "Duelos 1v1 rápidos con regate, finalización, anticipación y contención, con reposición inmediata de balones. Cómo explicarlo: «ataco, decido y, si pierdo, defiendo ya». Errores típicos: tirar sin ángulo, defensor que se tira al suelo, no presionar tras pérdida. Qué observar: cambios de ritmo y la reacción de los porteros.",
+ "montaje": "Zona de 24 × 16 m con portería de 4 m y portero en cada fondo. 1 atacante y 1 defensor dentro. 2 ayudantes con balones reponen otro en cuanto sale uno.",
+ "juego": "El atacante marca en cualquiera de las 2 porterías; el defensor roba y también puede marcar en la meta contraria. Tras cada tiro o balón fuera, el ayudante pone otro balón en juego. Series de 30 s.",
+ "punto": "Gol = 1 punto. Gol en la primera acción tras recuperar = 2. Gana quien más puntos tenga tras 6 series.",
+ "consigna": "Decide rápido y repón.",
+ "variantes": {
+  "facil": "Defensor en pasivo los primeros 10 s (propuesta).",
+  "dificil": "Atacante máximo 2 toques en la primera acción (propuesta)."
+ },
+ "adaptacion": "12–13 años: 20 × 14 m y series de 20 s. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bournemouth)",
+  "titulo_original": "IRAOLA,FÍSICO TÉCNICO Y DUELOS 1X1",
+  "ref": "toplidercoach.com/iraola-fisico-tecnico-y-duelos-1x1/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el 1v1 en zona reducida con dos porterías enfrentadas, ayudantes que reponen balones, series de 20–30 s y trabajo para porteros. Las medidas finales, la puntuación y las series son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   24,
+   16
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 28,
+   "ymin": -4.5,
+   "ymax": 20.5
+  },
+  "tag": "24 × 16 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 8,
+    "lado": "L",
+    "ancho": 4,
+    "portero": true
+   },
+   {
+    "x": 24,
+    "y": 8,
+    "lado": "R",
+    "ancho": 4,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": -2.5,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 18,
+    "y": 18.5,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     8
+    ],
+    "b": [
+     24,
+     8
+    ],
+    "k": "cond",
+    "s0": 9,
+    "s1": 0,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     -2.5
+    ],
+    "b": [
+     8,
+     4
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

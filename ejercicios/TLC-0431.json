@@ -1,0 +1,186 @@
+{
+ "id": "TLC-0431",
+ "bloque": "Técnica y duelos",
+ "titulo": "Inzaghi: combinar y 1v1",
+ "formato": "4 + circuito + 1v1",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug. + 2 porteros",
+ "espacio": "Medio campo 40 × 28 m",
+ "duracion": "18 min",
+ "series": "5 repeticiones por jugador; cambian de equipo cada 5 acciones, 30 s de descanso (propuesta).",
+ "objetivo": "Crear ventaja con una secuencia de pases mientras el rival, tras un circuito físico, llega a defender un 1v1. Cómo explicarlo: «combino y encaro, y tú llegas tarde». Errores típicos: paredes sin ritmo, encarar sin velocidad, defensor que llega sin perfilarse. Qué observar: calidad del último pase y cambio de ritmo.",
+ "montaje": "Dos equipos de 6. 4 amarillos juegan una secuencia de pases en un cuadro de 12 × 12 m. 1 azul hace un circuito (2 conos + 3 saltos de valla baja) a 14 m. Miniportería de 3 m con portero.",
+ "juego": "Los amarillos pasan 3 veces y uno encara hacia la miniportería. Cuando el azul acaba el circuito, entra a defender el 1v1. Tras cada acción se cambian los roles y se rota de pareja.",
+ "punto": "Gol = 1 punto. Si el azul para el disparo o roba = 1 punto azul. Primer equipo a 6 puntos gana.",
+ "consigna": "Combino, encaro y remato.",
+ "variantes": {
+  "facil": "Circuito más corto y 2 pases antes de encarar (propuesta).",
+  "dificil": "Límite de 6 s para disparar tras el último pase (propuesta)."
+ },
+ "adaptacion": "12–13 años: circuito de 8 m. 14–15: formato completo con sprint final (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (inter_milan)",
+  "titulo_original": "INZAGHI, ACCIÓN COMBINATIVA Y DUELO 1 X 1",
+  "ref": "toplidercoach.com/inzaghi-accion-combinativa-y-duelo-1-x-1/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da la secuencia de pases de un equipo, el circuito de agilidad del otro y el 1v1 hacia portería pequeña con rotación de roles. Las medidas, el circuito concreto y la puntuación son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   28
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 44,
+   "ymin": -3,
+   "ymax": 31
+  },
+  "tag": "40 × 28 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     2,
+     6,
+     14,
+     18
+    ]
+   }
+  ],
+  "cones": [
+   [
+    6,
+    24
+   ],
+   [
+    12,
+    24
+   ]
+  ],
+  "goals": [
+   [
+    40,
+    14,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 2,
+    "y": 24,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     8
+    ],
+    "b": [
+     12,
+     8
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     8
+    ],
+    "b": [
+     12,
+     16
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     12,
+     16
+    ],
+    "b": [
+     20,
+     14
+    ],
+    "k": "cond",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     2,
+     24
+    ],
+    "b": [
+     26,
+     24
+    ],
+    "k": "run",
+    "s0": 11,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     26,
+     24
+    ],
+    "b": [
+     32,
+     15
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 11,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

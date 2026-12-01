@@ -1,0 +1,188 @@
+{
+ "id": "TLC-0395",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Tuchel: liberar el carril",
+ "formato": "5v3 + 2",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug.",
+ "espacio": "36 × 28 m + 2 pasillos",
+ "duracion": "18 min",
+ "series": "3 series de 5 min con 1 min de pausa; rotan los carrileros y el central que se abre cada serie (propuesta).",
+ "objetivo": "Atraer a los rivales al carril interior con la posesión y, si cierran por dentro, liberar el lado exterior. Cómo explicarlo: «si me cierran por dentro, abro por fuera; si no, entro». Errores típicos: perder la claridad de roles tras el cambio, jugar siempre por fuera, recibir de frente a la presión. Qué observar: lectura de cuándo entrar o liberar y la velocidad del carrilero.",
+ "montaje": "Campo de 36 × 28 m con 2 pasillos de 4 m y 2 miniporterías de 2 m a la derecha. 5 amarillos y 3 azules dentro; 2 carrileros amarillos esperan en los pasillos.",
+ "juego": "Un central amarillo se abre a lateral y un carrilero entra como mediapunta: 5v3. Atraen a los azules al centro con pases interiores. Si cierran por dentro, liberan al carrilero libre; si no, progresan por dentro.",
+ "punto": "Gol en miniportería = 1 punto. Tras gol, pase rápido al lado débil y 2.º remate = 1 punto más. Si roban los azules, reinicio.",
+ "consigna": "Atraer dentro, liberar fuera.",
+ "variantes": {
+  "facil": "Con 5v2 dentro y sin límite de contactos (propuesta).",
+  "dificil": "Máximo 2 contactos en el carril interior y gol solo tras un pase interior previo (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4 jugadores + 2 carrileros, campo de 30 × 24 m. 14–15: formato completo y repliegue de carrileros tras pérdida (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (chelsea)",
+  "titulo_original": "TUCHEL POSESIÓN LIBERAR CARRIL EXTERIOR",
+  "ref": "toplidercoach.com/ejercicio-tuchel/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web describe el 1-3-4-2-1 con 5xX en un espacio delimitado, porterías pequeñas y pase rápido al lado débil tras gol; el montaje de 5v3 con 2 carrileros, las medidas y la puntuación son una adaptación propia. Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   28
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 39,
+   "ymin": -3,
+   "ymax": 31
+  },
+  "tag": "36 × 28 m · pasillos de 4 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     36,
+     4
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     24,
+     36,
+     28
+    ]
+   }
+  ],
+  "goals": [
+   [
+    36,
+    10.5,
+    "R"
+   ],
+   [
+    36,
+    17.5,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 20,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 10.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 17.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 2,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 26,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10,
+     20
+    ],
+    "b": [
+     21,
+     17.5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     21,
+     17.5
+    ],
+    "b": [
+     21,
+     10.5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     21,
+     10.5
+    ],
+    "b": [
+     26,
+     2
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

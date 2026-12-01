@@ -1,0 +1,210 @@
+{
+ "id": "TLC-0415",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Guardiola: segunda jugada",
+ "formato": "8v8 · 5v4",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "16 jug. + portero",
+ "espacio": "Medio campo (50 × 34 m)",
+ "duracion": "20 min",
+ "series": "4 series de 4 min con 1 min de pausa; cada serie, saca el otro equipo (propuesta).",
+ "objetivo": "Defender la segunda jugada tras un balón largo y reorganizarse al robar. Cómo explicarlo: «ganamos el primer duelo, ocupamos el rechace y salimos rápido». Errores típicos: líneas partidas, no cerrar el pase interior, tardar en salir al robar. Qué observar: compacidad, el salto de presión y el primer pase vertical.",
+ "montaje": "Medio campo de 50 × 34 m. Azules: portero, línea de 4, 1 medio y 3 delanteros. Amarillos: 4 en la zona del rechace y línea de 4 atrás, con 2 miniporterías a la derecha.",
+ "juego": "El portero azul saca largo a la zona del rechace: 5v4 a favor de los azules. Si recuperan, salen con sus 3 delanteros contra la línea de 4 amarilla. Si no, repliegan y defienden las 2 miniporterías.",
+ "punto": "Robo y gol en 10 s = 2 puntos. Los amarillos puntúan 1 por cada gol en miniportería.",
+ "consigna": "Rechace y salimos.",
+ "variantes": {
+  "facil": "Saque más corto y zona del rechace más grande (propuesta).",
+  "dificil": "Límite de 8 s tras el robo y saque con balón aéreo real (propuesta)."
+ },
+ "adaptacion": "12–13 años: 6v6 con 3 atrás y 25 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester_city)",
+  "titulo_original": "GUARDIOLA, 8 vs 8 + TRANSICIONES",
+  "ref": "toplidercoach.com/guardiola-8-vs-8-transiciones/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el saque de portería, el 5c4 defensivo en la zona del rechace, la transición con 3 delanteros ante la línea de 4 y la defensa de 2 porterías pequeñas. Qué equipo ataca qué meta, la puntuación y las medidas son interpretación propia. Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   34
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 53,
+   "ymin": -2,
+   "ymax": 36
+  },
+  "tag": "50 × 36 m",
+  "zones": [
+   {
+    "t": "circle",
+    "x": 22,
+    "y": 17,
+    "r": 6.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 17,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "goals": [
+   [
+    50,
+    11,
+    "R"
+   ],
+   [
+    50,
+    23,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "D",
+    "x": 6,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 29,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 25,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 22,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 42,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 42,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 42,
+    "y": 21,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 42,
+    "y": 29,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     17
+    ],
+    "b": [
+     22,
+     17
+    ],
+    "k": "pass",
+    "s0": 12,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     13,
+     17
+    ],
+    "b": [
+     30,
+     6
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ],
+  "balls": [
+   [
+    3.5,
+    17
+   ]
+  ]
+ }
+}

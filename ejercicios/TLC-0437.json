@@ -1,0 +1,139 @@
+{
+ "id": "TLC-0437",
+ "bloque": "Finalización",
+ "titulo": "Guardiola: tiro y 1v1",
+ "formato": "tiro + 1v1",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "6 jug. + 2 porteros",
+ "espacio": "50 × 24 m",
+ "duracion": "14 min",
+ "series": "3 vueltas por jugador en tríos; 30 s de descanso entre vueltas (propuesta).",
+ "objetivo": "Finalizar sin oposición y, de inmediato, cambiar de rol para defender un 1v1. Cómo explicarlo: «chuto y, sin parar, a defender». Errores típicos: mirar el tiro, volver andando, defender de frente sin temporizar. Qué observar: velocidad al girar y orientación del defensor.",
+ "montaje": "2 porterías con portero enfrentadas a 50 m. A, con balón, a 17 m de la derecha; B, con balón, a 12 m de la izquierda, en su banda. 2 parejas esperan.",
+ "juego": "A chuta sin oposición. Sin parar, gira y corre a defender el 1v1 que B juega contra la portería izquierda. B ataca al ver el tiro. Tras el duelo, A pasa a atacar y B a la fila.",
+ "punto": "Gol de A = 1 punto. Gol de B = 1 punto. Si A para a B o roba = 1 punto. Primer jugador a 4 puntos gana.",
+ "consigna": "Chuto y defiendo.",
+ "variantes": {
+  "facil": "B sale con ventaja de 3 m y A tiene 8 s para volver (propuesta).",
+  "dificil": "A chuta de volea tras pase y debe defender a B con un solo toque de contención (propuesta)."
+ },
+ "adaptacion": "12–13 años: tiro a 14 m y 1v1 a 10 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester_city)",
+  "titulo_original": "GUARDIOLA, 1X1 Y TRANSICIÓN",
+  "ref": "toplidercoach.com/guardiola-1x1-y-transicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da dos porterías enfrentadas, finalización sin oposición desde 17 m y 1v1 inmediato con rotación de roles. La distancia entre porterías, la puntuación y las series son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   24
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 54,
+   "ymin": -3,
+   "ymax": 27
+  },
+  "tag": "50 × 24 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 12,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 50,
+    "y": 12,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 33,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 16,
+    "y": 19,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 24,
+    "y": -1.5,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "C",
+    "x": 24,
+    "y": 25.5,
+    "f": -90,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     33,
+     12
+    ],
+    "b": [
+     50,
+     12
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 0,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     33,
+     12
+    ],
+    "b": [
+     16,
+     12
+    ],
+    "k": "run",
+    "s0": 11,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     16,
+     19
+    ],
+    "b": [
+     2,
+     13
+    ],
+    "k": "cond",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

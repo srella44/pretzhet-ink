@@ -1,0 +1,145 @@
+{
+ "id": "TLC-0453",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Sarri: 2v2, 3v4 y salida",
+ "formato": "2v2 · 3v4 · 4+1v3",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "7 jug. + 3 porteros",
+ "espacio": "Campo 50 × 34 m",
+ "duracion": "20 min",
+ "series": "3 rondas de 5 min con las 3 acciones en bucle; se cambian los roles cada ronda (propuesta).",
+ "objetivo": "Competir en 3 situaciones continuas: 2v2 de defensas, ataque en inferioridad 3v4 y salida con portero contra presión. Cómo explicarlo: «cada acción es distinta: léela rápido». Errores típicos: defender 2v2 a la vez, no fijar en el 3v4, salida lenta. Qué observar: agresividad y coordinación de línea.",
+ "montaje": "Campo de 50 × 34 m con 3 porterías con portero (2 en los fondos, 1 arriba en el centro). 4 defensas azules y 1 portero; 3 delanteros amarillos.",
+ "juego": "Acción 1: 2v2 entre defensas. Acción 2: 3 delanteros atacan a los 4 defensas (3v4). Acción 3: portero y defensas salen jugando contra la presión de los delanteros. Se encadenan sin pausa.",
+ "punto": "Gol amarillo = 1 punto. Robo y pase largo = 1 punto azul. Salida superada = 2 azules.",
+ "consigna": "Cada acción, otra decisión.",
+ "variantes": {
+  "facil": "4 delanteros contra 4 defensas en la acción 2 (propuesta).",
+  "dificil": "2 delanteros contra 4 defensas y 8 s para salir (propuesta)."
+ },
+ "adaptacion": "12–13 años: 3 defensas y 2 delanteros, 40 × 28 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (lazio)",
+  "titulo_original": "SARRI DUELOS Y TRANSICIONES",
+  "ref": "toplidercoach.com/sarri-duelos-y-transiciones/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web describe 3 acciones encadenadas (2v2, 3v4, salida 4+1 contra presión) con 3 porterías. La ubicación de la tercera portería, la rotación, la puntuación y las series son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   34
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 54,
+   "ymin": -3,
+   "ymax": 37
+  },
+  "tag": "50 × 34 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 17,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 50,
+    "y": 17,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 25,
+    "y": 0,
+    "lado": "T",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "D",
+    "x": 8,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 29,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 17,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 25,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1,
+     17
+    ],
+    "b": [
+     8,
+     13
+    ],
+    "k": "pass",
+    "s0": 4,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     8,
+     13
+    ],
+    "b": [
+     8,
+     21
+    ],
+    "k": "pass",
+    "s0": 11,
+    "s1": 11,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

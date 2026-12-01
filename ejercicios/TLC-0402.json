@@ -1,0 +1,149 @@
+{
+ "id": "TLC-0402",
+ "bloque": "Rondos",
+ "titulo": "Nagelsmann: 4v2 viajero",
+ "formato": "4v2 + cambio",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "8 jug.",
+ "espacio": "2 sectores de 12 × 12 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 1 min de pausa; roles rotan por la propia dinámica (propuesta).",
+ "objetivo": "Mantener la superioridad 4v2 a dos toques y saber cuándo cambiar de sector. Cómo explicarlo: «paso al otro lado y me voy con el balón». Errores típicos: pasar sin perfil, quedarse parado tras pasar, cambiar sin mirar. Qué observar: movilidad por parejas, perfil corporal y rapidez del cambio.",
+ "montaje": "2 sectores de 12 × 12 m, a 3 m. Sector 1: 4v2 (2 parejas amarillas contra 2 azules). Sector 2: espera una pareja roja.",
+ "juego": "Rondo 4v2 a 2 toques. Si el balón llega a la pareja roja, la pareja que pasó y los 2 azules cambian de sector. Allí se forma otro 4v2 con los rojos. Si los azules roban, pasan a la pareja que espera.",
+ "punto": "1 punto por cada cambio de sector con pase limpio; el equipo con más puntos tras 4 series gana. Pérdida = -1.",
+ "consigna": "Paso y me muevo.",
+ "variantes": {
+  "facil": "Toque libre en la primera recepción tras el cambio (propuesta).",
+  "dificil": "1 toque y mínimo 5 pases antes de poder cambiar de sector (propuesta)."
+ },
+ "adaptacion": "12–13 años: 3 toques y sectores de 14 × 14 m. 14–15: dos toques y pase obligatorio a la pareja (no vale balón directo) (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern_munich)",
+  "titulo_original": "NAGELSMANN,RONDO 4X2",
+  "ref": "toplidercoach.com/rondo-nagelsmann-4x2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el 4v2 que se desplaza de sector, pareja que espera y cambio de roles tras pase o pérdida. Las medidas (12 × 12 en lugar de 20 × 20 en dos mitades), el reparto de roles tras robo y la puntuación son interpretación propia. Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   27,
+   12
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 30,
+   "ymin": -3,
+   "ymax": 15
+  },
+  "nofield": true,
+  "tag": "2 sectores de 12 × 12 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     12,
+     12
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     15,
+     0,
+     27,
+     12
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 1.5,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 10.5,
+    "y": 6,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 10.5,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 4.7,
+    "y": 4.9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7.3,
+    "y": 7.3,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 21,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 21,
+    "y": 8.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10.5,
+     6
+    ],
+    "b": [
+     21,
+     3.5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     7.3,
+     7.3
+    ],
+    "b": [
+     17,
+     10.5
+    ],
+    "k": "run",
+    "s0": 11,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

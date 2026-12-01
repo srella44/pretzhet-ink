@@ -1,0 +1,210 @@
+{
+ "id": "TLC-0427",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Batista: 4v4 y duelo",
+ "formato": "4v4 + 2 apoyos",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug. + portero",
+ "espacio": "40 × 30 m",
+ "duracion": "20 min",
+ "series": "4 series de 4 min con 1 min de pausa; apoyos y defensores cambian cada serie (propuesta).",
+ "objetivo": "Competir en transición y resolver un 1v1 antes de finalizar. Cómo explicarlo: «recupero, voy a la zona de disparo y gano mi duelo». Errores típicos: tirar sin entrar en zona, apoyos que salen de su zona, transición lenta. Qué observar: intensidad del 1v1 y toma de decisión.",
+ "montaje": "Campo de 40 × 30 m con portería a la derecha. 4 amarillos atacan con 2 apoyos en pasillos laterales (no salen de ellos); 4 azules defienden. A la izquierda, 2 zonas de disparo y 1 miniportería.",
+ "juego": "Juego 4v4. Si los azules recuperan, transicionan hacia la izquierda: para disparar a la miniportería deben entrar en una zona de disparo y ganar un 1v1 al defensor que lo cierra.",
+ "punto": "Gol amarillo = 1 punto. Gol azul tras 1v1 en zona = 2 puntos. Gana quien más sume en las 4 series.",
+ "consigna": "Recupera, zona, duelo.",
+ "variantes": {
+  "facil": "Zonas de disparo más grandes y tiempo libre (propuesta).",
+  "dificil": "Máximo 8 s tras robo y 2 toques para los apoyos (propuesta)."
+ },
+ "adaptacion": "12–13 años: 3v3 + 2 apoyos y campo de 32 × 24 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (venezuela_national_team)",
+  "titulo_original": "FERNANDO BATISTA, 4X4 TRANSICIÓN Y DUELO",
+  "ref": "toplidercoach.com/fernando-batista-4x4-transicion-y-duelo/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el 4v4 con portería, 2 apoyos en zonas laterales y finalización solo tras acceder a una zona de disparo con 1v1. La miniportería rival, la puntuación y las medidas son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 44,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "40 × 30 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     14,
+     0,
+     32,
+     4
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     14,
+     26,
+     32,
+     30
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     2,
+     9,
+     12
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     18,
+     9,
+     28
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 15,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "goals": [
+   [
+    0,
+    15,
+    "L"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 10,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 25,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10,
+     15
+    ],
+    "b": [
+     28,
+     2
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     28,
+     2
+    ],
+    "b": [
+     22,
+     15
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     15
+    ],
+    "b": [
+     40,
+     15
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 10,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,233 @@
+{
+ "id": "TLC-0412",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Maresca: cuadrados",
+ "formato": "4v4+1 + 2v1",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "15 jug. + portero",
+ "espacio": "Cuadrado 20 × 20 m + 2 laterales",
+ "duracion": "20 min",
+ "series": "4 series de 4 min con 1 min de pausa; los equipos del 4v4 cambian cada serie (propuesta).",
+ "objetivo": "Reconocer el momento de acelerar: cambiar de orientación, atacar en 2v1 y rematar sin dejar que la defensa se organice. Cómo explicarlo: «circulo con calma y, al cambiar, ataco rápido». Errores típicos: cambiar de lado demasiado pronto, 2v1 sin ritmo, centro sin remate. Qué observar: el pase de cambio y el ataque al primer palo.",
+ "montaje": "Cuadrado de 20 × 20 m con 4v4 + 1 comodín amarillo. A los lados, 2 cuadrados de 12 × 14 m: 2 rojos atacan y 1 azul defiende en cada uno. Portería con portero arriba, entre ambos.",
+ "juego": "Los amarillos hacen 6 pases y cambian de lado a un rojo. Los 2 rojos atacan en 2v1, centran y rematan. Tras el remate, se reinicia en el cuadrado central con otro balón.",
+ "punto": "Gol = 2 puntos; gol de primer toque = 3. 6 pases sin pérdida = 1 punto extra. Gana el equipo con más puntos.",
+ "consigna": "Cambio y ataco.",
+ "variantes": {
+  "facil": "2v1 con el defensor a 5 m de los rojos (propuesta).",
+  "dificil": "Un azul del centro repliega y el 2v1 pasa a 2v2; centro raso o al segundo palo (propuesta)."
+ },
+ "adaptacion": "12–13 años: cuadrado de 16 × 16 m y 4 pases. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (chelsea)",
+  "titulo_original": "MARESCA CUADRADOS DE TRANSICIONES",
+  "ref": "toplidercoach.com/maresca-cuadrados-de-transiciones/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el cuadrado central 20 × 20 con 4v4 + comodín, cuadrados exteriores con 2v1 rápido, centro y remate. La composición de los exteriores (2 rojos + 1 azul), la portería, la puntuación y las series son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   44,
+   36
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 47,
+   "ymin": -3,
+   "ymax": 39
+  },
+  "nofield": true,
+  "tag": "cuadrado 20 × 20 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     12,
+     16,
+     32,
+     36
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     2,
+     12,
+     16
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     32,
+     2,
+     44,
+     16
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 22,
+    "y": 0,
+    "lado": "T",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 18,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 34,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 34,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 19.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 31,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 31,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 4,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 4,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 8.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 40,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 40,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 34,
+    "y": 8.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     18
+    ],
+    "b": [
+     4,
+     12
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     4,
+     5
+    ],
+    "b": [
+     17,
+     3
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     4,
+     12
+    ],
+    "b": [
+     17,
+     3
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 12,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    22,
+    38.2,
+    "4v4 + COMODÍN",
+    "middle"
+   ]
+  ]
+ }
+}

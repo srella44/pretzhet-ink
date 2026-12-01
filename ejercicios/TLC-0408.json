@@ -1,0 +1,218 @@
+{
+ "id": "TLC-0408",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Kompany: partido embudo",
+ "formato": "8v7",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "15 jug. + portero",
+ "espacio": "40 × 30 m",
+ "duracion": "20 min",
+ "series": "4 series de 4 min con 1 min de pausa; cambian roles cada serie (propuesta).",
+ "objetivo": "Posesión con intención y ataque vertical por un embudo; el bloque defensivo mantiene el rombo y la línea de 3. Cómo explicarlo: «paso a paso, y cuando se abre el pase, aceleramos». Errores típicos: pasar por pasar, romper el rombo, entrar al embudo sin ventaja. Qué observar: el pase que activa el ataque y las basculaciones.",
+ "montaje": "Campo de 40 × 30 m con portería a la derecha y un embudo diagonal (líneas) delante. 8 amarillos con balón; 7 azules en 3 atrás + rombo de 4 por delante.",
+ "juego": "Los amarillos hacen 6 pases (propuesta) sin que los corte el rombo. Entonces pueden atacar, pero solo entrando por el embudo. Los azules basculan para cerrar el carril central. Si roban, reinicio.",
+ "punto": "Gol entrando por el embudo = 2 puntos; gol sin pasar por él no vale. Robo azul y 3 pases = 1 punto.",
+ "consigna": "Pasa, espera y acelera.",
+ "variantes": {
+  "facil": "Con 4 pases y embudo más ancho (propuesta).",
+  "dificil": "El entrenador decide el ataque con una señal o con 10 pases (propuesta)."
+ },
+ "adaptacion": "12–13 años: 7v6, 4 pases y embudo ancho. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern_munich)",
+  "titulo_original": "KOMPANY PARTIDO IRREGULAR",
+  "ref": "toplidercoach.com/kompany-partido-irregular/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el 8v7 en cuadrado al borde del área, 3 centrales + rombo, ataque tras pases y entrada por embudo. El número de pases, la puntuación y las medidas son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 44,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "tag": "40 × 30 m",
+  "zones": [
+   {
+    "t": "poly",
+    "pts": [
+     [
+      26,
+      4
+     ],
+     [
+      36,
+      11
+     ],
+     [
+      36,
+      19
+     ],
+     [
+      26,
+      26
+     ]
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 15,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 24,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 21,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 15,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7,
+     24
+    ],
+    "b": [
+     17,
+     27
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     17,
+     27
+    ],
+    "b": [
+     25,
+     25
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     25,
+     25
+    ],
+    "b": [
+     36,
+     16
+    ],
+    "k": "cond",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

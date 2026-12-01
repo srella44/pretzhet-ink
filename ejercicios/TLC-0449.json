@@ -1,0 +1,181 @@
+{
+ "id": "TLC-0449",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Bielsa: pase y duelo posicional",
+ "formato": "3 + 1v1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug. + portero",
+ "espacio": "35 × 30 m",
+ "duracion": "18 min",
+ "series": "3 vueltas con los 4 defensores; 1 min de pausa cada vuelta (propuesta).",
+ "objetivo": "Combinar con una secuencia corta de pases para acabar en un 1v1 contra cada defensor de la línea (centrales y laterales). Cómo explicarlo: «paso, apoyo y encaro; el defensor temporiza». Errores típicos: encarar sin velocidad, defender de frente, apoyos demasiado cerca. Qué observar: calidad del pase previo y perfil del defensor.",
+ "montaje": "Campo de 35 × 30 m con portería a la derecha. Línea de 4 azules (2 centrales, 2 laterales) a 12 m del área. 3 amarillos combinan: balón, apoyo y comodín.",
+ "juego": "Los 3 amarillos hacen una secuencia de 3 pases y uno encara al defensor que indica el entrenador. El espacio se adapta: central al centro, lateral junto a la banda.",
+ "punto": "Gol = 1 punto. Defensor que para el avance o roba = 1 punto. Un duelo con cada defensor.",
+ "consigna": "Combino y encaro.",
+ "variantes": {
+  "facil": "Defensor activa solo a media velocidad (propuesta).",
+  "dificil": "2 atacantes contra 1 defensor y 1 portero con 6 s límite (propuesta)."
+ },
+ "adaptacion": "12–13 años: campo de 30 × 26 m y solo 2 defensores. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (uruguay_national_team)",
+  "titulo_original": "BIELSA DUELOS POSICIONALES",
+  "ref": "toplidercoach.com/bielsa-duelos-posicionales/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da una secuencia corta de pases que acaba en 1v1 contra cada defensor de la línea, con espacio adaptado según su posición. Las medidas, la combinación exacta y la puntuación son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   35,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 39,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "35 × 30 m",
+  "porterias": [
+   {
+    "x": 35,
+    "y": 15,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     23,
+     0
+    ],
+    [
+     23,
+     30
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 20,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 25,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 1.5,
+    "y": 6,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "C",
+    "x": 1.5,
+    "y": 14,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "C",
+    "x": 1.5,
+    "y": 26,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     20
+    ],
+    "b": [
+     12,
+     10
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     10
+    ],
+    "b": [
+     16,
+     22
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     16,
+     22
+    ],
+    "b": [
+     21,
+     19
+    ],
+    "k": "cond",
+    "s0": 9,
+    "s1": 4,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

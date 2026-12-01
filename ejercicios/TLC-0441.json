@@ -1,0 +1,127 @@
+{
+ "id": "TLC-0441",
+ "bloque": "Técnica y duelos",
+ "titulo": "Nuno: duelos y balón aéreo",
+ "formato": "2v1 → 3v3",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "7 jug. + 2 porteros",
+ "espacio": "25 × 20 m",
+ "duracion": "16 min",
+ "series": "4 secuencias por grupo (2v1, 2v2, 3v2, 3v3) y 1 min de pausa; rotan atacantes y defensores (propuesta).",
+ "objetivo": "Atacar y defender en inferioridad o igualdad con entradas progresivas y balones aéreos al inicio de cada jugada. Cómo explicarlo: «cuando entra el nuevo, el juego cambia: cierra o ataca». Errores típicos: no leer el balón aéreo, defensores que no se coordinan, atacantes sin amplitud. Qué observar: lectura del bote y la velocidad de reacción.",
+ "montaje": "Zona de 25 × 20 m con portería con portero a la derecha. 2 amarillos con balón contra 1 azul. 1 servidor fuera lanza balones aéreos. Un 2.º azul y un 3.º amarillo esperan para entrar.",
+ "juego": "2v1 al inicio. Tras el remate entra el 2.º azul: 2v2 con balón aéreo del servidor. Entra el 3.º amarillo: 3v2 que, tras terminar, añade un 3.º azul: 3v3. Cada secuencia empieza en 3 s.",
+ "punto": "Gol = 1 punto. Gol tras balón aéreo = 2. Si los defensores roban y cruzan la línea de medio campo = 1 punto.",
+ "consigna": "Entro y decido rápido.",
+ "variantes": {
+  "facil": "Servidor lanza el balón raso o con bote (propuesta).",
+  "dificil": "Balón aéreo largo y 2 toques máximo (propuesta)."
+ },
+ "adaptacion": "12–13 años: 20 × 16 m y servidor con la mano. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (nottingham_forest)",
+  "titulo_original": "NUNO, DUELOS Y JUEGO AÉREO",
+  "ref": "toplidercoach.com/nuno-duelos-y-juego-aereo/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da la progresión 2v1, 2v2, 3v2, 3v3 con entrada de jugadores y balón aéreo desde el exterior. La zona exacta, la puntuación, el servidor y las series son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   25,
+   20
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 29,
+   "ymin": -5,
+   "ymax": 23
+  },
+  "tag": "25 × 20 m",
+  "porterias": [
+   {
+    "x": 25,
+    "y": 10,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 17,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 18,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "C",
+    "x": 14,
+    "y": -2.5,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     7
+    ],
+    "b": [
+     14,
+     5
+    ],
+    "k": "cond",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     -2.5
+    ],
+    "b": [
+     8,
+     5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

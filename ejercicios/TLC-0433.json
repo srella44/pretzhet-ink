@@ -1,0 +1,192 @@
+{
+ "id": "TLC-0433",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Inzaghi: partido 6v4",
+ "formato": "6v4",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug. + 2 porteros",
+ "espacio": "40 × 30 m",
+ "duracion": "20 min",
+ "series": "4 series de 4 min con 1 min de pausa; rotan los 2 azules que esperan (propuesta).",
+ "objetivo": "Mantener la posesión y progresar con superioridad, presionar tras pérdida y contraatacar rápido tras robar. Cómo explicarlo: «6 contra 4, paciencia y luego rematamos». Errores típicos: precipitarse, no abrir el campo, no presionar tras pérdida. Qué observar: movilidad para crear líneas de pase y la reacción tras perder.",
+ "montaje": "Campo de 40 × 30 m con 2 miniporterías en cada fondo. 6 amarillos contra 4 azules; 2 azules esperan fuera. Los amarillos atacan a la derecha y los azules a la izquierda.",
+ "juego": "Los amarillos mantienen el balón y progresan hasta rematar. Si marcan, repiten. Si los azules roban, rematan y se invierten los roles desde su fondo.",
+ "punto": "Gol amarillo = 1 punto. Gol azul = 2 puntos. Recuperar en 5 s = 1 punto extra.",
+ "consigna": "Paciencia y remate.",
+ "variantes": {
+  "facil": "5v4 con 2 comodines exteriores (propuesta).",
+  "dificil": "Máximo 2 toques y portero real en una miniportería (propuesta)."
+ },
+ "adaptacion": "12–13 años: 5v3 y campo de 30 × 24 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (inter_milan)",
+  "titulo_original": "INZAGHI, PARTIDO 6X4",
+  "ref": "toplidercoach.com/inzaghi-partido-6x4/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da el 6v4 con porterías pequeñas asignadas, repetición tras gol y contragolpe del equipo defensor con roles invertidos. Los 2 azules extra, las medidas y la puntuación son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "40 × 30 m",
+  "goals": [
+   [
+    0,
+    10,
+    "L"
+   ],
+   [
+    0,
+    20,
+    "L"
+   ],
+   [
+    40,
+    10,
+    "R"
+   ],
+   [
+    40,
+    20,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 24,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 21,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 29,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 18,
+    "y": -1.5,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "C",
+    "x": 24,
+    "y": 31.5,
+    "f": -90,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     24
+    ],
+    "b": [
+     18,
+     15
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     15
+    ],
+    "b": [
+     25,
+     7
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     25,
+     7
+    ],
+    "b": [
+     40,
+     10
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

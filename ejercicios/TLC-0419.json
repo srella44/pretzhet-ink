@@ -1,0 +1,197 @@
+{
+ "id": "TLC-0419",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Rui Borges: 3 equipos",
+ "formato": "5v5 + relevo",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "15 jug. + 2 porteros",
+ "espacio": "44 × 28 m + franja",
+ "duracion": "24 min",
+ "series": "6 turnos de 4 min seguidos; cada equipo pasa por los 3 roles (propuesta).",
+ "objetivo": "Defender compacto, salir rápido tras robar y cambiar de rol sin pausa. Cómo explicarlo: «robo, pase al centro y nos intercambiamos». Errores típicos: pase de salida al azar, no replegar a tiempo tras perder, bloque largo. Qué observar: primer pase tras robo, intensidad y orden en el cambio de rol.",
+ "montaje": "Campo de 44 × 28 m con portería y portero en cada fondo y franja central de 8 m. 3 equipos de 5: amarillos atacan a la derecha, azules defienden y rojos esperan en la franja.",
+ "juego": "Los amarillos atacan. Si los azules roban, conectan con un rojo de la franja: los rojos defienden la portería izquierda, los azules atacan y los amarillos van a la franja.",
+ "punto": "Gol = 1 punto. Robo + conexión con la franja = 1 punto extra. Gana quien más sume tras los 6 turnos.",
+ "consigna": "Robo, franja y cambio.",
+ "variantes": {
+  "facil": "6 pases antes de poder conectar con la franja (propuesta).",
+  "dificil": "Máximo 2 toques en la franja y 10 s para finalizar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4v4 y medio campo más corto. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (sporting_cp)",
+  "titulo_original": "RUI BORGES,PARTIDO 3 ZONAS, 3 EQUIPOS",
+  "ref": "toplidercoach.com/rui-borgespartido-3-zonas-3-equipos/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 3 equipos de 5, franja de transición y rotación al robar. Las medidas, la portería de cada equipo y la puntuación son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   44,
+   28
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 48,
+   "ymin": -3,
+   "ymax": 31
+  },
+  "tag": "44 × 28 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     18,
+     0,
+     26,
+     28
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 14,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 44,
+    "y": 14,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 28,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 14,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 24,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 41,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 41,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 37,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 25,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     37,
+     14
+    ],
+    "b": [
+     22,
+     14
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     22,
+     9
+    ],
+    "b": [
+     10,
+     9
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

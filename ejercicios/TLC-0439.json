@@ -1,0 +1,184 @@
+{
+ "id": "TLC-0439",
+ "bloque": "Técnica y duelos",
+ "titulo": "Southgate: duelos 1v1",
+ "formato": "3 duelos 1v1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug.",
+ "espacio": "30 × 30 m",
+ "duracion": "14 min",
+ "series": "3 vueltas de 3 min por zona y 30 s de descanso al cambiar de zona (propuesta).",
+ "objetivo": "Defender un 1v1 (contener, temporizar, recuperar) y atacarlo con regate, cambio de ritmo y protección. Cómo explicarlo: «frena o supera: la zona decide cómo». Errores típicos: lanzarse a robar, regate sin cambio de ritmo, dar la espalda. Qué observar: perfil defensivo y ritmo del atacante.",
+ "montaje": "3 pasillos de 14 m de largo: estrecho (4 m), medio (8 m) y ancho (10 m). En cada uno, 1 atacante con balón a un extremo y 1 defensor al otro.",
+ "juego": "El atacante intenta cruzar la línea del fondo del pasillo conduciendo. El defensor contiene, temporiza o roba. Si el defensor roba, lleva el balón a la otra línea. Tras cada duelo, rotan de pasillo.",
+ "punto": "Pasar la línea con balón = 1 punto atacante. Robar y cruzar la línea contraria = 1 punto defensor.",
+ "consigna": "Frena o supera.",
+ "variantes": {
+  "facil": "Pasillo ancho para todos y salida con pase (propuesta).",
+  "dificil": "Salida en carrera y defensor con ayuda de un compañero a 5 m (propuesta)."
+ },
+ "adaptacion": "12–13 años: pasillos de 12 m. 14–15: añadir miniportería detrás de la línea de fondo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (england_national_team)",
+  "titulo_original": "SOUTHGATE, DUELOS 1X1",
+  "ref": "toplidercoach.com/southgate-duelos-1x1/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da duelos 1v1 en zonas de distinto tamaño, con regate, cambio de ritmo y defensa de contención, rotando roles. Los pasillos concretos, la puntuación y las series son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "nofield": true,
+  "tag": "30 × 30 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     1,
+     8,
+     5,
+     22
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     8,
+     8,
+     16,
+     22
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     19,
+     8,
+     29,
+     22
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 20,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 3,
+    "y": 10,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 20,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 10,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 20,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 10,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     20
+    ],
+    "b": [
+     3,
+     8
+    ],
+    "k": "cond",
+    "s0": 9,
+    "s1": 0,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     20
+    ],
+    "b": [
+     12,
+     8
+    ],
+    "k": "cond",
+    "s0": 9,
+    "s1": 0,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     24,
+     20
+    ],
+    "b": [
+     24,
+     8
+    ],
+    "k": "cond",
+    "s0": 9,
+    "s1": 0,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   }
+  ],
+  "labels": [
+   [
+    3,
+    6.5,
+    "4 M",
+    "middle"
+   ],
+   [
+    12,
+    6.5,
+    "8 M",
+    "middle"
+   ],
+   [
+    24,
+    6.5,
+    "10 M",
+    "middle"
+   ]
+  ]
+ }
+}
