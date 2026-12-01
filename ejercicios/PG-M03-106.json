@@ -1,0 +1,135 @@
+{
+ "id": "PG-M03-106",
+ "bloque": "Técnica y duelos",
+ "titulo": "Control con presión pasiva",
+ "formato": "Trío",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–16 jug.",
+ "espacio": "12 × 10 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; los roles rotan tras cada repetición (propuesta).",
+ "objetivo": "Recibir con seguridad mientras un defensor aplica una presión realista pero controlada: notar al rival, mantener la base firme y proteger el espacio con el brazo sin empujar. Errores típicos: controlar de frente al defensor, brazos levantados y mirar solo el balón.",
+ "montaje": "Zona de 12 × 10 m con un objetivo en cada extremo (T1 y T2). Receptor R en el centro y defensor pasivo D un paso detrás.",
+ "juego": "T1 pasa a R. R se acerca al balón, controla de lado y conecta con T2 mientras D presiona de forma pasiva. Rotan: R a T2, T2 a D y D a T1.",
+ "punto": "1 punto por control seguro sin que D toque el balón y 1 por pase correcto a T2 (propuesta).",
+ "consigna": "Siente al rival, base firme y pasa.",
+ "variantes": {
+  "facil": "Defensor a 2 m de distancia y zona de 14 × 10 m.",
+  "dificil": "El defensor puede robar si el control sale malo, 2 toques máximo y roles inversos tras cada pérdida."
+ },
+ "adaptacion": "8–9 años: defensor a 2 m y sin robo. 12–13 años: defensor que roba y 2 toques.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Control Under Passive Pressure",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 106"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da una zona de 12 × 10 m con un objetivo en cada extremo, un receptor y un defensor que parte un paso por detrás; el receptor controla y conecta con el objetivo opuesto; variantes con intercepción tras mal control, límite de toques e intercambio de roles. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   12,
+   10
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 14.5,
+   "ymin": -2.5,
+   "ymax": 12.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    12,
+    10
+   ],
+   [
+    0,
+    10
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.2,
+    "y": 2.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5.5,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 8.2,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 10.8,
+    "y": 8,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.9,
+     2.8
+    ],
+    "b": [
+     4.8,
+     4.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     8,
+     3.7
+    ],
+    "b": [
+     7,
+     4.4
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     6.2,
+     5.5
+    ],
+    "b": [
+     10.1,
+     7.6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "tag": "12 × 10 m"
+ }
+}

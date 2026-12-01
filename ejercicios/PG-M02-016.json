@@ -1,0 +1,146 @@
+{
+ "id": "PG-M02-016",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pase diagonal y desmarque",
+ "formato": "Trío",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–18 jug. (tríos)",
+ "espacio": "24 × 14 m",
+ "duracion": "15 min",
+ "series": "3 series de 4 min; descanso de 1 min y cambio de pasillos (propuesta).",
+ "objetivo": "Entrenar el cambio de ritmo tras un pase diagonal: mirar antes de recibir, pasar al espacio y atacar la profundidad. Cómo explicarlo: el pase va a donde irá el compañero, no a donde está. Errores típicos: pase flojo, arrancar tarde y no mirar el hombro antes de recibir.",
+ "montaje": "Dos pasillos de 8 m y una zona central de 8 m (conos). Tríos: A con balón en un pasillo, B en el centro, C en el otro pasillo. El resto, en fila tras A.",
+ "juego": "A pasa en diagonal a B; B toca de primeras al espacio y C arranca para recibir en carrera. Luego rotan: A a B, B a C, C a la fila.",
+ "punto": "1 punto si C recibe en carrera sin frenar; 0 si llega parado o largo. Gana el trío con más puntos (propuesta).",
+ "consigna": "Mira, pasa al espacio y arranca ya.",
+ "variantes": {
+  "facil": "Pasillos de 10 m y 1 toque libre más en la zona central, sin prisa en el desmarque.",
+  "dificil": "Un defensor pasivo en el pasillo de C y limitar a 2 toques para el trío completo."
+ },
+ "adaptacion": "8–9 años: pases cortos de 6 m y sin puntos. 12–13 años: defensor activo en el pasillo de C y puntuar solo el pase que rompe la línea.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Diagonal Pass and Deep Run",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 016"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da dos pasillos con zona central de enlace, pase diagonal de A a B, B que lanza a C al espacio y rotación de posiciones; variantes con defensor pasivo, primer toque adelante y máximo dos toques. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   24,
+   14
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 26.5,
+   "ymin": -2.5,
+   "ymax": 16.5
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     8,
+     0,
+     16,
+     14
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     14
+    ],
+    "6 5"
+   ],
+   [
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     14
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 12,
+    "f": -30,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 12,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3.6,
+     11.3
+    ],
+    "b": [
+     11.2,
+     6.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     10.8
+    ],
+    "b": [
+     20,
+     3.5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   },
+   {
+    "a": [
+     12.7,
+     5.5
+    ],
+    "b": [
+     19.4,
+     3.6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   }
+  ],
+  "tag": "24 × 14 m"
+ }
+}

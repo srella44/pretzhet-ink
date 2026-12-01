@@ -1,0 +1,150 @@
+{
+ "id": "PG-M02-044",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pasa y desmarque lateral",
+ "formato": "Trío",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–18 jug.",
+ "espacio": "18 × 16 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; cada jugador pasa por el puesto central (propuesta).",
+ "objetivo": "Coordinar un pase con una carrera de apoyo lateral: pasar por delante del receptor, correr en el ángulo correcto y recibir otra vez en el carril siguiente. Errores típicos: pase atrasado, carrera paralela al pase y recibir de espaldas.",
+ "montaje": "Campo de 18 × 16 m con 3 carriles de 6 m. C con balón en el carril central, W en el izquierdo y T en el derecho.",
+ "juego": "C pasa a W y corre en diagonal al carril derecho. W le pasa por delante, al hueco, y C recibe en carrera. Después C conecta con T, que sale hacia el carril central.",
+ "punto": "1 punto si C recibe en el carril contrario sin parar y 1 más si T recibe orientado. Gana el trío con más puntos (propuesta).",
+ "consigna": "Pasa fuera, corre al hueco y recibe delante.",
+ "variantes": {
+  "facil": "Carriles de 8 m y balón al suelo, sin prisa.",
+  "dificil": "Pase a un toque desde fuera, defensor que sigue la carrera y sentido inverso."
+ },
+ "adaptacion": "8–9 años: carriles anchos y pase corto. 12–13 años: defensor que sigue la carrera y a un toque.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Pass and Lateral Run",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 044"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da tres carriles verticales con jugadores en el central y los de fuera; el central pasa al lado, hace una carrera de apoyo lateral y recibe de nuevo en el carril siguiente; variantes con un toque, defensor que sigue la carrera y sentido inverso. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   18,
+   16
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 20.5,
+   "ymin": -2.5,
+   "ymax": 18.5
+  },
+  "lines": [
+   [
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     16
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 9,
+    "y": 13,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 3,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8.4,
+     12.4
+    ],
+    "b": [
+     3.6,
+     7
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     9.6,
+     12.2
+    ],
+    "b": [
+     14,
+     8
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     3.8,
+     5.4
+    ],
+    "b": [
+     13.4,
+     7
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   },
+   {
+    "a": [
+     14.2,
+     7.3
+    ],
+    "b": [
+     15,
+     3.9
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 4
+   }
+  ],
+  "tag": "18 × 16 m"
+ }
+}

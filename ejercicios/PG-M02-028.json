@@ -1,0 +1,159 @@
+{
+ "id": "PG-M02-028",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pase a la espalda del muñeco",
+ "formato": "Trío+muñeco",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–16 jug. (tríos)",
+ "espacio": "20 × 12 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min por trío; se rota pasador, receptor y apoyo en cada serie (propuesta).",
+ "objetivo": "Mejorar el pase al espacio a la espalda de un rival: el receptor engaña con un desmarque de ruptura, recibe con el cuerpo orientado y sigue. Errores típicos: pasar antes de tiempo, pase al pie y desmarcarse a la vez que el pase.",
+ "montaje": "Pasillo de 20 × 12 m. Un muñeco en el centro. Pasador P con balón a 6 m del muñeco, receptor R al otro lado y apoyo N al fondo.",
+ "juego": "R se desmarca hacia fuera y cambia de dirección a la espalda del muñeco. P pasa justo cuando R gira. R pasa a N. Rotan.",
+ "punto": "1 punto si R recibe a la espalda del muñeco con el cuerpo orientado; 1 más si el pase a N llega al pie (propuesta).",
+ "consigna": "Finta fuera, gira y recibe a su espalda.",
+ "variantes": {
+  "facil": "Pase al suelo a 5 m y muñeco más ancho; R empieza ya girado.",
+  "dificil": "Defensor pasivo en lugar del muñeco, a un toque en el apoyo y alternar el lado de ruptura."
+ },
+ "adaptacion": "8–9 años: pase corto y muñeco fijo. 12–13 años: defensor pasivo y pase al pie contrario del receptor.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Pass Behind the Mannequin",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 028"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da un muñeco o pica entre el pasador y el jugador objetivo; el receptor se desmarca, cambia de dirección y recibe a la espalda del muñeco antes de seguir; variantes con defensor pasivo, un toque y cambio de lado. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   20,
+   12
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 14.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    20,
+    12
+   ],
+   [
+    0,
+    12
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 8.5,
+    "y": 6,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 9,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": 18,
+    "y": 3,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     8
+    ],
+    "b": [
+     14,
+     10.2
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     10.2
+    ],
+    "b": [
+     13,
+     4.5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     2.7,
+     5.6
+    ],
+    "b": [
+     11.6,
+     4.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   },
+   {
+    "a": [
+     13,
+     4.4
+    ],
+    "b": [
+     17.3,
+     3.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    8.5,
+    4.4,
+    "MUÑECO",
+    "middle"
+   ]
+  ],
+  "tag": "20 × 12 m"
+ }
+}

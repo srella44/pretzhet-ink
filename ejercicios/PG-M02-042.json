@@ -1,0 +1,158 @@
+{
+ "id": "PG-M02-042",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pase entre líneas",
+ "formato": "Zonas",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "10–20 jug.",
+ "espacio": "24 × 20 m",
+ "duracion": "18 min",
+ "series": "4 series de 4 min; el jugador central rota cada serie (propuesta).",
+ "objetivo": "Encontrar y recibir en el espacio entre dos líneas rivales: mirar los hombros, recibir de costado y moverse hacia la espalda del defensor. Errores típicos: recibir de frente, quedarse pegado a un defensor y pasar sin que el compañero haya hecho el desmarque.",
+ "montaje": "Tres zonas de 24 × 7 m en fila. Fondo: 2 pasadores (1 balón). Centro: 1 receptor. Arriba: 2 delanteros.",
+ "juego": "Un pasador pasa al central. Este controla de lado y gira o descarga de primeras al delantero que se desmarca. Tras 3 acciones, rota el central.",
+ "punto": "1 punto si el central recibe orientado hacia delante y 1 más si el delantero recibe entre líneas (propuesta).",
+ "consigna": "Mira hombros y recibe de lado.",
+ "variantes": {
+  "facil": "Sin defensores y toques libres para el central.",
+  "dificil": "Defensores pasivos en cada línea y máximo 2 toques."
+ },
+ "adaptacion": "8–9 años: sin defensores. 12–13 años: defensores activos y a 2 toques.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Pass Between the Lines",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 042"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da tres zonas horizontales con un receptor en la central, que recibe del fondo, gira o descarga para conectar con la línea delantera; variantes con defensores pasivos en cada línea, límite de toques y punto por recepción orientada. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   24,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 26.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "lines": [
+   [
+    [
+     0,
+     7
+    ],
+    [
+     24,
+     7
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     13
+    ],
+    [
+     24,
+     13
+    ],
+    "6 5"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     7,
+     24,
+     13
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 18,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 18,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 10,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 2,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 2,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6.6,
+     17.2
+    ],
+    "b": [
+     11.4,
+     10.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     12.6,
+     9.2
+    ],
+    "b": [
+     17.4,
+     2.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     6,
+     3.2
+    ],
+    "b": [
+     8.2,
+     6
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 3
+   }
+  ],
+  "tag": "24 × 20 m"
+ }
+}

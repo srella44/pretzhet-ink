@@ -1,0 +1,165 @@
+{
+ "id": "PG-M02-050",
+ "bloque": "Técnica y duelos",
+ "titulo": "Partido con pase obligatorio",
+ "formato": "5v5",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "10–20 jug.",
+ "espacio": "35 × 25 m",
+ "duracion": "20 min",
+ "series": "3 partidos de 5 min con 1 min de pausa; últimos 5 min sin la regla (propuesta).",
+ "objetivo": "Trasladar al juego los principios de pase y movimiento: moverse tras pasar, buscar el tercer hombre y progresar cuando haya espacio. Errores típicos: pasar y mirar, jugar siempre en corto y marcar sin construir.",
+ "montaje": "Campo de 35 × 25 m con una mini portería en cada línea de fondo. 5v5 con petos amarillos y azules, 1 balón y reservas en la banda.",
+ "juego": "Partido normal. Un gol solo cuenta tras 5 pases mínimo o una combinación de tercer hombre. Si no cumple, no vale y saca el rival.",
+ "punto": "1 punto por gol válido; 2 si es tras combinación de tercer hombre. Últimos 5 min: el gol vale siempre 1 (propuesta).",
+ "consigna": "Pasa, muévete y busca al tercer hombre.",
+ "variantes": {
+  "facil": "Mínimo 3 pases y un comodín en el centro.",
+  "dificil": "Mínimo 7 pases, bonus por cambio de banda y 2 toques en campo propio."
+ },
+ "adaptacion": "8–9 años: 4v4 en 30 × 20 m y mínimo 3 pases. 12–13 años: 7v7 y bonus por cambio de banda.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Small-Sided Game with Mandatory Pass",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 050"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da un 5v5 a 8v8 en 35 × 25 m con mini porterías o zonas, donde el gol solo cuenta tras un mínimo de pases o una combinación de tercer hombre; variantes con zonas de dos toques, bonus por cambio de banda y partido libre al final. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   35,
+   25
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 39,
+   "ymin": -2.5,
+   "ymax": 27.5
+  },
+  "goals": [
+   [
+    0,
+    12.5,
+    "L"
+   ],
+   [
+    35,
+    12.5,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 12.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 18,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 12.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6.7,
+     12.2
+    ],
+    "b": [
+     11.4,
+     5.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     12.7,
+     5.4
+    ],
+    "b": [
+     17.4,
+     8.6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     18.5,
+     9.4
+    ],
+    "b": [
+     24,
+     13
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 3
+   }
+  ],
+  "tag": "35 × 25 m"
+ }
+}

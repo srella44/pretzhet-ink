@@ -1,0 +1,135 @@
+{
+ "id": "PG-M02-046",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pared y remate",
+ "formato": "Pared+tiro",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–18 jug.",
+ "espacio": "20 × 16 m",
+ "duracion": "15 min",
+ "series": "6 series de 2 min; el grupo cambia de pierna de remate cada 2 series (propuesta).",
+ "objetivo": "Combinar una pared con un remate preciso: calidad del primer pase, ángulo de la devolución y remate con calma. Errores típicos: pared pegada al defensor, remate rápido sin colocar el cuerpo y no seguir la jugada.",
+ "montaje": "Campo de 20 × 16 m con una portería de 6 m. Fila de atacantes a 18 m con balones. Un apoyo cerca del borde del área.",
+ "juego": "El atacante pasa al apoyo, que le devuelve a la carrera de un toque. Controla lo justo y remata con 2 toques como máximo. Luego pasa a ser apoyo y el apoyo va a la fila.",
+ "punto": "1 punto por pared completa y remate a portería; 2 si va a un palo marcado. Gana quien más puntos tenga (propuesta).",
+ "consigna": "Pared, devuelve al hueco y remata.",
+ "variantes": {
+  "facil": "Sin portero, portería ancha y tiro libre de toques.",
+  "dificil": "Pierna menos hábil, defensor pasivo y remate a un toque."
+ },
+ "adaptacion": "8–9 años: portería de 4 m y 3 toques. 12–13 años: defensor activo y un toque.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "One-Two Pass and Finish",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 046"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da un apoyo cerca del borde del área y una fila de salida a 15–20 m; el atacante pasa al apoyo, recibe la devolución y remata con toques limitados; variantes con pierna menos hábil, defensor pasivo y remate a un toque. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   20,
+   16
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 24.5,
+   "ymin": -2.5,
+   "ymax": 18.5
+  },
+  "porterias": [
+   {
+    "x": 20,
+    "y": 8,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 12,
+    "f": -20,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 15,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.7,
+     11.7
+    ],
+    "b": [
+     12.3,
+     8.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     3,
+     11
+    ],
+    "b": [
+     9,
+     13
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     13.5,
+     8.8
+    ],
+    "b": [
+     10,
+     12.4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   },
+   {
+    "a": [
+     10.5,
+     12.5
+    ],
+    "b": [
+     19,
+     8.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 10,
+    "n": 4
+   }
+  ],
+  "tag": "20 × 16 m"
+ }
+}

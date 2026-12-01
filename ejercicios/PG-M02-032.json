@@ -1,0 +1,151 @@
+{
+ "id": "PG-M02-032",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pases rápidos doble cuadrado",
+ "formato": "Doble cuadrado",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "10–20 jug.",
+ "espacio": "24 × 12 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; el grupo que empieza cambia de cuadrado en cada serie (propuesta).",
+ "objetivo": "Subir la velocidad del pase mientras los jugadores cambian de zona: reaccionar pronto al cambio, llegar en ángulo de apoyo y mantener el pase limpio. Errores típicos: mirar el balón y no el espacio, llegar tarde al apoyo y pasar sin fuerza.",
+ "montaje": "Dos cuadrados de 12 × 12 m juntos con un lado compartido. 3 jugadores con balón en el izquierdo y 2 apoyos en el derecho.",
+ "juego": "En el cuadrado izquierdo dan 3 pases. El tercero va al cuadrado derecho. Entonces 2 jugadores de la izquierda corren a apoyar al derecho y el juego se repite al revés.",
+ "punto": "1 punto por traspaso tras 3 pases limpios (propuesta).",
+ "consigna": "Tres pases, traspaso y apoya en ángulo.",
+ "variantes": {
+  "facil": "Cuadrados de 14 × 14 m y traspaso tras 4 pases.",
+  "dificil": "Dos balones, un toque y un defensor en cada cuadrado."
+ },
+ "adaptacion": "8–9 años: 4 pases antes del traspaso y sin defensor. 12–13 años: un toque y defensor en cada cuadrado.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Fast Passing in Double Square",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 032"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da dos cuadrados contiguos de 12 × 12 m con un lado central compartido; el balón circula en uno y pasa al otro tras tres pases mientras los jugadores se desplazan a apoyar; variantes con dos balones, un toque y defensor en cada cuadrado. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   24,
+   12
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 26.5,
+   "ymin": -2.5,
+   "ymax": 14.5
+  },
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     12
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 3.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.7,
+     2.2
+    ],
+    "b": [
+     8.3,
+     2.9
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     8.6,
+     3.7
+    ],
+    "b": [
+     5.5,
+     9.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     5.8,
+     9.6
+    ],
+    "b": [
+     16.3,
+     8.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   },
+   {
+    "a": [
+     9.8,
+     3.5
+    ],
+    "b": [
+     14.6,
+     4.2
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 4
+   }
+  ],
+  "tag": "2 cuadrados de 12 m"
+ }
+}

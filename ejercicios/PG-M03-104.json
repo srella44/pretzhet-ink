@@ -1,0 +1,129 @@
+{
+ "id": "PG-M03-104",
+ "bloque": "Técnica y duelos",
+ "titulo": "Control con la suela y giro",
+ "formato": "Trío",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "5–10 jug.",
+ "espacio": "10 × 10 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min; el defensor y el receptor rotan cada serie (propuesta).",
+ "objetivo": "Asegurar el balón bajo presión y cambiar el pie de apoyo con eficacia: parar o arrastrar con la suela, girar el cuerpo primero y salir por la puerta libre. Errores típicos: suela dura que rebota, quedarse erguido y girar con el balón lejos.",
+ "montaje": "Zona de 10 × 10 m con dos puertas de 2 m arriba. Server S fuera, a 6 m del receptor R (centro). Defensor pasivo D cerca de un lado de R.",
+ "juego": "S pasa raso a R; D cierra un lado. R frena con la suela, cambia el pie de apoyo, gira y sale por la puerta libre. Rotan cada 4.",
+ "punto": "1 punto si el balón queda jugable tras la suela y 1 más si sale por la puerta libre (propuesta).",
+ "consigna": "Suela blanda, gira el cuerpo y sal.",
+ "variantes": {
+  "facil": "Zona de 12 × 12 m y salida libre por cualquier puerta.",
+  "dificil": "Zona de 8 × 8 m, cambiar el lado del defensor y pase obligado nada más girar."
+ },
+ "adaptacion": "8–9 años: sin defensor, con sola conducción tras girar. 12–13 años: defensor activo y pase de primeras.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Sole Control and Change of Footing",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 104"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da una zona central de recepción con dos puertas de salida y un defensor pasivo que cierra un lado; el jugador para o arrastra con la suela, cambia el pie de apoyo y gira hacia la puerta libre; variantes con espacio reducido, cambio del lado inicial del defensor y pase inmediato tras el giro. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   10,
+   10
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 12.5,
+   "ymin": -2.5,
+   "ymax": 15.5
+  },
+  "cones": [
+   [
+    0.5,
+    0
+   ],
+   [
+    2.5,
+    0
+   ],
+   [
+    7.5,
+    0
+   ],
+   [
+    9.5,
+    0
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 13,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 6,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 7.5,
+    "f": -135
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     12.2
+    ],
+    "b": [
+     5,
+     6.9
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     7.7,
+     7
+    ],
+    "b": [
+     6.5,
+     6.4
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     4.6,
+     5.2
+    ],
+    "b": [
+     1.5,
+     0.8
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 10,
+    "s1": 10,
+    "n": 3
+   }
+  ],
+  "tag": "10 × 10 m"
+ }
+}

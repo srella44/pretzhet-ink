@@ -1,0 +1,152 @@
+{
+ "id": "PG-M02-024",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pasa y cambia de banda",
+ "formato": "Equipo+1",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "10–20 jug.",
+ "espacio": "28 × 20 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; entre series se cambia el lado de inicio (propuesta).",
+ "objetivo": "Desarrollar la circulación de un lado al otro: fijar a un lado, usar el apoyo central y cambiar al pasillo contrario con ritmo. Cómo explicarlo: primero atraer, después cambiar. Errores típicos: cambiar demasiado pronto, pase flojo en el cambio y recibir de frente al balón.",
+ "montaje": "Rectángulo de 28 × 20 m con 3 pasillos de unos 9 m. Equipo de 4: 2 en el pasillo izquierdo, 1 de apoyo en el central y 1 en el derecho.",
+ "juego": "Combinan a la izquierda (2 pases mínimo), juegan al apoyo central y este cambia al pasillo derecho. Allí repiten al revés.",
+ "punto": "1 punto por cada cambio de banda completo con pase tenso. Gana el primero a 6 (propuesta).",
+ "consigna": "Atrae a un lado y cambia con el pase tenso.",
+ "variantes": {
+  "facil": "Pasillos de 10 m y el apoyo central con toques libres.",
+  "dificil": "Apoyo a un toque, 2 defensores pasivos por pasillo y 1 punto extra si el cambio llega a un compañero libre."
+ },
+ "adaptacion": "8–9 años: cambio con pase corto de 12 m y sin defensores. 12–13 años: defensores activos en los pasillos laterales y cambio en máximo 8 s.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Pass and Switch the Play",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 024"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da un rectángulo de 28 × 20 m dividido en tres pasillos verticales, combinación en un lado, paso por un apoyo central y cambio al pasillo contrario; variantes con apoyo a un toque, defensores pasivos y punto por cambio logrado. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   28,
+   20
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 30.5,
+   "ymin": -2.5,
+   "ymax": 22.5
+  },
+  "lines": [
+   [
+    [
+     9.3,
+     0
+    ],
+    [
+     9.3,
+     20
+    ],
+    "6 5"
+   ],
+   [
+    [
+     18.7,
+     0
+    ],
+    [
+     18.7,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     9.3,
+     0,
+     18.7,
+     20
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 14,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 6,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     4.8
+    ],
+    "b": [
+     3,
+     14.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     3.8,
+     14.7
+    ],
+    "b": [
+     13.2,
+     10.7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     14.8,
+     9.4
+    ],
+    "b": [
+     24.2,
+     6.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "tag": "28 × 20 m"
+ }
+}

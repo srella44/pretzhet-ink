@@ -1,0 +1,135 @@
+{
+ "id": "PG-M02-040",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pasa y presiona ya",
+ "formato": "Cuarteto",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–18 jug. (grupos de 4)",
+ "espacio": "14 × 14 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min por grupo; cambia quien empieza en cada serie (propuesta).",
+ "objetivo": "Unir el pase con la reacción defensiva inmediata: tras pasar, correr unos 2 m hacia el receptor, frenar bien y volver a la posición. Errores típicos: quedarse mirando el pase, llegar corriendo sin frenar y presionar de frente sin cerrar un lado.",
+ "montaje": "Cuadrado de 14 × 14 m con 4 jugadores, uno en cada esquina, y 1 balón.",
+ "juego": "El del balón pasa a otro. Al soltarlo, corre unos 2 m hacia el receptor para presionar de forma pasiva y frena a 1–2 m. Vuelve a su esquina. El receptor controla y pasa.",
+ "punto": "1 punto por cada pase con presión a tiempo y control sin error del receptor. Si se pierde el balón, 0 (propuesta).",
+ "consigna": "Pasa, aprieta 2 metros y vuelve.",
+ "variantes": {
+  "facil": "Presión solo hasta la mitad de la distancia y 3 toques para el receptor.",
+  "dificil": "Presión activa, límite de 2 toques y una puerta de salida para el receptor."
+ },
+ "adaptacion": "8–9 años: presión pasiva y sin puntos. 12–13 años: presión activa y un toque.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Pass and Immediate Pressure",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 040"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da un cuadrado de 14 × 14 m con grupos de cuatro; tras pasar, el jugador corre 2 m para presionar de forma pasiva al receptor y recupera su posición; variantes con presión activa, límite de toques y puerta de salida. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   14,
+   14
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 16.5,
+   "ymin": -2.5,
+   "ymax": 16.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    0,
+    14
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 11,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 3,
+    "y": 11,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3.7,
+     3
+    ],
+    "b": [
+     10.3,
+     3
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     4,
+     4.2
+    ],
+    "b": [
+     6.3,
+     4.2
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     11,
+     3.8
+    ],
+    "b": [
+     11,
+     10.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "tag": "14 × 14 m"
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "id": "PG-M02-018",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pase con presión ligera",
+ "formato": "3v1",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–18 jug. (grupos de 4)",
+ "espacio": "12 × 12 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min por grupo; el defensor cambia en cada serie (propuesta).",
+ "objetivo": "Ayudar al receptor a jugar rápido cuando se acerca la presión: abrir el cuerpo, orientar el primer toque lejos del rival y pasar antes de que llegue. Errores típicos: recibir parado, controlar hacia el defensor y mirar solo el balón.",
+ "montaje": "Cuadrados de 12 × 12 m. Cada grupo: 3 atacantes y 1 defensor (peto azul) dentro, con 1 balón.",
+ "juego": "Se pasan el balón con 3 toques máximo. El defensor, pasivo, se acerca al receptor al trote. El receptor abre el cuerpo y pasa antes de que le toque. Si sale, saca el último en tocarlo.",
+ "punto": "1 punto por pase tras un primer toque lejos del defensor; si toca o roba, 1 para él. A 6 puntos, cambio de defensor (propuesta).",
+ "consigna": "Abre el primer toque y pasa antes de que llegue.",
+ "variantes": {
+  "facil": "Defensor pasivo todo el tiempo y cuadrado de 14 × 14 m.",
+  "dificil": "Defensor activo, 2 toques máximo y cuadrado de 10 × 10 m; tras robar, el defensor entra y sale el que perdió."
+ },
+ "adaptacion": "8–9 años: defensor pasivo y 3 toques. 12–13 años: defensor activo y puntuar solo el pase de primeras.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Passing Under Light Pressure",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 018"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da áreas de 12 × 12 m con tres atacantes y un defensor, primero pasivo y luego activo, y un receptor que abre el primer toque y pasa antes de que llegue la presión; variantes con defensor activo, límite de toques y cambio de rol tras recuperar. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   12,
+   12
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 14.5,
+   "ymin": -2.5,
+   "ymax": 14.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    0,
+    12
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 2,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 10,
+    "f": 150
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.5,
+     6
+    ],
+    "b": [
+     5.3,
+     6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     9
+    ],
+    "b": [
+     7,
+     7
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     6.5,
+     5.6
+    ],
+    "b": [
+     10.3,
+     2.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "tag": "12 × 12 m"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "id": "PG-M02-048",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pase por el hueco",
+ "formato": "Puertas",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–18 jug.",
+ "espacio": "20 × 12 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; se cambia de puerta y de rol (propuesta).",
+ "objetivo": "Mejorar la precisión del pase por un hueco estrecho: esperar a que se abra, pasar firme y recibir en movimiento. Errores típicos: pasar antes de que el receptor cruce, pase flojo y controlar parado.",
+ "montaje": "Dos puertas de 2 m (2 conos cada una) a 10 m del pasador P. P con balón. Receptor R junto a las puertas y compañero N al fondo.",
+ "juego": "R corre a lo largo de la puerta. Cuando se abre el hueco, P pasa firme por ella a su carrera. R controla en marcha y pasa a N. Rotan P, R y N.",
+ "punto": "1 punto por cada pase que cruza la puerta sin tocar conos y llega controlado; 0 si toca cono (propuesta).",
+ "consigna": "Espera el hueco, pasa firme y recibe corriendo.",
+ "variantes": {
+  "facil": "Puerta de 3 m y receptor que se detiene un instante.",
+  "dificil": "Puerta de 1,5 m, un toque tras recibir y defensor pasivo que cierra el hueco."
+ },
+ "adaptacion": "8–9 años: puerta de 3 m y distancia de 7 m. 12–13 años: puerta de 1,5 m y un toque.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Pass Through the Gap",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 048"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da varias puertas estrechas con picas o conos a 8–14 m del pasador; el receptor cruza y recibe por el hueco antes de seguir; variantes con puerta más estrecha, defensor pasivo y continuación a un toque. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   20,
+   12
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 14.5
+  },
+  "cones": [
+   [
+    10.5,
+    8
+   ],
+   [
+    10.5,
+    10
+   ],
+   [
+    10.5,
+    2
+   ],
+   [
+    10.5,
+    4
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 9,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 3,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 18.5,
+    "y": 3,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     3.5
+    ],
+    "b": [
+     14,
+     8.4
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 1
+   },
+   {
+    "a": [
+     2.7,
+     9
+    ],
+    "b": [
+     13.4,
+     9
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     14.4,
+     8.5
+    ],
+    "b": [
+     18,
+     3.6
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "tag": "20 × 12 m"
+ }
+}

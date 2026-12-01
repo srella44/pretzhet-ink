@@ -1,0 +1,128 @@
+{
+ "id": "PG-M02-034",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pase al pie y ataca el hueco",
+ "formato": "Dúo",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–18 jug. (parejas)",
+ "espacio": "20 × 10 m",
+ "duracion": "15 min",
+ "series": "4 series de 2 min por pareja; se cambia de pasillo y de rol en cada serie (propuesta).",
+ "objetivo": "Unir un pase al pie con una carrera hacia el espacio libre: pase firme al pie correcto, arranque inmediato tras pasar y finalización del pase por la puerta. Errores típicos: pase fuerte al pie lejano, no arrancar tras soltar el balón y pasar al hueco antes de tiempo.",
+ "montaje": "Dos pasillos de 20 × 5 m. A con balón en uno, B a 8 m en el otro, de cara. Al final del pasillo de A, una puerta de 2 m con dos conos.",
+ "juego": "A pasa fuerte al pie de B y arranca. B controla de medio perfil y le devuelve el balón al espacio, por delante de A, que recibe en carrera y cruza la puerta. Cambian de pasillo.",
+ "punto": "1 punto por cada pase que A recibe en carrera y cruza la puerta controlado. Gana la pareja con más puntos (propuesta).",
+ "consigna": "Pasa al pie, arranca y recibe al espacio.",
+ "variantes": {
+  "facil": "Puerta de 3 m y B puede controlar con 2 toques antes de dar el pase.",
+  "dificil": "B a un toque, defensor pasivo detrás de A y mantenerse en línea para no estar en fuera de juego."
+ },
+ "adaptacion": "8–9 años: pase corto de 6 m y puerta de 3 m. 12–13 años: un toque y vigilar la línea de fuera de juego.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Ground Pass and Attack the Space",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 034"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da dos pasillos de 18 m con una puerta final; A pasa al pie de B y corre más allá, B controla o gira y le devuelve el balón por la puerta; variantes con defensor pasivo, un toque y lados alternos. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   20,
+   10
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 12.5
+  },
+  "lines": [
+   [
+    [
+     0,
+     5
+    ],
+    [
+     20,
+     5
+    ],
+    "6 5"
+   ]
+  ],
+  "cones": [
+   [
+    17,
+    1
+   ],
+   [
+    17,
+    4
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 2.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 9,
+    "y": 7.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.6,
+     3
+    ],
+    "b": [
+     8.3,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     2.5,
+     1.7
+    ],
+    "b": [
+     13.5,
+     1.7
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "n": 2
+   },
+   {
+    "a": [
+     9.6,
+     7
+    ],
+    "b": [
+     16.5,
+     3
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "tag": "pasillos de 20 × 5 m"
+ }
+}

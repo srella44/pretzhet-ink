@@ -1,0 +1,127 @@
+{
+ "id": "PG-M03-112",
+ "bloque": "Técnica y duelos",
+ "titulo": "Recibir de espaldas",
+ "formato": "Trío",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–14 jug. (tríos)",
+ "espacio": "12 × 8 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; los puestos rotan tras cada 4 repeticiones (propuesta).",
+ "objetivo": "Proteger el balón y conectar el juego al recibir de espaldas: mirar el hombro, base ancha y decidir antes del contacto si descargar, aguantar o girar. Errores típicos: recibir pegado al defensor, control hacia el rival y no mirar antes.",
+ "montaje": "Pasillo de 12 × 8 m. Servidor S con balón, receptor R de espaldas a 5 m, defensor pasivo D justo detrás de R y apoyo S2 junto a S.",
+ "juego": "R se acerca al pase, asegura el balón y, según la señal, descarga a S2, aguanta o gira y sale por una puerta de 2 m. D estorba al trote. Rotan cada 4 repeticiones.",
+ "punto": "1 punto por acción correcta sin perder el balón; 2 si R gira y sale por la puerta (propuesta).",
+ "consigna": "Hombro, base ancha y decide antes de tocar.",
+ "variantes": {
+  "facil": "Defensor a 2 m y descarga siempre al mismo lado.",
+  "dificil": "Defensor activo, jugador libre que corre por detrás y salida regateando por la puerta."
+ },
+ "adaptacion": "8–9 años: sin defensor, tres opciones fijas. 12–13 años: defensor activo y carrera de tercer hombre.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Receiving with Back to Play",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 112"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da un pasillo de 12 × 8 m con un servidor, un receptor de espaldas con defensor pasivo detrás y una señal del entrenador para descargar, aguantar o girar; variantes con defensor activo, tercer hombre y salida regateando por una puerta. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   12,
+   8
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 14.5,
+   "ymin": -2.5,
+   "ymax": 10.5
+  },
+  "cones": [
+   [
+    11,
+    1.5
+   ],
+   [
+    11,
+    3.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.2,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5.8,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 8.2,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 7,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.9,
+     4
+    ],
+    "b": [
+     5,
+     4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     5.3,
+     4.5
+    ],
+    "b": [
+     2,
+     6.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     5.8,
+     3.2
+    ],
+    "b": [
+     10.4,
+     2.5
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 3
+   }
+  ],
+  "tag": "12 × 8 m"
+ }
+}

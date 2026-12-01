@@ -1,0 +1,141 @@
+{
+ "id": "PG-M02-030",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pasa y relevo central",
+ "formato": "Relevo",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–20 jug.",
+ "espacio": "20 × 15 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; el relevo se cambia cada minuto (propuesta).",
+ "objetivo": "Usar un jugador central como enlace entre dos lados opuestos: recibe de medio perfil, deja el balón en el camino del siguiente y mira a ambos lados. Errores típicos: recibir de frente, parar el balón y no escanear antes del pase.",
+ "montaje": "Rectángulo de 20 × 15 m. Un relevo (peto verde) en el centro y 3 jugadores en cada lado corto, en fila, con 1 balón.",
+ "juego": "El primero de un lado pasa al relevo, que controla de medio perfil y juega al primero del lado contrario. El pasador corre a la fila contraria y el relevo se recoloca.",
+ "punto": "1 punto por cada ida y vuelta (pase al relevo, al otro lado y devolución) sin que el balón se pare ni salga (propuesta).",
+ "consigna": "Relevo: de medio perfil y mira a ambos lados.",
+ "variantes": {
+  "facil": "Rectángulo de 16 × 12 m y relevo con 2 toques.",
+  "dificil": "Relevo a un toque, dos balones y cambio de relevo cada minuto."
+ },
+ "adaptacion": "8–9 años: relevo con 2 toques y distancias de 10 m. 12–13 años: un toque y dos balones.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Pass and Central Relay",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 030"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da un rectángulo de 20 × 15 m con un relevo central por el que pasa el balón de un lado al contrario, que se recoloca tras cada acción; variantes con un toque, dos balones y cambio de relevo cada minuto. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   20,
+   15
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 22.5,
+   "ymin": -2.5,
+   "ymax": 17.5
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    20,
+    15
+   ],
+   [
+    0,
+    15
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 7.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 10,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18.5,
+    "y": 7.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 18.5,
+    "y": 12,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.3,
+     7.5
+    ],
+    "b": [
+     9.2,
+     7.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     10.8,
+     7.1
+    ],
+    "b": [
+     17.7,
+     7.1
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     9
+    ],
+    "b": [
+     10,
+     6
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 3
+   }
+  ],
+  "tag": "20 × 15 m"
+ }
+}

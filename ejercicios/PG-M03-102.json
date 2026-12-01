@@ -1,0 +1,129 @@
+{
+ "id": "PG-M03-102",
+ "bloque": "Técnica y duelos",
+ "titulo": "Primer toque y salida",
+ "formato": "Trío",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–14 jug. (tríos)",
+ "espacio": "10 × 8 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min; el trío rota pasador, receptor y defensor (propuesta).",
+ "objetivo": "Usar el primer toque para escapar de la presión y conservar el balón: escanear, orientar el control lejos del defensor y salir por la puerta libre. Cómo explicarlo: el mejor control no siempre va hacia delante, es el que quita el peligro. Errores típicos: controlar hacia el defensor, no mirar antes y recibir parado.",
+ "montaje": "Zona de 10 × 8 m con dos puertas de 2 m a la derecha. Trío: pasador P a 3 m fuera, receptor R dentro y defensor D pasivo a su espalda.",
+ "juego": "P pasa a R; D cierra un lado. R mira, protege con el cuerpo y sale por la puerta libre conduciendo. Rotan los tres.",
+ "punto": "1 punto si R sale por la puerta libre con el balón controlado; 2 si tarda menos de 4 s (propuesta).",
+ "consigna": "Mira, control lejos del defensor y sal.",
+ "variantes": {
+  "facil": "Zona de 12 × 10 m y defensor que solo cierra un paso.",
+  "dificil": "Defensor activo, máximo 3 toques para el receptor y salida con pase a un compañero."
+ },
+ "adaptacion": "8–9 años: defensor pasivo y puerta de 3 m. 12–13 años: defensor activo y 2 toques.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "First Touch and Escape Pressure",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 102"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da un área de recepción de 10 × 8 m con dos puertas de salida, trabajo en grupos de tres (pasador, receptor y defensor pasivo) y salida por la puerta contraria al lado que cierra el defensor; variantes con defensor activo, límite de tres toques y punto por salir rápido. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   10,
+   8
+  ],
+  "extent": {
+   "xmin": -5,
+   "xmax": 13,
+   "ymin": -2.5,
+   "ymax": 10.5
+  },
+  "cones": [
+   [
+    10,
+    1
+   ],
+   [
+    10,
+    3
+   ],
+   [
+    10,
+    5
+   ],
+   [
+    10,
+    7
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": -2.5,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 6.8,
+    "y": 6.5,
+    "f": -135
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     -1.8,
+     4
+    ],
+    "b": [
+     3.3,
+     4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     6.5,
+     6.2
+    ],
+    "b": [
+     5.4,
+     5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     4.6,
+     3.6
+    ],
+    "b": [
+     9.5,
+     2
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 10,
+    "s1": 10,
+    "n": 3
+   }
+  ],
+  "tag": "10 × 8 m"
+ }
+}

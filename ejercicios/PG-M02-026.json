@@ -1,0 +1,187 @@
+{
+ "id": "PG-M02-026",
+ "bloque": "Técnica y duelos",
+ "titulo": "Rombo con apoyo central",
+ "formato": "Rombo 4+1",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–20 jug. (grupos de 5)",
+ "espacio": "16 × 16 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; el central cambia cada minuto (propuesta).",
+ "objetivo": "Crear combinaciones cortas con un jugador central que recibe, orienta y juega. Cómo explicarlo: el central mira los dos hombros antes de recibir y deja el balón de costado. Errores típicos: recibir sin mirar, parar el balón muerto y devolverlo al mismo sitio.",
+ "montaje": "Rombo de 16 × 16 m con un cono en cada vértice. 4 jugadores, uno por vértice, y 1 en el centro. 1 balón en el norte.",
+ "juego": "Un jugador pasa al central; este controla de lado y juega al vértice siguiente (no al que le pasó). El que pasó ocupa el vértice receptor.",
+ "punto": "1 punto por cada vuelta completa al rombo sin que el balón se pare ni salga. Gana el grupo con más puntos (propuesta).",
+ "consigna": "Central: mira, controla de lado y juega al siguiente.",
+ "variantes": {
+  "facil": "Rombo de 18 × 18 m y central con 3 toques.",
+  "dificil": "Central a un toque, dos balones a la vez y cambiar el sentido de la vuelta a la señal."
+ },
+ "adaptacion": "8–9 años: rombo de 12 m y 2 toques para todos. 12–13 años: dos balones y un toque en el central.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Diamond Passing with Central Support",
+  "ref": "Module_0 (500 Football Training Sessions) · sesión 026"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da un rombo de 16 × 16 m con un jugador en el centro; los de fuera pasan al centro, que controla y juega al siguiente lado, con rotación del central; variantes con un toque, dos balones y cambio de sentido. Medidas, rotaciones, series, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   16,
+   16
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 18.5,
+   "ymin": -2.5,
+   "ymax": 18.5
+  },
+  "cones": [
+   [
+    8,
+    0
+   ],
+   [
+    16,
+    8
+   ],
+   [
+    8,
+    16
+   ],
+   [
+    0,
+    8
+   ]
+  ],
+  "lines": [
+   [
+    [
+     8,
+     0
+    ],
+    [
+     16,
+     8
+    ],
+    "6 5"
+   ],
+   [
+    [
+     16,
+     8
+    ],
+    [
+     8,
+     16
+    ],
+    "6 5"
+   ],
+   [
+    [
+     8,
+     16
+    ],
+    [
+     0,
+     8
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     8
+    ],
+    [
+     8,
+     0
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 1.5,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14.5,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 14.5,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 8,
+    "y": 8,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     2.3
+    ],
+    "b": [
+     8,
+     7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     8.7,
+     8.4
+    ],
+    "b": [
+     13.3,
+     8.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     14.3,
+     8.8
+    ],
+    "b": [
+     9,
+     13.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "tag": "rombo 16 × 16 m"
+ }
+}
