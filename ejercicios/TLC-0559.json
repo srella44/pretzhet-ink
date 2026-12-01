@@ -1,0 +1,175 @@
+{
+ "id": "TLC-0559",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Lopetegui: rueda",
+ "formato": "Rueda + circuito",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug. + 1 portero",
+ "espacio": "Medio campo 40 × 30 m",
+ "duracion": "16 min",
+ "series": "4 vueltas por jugador (cada uno pasa por los 5 puestos); 1 min de pausa (propuesta).",
+ "objetivo": "Circular el balón rápido y preciso por una secuencia fija y rematar tras un esfuerzo físico previo. Cómo explicarlo: «pase, apoyo y tiro aunque vengas cansado». Errores típicos: pases blandos, desmarque sin tiempo, tiro sin perfilar. Qué observar: calidad del último pase y del tiro con fatiga.",
+ "montaje": "Medio campo 40 × 30 m con portería y portero. 5 puestos con conos: pivote, interior, lateral, extremo y delantero. 5 jugadores esperan fuera. Circuito de 4 conos en slalom a 8 m del pivote.",
+ "juego": "El pivote pasa al interior, que abre al extremo; este conecta con el delantero y el lateral. El finalizador sale del slalom, corre 10 m y recibe el último pase para chutar. Todos rotan un puesto.",
+ "punto": "Gol 2 puntos, tiro a puerta 1. La tanda suma 12 puntos como meta (propuesta).",
+ "consigna": "Pase, apoyo y tiro aunque vengas cansado.",
+ "variantes": {
+  "facil": "Sin circuito físico y tiro libre (propuesta).",
+  "dificil": "Circuito con sprint y salto, y tiro a 1 toque (propuesta)."
+ },
+ "adaptacion": "12–13 años: slalom de 3 conos y tiro libre. 14–15: circuito con sprint y tiro a 1 toque (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real_sociedad)",
+  "titulo_original": "LOPETEGUI, RUEDA DE PASES POSICIONAL FÍSICO-TÉCNICA",
+  "ref": "toplidercoach.com/lopetegui-rueda-de-pases-posicional-fisico-tecnica/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da posiciones de apoyo (lateral, interior, pivote, extremo, delantero), secuencia fija, finalizador con trabajo físico previo y rotación. El tipo de circuito, el orden de pases, series y puntos son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 41.5,
+   "ymin": -3.5,
+   "ymax": 31.5
+  },
+  "tag": "40 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 20,
+    "y": 26,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 19,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 22,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 12,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 26,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     20,
+     26
+    ],
+    "b": [
+     12,
+     20
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     19
+    ],
+    "b": [
+     6,
+     10
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     5,
+     9
+    ],
+    "b": [
+     19,
+     12
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     33,
+     26
+    ],
+    "b": [
+     24,
+     12
+    ],
+    "k": "cond",
+    "n": 4,
+    "side": -1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    33,
+    22
+   ],
+   [
+    30,
+    19
+   ],
+   [
+    33,
+    16
+   ],
+   [
+    30,
+    13
+   ]
+  ]
+ }
+}

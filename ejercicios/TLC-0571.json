@@ -1,0 +1,201 @@
+{
+ "id": "TLC-0571",
+ "bloque": "Superioridades",
+ "titulo": "Flick: 8c6 con 4 metas",
+ "formato": "8c6 con regla de 6 pases",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "14 jug. + portero",
+ "espacio": "Campo 44 × 34 m",
+ "duracion": "18 min",
+ "series": "4 bloques de 4 min; cada bloque cambia el equipo atacante; 1 min de pausa (propuesta).",
+ "objetivo": "Atacar en posicional con superioridad (8c6) y transicionar ya tras pérdida. Cómo explicarlo: «6 pases y a por la portería, y si pierdo, ¡ya!». Errores típicos: atacar sin cumplir la regla, no cubrir las porterías tras la pérdida. Qué observar: amplitud, profundidad y reacción tras pérdida.",
+ "montaje": "Campo 44 × 34 m con línea de fuera de juego a 14 m de las 4 porterías pequeñas de arriba. 8 amarillos atacan a 6 azules (4 atrás + 2 delante). 4 muñecos de apoyo y portero.",
+ "juego": "Los amarillos circulan para romper el bloque. Tras 6 pases seguidos pueden chutar a cualquiera de las 4 porterías pequeñas. Si pierden el balón, deben defender de inmediato las porterías.",
+ "punto": "Gol en portería pequeña 1; tras robo y pase largo a un muñeco 1 (propuesta).",
+ "consigna": "Seis pases y a por la portería.",
+ "variantes": {
+  "facil": "Solo 5 pases y un comodín interior (propuesta).",
+  "dificil": "Defensa 5+1 y 8 s para tirar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 7c5 y 4 pases. 14–15: 8c6 con 6 pases (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (fc_barcelona)",
+  "titulo_original": "HANSI FLICK, JUEGO DE POSICIÓN 8×6",
+  "ref": "toplidercoach.com/hansi-flick-juego-de-posicion-8x6/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 8v6 (4+2), 4 porterías pequeñas, regla de 6 pases, línea de fuera de juego y transición tras pérdida. Medidas, puntos, series y el reparto mostrado son (propuesta). Diagrama con 6 + 5 jugadores de los 14. Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   44,
+   34
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 45.5,
+   "ymin": -3.5,
+   "ymax": 35.5
+  },
+  "tag": "44 × 34 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 28,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 25,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 28,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 38,
+    "y": 24,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 19,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 19,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 14,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 14,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     17,
+     25
+    ],
+    "b": [
+     29,
+     28
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     29,
+     28
+    ],
+    "b": [
+     38,
+     24
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     38,
+     24
+    ],
+    "b": [
+     38,
+     2
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 6,
+    "y": 0,
+    "lado": "T",
+    "ancho": 3
+   },
+   {
+    "x": 17,
+    "y": 0,
+    "lado": "T",
+    "ancho": 3
+   },
+   {
+    "x": 27,
+    "y": 0,
+    "lado": "T",
+    "ancho": 3
+   },
+   {
+    "x": 38,
+    "y": 0,
+    "lado": "T",
+    "ancho": 3
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     11
+    ],
+    [
+     44,
+     11
+    ],
+    "6 5"
+   ]
+  ]
+ }
+}

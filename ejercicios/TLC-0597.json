@@ -1,0 +1,179 @@
+{
+ "id": "TLC-0597",
+ "bloque": "Finalización",
+ "titulo": "Conceição: doble punta",
+ "formato": "2 + 2 + muñecos",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "5 jug. + 1 portero",
+ "espacio": "Medio campo 40 × 30 m",
+ "duracion": "14 min",
+ "series": "4 series de 4 jugadas por lado; los 4 rotan puestos cada serie (propuesta).",
+ "objetivo": "Sincronizar los 2 delanteros con la banda y el centro: arrastre y ruptura, pared y desmarque cruzado, ataque al primer y segundo palo. Cómo explicarlo: «uno arrastra, otro rompe». Errores típicos: ir los 2 al mismo palo, entrar antes del centro. Qué observar: ocupación del área y timing del centro.",
+ "montaje": "Medio campo 40 × 30 m con portería y portero. 2 delanteros, 2 extremos y un pasador con balón. 4 muñecos forman la defensa rival (2 centrales y 2 medios). 3 conos señalan salidas.",
+ "juego": "El pasador abre al extremo, que centra. Un delantero arrastra y se lleva al central; el otro rompe al segundo palo. También se prueba pared y desmarque cruzado. Después, centro desde el otro lado.",
+ "punto": "Gol 2 puntos, remate a puerta 1; los 2 delanteros en zonas distintas suma 1 (propuesta).",
+ "consigna": "Uno arrastra, otro rompe.",
+ "variantes": {
+  "facil": "Sin muñecos y centro raso (propuesta).",
+  "dificil": "Tercer jugador en llegada y oposición pasiva (propuesta)."
+ },
+ "adaptacion": "12–13 años: centro raso, muñecos fijos. 14–15: centro aéreo y llegador de segunda línea (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (oporto)",
+  "titulo_original": "SERGIO CONCEIÇAO , FINALIZACIÓN",
+  "ref": "toplidercoach.com/sergio-conceicao-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 2 delanteros y 2 extremos, 4 muñecos como centrales y mediocentros y entrada coordinada tras centro. El pasador, los conos, series y puntos son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 41.5,
+   "ymin": -3.5,
+   "ymax": 31.5
+  },
+  "tag": "40 × 30 m",
+  "players": [
+   {
+    "r": "C",
+    "x": 20,
+    "y": 27,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 20,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 20,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 17,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 17,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 13,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 8,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 11,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 11,
+    "f": 90,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     20,
+     27
+    ],
+    "b": [
+     5,
+     21
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     4,
+     20
+    ],
+    "b": [
+     18,
+     6
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     14,
+     17
+    ],
+    "b": [
+     13,
+     6
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 8,
+    "s1": 5,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     26,
+     17
+    ],
+    "b": [
+     25,
+     6
+    ],
+    "k": "run",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 5,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}

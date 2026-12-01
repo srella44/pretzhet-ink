@@ -1,0 +1,171 @@
+{
+ "id": "TLC-0593",
+ "bloque": "Defensa y presión",
+ "titulo": "Kompany: bloque bajo 4+2",
+ "formato": "4+2 contra oleadas",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "14 jug. + 1 portero",
+ "espacio": "Área y laterales 40 × 30 m",
+ "duracion": "16 min",
+ "series": "5 oleadas de 4 min; el equipo defensor rota cada oleada; 1 min de pausa (propuesta).",
+ "objetivo": "Defender en bloque bajo cerca del área: cerrar el carril central, achicar, dar coberturas y salir rápido tras recuperar hacia los descolgados. Cómo explicarlo: «cierro dentro y salgo hacia fuera». Errores típicos: líneas abiertas, defensor que persigue solo, salida lenta. Qué observar: basculación y verticalidad en la transición.",
+ "montaje": "Zona 40 × 30 m con portería y portero. 4 defensas y 2 centrocampistas en bloque bajo. 6 atacantes en oleadas. 2 porterías pequeñas de 3 m en las bandas de arriba (descolgados) y 4 muñecos.",
+ "juego": "Los atacantes llegan en oleada y los 6 defensores cierran, aprietan y basculan. Al recuperar, juegan rápido a una portería pequeña lateral que representa a un descolgado. Luego entra otra oleada.",
+ "punto": "Robo y gol en portería pequeña 2 puntos; gol de los atacantes 1; despeje fuera 0 (propuesta).",
+ "consigna": "Cierro dentro y salgo hacia fuera.",
+ "variantes": {
+  "facil": "Oleadas de 4 atacantes y sin límite de tiempo (propuesta).",
+  "dificil": "Oleadas de 8 y 6 s para salir (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4+2 contra 4. 14–15: 4+2 contra 6 con límite de tiempo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern_munich)",
+  "titulo_original": "KOMPANY, DEFENSA 4+2",
+  "ref": "toplidercoach.com/kompany-defensa-42/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 4 defensas + 2 centrocampistas en bloque bajo, oleadas ofensivas, transición hacia porterías pequeñas de descolgados y rotación de roles. Medidas, puntos y series son (propuesta). Diagrama con 3 atacantes de la oleada. Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 43.5,
+   "ymin": -3.5,
+   "ymax": 31.5
+  },
+  "tag": "40 × 30 m",
+  "players": [
+   {
+    "r": "D",
+    "x": 8,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 8,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 14,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 14,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 24,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 26,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 24,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     20,
+     26
+    ],
+    "b": [
+     15,
+     18
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     15,
+     14
+    ],
+    "b": [
+     1,
+     22
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     25,
+     14
+    ],
+    "b": [
+     39,
+     22
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 0,
+    "y": 22,
+    "lado": "L",
+    "ancho": 3
+   },
+   {
+    "x": 40,
+    "y": 22,
+    "lado": "R",
+    "ancho": 3
+   }
+  ]
+ }
+}

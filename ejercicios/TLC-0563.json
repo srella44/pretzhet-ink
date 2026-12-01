@@ -1,0 +1,141 @@
+{
+ "id": "TLC-0563",
+ "bloque": "Finalización",
+ "titulo": "De la Fuente: centro",
+ "formato": "4 esquinas + 2",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. + 4 pasadores + portero",
+ "espacio": "Zona 36 × 30 m",
+ "duracion": "14 min",
+ "series": "4 series de 2 min alternando lados; rotación de puestos entre series (propuesta).",
+ "objetivo": "Coordinar pasador y rematador: combinar por fuera, centrar y atacar el espacio libre con decisión para rematar. Cómo explicarlo: «veo el centro, ataco mi hueco». Errores típicos: llegar antes del centro, centro demasiado alto, no vaciar el área. Qué observar: mirada entre pasador y rematador.",
+ "montaje": "Zona 36 × 30 m con portería y portero. 2 jugadores en cada esquina de arriba (4 en total) y 2 rematadores en el centro, a 12 m de la portería. Balones con los de las esquinas.",
+ "juego": "Los 2 de una esquina combinan (pared) y el exterior centra. Un rematador ataca el espacio libre y chuta de primeras; el otro hace de señuelo. Se repite desde la otra esquina. Rotan puestos.",
+ "punto": "Gol 2 puntos, remate a puerta 1. Centro roto o fuera de zona = 0 (propuesta).",
+ "consigna": "Veo el centro, ataco mi hueco.",
+ "variantes": {
+  "facil": "Centro raso al primer palo y sin oposición (propuesta).",
+  "dificil": "Defensor pasivo en el área y centro aéreo (propuesta)."
+ },
+ "adaptacion": "12–13 años: centro raso. 14–15: centro aéreo y un defensor activo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (spain_national_team)",
+  "titulo_original": "LUIS DE LA FUENTE, FINALIZACIÓN",
+  "ref": "toplidercoach.com/luis-de-la-fuente-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 2 jugadores en cada esquina, 2 en el centro, acciones simultáneas por ambos lados, centro y remate. Las medidas, los pasadores, la puntuación y las series son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   30
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 37.5,
+   "ymin": -3.5,
+   "ymax": 31.5
+  },
+  "tag": "36 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 5,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 12,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 5,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 12,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 20,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 20,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     12
+    ],
+    "b": [
+     5,
+     5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     4,
+     5
+    ],
+    "b": [
+     16,
+     6
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     20
+    ],
+    "b": [
+     15,
+     8
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 18,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}

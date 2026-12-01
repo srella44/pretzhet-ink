@@ -1,0 +1,184 @@
+{
+ "id": "TLC-0567",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Frank: salida",
+ "formato": "Portero + 4",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "5 jug. + 2 muñecos",
+ "espacio": "Zona 40 × 28 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; cada serie cambian los 2 mediocentros; 1 min de pausa (propuesta).",
+ "objetivo": "Progresar desde el portero con centrales abiertos y mediocentros que se ofrecen por el carril central, hasta llegar a una portería pequeña. Cómo explicarlo: «portero, centrales abiertos y pase entre líneas». Errores típicos: mediocentros en línea, centrales cerrados, pase al pie sin mirar. Qué observar: perfil y ángulos de pase.",
+ "montaje": "Zona 40 × 28 m en 3 carriles de 9 m (conos). Portero, 2 centrales y 2 mediocentros. 3 porterías pequeñas de 3 m al fondo, en cada carril. Opcional: 2 muñecos o presionantes.",
+ "juego": "El portero saca al central y avanzan con pases cortos. Los mediocentros ocupan el carril central y buscan el pase que supere a los muñecos hasta meter el balón en una portería pequeña.",
+ "punto": "Pase o gol por portería pequeña 2 puntos; cambio de carril antes de marcar suma 1 (propuesta).",
+ "consigna": "Portero, centrales abiertos y pase entre líneas.",
+ "variantes": {
+  "facil": "Sin muñecos y 3 pases mínimos (propuesta).",
+  "dificil": "Presión de 2–3 rivales y 6 s para acabar (propuesta)."
+ },
+ "adaptacion": "12–13 años: sin presión. 14–15: con 2 presionantes y un comodín (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (brentford)",
+  "titulo_original": "THOMAS FRANK, SALIDA DE BALÓN",
+  "ref": "toplidercoach.com/thomas-frank-salida-de-balon/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da portero, 2 centrales y 2 mediocentros en 3 carriles verticales, porterías pequeñas al fondo y oposición opcional. Medidas, puntos, series y los muñecos son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   28
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 43.5,
+   "ymin": -1.5,
+   "ymax": 29.5
+  },
+  "tag": "40 × 28 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 14,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 15,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1,
+     14
+    ],
+    "b": [
+     8,
+     7
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     8,
+     6
+    ],
+    "b": [
+     21,
+     10
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     22,
+     10
+    ],
+    "b": [
+     39,
+     5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 14,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   },
+   {
+    "x": 40,
+    "y": 5,
+    "lado": "R",
+    "ancho": 3
+   },
+   {
+    "x": 40,
+    "y": 14,
+    "lado": "R",
+    "ancho": 3
+   },
+   {
+    "x": 40,
+    "y": 23,
+    "lado": "R",
+    "ancho": 3
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     9.3
+    ],
+    [
+     40,
+     9.3
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     18.7
+    ],
+    [
+     40,
+     18.7
+    ],
+    "6 5"
+   ]
+  ]
+ }
+}

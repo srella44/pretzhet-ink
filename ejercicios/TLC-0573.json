@@ -1,0 +1,166 @@
+{
+ "id": "TLC-0573",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Postecoglou: centro",
+ "formato": "4 + 3 muñecos",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "4 jug. + 1 portero",
+ "espacio": "Zona 30 × 28 m",
+ "duracion": "12 min",
+ "series": "5 series de 4 jugadas; los 4 rotan puestos cada serie (propuesta).",
+ "objetivo": "Combinar por el carril central con apoyo, arrastre y ruptura para acabar en una ocasión clara con pocos toques. Cómo explicarlo: «apoyo, arrastro y rompo». Errores típicos: moverse todos al mismo hueco, pase sin intención. Qué observar: sincronía entre apoyo, arrastre y ruptura.",
+ "montaje": "Zona 30 × 28 m con portería y portero. 4 atacantes: mediocentro con balón, delantero, mediapunta y extremo. 3 muñecos en el carril central a 8 m de la portería.",
+ "juego": "El mediocentro pasa al delantero, que baja a apoyar. El delantero toca al mediapunta y arrastra a los muñecos. El extremo rompe a la espalda, recibe en profundidad y chuta a 1–2 toques.",
+ "punto": "Gol 2 puntos, tiro a puerta 1; máximo 5 toques en la jugada (propuesta).",
+ "consigna": "Apoyo, arrastro y rompo.",
+ "variantes": {
+  "facil": "Sin muñecos y sin límite de toques (propuesta).",
+  "dificil": "Defensor activo y 7 s para chutar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 6 toques y muñecos fijos. 14–15: 4 toques y 1 defensor activo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (tottenham)",
+  "titulo_original": "POSTECOGLOU,FINALIZACIÓN POSICIONAL",
+  "ref": "toplidercoach.com/postecogloufinalizacion-posicional/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 4 jugadores, combinaciones en el carril central con paredes, apoyos, ruptura y arrastre, y 4 muñecos. Los 3 muñecos, el reparto de roles, series y puntos son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   28
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 31.5,
+   "ymin": -3.5,
+   "ymax": 29.5
+  },
+  "tag": "30 × 28 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 15,
+    "y": 25,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 16,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 18,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 20,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 9,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 10,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 5,
+    "f": 90,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15,
+     25
+    ],
+    "b": [
+     15,
+     17
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     15,
+     16
+    ],
+    "b": [
+     8,
+     18
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     24,
+     20
+    ],
+    "b": [
+     21,
+     8
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 5,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     8,
+     18
+    ],
+    "b": [
+     20,
+     10
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 15,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}

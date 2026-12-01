@@ -1,0 +1,178 @@
+{
+ "id": "TLC-0565",
+ "bloque": "Finalización",
+ "titulo": "Flick: combinar",
+ "formato": "6 en 1-4-3-3",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "6 jug. + 1 portero",
+ "espacio": "Zona 32 × 28 m",
+ "duracion": "14 min",
+ "series": "4 series de 4 jugadas por lado; rotan puestos cada serie (propuesta).",
+ "objetivo": "Automatizar combinaciones del ataque 1-4-3-3: apoyo, pared, ruptura y cambio de orientación para terminar en tiro. Cómo explicarlo: «apoyo, pared y ruptura». Errores típicos: movimientos sin sincronía, pase sin mirar, ruptura sin pase. Qué observar: ocupación de espacios y velocidad sin perder precisión.",
+ "montaje": "Zona 32 × 28 m con portería y portero. 6 jugadores: pivote (balón), interior, delantero, 2 extremos y un segundo interior. 3 muñecos como defensas. Un cono marca el inicio.",
+ "juego": "El pivote pasa al interior, que da pared al delantero. El interior cambia de orientación al extremo, que rompe al espacio y centra o chuta. Los otros atacan el área.",
+ "punto": "Gol 2 puntos, tiro a puerta 1; sincronía perfecta (pared + ruptura) suma 1 (propuesta).",
+ "consigna": "Apoyo, pared y ruptura.",
+ "variantes": {
+  "facil": "Sin muñecos y 2 toques libres (propuesta).",
+  "dificil": "Defensores progresivos y 8 s para finalizar (propuesta)."
+ },
+ "adaptacion": "12–13 años: pared simple y centro raso. 14–15: un toque y defensores activos (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (fc_barcelona)",
+  "titulo_original": "HANSI FLICK, COMBINACIÓN Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/hansi-flick-combinacion-y-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da automatizar combinaciones del 1-4-3-3 con desmarques de apoyo, ruptura, cambios de orientación y paredes, con o sin oposición. Roles, muñecos, series y puntos son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   32,
+   28
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 33.5,
+   "ymin": -3.5,
+   "ymax": 29.5
+  },
+  "tag": "32 × 28 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 16,
+    "y": 25,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 18,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 13,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 10,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 15,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 6,
+    "f": 90,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     16,
+     25
+    ],
+    "b": [
+     9,
+     18
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     8,
+     18
+    ],
+    "b": [
+     16,
+     14
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     16,
+     13
+    ],
+    "b": [
+     27,
+     11
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     28,
+     10
+    ],
+    "b": [
+     18,
+     3
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 16,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    16,
+    28
+   ]
+  ]
+ }
+}

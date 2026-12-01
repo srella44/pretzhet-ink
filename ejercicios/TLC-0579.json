@@ -1,0 +1,178 @@
+{
+ "id": "TLC-0579",
+ "bloque": "Finalización",
+ "titulo": "Sahin: slalom y carrera",
+ "formato": "2 jugadores convergen",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. + 1 portero",
+ "espacio": "Zona 36 × 30 m",
+ "duracion": "14 min",
+ "series": "4 series de 4 salidas por pareja; cambia el rol (slalom/carrera) cada serie; 1 min de pausa (propuesta).",
+ "objetivo": "Rematar bien tras un esfuerzo técnico (slalom con balón) o físico (carrera curva), llegando sincronizados a la zona de tiro. Cómo explicarlo: «llego a tiempo y chuto limpio». Errores típicos: llegar antes o después, conducir sin cabeza arriba. Qué observar: sincronía de salidas y control tras el esfuerzo.",
+ "montaje": "Zona 36 × 30 m con portería y portero. A la izquierda 3 conos para el slalom y a la derecha una trayectoria curva marcada por 3 conos. Un pasador con balones en la frontal y 4 jugadores esperan.",
+ "juego": "Salen a la vez: A conduce en slalom con balón y B corre en curva sin balón. Ambos llegan a la frontal; el pasador sirve a uno de los dos, que chuta. El otro ataca el rechace.",
+ "punto": "Gol 2 puntos, tiro a puerta 1; llegar a la vez suma 1 (propuesta).",
+ "consigna": "Llego a tiempo y chuto limpio.",
+ "variantes": {
+  "facil": "Sin cronometrar y pase al pie (propuesta).",
+  "dificil": "Pared previa y portero con defensor pasivo (propuesta)."
+ },
+ "adaptacion": "12–13 años: carrera recta y tiro libre. 14–15: carrera curva, pared y tiro a 1 toque (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (borussia_dortmund)",
+  "titulo_original": "NURI SAHIN, FINALIZACIÓN",
+  "ref": "toplidercoach.com/nuri-sahin-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da 2 jugadores desde puntos opuestos (slalom con balón y carrera curva sin balón), convergencia y pase para tiro. Medidas, el pasador, series, puntos y la sincronización de 1 punto son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   30
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 37.5,
+   "ymin": -3.5,
+   "ymax": 31.5
+  },
+  "tag": "36 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 26,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 32,
+    "y": 26,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": 18,
+    "y": 22,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 29,
+    "f": -90
+   },
+   {
+    "r": "B",
+    "x": 34,
+    "y": 29,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     26
+    ],
+    "b": [
+     10,
+     12
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     32,
+     26
+    ],
+    "b": [
+     26,
+     14
+    ],
+    "k": "run",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     18,
+     22
+    ],
+    "b": [
+     15,
+     14
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     15,
+     14
+    ],
+    "b": [
+     18,
+     2
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 18,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    8,
+    22
+   ],
+   [
+    8,
+    18
+   ],
+   [
+    8,
+    14
+   ],
+   [
+    30,
+    22
+   ],
+   [
+    28,
+    18
+   ],
+   [
+    26,
+    14
+   ]
+  ]
+ }
+}

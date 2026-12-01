@@ -1,0 +1,164 @@
+{
+ "id": "TLC-0589",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Terzic: regresión",
+ "formato": "Rondo + salida",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "13 jug. + 2 porteros",
+ "espacio": "Campo 48 × 30 m",
+ "duracion": "18 min",
+ "series": "4 series de 4 min; cambia quién presiona y quién sale; 1 min de pausa (propuesta).",
+ "objetivo": "Decidir cuándo progresar y cuándo reiniciar: rondo en superioridad, regresión del balón al portero y salida estructurada ante presión alta. Cómo explicarlo: «si no puedo avanzar, vuelvo y salgo». Errores típicos: forzar hacia delante, perder estructura al volver. Qué observar: papel del portero y amplitud funcional.",
+ "montaje": "Campo 48 × 30 m con 2 porterías y porteros. Zona central de rondo de 18 × 18 m: 5 amarillos contra 2 azules. Atrás, 2 centrales y el portero. Los 6 rivales presionan en bloque alto.",
+ "juego": "El rondo mantiene el balón. A la señal del entrenador, el balón vuelve al portero y los azules presionan alto. Los amarillos salen en 3, en rombo o escalonados, superan la presión y atacan sin oposición.",
+ "punto": "Superar la presión 2 puntos; gol 1; perder el balón en la salida = 0 (propuesta).",
+ "consigna": "Si no puedo avanzar, vuelvo y salgo.",
+ "variantes": {
+  "facil": "Presión de 3 rivales y salida elegida por el entrenador (propuesta).",
+  "dificil": "Presión de 6 y señal sorpresa (propuesta)."
+ },
+ "adaptacion": "12–13 años: rondo 5c2 y presión media. 14–15: rondo 6c2 y presión alta con 6 (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (borussia_dortmund)",
+  "titulo_original": "EDIN TERZIC, REGRESIÓN Y SALIDA DE BALÓN",
+  "ref": "toplidercoach.com/edin-terzic-regresion-y-salida-de-balon/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da rondo posicional central con superioridad, regresión al portero, presión alta rival y salida (en 3, rombo o escalonada). Medidas, puntos, series y el reparto exacto son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   48,
+   30
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 49.5,
+   "ymin": -1.5,
+   "ymax": 31.5
+  },
+  "tag": "48 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 24,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 38,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 24,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 38,
+    "y": 24,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 22,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     24,
+     24
+    ],
+    "b": [
+     38,
+     24
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     24,
+     24
+    ],
+    "b": [
+     11,
+     22
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     10,
+     22
+    ],
+    "b": [
+     1,
+     15
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 15,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     20,
+     3,
+     42,
+     27
+    ]
+   }
+  ]
+ }
+}

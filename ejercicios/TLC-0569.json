@@ -1,0 +1,183 @@
+{
+ "id": "TLC-0569",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Postecoglou: romper",
+ "formato": "Salida 3 + 3",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "8 jug. + 3 muñecos",
+ "espacio": "Campo 50 × 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 4 jugadas; se cambian los roles de salida y ruptura cada serie (propuesta).",
+ "objetivo": "Fijar en el carril central con apoyos interiores, descargar para atraer presión y atacar en vertical con 3 delanteros que rompen a distintas alturas. Cómo explicarlo: «fijo dentro, descargo y ataco la espalda». Errores típicos: descarga lenta, delanteros a la misma altura. Qué observar: velocidad de la descarga y coordinación de la ruptura.",
+ "montaje": "Zona 50 × 30 m, más estrecha en la base. Salida de 3 (portero + 2 centrales) y 2 mediocentros. 3 muñecos en el centro y 3 delanteros arriba, cada uno a una altura distinta.",
+ "juego": "El portero juega al central; el balón llega al mediocentro interior. Descarga lateral o atrás para atraer presión. Pase vertical al delantero que rompe y finaliza con los otros 2 atacando.",
+ "punto": "Pase vertical a un delantero 1 punto; gol 3 puntos; pérdida = 0 (propuesta).",
+ "consigna": "Fijo dentro, descargo y ataco la espalda.",
+ "variantes": {
+  "facil": "Sin muñecos y solo 2 delanteros (propuesta).",
+  "dificil": "Oposición progresiva en el carril central y límite de 2 toques (propuesta)."
+ },
+ "adaptacion": "12–13 años: 2 delanteros y 2 toques libres. 14–15: 3 delanteros y oposición progresiva (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (tottenham)",
+  "titulo_original": "POSTECOGLOU, JUEGO DE POSICIÓN Y DESMARQUE DE RÚPTURA",
+  "ref": "toplidercoach.com/postecoglou-juego-de-posicion-y-desmarque-de-ruptura/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da salida de 3 jugadores, superioridad en campo propio, fijar en el carril central, descarga y ataque vertical con 3 delanteros y 3 muñecos. Medidas, series y puntos son (propuesta). La web marca «1 jugador», que no cuadra con el texto. Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   30
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 51.5,
+   "ymin": -1.5,
+   "ymax": 31.5
+  },
+  "tag": "50 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 40,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 42,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 40,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 27,
+    "y": 7,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 15,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 22,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1,
+     15
+    ],
+    "b": [
+     8,
+     10
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     8,
+     9
+    ],
+    "b": [
+     18,
+     10
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     18,
+     10
+    ],
+    "b": [
+     18,
+     20
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     18,
+     20
+    ],
+    "b": [
+     40,
+     24
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 15,
+    "lado": "L",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}

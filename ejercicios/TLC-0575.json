@@ -1,0 +1,171 @@
+{
+ "id": "TLC-0575",
+ "bloque": "Finalización",
+ "titulo": "Rose: doble punta",
+ "formato": "6 + 2 muñecos",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug. + 2 porteros",
+ "espacio": "Medio campo 40 × 30 m",
+ "duracion": "16 min",
+ "series": "4 series de 5 jugadas por equipo de 6; los 2 equipos se alternan (propuesta).",
+ "objetivo": "Construir desde atrás, conectar con uno de los 2 delanteros que descarga, activar al exterior y rematar con llegada de segunda línea o rechace. Cómo explicarlo: «punta apoya, banda rompe, segunda línea llega». Errores típicos: delantero que no descarga, llegada tardía. Qué observar: lectura del delantero y timing de llegada.",
+ "montaje": "Medio campo 40 × 30 m con portería y portero. Equipo de 6: 2 centrales, 2 delanteros, 1 extremo y 1 llegador de segunda línea. 2 muñecos delante del área. 6 balones junto a los centrales.",
+ "juego": "El central pasa a un delantero; este descarga o gira y abre al extremo, que ataca el espacio. El extremo centra o pasa atrás; el delantero y el llegador rematan, incluso el rechace.",
+ "punto": "Gol 2 puntos, remate a puerta 1, gol de rechace 3 (propuesta).",
+ "consigna": "Punta apoya, banda rompe, segunda línea llega.",
+ "variantes": {
+  "facil": "Sin muñecos y centro raso (propuesta).",
+  "dificil": "Oposición pasiva y 6 s para rematar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 1 delantero y 1 llegador. 14–15: doble punta y oposición pasiva (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (leipzig)",
+  "titulo_original": "MARCO ROSE, FINALIZACIÓN 2 DELANTEROS",
+  "ref": "toplidercoach.com/marco-rose-finalizacion-2-delanteros/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da equipos de 6 (centrales o mediocentros, 2 delanteros y bandas/segunda línea), conexión con el delantero, exterior y llegada. Las series, los puntos y los muñecos son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 41.5,
+   "ymin": -3.5,
+   "ymax": 31.5
+  },
+  "tag": "40 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 27,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 27,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 15,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 15,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 22,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 11,
+    "f": 90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 6,
+    "f": 90,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     27
+    ],
+    "b": [
+     13,
+     16
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     13,
+     15
+    ],
+    "b": [
+     35,
+     11
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     36,
+     10
+    ],
+    "b": [
+     21,
+     5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     20,
+     22
+    ],
+    "b": [
+     19,
+     10
+    ],
+    "k": "run",
+    "n": 3,
+    "side": -1,
+    "s0": 8,
+    "s1": 5,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}

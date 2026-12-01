@@ -1,0 +1,157 @@
+{
+ "id": "TLC-0585",
+ "bloque": "Técnica y duelos",
+ "titulo": "Guardiola: interiores",
+ "formato": "Estructura 2-4-1",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "7 jug. + 1 portero",
+ "espacio": "Medio campo 40 × 32 m",
+ "duracion": "14 min",
+ "series": "4 series de 4 jugadas por lado; los interiores y mediocentros rotan (propuesta).",
+ "objetivo": "Automatizar la ruptura de los interiores y la llegada al área desde segunda línea tras circulación exterior: medios centros orientados, banda que baja a recibir e interiores que rompen. Cómo explicarlo: «fijo fuera, rompo dentro». Errores típicos: romper antes del pase, pase al hueco sin mirar. Qué observar: temporización de la ruptura y ángulo de entrada.",
+ "montaje": "Medio campo 40 × 32 m con portería y portero. Estructura 2-4-1: 2 mediocentros (uno con balón), 2 interiores, extremo que baja, lateral y delantero.",
+ "juego": "Un mediocentro pasa al extremo que baja a apoyar. Los interiores rompen: uno a la espalda de la defensa y otro a la frontal. El extremo da el pase al hueco; rematan.",
+ "punto": "Gol 2 puntos, remate 1; romper a tiempo suma 1 (propuesta).",
+ "consigna": "Fijo fuera, rompo dentro.",
+ "variantes": {
+  "facil": "Sin oposición y pase raso al hueco (propuesta).",
+  "dificil": "Defensor pasivo y variación del pase (centro, pared, atrás) (propuesta)."
+ },
+ "adaptacion": "12–13 años: 1 interior y 1 mediocentro. 14–15: estructura completa con defensor pasivo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (manchester_city)",
+  "titulo_original": "GUARDIOLA, RÚPTURA DE VOLANTES",
+  "ref": "toplidercoach.com/guardiola-ruptura-de-volantes/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da estructura 2-4-1, medios centros que conectan con jugador exterior, ruptura sincronizada de interiores y pase al área. Los 8 muñecos de la web no se dibujan; el reparto de roles, series y puntos son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   32
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 41.5,
+   "ymin": -3.5,
+   "ymax": 33.5
+  },
+  "tag": "40 × 32 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 16,
+    "y": 27,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 27,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 21,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 15,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 15,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 8,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     16,
+     27
+    ],
+    "b": [
+     6,
+     22
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     15
+    ],
+    "b": [
+     12,
+     6
+    ],
+    "k": "run",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 5,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     28,
+     15
+    ],
+    "b": [
+     26,
+     8
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 8,
+    "s1": 5,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     5,
+     21
+    ],
+    "b": [
+     12,
+     7
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 20,
+    "y": 0,
+    "lado": "T",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}
