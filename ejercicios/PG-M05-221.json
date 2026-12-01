@@ -1,0 +1,112 @@
+{
+ "id": "PG-M05-221",
+ "bloque": "Finalización",
+ "titulo": "Remate tras balón aéreo",
+ "formato": "Volea y semivolea",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "22 × 18 m",
+ "duracion": "18 min",
+ "series": "4 rondas de 4 remates por jugador; descanso 1 min (propuesta).",
+ "objetivo": "Rematar balones que botan o caen. Cómo explicarlo: «sigue el balón con la mirada, ajusta con pasos cortos y golpea el centro con el cuerpo estable». Errores típicos: pasos largos, golpear el balón por debajo y echarse atrás.",
+ "montaje": "Portería de 6 m. Rematador A a 9 m de la meta. Dos servidores C, uno a cada lado, a 8 m, con balones en las manos. Resto en fila tras A.",
+ "juego": "Un servidor lanza un balón en parábola suave. A ajusta los pasos y chuta de volea o semivolea a puerta. Alternan servidores; rotan cada 6 remates.",
+ "punto": "1 punto por volea a puerta, 2 por gol; 1 extra con la pierna menos hábil (propuesta).",
+ "consigna": "Mira el balón hasta el golpeo.",
+ "variantes": {
+  "facil": "Balón con un bote y a la altura de la cadera; tiro sin portero.",
+  "dificil": "Más altura; remate de cabeza para los mayores; añadir portero y un defensor pasivo."
+ },
+ "adaptacion": "10–11 años: balón con un bote, a la altura de la cadera. 14–15 años: volea directa con portero y defensor.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Finish from an Aerial Ball",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 221"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Distancias, alturas y puntuación son (propuesta). Medidas, rotaciones, puntuación y series son (propuesta); la fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching.",
+ "diagrama": {
+  "field": [
+   22,
+   18
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 26,
+   "ymin": -2,
+   "ymax": 20
+  },
+  "porterias": [
+   {
+    "x": 22,
+    "y": 9,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 13,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 5,
+    "y": 3.5,
+    "f": 40,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 5,
+    "y": 14.5,
+    "f": -40,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 16.8,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5.7,
+     4.2
+    ],
+    "b": [
+     12,
+     8.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     13.8,
+     9
+    ],
+    "b": [
+     22,
+     8.2
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 4,
+    "n": 2
+   }
+  ]
+ }
+}

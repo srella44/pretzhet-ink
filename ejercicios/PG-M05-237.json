@@ -1,0 +1,120 @@
+{
+ "id": "PG-M05-237",
+ "bloque": "Finalización",
+ "titulo": "Remate al segundo palo",
+ "formato": "Centro + remate",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "24 × 20 m",
+ "duracion": "18 min",
+ "series": "4 rondas de 4 centros por lado; descanso 1 min (propuesta).",
+ "objetivo": "Atacar el espacio del segundo palo con timing. Cómo explicarlo: «espera fuera de la vista del defensor, sal cuando el balón vuela y remata de vuelta al centro». Errores típicos: llegar antes que el balón, quedarse parado y rematar hacia fuera.",
+ "montaje": "Portería de 6 m con portero. Servidor C en una banda, a 10 m del fondo, con balones. Rematador A en el lado opuesto, a 11 m de la meta. D pasivo opcional.",
+ "juego": "C centra al segundo palo. A espera y, cuando el balón vuela, ataca ese palo y remata de vuelta al centro. Va a la fila de C. Cambio de banda cada 4 centros.",
+ "punto": "1 punto por remate a puerta, 2 por gol, 1 extra de primeras (propuesta).",
+ "consigna": "Espera, ataca el palo y cruza.",
+ "variantes": {
+  "facil": "Centro raso y lento; sin defensor.",
+  "dificil": "Un defensor activo que marca a A; centro por alto; remate de primeras."
+ },
+ "adaptacion": "10–11 años: centro raso y sin defensor. 14–15 años: defensor activo y centro por alto.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Far-Post Finish",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 237"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Distancias, rotación y puntuación son (propuesta). Medidas, rotaciones, puntuación y series son (propuesta); la fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching.",
+ "diagrama": {
+  "field": [
+   24,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 28,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "porterias": [
+   {
+    "x": 24,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 14,
+    "y": 2.5,
+    "f": 60,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 16,
+    "y": 9.2,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14.8,
+     3
+    ],
+    "b": [
+     20.8,
+     13
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "n": 1
+   },
+   {
+    "a": [
+     13.6,
+     16.6
+    ],
+    "b": [
+     20.2,
+     14.2
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 4,
+    "n": 2
+   },
+   {
+    "a": [
+     21.4,
+     13.4
+    ],
+    "b": [
+     24,
+     12
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 4,
+    "s1": 4,
+    "n": 3
+   }
+  ]
+ }
+}

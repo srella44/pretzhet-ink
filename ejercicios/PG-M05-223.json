@@ -1,0 +1,181 @@
+{
+ "id": "PG-M05-223",
+ "bloque": "Finalización",
+ "titulo": "Tiro tras robar el balón",
+ "formato": "Transición + remate",
+ "edad": "10–15 años",
+ "nivel": "Alto",
+ "jugadores": "10–20 jug.",
+ "espacio": "34 × 20 m",
+ "duracion": "18 min",
+ "series": "4 series de 3 min; descanso 1 min (propuesta).",
+ "objetivo": "Atacar la portería en cuanto se roba el balón. Cómo explicarlo: «al robar, mira hacia delante: pase vertical, correr a apoyar y disparar antes de que se coloquen». Errores típicos: pasar atrás, pararse a mirar y llegar tarde al apoyo.",
+ "montaje": "Zona 1 de 16 × 20 m: 4 A contra 3 D. Zona 2 de 18 × 20 m: portería de 6 m con portero y un D esperando. Un balón en juego.",
+ "juego": "Los 4 A mantienen el balón. Si D lo roba, sale a la zona 2 y dispara en 8 s. Si A lo recupera antes de cruzar, empieza de nuevo. Cambio de rol cada 3 min.",
+ "punto": "1 punto por tiro a puerta en 8 s, 2 por gol; A suma 1 por cada 8 pases seguidos (propuesta).",
+ "consigna": "Roba y salta hacia delante.",
+ "variantes": {
+  "facil": "5 contra 3 en la zona 1 y 10 s para disparar.",
+  "dificil": "6 s para disparar; segunda portería; los que pierden el balón no pueden entrar a la zona 2."
+ },
+ "adaptacion": "10–11 años: 4 contra 2 y 10 s. 14–15 años: 5 contra 4 y 6 s.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Shot After Transition",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 223"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Reparto de jugadores, tiempos y puntuación son (propuesta). Medidas, rotaciones, puntuación y series son (propuesta); la fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching.",
+ "diagrama": {
+  "field": [
+   34,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 38,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "porterias": [
+   {
+    "x": 34,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     16,
+     20
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 17.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10.5,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18.5,
+    "y": 5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11.2,
+     9.4
+    ],
+    "b": [
+     17.6,
+     5.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     13.4,
+     14.4
+    ],
+    "b": [
+     25,
+     11.5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "n": 2
+   },
+   {
+    "a": [
+     19.5,
+     5.4
+    ],
+    "b": [
+     34,
+     9.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 4,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    8,
+    -0.9,
+    "ZONA 1",
+    "middle"
+   ],
+   [
+    25,
+    -0.9,
+    "ZONA 2",
+    "middle"
+   ]
+  ]
+ }
+}

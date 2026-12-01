@@ -1,0 +1,139 @@
+{
+ "id": "PG-M05-219",
+ "bloque": "Finalización",
+ "titulo": "Ángulo cerrado",
+ "formato": "Finalización de ángulo",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "6–14 jug.",
+ "espacio": "24 × 22 m",
+ "duracion": "15 min",
+ "series": "3 rondas de 5 remates por jugador; descanso 1 min (propuesta).",
+ "objetivo": "Elegir solución cuando el ángulo de disparo es pequeño. Cómo explicarlo: «mira la posición del portero y decide: palo cercano, palo lejano o picada». Errores típicos: disparar siempre al mismo sitio, alejar el balón y rematar sin mirar al portero.",
+ "montaje": "Portería de 6 m con portero. Pasillo de 3 m pegado a la banda, de 11 m hasta el fondo. Servidor C al inicio del pasillo; atacantes en fila.",
+ "juego": "C pasa a A; A conduce pegado a la banda y remata desde el ángulo cerrado: palo cercano, lejano o picada. Máximo 6 s. A va al final de la fila.",
+ "punto": "1 punto por tiro a puerta, 2 por gol; 3 si es en otro lado que el intento anterior (propuesta).",
+ "consigna": "Mira al portero y cambia de solución.",
+ "variantes": {
+  "facil": "Sin portero y con una diana de 1 m dentro de la portería.",
+  "dificil": "Cortar hacia dentro antes de disparar; portero activo que sale al 1 contra 1; pierna menos hábil."
+ },
+ "adaptacion": "10–11 años: pasillo de 4 m y portería de 5 m. 14–15 años: defensor que cierra el ángulo.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Finish from a Tight Angle",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 219"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Dimensiones del pasillo, tiempo y puntuación son (propuesta). Medidas, rotaciones, puntuación y series son (propuesta); la fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching.",
+ "diagrama": {
+  "field": [
+   24,
+   22
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 28,
+   "ymin": -2,
+   "ymax": 24
+  },
+  "porterias": [
+   {
+    "x": 24,
+    "y": 11,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     13,
+     0,
+     24,
+     3
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 8,
+    "y": 1.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 4.5,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8.7,
+     1.7
+    ],
+    "b": [
+     14.2,
+     2.4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     15.8,
+     2.5
+    ],
+    "b": [
+     20,
+     2.2
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 4,
+    "s1": 2,
+    "n": 2
+   },
+   {
+    "a": [
+     20.8,
+     2.4
+    ],
+    "b": [
+     24,
+     12.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 4,
+    "s1": 4,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    18.5,
+    -0.9,
+    "PASILLO",
+    "middle"
+   ]
+  ]
+ }
+}

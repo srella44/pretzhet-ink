@@ -1,0 +1,113 @@
+{
+ "id": "PG-M05-229",
+ "bloque": "Finalización",
+ "titulo": "Disparo contra reloj",
+ "formato": "1 contra portero",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–18 jug.",
+ "espacio": "26 × 20 m",
+ "duracion": "12–15 min",
+ "series": "4 rondas de 3 disparos por jugador; descanso 1 min (propuesta).",
+ "objetivo": "Decidir y rematar rápido sin perder la técnica. Cómo explicarlo: «recoge información pronto, no des toques de más y mantén el gesto compacto». Errores típicos: acelerar sin mirar, ralentizar en el último paso y disparar sin apoyo estable.",
+ "montaje": "Portería de 6 m con portero. A con balón a 18 m de la meta; entrenador C con cronómetro. Dos salidas, central y 6 m más abajo, alternas. Fila tras A.",
+ "juego": "A sale cuando C grita «ya» y debe disparar antes de 5 s; si lo hace tarde, no puntúa. Tras el tiro, A va al final de la fila.",
+ "punto": "1 punto por tiro a puerta en 5 s, 2 por gol; 0 si dispara tarde (propuesta).",
+ "consigna": "Decide pronto, dispara limpio.",
+ "variantes": {
+  "facil": "7 s de margen y sin portero.",
+  "dificil": "4 s de margen; defensor que sale 2 s después; salida con balón de espaldas."
+ },
+ "adaptacion": "10–11 años: 7 s. 14–15 años: 4 s y defensor que persigue.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Shot Under Time Pressure",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 229"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Tiempos, salidas y puntuación son (propuesta). Medidas, rotaciones, puntuación y series son (propuesta); la fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching.",
+ "diagrama": {
+  "field": [
+   26,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 30,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "porterias": [
+   {
+    "x": 26,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": 3.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 16.5,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8.7,
+     10
+    ],
+    "b": [
+     17,
+     10
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "n": 1
+   },
+   {
+    "a": [
+     18,
+     10
+    ],
+    "b": [
+     26,
+     8.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 4,
+    "s1": 4,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    13,
+    7.7,
+    "5 SEG.",
+    "middle"
+   ]
+  ]
+ }
+}

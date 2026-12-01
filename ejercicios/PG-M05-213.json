@@ -1,0 +1,151 @@
+{
+ "id": "PG-M05-213",
+ "bloque": "Finalización",
+ "titulo": "Desmarque y remate",
+ "formato": "Pase en profundidad",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "15 min",
+ "series": "4 series de 4 acciones por jugador; descanso 1 min (propuesta).",
+ "objetivo": "Temporizar el desmarque y rematar tras superar la línea. Cómo explicarlo: «no salgas hasta que el pasador levante la cabeza; frena, gira y acelera». Errores típicos: salir antes de tiempo, quedar en fuera de juego y tocar de más el primer control.",
+ "montaje": "Portería de 6 m. Línea de conos a 16 m de la meta. Pasador P a 7 m de la línea con balones; atacante A a la altura de la línea; resto en fila.",
+ "juego": "A amaga hacia el balón; cuando P levanta la cabeza, gira y se lanza a la espalda. P da el pase en profundidad y A remata. Rotan: A a P, P a la fila.",
+ "punto": "1 punto por remate a puerta, 2 por gol; 0 si sale en fuera de juego (propuesta).",
+ "consigna": "Sal cuando P te mire.",
+ "variantes": {
+  "facil": "Pase raso al espacio y mismo ángulo; sin defensor.",
+  "dificil": "Defensor pasivo que sube la línea; pase desde otro ángulo; remate a un toque."
+ },
+ "adaptacion": "10–11 años: línea a 12 m de la meta y sin fuera de juego. 14–15 años: defensor activo y remate a un toque.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Finish After a Run in Behind",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 213"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Distancias, rotación y puntuación son (propuesta). Medidas, rotaciones, puntuación y series son (propuesta); la fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 34,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "porterias": [
+   {
+    "x": 30,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    14,
+    1.5
+   ],
+   [
+    14,
+    18.5
+   ]
+  ],
+  "lines": [
+   [
+    [
+     14,
+     1.5
+    ],
+    [
+     14,
+     18.5
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 7,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 12,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     13,
+     13.4
+    ],
+    "b": [
+     19.5,
+     8.2
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "n": 1
+   },
+   {
+    "a": [
+     7.7,
+     9.8
+    ],
+    "b": [
+     18.8,
+     8.4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 4,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     8
+    ],
+    "b": [
+     30,
+     9
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 4,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    14,
+    -0.8,
+    "LÍNEA DE FUERA DE JUEGO",
+    "middle"
+   ]
+  ]
+ }
+}

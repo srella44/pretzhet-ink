@@ -1,0 +1,141 @@
+{
+ "id": "PG-M05-239",
+ "bloque": "Finalización",
+ "titulo": "Atraer y soltar",
+ "formato": "2 contra 1 + portero",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "26 × 20 m",
+ "duracion": "15 min",
+ "series": "5 ataques por pareja y 3 rondas; descanso 1 min (propuesta).",
+ "objetivo": "Comprometer al defensor para crear la ventaja. Cómo explicarlo: «conduce directo contra el defensor y pasa tarde; el compañero abierto corre sin esperar». Errores típicos: pasar demasiado pronto, apoyo que se pega al portador y conducir en diagonal.",
+ "montaje": "Portería de 6 m con portero. A con balón a 16 m de la meta; apoyo A2 abierto, 6 m más abajo; defensor D a 7 m delante de A. Resto en fila.",
+ "juego": "A conduce directo contra D hasta unos 3 m. Si D bloquea, A pasa a A2, que corre en paralelo y chuta. Máximo 6 s. A pasa a defensor, D a la fila.",
+ "punto": "1 punto por tiro a puerta, 2 por gol; D suma 1 si roba (propuesta).",
+ "consigna": "Conduce contra D y suelta tarde.",
+ "variantes": {
+  "facil": "Defensor pasivo y 10 s de margen.",
+  "dificil": "Segundo defensor que sale a los 3 s; 6 s; sin pasar atrás."
+ },
+ "adaptacion": "10–11 años: defensor pasivo y 10 s. 14–15 años: 2 contra 2 con portero.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Shot After Committing a",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 239"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Distancias, tiempo y puntuación son (propuesta). Medidas, rotaciones, puntuación y series son (propuesta); la fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching.",
+ "diagrama": {
+  "field": [
+   26,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 30,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "porterias": [
+   {
+    "x": 26,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 10,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 16.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 13,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10.8,
+     10
+    ],
+    "b": [
+     14,
+     10
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "n": 1
+   },
+   {
+    "a": [
+     11.8,
+     16.5
+    ],
+    "b": [
+     20,
+     16.5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 4,
+    "n": 2
+   },
+   {
+    "a": [
+     14.6,
+     10.8
+    ],
+    "b": [
+     19.2,
+     15.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 4,
+    "n": 3
+   },
+   {
+    "a": [
+     20,
+     15.6
+    ],
+    "b": [
+     26,
+     11.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 4,
+    "s1": 4,
+    "n": 4
+   }
+  ]
+ }
+}

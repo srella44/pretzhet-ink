@@ -1,0 +1,155 @@
+{
+ "id": "PG-M05-231",
+ "bloque": "Finalización",
+ "titulo": "Palo cercano o lejano",
+ "formato": "Finalización de ángulo",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "24 × 20 m",
+ "duracion": "15 min",
+ "series": "3 rondas de 4 remates por jugador y carril; descanso 1 min (propuesta).",
+ "objetivo": "Leer al portero y elegir el palo. Cómo explicarlo: «abre el cuerpo para el palo lejano y cierra el tobillo para el cercano; no avises con la mirada». Errores típicos: decidir antes de mirar al portero, tirar siempre al mismo palo y avisar con el cuerpo.",
+ "montaje": "Portería de 6 m con portero. Dos carriles, uno por banda, que acaban a 13 m de la meta. Servidor C con balones en cada uno; atacantes en fila.",
+ "juego": "C pasa a A en la banda; A conduce por su carril, mira al portero y dispara a un palo. Máximo 6 s. Alternan carriles; rotan cada 4 remates.",
+ "punto": "1 punto por tiro a puerta, 2 por gol; 3 si es al palo contrario al intento anterior (propuesta).",
+ "consigna": "Lee al portero, elige palo.",
+ "variantes": {
+  "facil": "Sin portero; el entrenador dice el palo antes de salir.",
+  "dificil": "El entrenador dice el palo a última hora; pierna menos hábil; defensor pasivo."
+ },
+ "adaptacion": "10–11 años: palo dicho antes. 14–15 años: palo dicho tarde y defensor activo.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Across-Goal and Near-Post",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 231"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Carriles, distancias y puntuación son (propuesta). Medidas, rotaciones, puntuación y series son (propuesta); la fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching.",
+ "diagrama": {
+  "field": [
+   24,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 28,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "porterias": [
+   {
+    "x": 24,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 4,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 3.4,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 4,
+    "y": 17,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 16.6,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4.7,
+     3.1
+    ],
+    "b": [
+     10.3,
+     3.3
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     11.8,
+     3.6
+    ],
+    "b": [
+     17,
+     5.4
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 4,
+    "s1": 2,
+    "n": 2
+   },
+   {
+    "a": [
+     17.8,
+     5.6
+    ],
+    "b": [
+     24,
+     12.4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 4,
+    "s1": 4,
+    "n": 3
+   },
+   {
+    "a": [
+     17.8,
+     5.4
+    ],
+    "b": [
+     24,
+     7.5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 4,
+    "s1": 4
+   }
+  ],
+  "labels": [
+   [
+    22.5,
+    4.6,
+    "CERCANO",
+    "end"
+   ],
+   [
+    22.5,
+    15.2,
+    "LEJANO",
+    "end"
+   ]
+  ]
+ }
+}

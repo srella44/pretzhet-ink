@@ -1,0 +1,146 @@
+{
+ "id": "PG-M05-215",
+ "bloque": "Finalización",
+ "titulo": "Controla y dispara rápido",
+ "formato": "Control + remate",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–18 jug.",
+ "espacio": "26 × 20 m",
+ "duracion": "12 min",
+ "series": "3 rondas de 4 remates por jugador; descanso 1 min (propuesta).",
+ "objetivo": "Reducir el tiempo entre recibir y rematar sin perder precisión. Cómo explicarlo: «mira antes de recibir, controla hacia donde vas a disparar y remata compacto». Errores típicos: controlar bajo el cuerpo, dar tres toques y disparar sin mirar la portería.",
+ "montaje": "Portería de 6 m. Zona de 5 × 8 m a 13–18 m de la meta. Tres servidores con balones: dos laterales y uno detrás. Atacante A en la zona; el resto en fila.",
+ "juego": "El entrenador dice un servidor. Este pasa a A, que controla hacia el espacio y dispara en máximo 2 toques. Los servidores rotan cada 4 remates.",
+ "punto": "1 punto por tiro a puerta en 2 toques, 2 por gol; con 3 toques o más, 0 (propuesta).",
+ "consigna": "Mira, controla y dispara.",
+ "variantes": {
+  "facil": "Servicio raso y lento; 3 toques hasta dominar el gesto.",
+  "dificil": "Remate a un toque; el entrenador avisa el servidor cuando el balón ya viaja; bloqueador pasivo a 3 m."
+ },
+ "adaptacion": "10–11 años: servicio raso y 3 toques. 14–15 años: un toque y bloqueador activo.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Quick Control-and-Shoot",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 215"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Posiciones de los servidores, límite de toques y puntuación son (propuesta). Medidas, rotaciones, puntuación y series son (propuesta); la fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching.",
+ "diagrama": {
+  "field": [
+   26,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 30,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "porterias": [
+   {
+    "x": 26,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     8,
+     6,
+     13,
+     14
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 10.5,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 4,
+    "y": 2.5,
+    "f": 45,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 4,
+    "y": 17.5,
+    "f": -45,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 10.5,
+    "y": 19.2,
+    "f": -90,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4.7,
+     3.2
+    ],
+    "b": [
+     9.8,
+     9.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     11.3,
+     10
+    ],
+    "b": [
+     14,
+     10
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 4,
+    "s1": 2,
+    "n": 2
+   },
+   {
+    "a": [
+     14.6,
+     10
+    ],
+    "b": [
+     26,
+     9.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 4,
+    "s1": 4,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    10.5,
+    15.6,
+    "ZONA",
+    "middle"
+   ]
+  ]
+ }
+}

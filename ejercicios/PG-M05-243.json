@@ -1,0 +1,120 @@
+{
+ "id": "PG-M05-243",
+ "bloque": "Finalización",
+ "titulo": "Centro, control y remate",
+ "formato": "Control + remate",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "24 × 20 m",
+ "duracion": "18 min",
+ "series": "4 rondas de 4 centros por jugador; descanso 1 min (propuesta).",
+ "objetivo": "Controlar un centro y rematar antes de que llegue la presión. Cómo explicarlo: «lee la trayectoria, amortigua hacia la portería y remata con el segundo toque». Errores típicos: control bajo el cuerpo, esperar el balón parado y dejar la pelota atrás.",
+ "montaje": "Portería de 6 m con portero. Centrador C en la banda, a 6 m del fondo, con balones. Rematador A a 12 m de la meta; resto en fila tras él.",
+ "juego": "C centra por alto al punto de penalti. A controla hacia la meta, mejor con el pie de fuera, y dispara con el segundo toque. Rotan: A a C.",
+ "punto": "1 punto por tiro a puerta con dos toques, 2 por gol; 0 si pierde el control (propuesta).",
+ "consigna": "Amortigua hacia la meta y dispara.",
+ "variantes": {
+  "facil": "Centro raso y lento; sin portero.",
+  "dificil": "Defensor que sale al control; centro por alto con efecto; pierna menos hábil."
+ },
+ "adaptacion": "10–11 años: centro raso y sin defensor. 14–15 años: centro por alto y defensor activo.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Cross, Control and Finish",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 243"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Distancias, rotación y puntuación son (propuesta). Medidas, rotaciones, puntuación y series son (propuesta); la fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching.",
+ "diagrama": {
+  "field": [
+   24,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 28,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "porterias": [
+   {
+    "x": 24,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 15,
+    "y": 1.8,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 15.5,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15.6,
+     2.4
+    ],
+    "b": [
+     18.4,
+     9.2
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "n": 1
+   },
+   {
+    "a": [
+     12.8,
+     10
+    ],
+    "b": [
+     17.2,
+     10
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 4,
+    "n": 2
+   },
+   {
+    "a": [
+     18,
+     10.2
+    ],
+    "b": [
+     24,
+     8.8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 4,
+    "s1": 4,
+    "n": 3
+   }
+  ]
+ }
+}

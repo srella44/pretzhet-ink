@@ -1,0 +1,129 @@
+{
+ "id": "PG-M05-211",
+ "bloque": "Finalización",
+ "titulo": "Duelo tirador contra portero",
+ "formato": "1 contra portero",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "5–10 jug.",
+ "espacio": "24 × 20 m",
+ "duracion": "18 min",
+ "series": "3 rondas de 6 intentos por tirador; descanso 1 min (propuesta).",
+ "objetivo": "Decidir con calma en un duelo directo con el portero. Cómo explicarlo: «mira primero al portero y después elige: disparo pronto, regate o un toque más». Errores típicos: disparar siempre igual, soltar el balón lejos del pie y dudar a mitad de la acción.",
+ "montaje": "Portería de 6 m con portero. Tirador A a 20 m de la meta, fila de 4–5 detrás. Servidor C en el lateral, a 7 m, con balones.",
+ "juego": "C pasa a A. A controla, conduce y decide: disparo pronto, regate al portero o un toque más. Máximo 8 s; después va al final de la fila.",
+ "punto": "1 punto por tiro a puerta, 2 por gol; si para el portero, 1 para él (propuesta). Gana quien más sume en 3 rondas.",
+ "consigna": "Mira al portero y decide tú.",
+ "variantes": {
+  "facil": "Servicio desde el centro y sin límite de tiempo; portero que se queda en la línea.",
+  "dificil": "Un defensor que sale a los 3 s y persigue; 6 s de límite; ángulo de salida distinto en cada intento."
+ },
+ "adaptacion": "10–11 años: salida a 14 m y portería de 5 m. 14–15 años: defensor que recupera y 6 s de límite.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Shooter vs Goalkeeper Duel",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 211"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Montaje, rotación, puntuación y uso del portero son (propuesta). Medidas, rotaciones, puntuación y series son (propuesta); la fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching.",
+ "diagrama": {
+  "field": [
+   24,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 28,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "porterias": [
+   {
+    "x": 24,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 11,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 4,
+    "y": 4,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 1.2,
+    "y": 14.4,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 1.2,
+    "y": 17.4,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     4.8
+    ],
+    "b": [
+     4,
+     10.2
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     5,
+     11
+    ],
+    "b": [
+     15,
+     10
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     16,
+     10
+    ],
+    "b": [
+     24,
+     8.6
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "n": 3
+   }
+  ],
+  "labels": []
+ }
+}
