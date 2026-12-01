@@ -1,0 +1,136 @@
+{
+ "id": "PG-M04-176",
+ "bloque": "Técnica y duelos",
+ "titulo": "1v1 con dos puertas",
+ "formato": "Duelo 1v1",
+ "edad": "8–16 años",
+ "nivel": "Normal",
+ "jugadores": "8–16 jug. (parejas)",
+ "espacio": "10 × 10 m",
+ "duracion": "15 min",
+ "series": "5 series de 4 ataques por jugador; descanso 1 min (propuesta).",
+ "objetivo": "Decidir bien entre dos salidas y cambiar de dirección tras fijar al defensor. Cómo explicarlo: «mira las dos puertas y ataca la libre». Errores típicos: decidir antes de tiempo, dribling previsible por el mismo lado o no acelerar al superar a D.",
+ "montaje": "Cuadrado de 10 × 10 m. En el fondo, dos puertas de 2 m separadas 3 m que defiende D. El atacante A empieza en el lado opuesto; el entrenador le pasa el balón.",
+ "juego": "A ataca a D e intenta cruzar cualquier puerta conduciendo. Máximo 8 s por ataque. Rotan: A a D, D al final de la fila.",
+ "punto": "1 punto por puerta cruzada con control; D gana 1 si roba o saca el balón fuera (propuesta).",
+ "consigna": "Mira las dos puertas, ataca la libre.",
+ "variantes": {
+  "facil": "Defensor pasivo y puertas de 3 m.",
+  "dificil": "Puerta más estrecha de 1,5 m y contrapuerta para D."
+ },
+ "adaptacion": "8–9 años: defensor al 50 %. 14–16 años: 6 s y contrapuerta.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "1v1 Two Gates",
+  "ref": "Module_00 (500 Football Training Sessions) · sesión 176"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Medidas, tiempos, puntuación y rotación son (propuesta). Posible duplicado de WEB-1415: pendiente de revisar.",
+ "diagrama": {
+  "field": [
+   10,
+   10
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 12,
+   "ymin": -1.5,
+   "ymax": 11.5
+  },
+  "cones": [
+   [
+    10,
+    2.5
+   ],
+   [
+    10,
+    4.5
+   ],
+   [
+    10,
+    5.5
+   ],
+   [
+    10,
+    7.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.8,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 6.2,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": -1.2,
+    "y": 5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     -0.5,
+     5
+    ],
+    "b": [
+     1,
+     5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 2,
+    "s1": 4
+   },
+   {
+    "a": [
+     2.4,
+     5
+    ],
+    "b": [
+     5,
+     4.1
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": -1,
+    "s0": 10,
+    "s1": 4
+   },
+   {
+    "a": [
+     5.2,
+     4
+    ],
+    "b": [
+     9.6,
+     3.3
+    ],
+    "k": "cond",
+    "n": 3,
+    "side": -1,
+    "s0": 4,
+    "s1": 8
+   }
+  ],
+  "labels": [
+   [
+    10,
+    1.1,
+    "PUERTAS",
+    "middle"
+   ]
+  ]
+ }
+}

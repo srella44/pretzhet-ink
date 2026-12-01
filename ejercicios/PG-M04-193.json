@@ -1,0 +1,121 @@
+{
+ "id": "PG-M04-193",
+ "bloque": "Técnica y duelos",
+ "titulo": "Finta de chut y regate",
+ "formato": "Individual",
+ "edad": "8–16 años",
+ "nivel": "Normal",
+ "jugadores": "8–16 jug.",
+ "espacio": "20 × 12 m",
+ "duracion": "15 min",
+ "series": "4 series de 4 acciones por jugador; descanso 1 min (propuesta).",
+ "objetivo": "Engañar al defensor con una finta de chut para abrir un camino a portería. Cómo explicarlo: «tienes que creer que vas a chutar». Errores típicos: finta sin mover la pierna, balón lejos tras la finta y chutar tarde.",
+ "montaje": "Portería de 6 m. A 15 m, el jugador con balón y a 3 m delante un defensor pasivo (cono o compañero) entre balón y meta.",
+ "juego": "Avanza, finge el chut con el balanceo de pierna, pasa el balón por el lado del defensor con el pie contrario y chuta rápido. D cambia cada 4 ataques.",
+ "punto": "1 punto por chut tras la finta; 2 si es gol; 0 si D toca el balón (propuesta).",
+ "consigna": "Que se crea el chut, y acelera.",
+ "variantes": {
+  "facil": "Defensor en cono quieto y portería de 8 m.",
+  "dificil": "Defensor activo y portero."
+ },
+ "adaptacion": "8–10 años: portería de 6 m y sin portero. 14–16 años: defensor activo y portero.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Shot Feint",
+  "ref": "Module_00 (500 Football Training Sessions) · sesión 193"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Medidas, puntuación y adaptación por edades son (propuesta).",
+ "diagrama": {
+  "field": [
+   20,
+   12
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 24,
+   "ymin": -2,
+   "ymax": 14
+  },
+  "porterias": [
+   {
+    "x": 20,
+    "y": 6,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 6,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3.6,
+     6
+    ],
+    "b": [
+     7,
+     6
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 4
+   },
+   {
+    "a": [
+     7.2,
+     6
+    ],
+    "b": [
+     10.8,
+     8.4
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": -1,
+    "s0": 4,
+    "s1": 4
+   },
+   {
+    "a": [
+     11,
+     8.4
+    ],
+    "b": [
+     20,
+     6.8
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ],
+  "labels": [
+   [
+    9,
+    4.2,
+    "DEFENSOR",
+    "middle"
+   ]
+  ]
+ }
+}
