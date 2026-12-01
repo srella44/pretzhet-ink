@@ -1,0 +1,179 @@
+{
+ "id": "PG-M02-047",
+ "bloque": "Rondos",
+ "titulo": "Rondo de transición",
+ "formato": "Rondo con transición",
+ "edad": "8–13 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "20 × 10 m",
+ "duracion": "15 min",
+ "series": "5 series de 2 min con 1 min de pausa; se rotan los equipos entre cuadrados (propuesta).",
+ "objetivo": "Reaccionar rápido cuando cambia la posesión. Cómo explicarlo: «al robar, abre campo y asegura el primer pase». Errores típicos: lentitud al reaccionar, pasar con prisa sin mirar y no abrir el cuadrado. Qué observar: velocidad de reacción y calidad del primer pase tras el cambio.",
+ "montaje": "Dos cuadrados contiguos de 10 × 10 m. Izquierdo: 4 atacantes amarillos y 1 defensor rojo. Derecho: 3 rojos en espera.",
+ "juego": "Los 4 amarillos hacen rondo contra el defensor. Si este roba, pasa al cuadrado derecho a un rojo y corre allí; el amarillo que perdió el balón defiende allí.",
+ "punto": "1 punto por transferencia en menos de 5 s tras robar; bonus de 1 por 5 pases seguidos después.",
+ "consigna": "Roba, abre campo y asegura el primer pase.",
+ "variantes": {
+  "facil": "Transferencia sin límite de tiempo y el defensor puede tocar el balón con la mano al empezar.",
+  "dificil": "2 defensores en cada cuadrado, transferencia de primeras y 5 pases para el punto."
+ },
+ "adaptacion": "8–9 años: cuadrados de 12 × 12 m y sin bonus. 12–13 años: transferencia de primeras.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Transition Passing Rondo",
+  "ref": "Module_2 (500 Football Training Sessions) · sesión 047"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching; medidas concretas, reparto de jugadores, rotaciones, puntuación, series y adaptación son (propuesta). Diagrama dibujado a partir del texto. El reparto de equipos y la puntuación son propuesta (la fuente solo dice que el nuevo equipo con posesión pasa al segundo cuadrado).",
+ "diagrama": {
+  "field": [
+   20,
+   10
+  ],
+  "extent": {
+   "xmin": -1.8,
+   "xmax": 21.8,
+   "ymin": -1.8,
+   "ymax": 11.8
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    20,
+    10
+   ],
+   [
+    0,
+    10
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    10
+   ]
+  ],
+  "lines": [
+   [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     10
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 5.4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 2.4,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 18,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 7.6,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5.7,
+     4.7
+    ],
+    "b": [
+     12.4,
+     2.8
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     5.5,
+     6
+    ],
+    "b": [
+     11,
+     6.6
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     8.6,
+     8
+    ],
+    "b": [
+     11.4,
+     9
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "id": "PG-M03-123",
+ "bloque": "Técnica y duelos",
+ "titulo": "Control con el exterior",
+ "formato": "Control y conducción",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "10–20 jug.",
+ "espacio": "20 × 10 m",
+ "duracion": "15 min",
+ "series": "4 vueltas de 3 min, 2 con cada pie, con 45 s de pausa (propuesta).",
+ "objetivo": "Coordinar el control con el exterior, la conducción corta y el pase. Cómo explicarlo: «bloquea el tobillo y toca con el exterior hacia el espacio libre». Errores típicos: tobillo flojo, tocar con la zona incorrecta y la cabeza abajo. Qué observar: contacto limpio con el exterior y dirección del toque.",
+ "montaje": "Circuito de 20 × 10 m: servidor S, estación de recepción de 3 × 3 m, puerta de 1,6 m en diagonal a 5 m y objetivo a 8 m de la puerta.",
+ "juego": "S pasa al jugador de la estación. Este controla con el exterior cruzando el cuerpo, conduce con toques cortos por la puerta y pasa al objetivo, que devuelve a S. Luego va a la cola.",
+ "punto": "1 punto por control con el exterior que deja el balón a un paso y pase por la puerta al objetivo.",
+ "consigna": "Bloquea el tobillo y toca con el exterior.",
+ "variantes": {
+  "facil": "Pasillo ancho y pase al suelo sin la puerta.",
+  "dificil": "Ruta inversa, serie completa con el pie menos hábil y estación reducida a 2 × 2 m."
+ },
+ "adaptacion": "10–11 años: puerta de 2 m y solo el pie hábil. 12–13 años: pie menos hábil y estación pequeña.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Outside-of-the-Foot Control",
+  "ref": "Module_3 (500 Football Training Sessions) · sesión 123"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching; medidas concretas, reparto de jugadores, rotaciones, puntuación, series y adaptación son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   20,
+   10
+  ],
+  "extent": {
+   "xmin": -1.8,
+   "xmax": 21.8,
+   "ymin": -1.8,
+   "ymax": 11.8
+  },
+  "cones": [
+   [
+    9.5,
+    2.8
+   ],
+   [
+    9.5,
+    4.8
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     3.2,
+     3.5,
+     7.2,
+     6.5
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5.2,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 18.5,
+    "y": 5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.8,
+     5
+    ],
+    "b": [
+     4.4,
+     5.1
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     5.9,
+     4.8
+    ],
+    "b": [
+     9,
+     3.9
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     3.9
+    ],
+    "b": [
+     17.6,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    5.2,
+    7.5,
+    "RECEPCIÓN",
+    "middle"
+   ],
+   [
+    9.5,
+    1.8,
+    "PUERTA",
+    "middle"
+   ]
+  ]
+ }
+}
