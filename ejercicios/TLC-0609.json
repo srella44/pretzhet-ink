@@ -1,0 +1,242 @@
+{
+ "id": "TLC-0609",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Arteta: hexágono 5v5+2",
+ "formato": "5v5 + 2 comodines",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug. + 2 porteros",
+ "espacio": "Hexágono de 40 × 30 m",
+ "duracion": "20 min",
+ "series": "4 partidos de 4 min con 1 min de pausa; los comodines cambian cada partido (propuesta).",
+ "objetivo": "Jugar a ritmo alto en un campo sin esquinas ni referencias clásicas, con transiciones constantes. Cómo explicarlo: «los comodines siempre con el que tiene el balón». Errores típicos: comodines parados, equipos que se estiran, tardar en presionar tras perder. Qué observar: que los comodines ofrezcan siempre línea de pase y la reacción en los 5 segundos tras perder.",
+ "montaje": "Hexágono de 40 × 30 m con 6 conos y una mini con portero en cada vértice largo. Dos equipos de 5 y 2 comodines con peto blanco que juegan siempre con el equipo que tiene el balón.",
+ "juego": "Partido normal. Los comodines no pueden robarse ni disparar: ofrecen pase y devuelven. Tras perder, se presiona 5 segundos para recuperar antes de reorganizarse.",
+ "punto": "Gol 1; gol tras recuperar en menos de 5 s = 2 (propuesta).",
+ "consigna": "Comodines siempre con el balón.",
+ "variantes": {
+  "facil": "Un tercer comodín y 3 toques máximo (propuesta).",
+  "dificil": "Sin comodines en un lado y máximo 2 toques (propuesta)."
+ },
+ "adaptacion": "12–13 años: hexágono de 36 × 26 m y 3 toques. 14–15: 40 × 30 m y 2 toques (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (arsenal)",
+  "titulo_original": "ARTETA,PARTIDILLO 5X5+2",
+  "ref": "toplidercoach.com/artetapartidillo-5x52/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da un partidillo en campo hexagonal, 5v5 con 2 comodines ofensivos, y variantes de comodines, toques, miniporterías y regla tras pérdida. Medidas, puntuación, series y reglas de saque son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "hexágono 40 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 11,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 19,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 28,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 15,
+    "y": 25,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 28,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 35,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 30,
+    "y": 26,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11,
+     8
+    ],
+    "b": [
+     21,
+     5.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     22,
+     5
+    ],
+    "b": [
+     31,
+     11
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     31,
+     12
+    ],
+    "b": [
+     40,
+     15
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ],
+  "nofield": true,
+  "zones": [
+   {
+    "t": "poly",
+    "pts": [
+     [
+      10,
+      0
+     ],
+     [
+      30,
+      0
+     ],
+     [
+      40,
+      15
+     ],
+     [
+      30,
+      30
+     ],
+     [
+      10,
+      30
+     ],
+     [
+      0,
+      15
+     ]
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 15,
+    "lado": "L",
+    "ancho": 4,
+    "portero": true
+   },
+   {
+    "x": 40,
+    "y": 15,
+    "lado": "R",
+    "ancho": 4,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    10,
+    0
+   ],
+   [
+    30,
+    0
+   ],
+   [
+    40,
+    15
+   ],
+   [
+    30,
+    30
+   ],
+   [
+    10,
+    30
+   ],
+   [
+    0,
+    15
+   ]
+  ]
+ }
+}

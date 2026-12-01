@@ -1,0 +1,150 @@
+{
+ "id": "TLC-0623",
+ "bloque": "Defensa y presión",
+ "titulo": "Ancelotti: pase por puerta",
+ "formato": "Parejas",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "4 jug.",
+ "espacio": "Zona 30 × 20 m",
+ "duracion": "10 min",
+ "series": "4 series de 2 min; las parejas cambian de lado cada serie; 30 s de pausa (propuesta).",
+ "objetivo": "Pasar con tensión y precisión a través de una puerta estrecha, controlando orientado y devolviendo de primeras. Cómo explicarlo: «controlo mirando a mi compañero». Errores típicos: pase flojo o fuerte, control neutro que obliga a rectificar, no cerrar el perfil. Qué observar: que el control oriente el balón al pie del compañero.",
+ "montaje": "Zona 30 × 20 m con puerta de 6 m (2 picas) en el centro. En cada extremo, zona de 8 × 10 m con una pareja separada 4 m. Un balón en la pareja izquierda.",
+ "juego": "Pasa por la puerta a la pareja derecha. Controla orientado y toca corto a su compañero, que devuelve de primeras por la puerta. Alternan quién recibe.",
+ "punto": "Pase por la puerta sin tocar pica = 1. Meta 20 en 2 min; pica tocada vuelve a 0 (propuesta).",
+ "consigna": "Controlo mirando a mi compañero.",
+ "variantes": {
+  "facil": "Puerta de 8 m y 2 toques para devolver (propuesta).",
+  "dificil": "Puerta de 4 m y pase tras control a 1 toque (propuesta)."
+ },
+ "adaptacion": "12–13 años: zona de 24 × 16 m y puerta de 8 m. 14–15: 30 × 20 m y puerta de 4–6 m (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real madrid)",
+  "titulo_original": "ANCELOTTI, FILTRAR PASES",
+  "ref": "toplidercoach.com/ancelotti-filtrar-pases/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da dos parejas en zonas opuestas que se pasan el balón por una puerta de dos picas, con control orientado y devolución al primer toque. Medidas, puntuación y series son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -3,
+   "ymax": 23
+  },
+  "tag": "30 × 20 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 12,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     8
+    ],
+    "b": [
+     27,
+     8
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     27,
+     8
+    ],
+    "b": [
+     27,
+     12
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     27,
+     12
+    ],
+    "b": [
+     3,
+     12
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ],
+  "cones": [
+   [
+    15,
+    7
+   ],
+   [
+    15,
+    13
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     5,
+     8,
+     15
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     22,
+     5,
+     30,
+     15
+    ]
+   }
+  ]
+ }
+}

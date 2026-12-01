@@ -1,0 +1,172 @@
+{
+ "id": "TLC-0615",
+ "bloque": "Finalización",
+ "titulo": "Deschamps: remate rápido",
+ "formato": "4v3 + llegador",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–9 jug. + portero",
+ "espacio": "Zona 40 × 30 m",
+ "duracion": "14 min",
+ "series": "5 series de 2 min con 1 min de pausa; los grupos rotan funciones (propuesta).",
+ "objetivo": "Rematar sin demora tras recuperar el balón, con apoyos cerca y una llegada desde segunda línea. Cómo explicarlo: «recuperas y en 3 toques estás rematando». Errores típicos: pararse a pensar tras recuperar, pasar atrás, no llegar al área. Qué observar: la primera decisión y que el llegador aparezca a tiempo.",
+ "montaje": "Zona 40 × 30 m, portería con portero a la derecha. 3 defensores pasivos y 4 atacantes: interior, delantero, extremo y un llegador desde atrás. El entrenador tiene los balones.",
+ "juego": "El entrenador pasa al interior (recuperación). Este toca al delantero, que deja de cara al llegador; este sale desde 15 m y remata. Máximo 3 toques.",
+ "punto": "Gol en 3 toques = 3; en más toques = 1; 8 s sin disparar = 0 (propuesta).",
+ "consigna": "Recupera y remata en tres.",
+ "variantes": {
+  "facil": "Defensores sin moverse y 5 toques máximo (propuesta).",
+  "dificil": "Defensores activos y 10 segundos para rematar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 5 toques y defensores pasivos. 14–15: 3 toques y defensores semiactivos (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (france national team)",
+  "titulo_original": "DESCHAMPS FINALIZACIÓN",
+  "ref": "toplidercoach.com/deschamps-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da una finalización inmediata tras recuperar en bloque medio-alto, con llegada de un jugador desde atrás y pocos toques. Medidas, número de jugadores, puntuación y series son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "40 × 30 m",
+  "players": [
+   {
+    "r": "C",
+    "x": 5,
+    "y": 15,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 25,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 26,
+    "f": -45
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 13,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 23,
+    "y": 18,
+    "f": 180,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 31,
+    "y": 15,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     15
+    ],
+    "b": [
+     16,
+     15
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     16,
+     15
+    ],
+    "b": [
+     25,
+     8
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     25,
+     8
+    ],
+    "b": [
+     30,
+     17
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     10,
+     26
+    ],
+    "b": [
+     30,
+     18
+    ],
+    "k": "run",
+    "n": 4,
+    "side": 1,
+    "s0": 6,
+    "s1": 4,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 15,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}

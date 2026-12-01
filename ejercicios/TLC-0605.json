@@ -1,0 +1,176 @@
+{
+ "id": "TLC-0605",
+ "bloque": "Técnica y duelos",
+ "titulo": "Mendilibar: rondo y 2v1",
+ "formato": "Rondo 4v2 + 2v1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–10 jug. + portero",
+ "espacio": "Zona 36 × 22 m",
+ "duracion": "16 min",
+ "series": "4 series de 3 min; los dos defensores del rondo cambian cada serie; 1 min de pausa (propuesta).",
+ "objetivo": "Alternar esfuerzo físico, rondo y toma de decisión en el 2v1 con cansancio. Cómo explicarlo: «roba, sal rápido y decide». Errores típicos: salir sin mirar, no pasar al compañero libre, volver andando al rondo. Qué observar: calidad de la decisión en el 2v1 y la intensidad de la vuelta de los dos defensores.",
+ "montaje": "Zona 36 × 22 m. Rondo de 10 × 10 m con 4 atacantes en esquinas y 2 defensores dentro. A la derecha, portería con portero y un defensor a 8 m. 2 jugadores esperan relevo.",
+ "juego": "Los 4 pasan; los 2 defensores intentan robar. Al robar salen en 2v1 contra el defensor de portería y finalizan. Tras el remate vuelven corriendo al rondo.",
+ "punto": "4 pases seguidos en el rondo = 1; gol en el 2v1 = 2; sin remate en 10 s = 0 (propuesta).",
+ "consigna": "Roba, sal y decide.",
+ "variantes": {
+  "facil": "Rondo 5v2 y defensor de portería a 12 m (propuesta).",
+  "dificil": "Límite de 8 s para finalizar y un segundo defensor que sale a los 4 s (propuesta)."
+ },
+ "adaptacion": "12–13 años: rondo 4v2 en 12 × 12 m y sin límite de tiempo. 14–15: 10 × 10 m y 8 s (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (olimpiakos)",
+  "titulo_original": "MENDILIBAR,FÍSICO TÉCNICO",
+  "ref": "toplidercoach.com/mendilibarfisico-tecnico/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da un rondo 4v2 en espacio reducido, un 2v1 a portería reglamentaria tras recuperar y vuelta a ritmo alto de los dos defensores. Medidas, puntuación, series y relevos son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   22
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 39,
+   "ymin": -3,
+   "ymax": 25
+  },
+  "tag": "36 × 22 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5.5,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8.5,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 27,
+    "y": 11,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     6
+    ],
+    "b": [
+     12,
+     6
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     8.5,
+     13
+    ],
+    "b": [
+     25,
+     8
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     25,
+     8
+    ],
+    "b": [
+     36,
+     11
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 36,
+    "y": 11,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    2,
+    6
+   ],
+   [
+    12,
+    6
+   ],
+   [
+    12,
+    16
+   ],
+   [
+    2,
+    16
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     2,
+     6,
+     12,
+     16
+    ]
+   }
+  ]
+ }
+}

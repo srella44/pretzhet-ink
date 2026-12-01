@@ -1,0 +1,169 @@
+{
+ "id": "TLC-0607",
+ "bloque": "Finalización",
+ "titulo": "Nuno: físico y remate",
+ "formato": "Circuito individual",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "4–6 jug. + portero",
+ "espacio": "Zona 40 × 30 m",
+ "duracion": "15 min",
+ "series": "3 vueltas por jugador con 45 s de recuperación activa; entra el siguiente al salir el anterior de la escalera (propuesta).",
+ "objetivo": "Rematar con cansancio tras un esfuerzo físico: slalom, pared y dos disparos desde perfiles distintos. Cómo explicarlo: «cansado también se remata bien». Errores típicos: llegar sin aire y chutar al cielo, no orientar el control, mirar el balón y no la portería. Qué observar: la calidad del segundo remate, el más fatigado.",
+ "montaje": "Zona 40 × 30 m, portería con portero a la derecha. Slalom de 4 conos a 3 m. Rebotador a 8 m del último cono y otro en la banda a 14 m de portería, con balones. Los demás en cola.",
+ "juego": "Hace el slalom rápido sin balón, pared con el primer rebotador y dispara. Luego se desmarca al segundo, que le sirve desde la banda, y remata otra vez. Vuelve trotando.",
+ "punto": "Gol 1 por remate; de primeras, 2. Máximo 4 por vuelta (propuesta).",
+ "consigna": "Cansado también se remata bien.",
+ "variantes": {
+  "facil": "Slalom a ritmo medio y recuperación de 60 s (propuesta).",
+  "dificil": "Slalom con salto sobre dos conos bajos y segundo remate de primeras (propuesta)."
+ },
+ "adaptacion": "12–13 años: slalom corto de 3 conos y rematar con control. 14–15: slalom de 4 conos y remate de primeras (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (nottingham forest)",
+  "titulo_original": "NUNO,FÍSICO TÉCNICO FINALIZACIÓN",
+  "ref": "toplidercoach.com/nunofisico-tecnico-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da un circuito físico individual (escalera, slalom o cambios de dirección), dos devoluciones con compañero o rebotadores y dos finalizaciones a portería desde ubicaciones distintas. Medidas, puntos y series son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "40 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 23,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": -2,
+    "y": 27.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 27,
+    "y": 27,
+    "f": -45
+   },
+   {
+    "r": "C",
+    "x": 32,
+    "y": 3,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 28,
+    "y": 19,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     23
+    ],
+    "b": [
+     20,
+     23
+    ],
+    "k": "run",
+    "n": 1,
+    "side": 1,
+    "s0": 4,
+    "s1": 4,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     27,
+     27
+    ],
+    "b": [
+     28,
+     20
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     28,
+     19
+    ],
+    "b": [
+     40,
+     13
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     32,
+     3
+    ],
+    "b": [
+     34,
+     12
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 6,
+    "s1": 6,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 15,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    6,
+    25
+   ],
+   [
+    10,
+    21
+   ],
+   [
+    14,
+    25
+   ],
+   [
+    18,
+    21
+   ]
+  ]
+ }
+}

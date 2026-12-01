@@ -1,0 +1,190 @@
+{
+ "id": "TLC-0629",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Márquez: diamante",
+ "formato": "4 grupos de 2",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "Zona 30 × 30 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min; cada serie los grupos rotan de lado; 45 s de pausa (propuesta).",
+ "objetivo": "Afinar el pase, la pared y la aparición del tercer hombre. Cómo explicarlo: «paso, pared y el tercero ya está llegando». Errores típicos: tercer hombre que sale pronto, pases sin tensión, no cambiar de orientación. Qué observar: el timing de la llegada del tercer hombre y la calidad del primer toque.",
+ "montaje": "Zona 30 × 30 m con diamante central de 10 m (4 conos y un muñeco en cada cono). 2 jugadores en cada lado (norte, este, sur, oeste). Balón en el norte.",
+ "juego": "El norte pasa al este, que hace pared con su compañero y filtra al sur o al oeste. Quien recibe repite. Todos giran un puesto al pasar. A 2 toques.",
+ "punto": "3 pases con pared sin tocar muñeco = 1. Meta 6 en 3 min; muñeco tocado reinicia (propuesta).",
+ "consigna": "Paso, pared y el tercero llega.",
+ "variantes": {
+  "facil": "Pasillo de 12 m y 3 toques (propuesta).",
+  "dificil": "Muñecos sustituidos por 2 defensores pasivos y 1 toque (propuesta)."
+ },
+ "adaptacion": "12–13 años: diamante de 12 m y 3 toques. 14–15: 10 m, 2 toques y defensores reales (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (fc barcelona)",
+  "titulo_original": "RAFA MARQUEZ, RUEDA DE PASES",
+  "ref": "toplidercoach.com/rafa-marquez-rueda-de-pases/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da cuatro grupos exteriores y un diamante central con cuatro conos y cuatro muñecos como oposición fija, con paredes, tercer hombre y cambio de orientación. Medidas, rotaciones y puntos son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "30 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 3,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 17.5,
+    "y": 3,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 17.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 17.5,
+    "y": 27,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 27,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 17.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 12,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 15,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 18,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 15,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12.5,
+     3
+    ],
+    "b": [
+     27,
+     12.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     27,
+     12.5
+    ],
+    "b": [
+     27,
+     17.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     27,
+     17.5
+    ],
+    "b": [
+     17.5,
+     27
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ],
+  "cones": [
+   [
+    15,
+    10
+   ],
+   [
+    20,
+    15
+   ],
+   [
+    15,
+    20
+   ],
+   [
+    10,
+    15
+   ]
+  ]
+ }
+}

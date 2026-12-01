@@ -1,0 +1,164 @@
+{
+ "id": "TLC-0603",
+ "bloque": "Finalización",
+ "titulo": "Ancelotti: duelo de tiro",
+ "formato": "Eliminatoria 1 vs portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "5–8 jug. + portero",
+ "espacio": "Zona 40 × 33 m",
+ "duracion": "14 min",
+ "series": "4 rondas de 5 tiros por jugador; tras cada ronda sale el que menos goles lleva; 40 s de pausa (propuesta).",
+ "objetivo": "Desmarcarse antes del tiro y golpear con precisión a unos 18–20 m. Cómo explicarlo: «pared, arranca y chuta sin pararte». Errores típicos: esperar el pase parado, chutar sin orientar el cuerpo, dejar el pase flojo. Qué observar: que el desmarque sea explosivo y coincida con el pase, y la concentración del jugador bajo la presión de la eliminatoria.",
+ "montaje": "Zona 40 × 33 m, portería con portero a la derecha. Rectángulo de golpeo de 6 × 9 m (4 conos) a 19 m de portería. Ayudante con balones a 12 m del rectángulo. Cola a 17 m.",
+ "juego": "Pasa al ayudante y le llega la devolución mientras arranca al rectángulo; chuta de primeras. Recoge el balón y va el último. 5 tiros por ronda.",
+ "punto": "Gol 1; gol pegado al poste 2 (propuesta). Tras cada ronda sale quien menos goles lleve.",
+ "consigna": "Explosivo y preciso.",
+ "variantes": {
+  "facil": "Sin eliminación: todos juegan y suman goles en equipo (propuesta).",
+  "dificil": "Chutar de primeras y solo valen goles pegados al poste (propuesta)."
+ },
+ "adaptacion": "12–13 años: tiro a 14 m, balón de talla 4 y sin eliminar a nadie. 14–15: distancia completa y eliminatoria (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real madrid)",
+  "titulo_original": "ANCELOTTI, FINALIZACION COMPETICIÓN",
+  "ref": "toplidercoach.com/ancelotti-finalizacion-competicion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da una combinación de pase y devolución, desmarque a la zona de golpeo y disparo de media distancia, con formato competitivo de eliminación. Medidas, puntuación y rondas son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   33
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -3,
+   "ymax": 36
+  },
+  "tag": "40 × 33 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 16.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": -1,
+    "y": 21.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": -1,
+    "y": 11.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 9,
+    "y": 26,
+    "f": -45
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 16.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     16.5
+    ],
+    "b": [
+     9,
+     26
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     9,
+     26
+    ],
+    "b": [
+     17,
+     17.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     20,
+     16.5
+    ],
+    "b": [
+     40,
+     16.5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 16.5,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    16,
+    12
+   ],
+   [
+    22,
+    12
+   ],
+   [
+    16,
+    21
+   ],
+   [
+    22,
+    21
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     16,
+     12,
+     22,
+     21
+    ]
+   }
+  ]
+ }
+}

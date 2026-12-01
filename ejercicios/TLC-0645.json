@@ -1,0 +1,196 @@
+{
+ "id": "TLC-0645",
+ "bloque": "Calentamiento",
+ "titulo": "Xabi: rombo y agilidad",
+ "formato": "Rombo + estaciones",
+ "edad": "12–15 años",
+ "nivel": "Fácil",
+ "jugadores": "8–12 jug.",
+ "espacio": "Rombo 30 × 30 m",
+ "duracion": "10 min",
+ "series": "3 rondas de 3 min; cada ronda cambia la tarea (escalera, sprint, cambio de dirección, skipping); 30 s de pausa (propuesta).",
+ "objetivo": "Activar cabeza y piernas combinando pases sencillos con tareas de agilidad y velocidad. Cómo explicarlo: «paso y salgo a mi tarea». Errores típicos: pasar flojo, empezar la tarea sin mirar, ir a tope desde el principio. Qué observar: pase y control de calidad aunque se llegue cansado de la tarea.",
+ "montaje": "Rombo de 30 m de diagonal con 4 vértices y 2–3 jugadores en fila en cada uno. Junto a cada vértice, una estación: escalera, sprint de 6 m, cambio de dirección o skipping. Un balón.",
+ "juego": "El de la fila norte pasa al vértice este y sale a su estación; la hace y vuelve trotando a su fila. El balón sigue su giro y cada jugador hace su tarea. El ritmo sube poco a poco.",
+ "punto": "Vuelta del balón sin parar = 1. Meta 5 vueltas por ronda (propuesta).",
+ "consigna": "Paso y salgo a mi tarea.",
+ "variantes": {
+  "facil": "Pase suave, 4 jugadores y ritmo medio (propuesta).",
+  "dificil": "Dos balones y tareas más largas (propuesta)."
+ },
+ "adaptacion": "12–13 años: tareas de 4–6 m. 14–15: tareas de 8 m y dos balones (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayer leverkusen)",
+  "titulo_original": "XABI ALONSO, ACTIVACIÓN CON BALÓN",
+  "ref": "toplidercoach.com/xabi-alonso-activacion-con-balon/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da un rombo con 4–6 jugadores mínimos, pases simples continuos entre vértices y tareas coordinativas o atléticas (escalera, sprint, cambio de dirección, salto o skipping). Medidas y puntos son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 34,
+   "ymin": -4,
+   "ymax": 34
+  },
+  "tag": "30 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 15,
+    "y": 4,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": -1.5,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 31.5,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 26,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 31.5,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": -1.5,
+    "y": 15,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     15,
+     4
+    ],
+    "b": [
+     26,
+     15
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     12,
+     4
+    ],
+    "b": [
+     7,
+     4
+    ],
+    "k": "run",
+    "n": 2,
+    "side": -1,
+    "s0": 2,
+    "s1": 2,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     26,
+     15
+    ],
+    "b": [
+     15,
+     26
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     3,
+     2.5,
+     10,
+     5.5
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     20,
+     24.5,
+     27,
+     27.5
+    ]
+   }
+  ],
+  "labels": [
+   [
+    6.5,
+    8.2,
+    "ESCALERA",
+    "middle"
+   ],
+   [
+    23.5,
+    23.5,
+    "SPRINT",
+    "middle"
+   ]
+  ],
+  "cones": [
+   [
+    15,
+    0
+   ],
+   [
+    30,
+    15
+   ],
+   [
+    15,
+    30
+   ],
+   [
+    0,
+    15
+   ]
+  ]
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "id": "TLC-0627",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Simeone: 10v5 y 3v2",
+ "formato": "10v5 + 3v2",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "18 jug. + portero",
+ "espacio": "Zona 30 × 30 m + salida 20 m",
+ "duracion": "24 min",
+ "series": "4 bloques de 5 min (2 por equipo en cada rol), 1 min de pausa entre bloques (propuesta).",
+ "objetivo": "Conservar con superioridad y contraatacar al recuperar. Cómo explicarlo: «si recupero, los tres de arriba ya están corriendo». Errores típicos: no soltar rápido al delantero, reorganizarse tarde tras pérdida, delanteros fuera de sitio. Qué observar: la rapidez de la primera acción al recuperar y la recolocación tras pérdida.",
+ "montaje": "Zona de 30 × 30 m: 8 atacantes con 2 centrales exteriores (10v5) contra 5 defensores. A 10 m de la portería con portero esperan 3 delanteros. Juego a 2 toques.",
+ "juego": "Los 10 conservan 3 pases seguidos. Si los 5 roban, pasan a un delantero y salen en 3v2 contra los 2 defensores de portería. Tras gol o despeje, cambian roles.",
+ "punto": "3 pases = 1 punto; gol en el 3v2 = 2. Pérdida = cambio de roles (propuesta).",
+ "consigna": "Si recupero, los tres ya corren.",
+ "variantes": {
+  "facil": "8v5 sin centrales de apoyo y 3 toques (propuesta).",
+  "dificil": "10v5 a 2 toques y 3v2 en 8 segundos (propuesta)."
+ },
+ "adaptacion": "12–13 años: 8v5 y 3v2 sin tiempo. 14–15: 10v5 y 8 segundos (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (atletico madrid)",
+  "titulo_original": "SIMEONE, CONTRAATAQUE",
+  "ref": "toplidercoach.com/simeone-contraataque/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da un 8×5 en posesión con dos centrales exteriores (10×5) y, tras recuperar, conexión con tres delanteros fuera para un 3×2 a portería, alternando roles. Número de jugadores, medidas y tiempos son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Lo que la web no da (medidas, puntuación, series, rotaciones, variantes y adaptación por edades) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   30
+  ],
+  "extent": {
+   "xmin": -5,
+   "xmax": 55,
+   "ymin": -5,
+   "ymax": 35
+  },
+  "tag": "30 × 30 m + salida",
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 20,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 34,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 34,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 34,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": -2,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 15,
+    "y": 32,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 44,
+    "y": 13,
+    "f": 180,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     8
+    ],
+    "b": [
+     15,
+     12
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     19,
+     17
+    ],
+    "b": [
+     33,
+     15
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   },
+   {
+    "a": [
+     34,
+     15
+    ],
+    "b": [
+     50,
+     15
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5
+   }
+  ],
+  "lines": [
+   [
+    [
+     30,
+     0
+    ],
+    [
+     30,
+     30
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 50,
+    "y": 15,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ]
+ }
+}
