@@ -1,0 +1,122 @@
+{
+ "id": "PG-M02-008",
+ "bloque": "Rondos",
+ "titulo": "Rondo móvil 4 contra 1",
+ "formato": "4 contra 1",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "5 por zona",
+ "espacio": "10 × 10 m",
+ "duracion": "12 min",
+ "series": "5 rondas de 2 min con 30 s de pausa; cambia el defensor en cada una (propuesta).",
+ "objetivo": "Mejorar la posesión, el apoyo cercano y los movimientos cortos. Cómo explicarlo: «tras pasar, muévete para dar una nueva línea». Errores típicos: quedarse parado, pases al defensor y juntarse. Qué observar: perfiles abiertos y apoyos continuos.",
+ "montaje": "Cuadrado de 10 × 10 m. 4 exteriores (A), uno por lado, y un defensor (D) en el centro. Un balón; otros 2 en la banda.",
+ "juego": "Los exteriores pasan con máximo 2 toques mientras D presiona. Tras cada pase, el que pasó se mueve a otra línea. Si D roba o sale, el último que perdió va al centro.",
+ "punto": "1 punto por 8 pases seguidos; D suma 1 por robo. Gana quien tenga más tras 5 rondas.",
+ "consigna": "Pasa, muévete y ofrece línea.",
+ "variantes": {
+  "facil": "Defensor pasivo hasta el 5.º pase y cuadrado de 12 × 12 m.",
+  "dificil": "Un toque y cuadrado de 8 × 8 m; defensor activo desde el inicio."
+ },
+ "adaptacion": "8–9 años: 12 × 12 m, 2 toques. 12–13 años: 8 × 8 m, un toque.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "4v1 Mobile Rondo",
+  "ref": "Module_2 (500 Football Training Sessions) · sesión 008"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching; medidas concretas, reparto de jugadores, rotaciones, puntuación, series y adaptación son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   10,
+   10
+  ],
+  "extent": {
+   "xmin": -1.8,
+   "xmax": 11.8,
+   "ymin": -1.8,
+   "ymax": 11.8
+  },
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 0.8,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9.2,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 9.2,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 0.8,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5.5,
+     1.5
+    ],
+    "b": [
+     8.6,
+     4.4
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     8.7,
+     5.8
+    ],
+    "b": [
+     5.8,
+     8.6
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     0.8,
+     4
+    ],
+    "b": [
+     0.8,
+     2
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}

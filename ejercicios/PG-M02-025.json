@@ -1,0 +1,123 @@
+{
+ "id": "PG-M02-025",
+ "bloque": "Técnica y duelos",
+ "titulo": "Pase, control y remate",
+ "formato": "Estación",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–18 jug.",
+ "espacio": "20 × 14 m",
+ "duracion": "15 min",
+ "series": "4 vueltas por jugador con rotación; la 3.ª con la pierna menos hábil (propuesta).",
+ "objetivo": "Unir pase, primer toque y remate suave. Cómo explicarlo: «controla hacia fuera, levanta la cabeza y remata con calma». Errores típicos: control hacia atrás, disparo con prisa y no rotar. Qué observar: calidad del control y precisión.",
+ "montaje": "Estación de pase a 15 m de dos mini porterías de 3 m separadas 4 m. A con balón en el centro, B a 4 m a su lado; fila en cada estación.",
+ "juego": "A pasa a B, que controla abriendo el pie y remata a la mini portería que señale el entrenador. Luego B va al final y A ocupa su puesto. Rotación continua.",
+ "punto": "1 punto por gol, +1 si el control es orientado.",
+ "consigna": "Control abierto y remate con calma.",
+ "variantes": {
+  "facil": "Control y disparo a una portería fija.",
+  "dificil": "Un toque, pierna menos hábil y defensor pasivo."
+ },
+ "adaptacion": "8–9 años: 10 m a las porterías. 12–13 años: 15 m y un toque.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Pass, Control and Light Finish",
+  "ref": "Module_2 (500 Football Training Sessions) · sesión 025"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching; medidas concretas, reparto de jugadores, rotaciones, puntuación, series y adaptación son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   20,
+   14
+  ],
+  "extent": {
+   "xmin": -1.8,
+   "xmax": 21.8,
+   "ymin": -1.8,
+   "ymax": 15.8
+  },
+  "goals": [
+   [
+    20,
+    4,
+    "R"
+   ],
+   [
+    20,
+    10,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 5.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 7,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 1.2,
+    "y": 7.5,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3.7,
+     5.9
+    ],
+    "b": [
+     6.4,
+     8.1
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     7.7,
+     8.5
+    ],
+    "b": [
+     11,
+     8.5
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     11.2,
+     8.3
+    ],
+    "b": [
+     19.4,
+     10.3
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}

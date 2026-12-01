@@ -1,0 +1,177 @@
+{
+ "id": "PG-M01-034",
+ "bloque": "Calentamiento",
+ "titulo": "Pase al capitán",
+ "formato": "Juego de equipos",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "10–20 jug.",
+ "espacio": "20 × 26 m",
+ "duracion": "12 min",
+ "series": "4 partidos de 3 min con 30 s de pausa; se cambian los capitanes cada vez (propuesta).",
+ "objetivo": "Activar el apoyo y el pase hacia delante buscando a un jugador objetivo. Cómo explicarlo: «abre el campo, pasa adelante si puedes y apoya al que recibe». Errores típicos: pases en horizontal sin sentido y capitán tapado. Qué observar: amplitud y rapidez para ver al capitán.",
+ "montaje": "Campo de 20 × 26 m con zona de 3 m en cada fondo. Dos equipos de 4–9 (petos amarillo y rojo). Cada capitán espera en el fondo contrario y no puede ser robado.",
+ "juego": "Cada equipo conserva el balón y busca pasar raso a su capitán, que devuelve. Si el rival roba, ataca hacia su capitán.",
+ "punto": "1 punto por pase al capitán controlado; 2 tras 5 pases seguidos.",
+ "consigna": "Amplitud, pase adelante y apoyo.",
+ "variantes": {
+  "facil": "Capitán con toques libres y defensores solo pueden recuperar desde el medio campo.",
+  "dificil": "Capitán a un toque, el capitán se mueve por toda la línea y se permite solo 2 toques al resto."
+ },
+ "adaptacion": "8–9 años: 4 contra 4 con campo de 16 × 20 m. 12–13 años: equipos de 9 y capitán a un toque.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Pass to the Captain",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 034"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching; medidas concretas, reparto de jugadores, rotaciones, puntuación, series y adaptación son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   20,
+   26
+  ],
+  "extent": {
+   "xmin": -1.8,
+   "xmax": 21.8,
+   "ymin": -1.8,
+   "ymax": 27.8
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     20,
+     3
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     0,
+     23,
+     20,
+     26
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 17,
+    "f": -45
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 14.5,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16.5,
+    "y": 18,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 4.5,
+    "y": 8.5,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 15.5,
+    "y": 9.5,
+    "f": -90
+   },
+   {
+    "r": "B",
+    "x": 3,
+    "y": 12.5,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": 9,
+    "y": 20,
+    "f": -90
+   },
+   {
+    "r": "B",
+    "x": 17,
+    "y": 13.5,
+    "f": -90
+   },
+   {
+    "r": "B",
+    "x": 11,
+    "y": 7,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 10,
+    "y": 1.3,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 10,
+    "y": 24.7,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4.7,
+     16.3
+    ],
+    "b": [
+     9.4,
+     15
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     10.4,
+     13.2
+    ],
+    "b": [
+     10.2,
+     3.8
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ],
+  "labels": [
+   [
+    10,
+    3.8,
+    "CAPITÁN A",
+    "middle"
+   ],
+   [
+    10,
+    22.5,
+    "CAPITÁN B",
+    "middle"
+   ]
+  ]
+ }
+}

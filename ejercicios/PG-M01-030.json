@@ -1,0 +1,147 @@
+{
+ "id": "PG-M01-030",
+ "bloque": "Calentamiento",
+ "titulo": "Aceleración corta con balón",
+ "formato": "Individual",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–18 jug.",
+ "espacio": "12 × 12 m",
+ "duracion": "10 min",
+ "series": "4 carreras por jugador con vuelta suave de 20 s; la 4.ª es la más rápida (propuesta).",
+ "objetivo": "Activar la aceleración corta sin perder el control del balón. Cómo explicarlo: «tres pasos explosivos, balón al alcance y frena dentro de la zona». Errores típicos: empujar demasiado el balón, frenar tarde y salirse del carril. Qué observar: la primera zancada y el frenado controlado.",
+ "montaje": "Carriles de 10 m separados 3 m con conos y zona de frenado de 3 m al final. Un balón y un jugador por carril; el resto, en fila detrás.",
+ "juego": "A la señal acelera con el balón por su carril, frena con el balón dentro de la zona y vuelve trotando por el lateral. Sale el siguiente.",
+ "punto": "1 punto por carrera con el balón parado dentro de la zona; 0 si se pasa o lo pierde.",
+ "consigna": "Primer paso explosivo y frena en la zona.",
+ "variantes": {
+  "facil": "Carril de 8 m y salida con el entrenador marcando el ritmo.",
+  "dificil": "Carril de 12 m, salida por reacción a una palmada y pierna menos hábil."
+ },
+ "adaptacion": "8–9 años: carril de 8 m. 12–13 años: 12 m, salidas desde posiciones distintas (de espaldas, sentado).",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Short-Speed Drill with the Ball",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 030"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching; medidas concretas, reparto de jugadores, rotaciones, puntuación, series y adaptación son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   14,
+   8
+  ],
+  "extent": {
+   "xmin": -1.8,
+   "xmax": 15.8,
+   "ymin": -1.8,
+   "ymax": 9.8
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     10,
+     0,
+     14,
+     8
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     4
+    ],
+    [
+     10,
+     4
+    ],
+    "4 4"
+   ]
+  ],
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    0,
+    8
+   ],
+   [
+    10,
+    8
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": -0.3,
+    "y": 6.5,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.3,
+     2
+    ],
+    "b": [
+     11,
+     2
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     12,
+     3
+    ],
+    "b": [
+     2,
+     3
+    ],
+    "k": "run",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ],
+  "labels": [
+   [
+    12,
+    6.3,
+    "FRENADA",
+    "middle"
+   ]
+  ]
+ }
+}

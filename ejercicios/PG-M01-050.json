@@ -1,0 +1,165 @@
+{
+ "id": "PG-M01-050",
+ "bloque": "Calentamiento",
+ "titulo": "Calentamiento por equipos",
+ "formato": "Juego de equipos",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "10–24 jug.",
+ "espacio": "24 × 16 m",
+ "duracion": "12 min",
+ "series": "4 pruebas de 2 min con 1 min de pausa para cambiar de estación (propuesta).",
+ "objetivo": "Crear energía y concentración antes de entrenar con una competición por puntos. Cómo explicarlo: «intensidad controlada y precisión; el equipo suma lo que hace cada uno». Errores típicos: ir demasiado rápido y fallar, no esperar el turno y no animar. Qué observar: concentración y espíritu de equipo.",
+ "montaje": "Dos equipos de 5–12 (petos amarillo y rojo) en 24 × 16 m con 3 estaciones: puerta de 2 m, zona de pase de 4 × 4 m y slalom de 4 conos.",
+ "juego": "Un jugador por equipo cruza la puerta conduciendo, pasa en la zona a un compañero y hace el slalom; vuelve y sale otro. Cada 2 min, otra estación.",
+ "punto": "1 punto por puerta, pase y slalom sin tocar conos.",
+ "consigna": "Rápido, preciso y animando al equipo.",
+ "variantes": {
+  "facil": "2 estaciones y sin cuenta de tiempo.",
+  "dificil": "Pierna menos hábil en la puerta y 1 punto extra si el equipo acaba antes de 90 s."
+ },
+ "adaptacion": "8–9 años: 2 estaciones y grupos de 4. 12–13 años: 4 estaciones, tiempo límite y pierna menos hábil.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Competitive Team Warm-Up",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 050"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching; medidas concretas, reparto de jugadores, rotaciones, puntuación, series y adaptación son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   24,
+   16
+  ],
+  "extent": {
+   "xmin": -1.8,
+   "xmax": 25.8,
+   "ymin": -1.8,
+   "ymax": 17.8
+  },
+  "cones": [
+   [
+    6,
+    2.2
+   ],
+   [
+    6,
+    4.2
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    14,
+    12
+   ],
+   [
+    16,
+    12
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     19,
+     2,
+     23,
+     6
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 3.2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 12.8,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 10,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 22,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 9.5,
+    "y": 5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.8,
+     3.2
+    ],
+    "b": [
+     9,
+     3.2
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     10.2,
+     4.6
+    ],
+    "b": [
+     18.4,
+     4.2
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ],
+  "labels": [
+   [
+    21,
+    1,
+    "ZONA PASE",
+    "middle"
+   ],
+   [
+    15,
+    10.4,
+    "SLALOM",
+    "middle"
+   ]
+  ]
+ }
+}

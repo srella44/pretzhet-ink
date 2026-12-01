@@ -1,0 +1,143 @@
+{
+ "id": "PG-M02-015",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Oleadas de pase",
+ "formato": "Oleadas de 3",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "9–21 jug.",
+ "espacio": "28 × 12 m",
+ "duracion": "15 min",
+ "series": "6 oleadas por tríos con vuelta al trote de 30 s (propuesta).",
+ "objetivo": "Avanzar juntos con pases cortos hasta la zona final. Cómo explicarlo: «pasa a su carrera y mantén los lados abiertos». Errores típicos: bajar el ritmo, pase atrás y agruparse. Qué observar: distancias y velocidad del pase.",
+ "montaje": "Canal de 28 × 12 m con zona final de 4 m. Los tríos salen uno tras otro desde el fondo con un balón y 3 m de separación.",
+ "juego": "El trío avanza con pases cortos por los carriles izquierdo, centro y derecho. En la zona final, el último en recibir controla y levanta el balón. Luego trotan por fuera y sale el siguiente trío.",
+ "punto": "1 punto por oleada sin balón perdido y con el último pase dentro de la zona final.",
+ "consigna": "Pasa a la carrera y mantén anchura.",
+ "variantes": {
+  "facil": "Pasos cortos y 2 toques libres.",
+  "dificil": "Un toque, carrera cruzada y remate a mini portería."
+ },
+ "adaptacion": "8–9 años: canal de 20 m. 12–13 años: 28 m, un toque y mini portería.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Passing Waves",
+  "ref": "Module_2 (500 Football Training Sessions) · sesión 015"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching; medidas concretas, reparto de jugadores, rotaciones, puntuación, series y adaptación son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   28,
+   12
+  ],
+  "extent": {
+   "xmin": -1.8,
+   "xmax": 29.8,
+   "ymin": -1.8,
+   "ymax": 13.8
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     24,
+     0,
+     28,
+     12
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 3,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 8,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.8,
+     5.6
+    ],
+    "b": [
+     11.2,
+     3.4
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     12.2,
+     3.4
+    ],
+    "b": [
+     23.5,
+     6
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     2.8,
+     9.5
+    ],
+    "b": [
+     11.5,
+     9.5
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   }
+  ],
+  "labels": [
+   [
+    26,
+    10.7,
+    "ZONA FINAL",
+    "middle"
+   ]
+  ]
+ }
+}
