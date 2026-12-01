@@ -1,0 +1,113 @@
+{
+ "id": "PG-M01-024",
+ "bloque": "Calentamiento",
+ "titulo": "Pase con presión pasiva",
+ "formato": "2v1 pasivo",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–18 jug.",
+ "espacio": "10 × 8 m",
+ "duracion": "12 min",
+ "series": "4 bloques de 3 min; cada minuto cambia el defensa pasivo (propuesta).",
+ "objetivo": "Preparar la calidad del pase con un defensor que presiona de forma ligera. Cómo explicarlo: «recibe de perfil, protege el carril de pase y juega lejos de la presión». Errores típicos: recibir de cara, dar pases flojos al defensor y no mover los pies. Qué observar: el perfil del cuerpo al controlar.",
+ "montaje": "Rectángulo de 10 × 8 m por grupo de 3: 2 pasadores (A) en los extremos y 1 defensor pasivo (D) en medio. Un balón por grupo.",
+ "juego": "Los A se pasan el balón. D cierra espacios y carriles de pase, pero no roba ni toca. Los A ajustan ángulo y cuerpo. Tras 1 min, D cambia con un A.",
+ "punto": "1 punto por cada 8 pases que superan la presión sin tocarlos D.",
+ "consigna": "Recibe de perfil y juega lejos.",
+ "variantes": {
+  "facil": "Defensor a ritmo lento y 3 toques.",
+  "dificil": "Permitir intercepciones: si D roba, intercambia el rol. 2 toques."
+ },
+ "adaptacion": "8–9 años: 8 × 6 m y 3 toques. 12–13: 10 × 8 m, 2 toques y D semiactivo.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Passing Under Passive Pressure",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 024"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching; medidas concretas, reparto de jugadores, rotaciones, puntuación, series y adaptación son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   10,
+   8
+  ],
+  "extent": {
+   "xmin": -1.8,
+   "xmax": 11.8,
+   "ymin": -1.8,
+   "ymax": 9.8
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    0,
+    8
+   ],
+   [
+    10,
+    8
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 3.8,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1,
+     4
+    ],
+    "b": [
+     9,
+     4
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 7,
+    "s1": 7,
+    "n": 1
+   },
+   {
+    "a": [
+     5,
+     3.8
+    ],
+    "b": [
+     4,
+     6
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 7,
+    "s1": 5,
+    "n": 2
+   }
+  ]
+ }
+}

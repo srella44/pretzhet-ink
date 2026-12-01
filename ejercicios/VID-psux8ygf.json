@@ -1,0 +1,229 @@
+{
+ "id": "VID-psux8ygf",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Ataque alterno en dos mitades",
+ "formato": "5v5 + 5v5",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "15 jug. + 2 PT",
+ "espacio": "50 × 30 m",
+ "duracion": "20 min",
+ "series": "4 series de 5 min; cada serie cambia el equipo atacante (propuesta).",
+ "objetivo": "Atacar con balón y reorganizarse al instante cuando termina el ataque: cambiar de mitad, de portería y de rival. Cómo explicarlo: «cuando acaba tu ataque, cruza la minipuerta y empieza otro». Errores típicos: no abrir el campo al llegar a la nueva mitad y quedarse parado tras perder. Qué observar: la velocidad de la transición.",
+ "montaje": "Campo de 50 × 30 m con portería y portero en cada fondo, línea central y 2 minipuertas de 2 m. Mitad izquierda: 5 B; derecha: 5 A. 5 D atacan.",
+ "juego": "Los D atacan la portería roja (5v5). Al perder o marcar, cruzan una minipuerta y atacan a los A con balón nuevo.",
+ "punto": "Gol, 1; gol en menos de 20 s, 2. Quien roba y pasa por una minipuerta, 1.",
+ "consigna": "Cruza la minipuerta y ataca ya.",
+ "variantes": {
+  "facil": "Los defensas empiezan 3 s después y la portería es de 6 m.",
+  "dificil": "Cada ataque dura máx. 25 s y no hay minipuerta: se cruza por el centro."
+ },
+ "adaptacion": "12–13 años: 4v4 en 40 × 25 m. 14–15: formato completo con 25 s por ataque.",
+ "fuente": {
+  "autor": "Reel de Instagram (autor sin identificar)",
+  "titulo_original": "Partido en campo reducido con comodines",
+  "ref": "Instagram · reel psux8ygf"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Se ve un campo con dos porterías con portero (violeta), dos minipuertas en la línea central, un equipo rojo en la mitad izquierda, uno amarillo en la derecha y un equipo azul que pasa de una mitad a la otra; las reglas de cambio, el tiempo, la puntuación y las series son (propuesta). Solo hay 8 fotogramas del vídeo, casi sin texto: la dinámica, las medidas, las reglas, la puntuación, las series y la adaptación se deducen del movimiento y son (propuesta). Campo dibujado a escala reducida.",
+ "diagrama": {
+  "field": [
+   48,
+   20
+  ],
+  "extent": {
+   "xmin": -1.8,
+   "xmax": 49.8,
+   "ymin": -1.8,
+   "ymax": 21.8
+  },
+  "tag": "50 × 30 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 48,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     24,
+     0
+    ],
+    [
+     24,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "cones": [
+   [
+    24,
+    3.5
+   ],
+   [
+    24,
+    5.5
+   ],
+   [
+    24,
+    14.5
+   ],
+   [
+    24,
+    16.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "B",
+    "x": 6,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 6,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 11,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 10,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 10,
+    "y": 17.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 10,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 17.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 31,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 39,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 39,
+    "y": 17,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     19,
+     10
+    ],
+    "b": [
+     15,
+     5.8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 5,
+    "n": 1
+   },
+   {
+    "a": [
+     21,
+     17.5
+    ],
+    "b": [
+     27,
+     15.5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 7,
+    "s1": 5,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    24,
+    0.3,
+    "MINIPUERTA",
+    "middle"
+   ],
+   [
+    24,
+    19.7,
+    "MINIPUERTA",
+    "middle"
+   ]
+  ]
+ }
+}

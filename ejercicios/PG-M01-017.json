@@ -1,0 +1,163 @@
+{
+ "id": "PG-M01-017",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Oleadas de calentamiento",
+ "formato": "Oleadas de 3",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "9–21 jug.",
+ "espacio": "30 × 15 m",
+ "duracion": "12 min",
+ "series": "4 tandas de 3 min en 3 carriles de 5 m; la vuelta se hace al trote (propuesta).",
+ "objetivo": "Subir la intensidad poco a poco con pases, movilidad y aceleraciones cortas. Cómo explicarlo: «pasa al espacio, corre detrás de tu pase y no pises a la oleada siguiente». Errores típicos: salir demasiado juntos, pases cortos y acelerar demasiado pronto. Qué observar: la distancia entre oleadas.",
+ "montaje": "3 carriles de 5 m × 30 m con conos. Oleadas de 3 (uno por carril) con un balón. La segunda oleada sale cuando la primera pasa los 10 m.",
+ "juego": "Cada oleada avanza con 2 pases al espacio, una acción de movilidad (skipping, talones) y una aceleración de 5 m. Vuelven al trote.",
+ "punto": "Cada oleada cuenta sus pases sin error; gana la que acumule más en 3 min.",
+ "consigna": "Pasa al espacio y corre.",
+ "variantes": {
+  "facil": "Sin acciones de movilidad y con pasos al pie.",
+  "dificil": "Con carreras cruzadas entre carriles y 2 toques máx."
+ },
+ "adaptacion": "8–9 años: carriles de 6 m y sin cruces. 12–13: añade carreras cruzadas y un tiro final.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Wave Warm-Up",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 017"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching; medidas concretas, reparto de jugadores, rotaciones, puntuación, series y adaptación son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   30,
+   15
+  ],
+  "extent": {
+   "xmin": -1.8,
+   "xmax": 31.8,
+   "ymin": -1.8,
+   "ymax": 16.8
+  },
+  "lines": [
+   [
+    [
+     0,
+     5
+    ],
+    [
+     30,
+     5
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     10
+    ],
+    [
+     30,
+     10
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 7.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 0.5,
+    "y": 2.5,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 0.5,
+    "y": 7.5,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 0.5,
+    "y": 12.5,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     7.5
+    ],
+    "b": [
+     15,
+     3
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     5,
+     12.5
+    ],
+    "b": [
+     17,
+     8.5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     5,
+     2.5
+    ],
+    "b": [
+     20,
+     2.5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    0.5,
+    14.8,
+    "2.ª OLEADA",
+    "start"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "id": "VID-cabbsl2c",
+ "bloque": "Finalización",
+ "titulo": "Carriles y minimetas",
+ "formato": "5v4",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "9–10 jug. + PT",
+ "espacio": "40 × 36 m",
+ "duracion": "18 min",
+ "series": "4 series de 4 min con 1 min de pausa; rotan atacantes y defensas (propuesta).",
+ "objetivo": "Salir por un carril y romper al rival con un pase por minimeta antes de atacar la portería. Cómo explicarlo: «elige el carril menos cargado, pasa por la meta y ataca». Errores típicos: forzar el carril cerrado y llegar a puerta sin apoyos. Qué observar: lectura del carril libre y llegada de segunda línea.",
+ "montaje": "Medio campo de 40 × 36 m con portería, portero y 4 defensas (D). A la izquierda, 4 minimetas de 2 m y 2 líneas que forman 3 carriles. 5 atacantes (A) detrás de las minimetas; el entrenador (C) sirve desde un lateral.",
+ "juego": "C sirve a un A. El balón debe cruzar una minimeta; entonces los A atacan 5v4. Los D no salen del área hasta ese momento.",
+ "punto": "Gol, 2 puntos. Pase por minimeta, 1. Robo de los D, 1.",
+ "consigna": "Elige el carril libre.",
+ "variantes": {
+  "facil": "Los D esperan un 1 s más y solo 3 defensas en el área.",
+  "dificil": "Los A deben usar los 3 carriles en la jugada y tienen 12 s para rematar."
+ },
+ "adaptacion": "12–13 años: 4v3 y minimetas de 3 m. 14–15: 5v4 con tiempo de 12 s.",
+ "fuente": {
+  "autor": "Reel de Instagram (autor sin identificar)",
+  "titulo_original": "Ataque por carriles con minimetas",
+  "ref": "Instagram · reel cabbsl2c"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Se ven portería con portero, 4 defensas, 5 atacantes sobre una línea de minimetas, líneas de carril y un entrenador con balones; el paso por la minimeta, los tiempos y la puntuación son (propuesta). Solo hay 8 fotogramas del vídeo, casi sin texto: la dinámica, las medidas, las reglas, la puntuación, las series y la adaptación se deducen del movimiento y son (propuesta). Campo dibujado en horizontal.",
+ "diagrama": {
+  "field": [
+   44,
+   20
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 45.8,
+   "ymin": -3.5,
+   "ymax": 21.8
+  },
+  "tag": "40 × 36 m",
+  "porterias": [
+   {
+    "x": 44,
+    "y": 10,
+    "lado": "R",
+    "ancho": 7,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     6,
+     7
+    ],
+    [
+     44,
+     7
+    ],
+    "6 5"
+   ],
+   [
+    [
+     6,
+     13
+    ],
+    [
+     44,
+     13
+    ],
+    "6 5"
+   ]
+  ],
+  "cones": [
+   [
+    6,
+    2.5
+   ],
+   [
+    6,
+    4.5
+   ],
+   [
+    6,
+    7.8
+   ],
+   [
+    6,
+    9.8
+   ],
+   [
+    6,
+    11.8
+   ],
+   [
+    6,
+    13.8
+   ],
+   [
+    6,
+    16
+   ],
+   [
+    6,
+    18
+   ]
+  ],
+  "players": [
+   {
+    "r": "D",
+    "x": 36,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 36,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 0.8,
+    "y": 3.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2.8,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 0.8,
+    "y": 10.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2.8,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 0.8,
+    "y": 17.5,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 12,
+    "y": -1.8,
+    "f": 90,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.5,
+     7
+    ],
+    "b": [
+     15,
+     9
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 5,
+    "n": 1
+   },
+   {
+    "a": [
+     1.5,
+     14
+    ],
+    "b": [
+     24,
+     14.5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 7,
+    "s1": 5,
+    "n": 2
+   },
+   {
+    "a": [
+     1.5,
+     17.5
+    ],
+    "b": [
+     24,
+     18
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 7,
+    "s1": 5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    15,
+    -1.2,
+    "ENTRENADOR",
+    "start"
+   ],
+   [
+    6,
+    20.2,
+    "MINIMETAS",
+    "middle"
+   ]
+  ]
+ }
+}

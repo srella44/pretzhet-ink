@@ -1,0 +1,187 @@
+{
+ "id": "IG-DfCmX_2i7QE",
+ "bloque": "Superioridades",
+ "titulo": "4v2 y salida a 3v2",
+ "formato": "4v2 → 3v2",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "7–9 jug. + PT",
+ "espacio": "38 × 16 m",
+ "duracion": "18 min",
+ "series": "4 bloques de 4 min; cada bloque cambia el rol de los 2 defensas y el delantero (propuesta).",
+ "objetivo": "Enlazar una posesión en inferioridad para el rival (4v2) con un remate en superioridad (3v2). Cómo explicarlo: «cuando saco al delantero, mi grupo sube a ayudar». Errores típicos: hacer los 6 pases sin mirar al delantero y subir todos a la vez. Qué observar: el pase al delantero con perfil abierto.",
+ "montaje": "Cuadrado de 12 × 12 m con 4 atacantes (A) en las esquinas y 2 defensas (D) dentro. A 14 m, en la zona de remate, espera 1 delantero (A). Portería con portero al fondo.",
+ "juego": "4v2 en el cuadrado. Tras 6 pases, pase al delantero: el pasador y otro A salen a ayudar y los 2 D corren a defender. 3v2 a portería, máx. 10 s.",
+ "punto": "6 pases, 1 punto. Gol del 3v2, 2. Robo de los D, 1.",
+ "consigna": "Pasa y sube al delantero.",
+ "variantes": {
+  "facil": "Con 5 pases en lugar de 6 y los D salen con un metro de ventaja.",
+  "dificil": "Máx. 8 s para rematar y los D salen desde la línea del cuadrado."
+ },
+ "adaptacion": "10–11 años: 4v2 a 3 toques y portería de 5 m. 12–13: 2 toques y reloj de 8 s.",
+ "fuente": {
+  "autor": "@coach_3h",
+  "titulo_original": "4v2 de posesión, apoyo del delantero y 3v2 a portería",
+  "ref": "https://www.instagram.com/reel/DfCmX_2i7QE/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Medidas, nº de pases, reglas del cambio de fase, puntuación y series son (propuesta); la fuente solo dice 4v2 en cuadrado y 3v2 de finalización con combinación y transición. Pie truncado en la fuente: solo se ve el planteamiento; medidas, reglas, puntuación, series y adaptación a fútbol base son (propuesta).",
+ "diagrama": {
+  "field": [
+   38,
+   16
+  ],
+  "extent": {
+   "xmin": -1.8,
+   "xmax": 39.8,
+   "ymin": -1.8,
+   "ymax": 17.8
+  },
+  "tag": "38 × 16 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     2,
+     12,
+     14
+    ]
+   }
+  ],
+  "cones": [
+   [
+    0,
+    2
+   ],
+   [
+    12,
+    2
+   ],
+   [
+    0,
+    14
+   ],
+   [
+    12,
+    14
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 38,
+    "y": 8,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 3.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10.5,
+    "y": 3.5,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10.5,
+    "y": 12.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 8,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10.5,
+     3.5
+    ],
+    "b": [
+     22.5,
+     7.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 5,
+    "n": 1
+   },
+   {
+    "a": [
+     8,
+     10
+    ],
+    "b": [
+     22,
+     12.5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 7,
+    "s1": 5,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     8
+    ],
+    "b": [
+     37,
+     8
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 4,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    6,
+    0.9,
+    "4v2",
+    "middle"
+   ],
+   [
+    24,
+    11.8,
+    "DELANTERO",
+    "middle"
+   ]
+  ]
+ }
+}

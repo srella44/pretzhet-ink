@@ -1,0 +1,146 @@
+{
+ "id": "IG-DZQMJ5SC-Ug",
+ "bloque": "Finalización",
+ "titulo": "Circuito tiro, 2v1 y 3v2",
+ "formato": "2v1 / 3v2",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "10–15 jug. + PT",
+ "espacio": "40 × 30 m",
+ "duracion": "20 min",
+ "series": "4 rondas de 4 min (tiro, 2v1, 3v2, transición) con 1 min para cambiar; rotan atacantes y defensas (propuesta).",
+ "objetivo": "Practicar cuatro situaciones de remate seguidas: tiro tras pase, 2v1, 3v2 y contraataque tras robo. Cómo explicarlo: «si hay ventaja, ataca el espacio; si no la hay, tira». Errores típicos: conducir de más, pasar cuando ya se puede tirar y rematar al cuerpo del portero. Qué observar: la decisión en menos de 3 segundos.",
+ "montaje": "Medio campo de 40 × 30 m con portería y portero. Grupos de 5: 3 atacantes (A) y 2 defensas (D). El entrenador (C) espera con balones en el borde izquierdo. Las 4 rondas se juegan en el mismo espacio.",
+ "juego": "R1: C pasa a un A y tira. R2: 2v1. R3: 3v2. R4: si los D roban, contraatacan a la línea de medio campo. Cada ataque dura 12 s.",
+ "punto": "Gol 1 punto; tras 2 pases, 2. Si los D roban, 1.",
+ "consigna": "Decide rápido: espacio o tiro.",
+ "variantes": {
+  "facil": "Solo 2v1 y 3v1 sin defensas que persigan, con portería de 5 m.",
+  "dificil": "Defensa con 3 jugadores en la ronda 3 y tiro limitado a 2 toques tras recibir."
+ },
+ "adaptacion": "10–11 años: portería de 5 m y 2 rondas (2v1 y 3v2). 12–13: las 4 rondas con tiempo límite de 10 s.",
+ "fuente": {
+  "autor": "@coach_3h",
+  "titulo_original": "Cuatro estaciones: tiro, superioridad y transición",
+  "ref": "https://www.instagram.com/reel/DZQMJ5SC-Ug/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Edad (10–13), reparto 3+2, duración de las rondas, reglas de cada ronda y puntuación son (propuesta). La fuente solo dice que hay cuatro estaciones (remate, decisión, superioridad y transición). Se dibuja el momento 3v2 de la ronda 3. Pie truncado en la fuente: solo se ve el planteamiento; medidas, reglas, puntuación, series y adaptación a fútbol base son (propuesta).",
+ "diagrama": {
+  "field": [
+   40,
+   20
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 42,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "tag": "40 × 30 m",
+  "porterias": [
+   {
+    "x": 40,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 11,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": -2,
+    "y": 10,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     -0.8,
+     10
+    ],
+    "b": [
+     4.5,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     10
+    ],
+    "b": [
+     10.5,
+     15.5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 5,
+    "n": 2
+   },
+   {
+    "a": [
+     11,
+     16
+    ],
+    "b": [
+     39,
+     11.5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    -3.5,
+    6.6,
+    "ENTRENADOR",
+    "start"
+   ]
+  ]
+ }
+}

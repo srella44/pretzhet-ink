@@ -1,0 +1,140 @@
+{
+ "id": "PG-M01-005",
+ "bloque": "Rondos",
+ "titulo": "Rondo 4v1 de activación",
+ "formato": "4v1",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "5 por zona",
+ "espacio": "10 × 10 m",
+ "duracion": "12 min",
+ "series": "4 bloques de 3 min; descanso de 30 s. Cambia el defensa con cada robo o error (propuesta).",
+ "objetivo": "Activar la visión del juego y el pase corto. Cómo explicarlo: «mira antes de recibir, ofrece un ángulo y juega rápido». Errores típicos: pasar al jugador de al lado sin ángulo, controlar de frente y no hablar. Qué observar: el perfil del cuerpo al recibir.",
+ "montaje": "Cuadrado de 10 × 10 m con 4 conos. 4 atacantes (A) en los lados y 1 defensa (D) dentro. Un balón por zona; varios rondos a la vez, separados 4 m.",
+ "juego": "Los A mantienen la posesión a 2 toques. El D presiona. Si roba o el balón sale, el último A que falló pasa a defender.",
+ "punto": "1 punto por cada 8 pases seguidos; 2 si es a un toque. El D gana 1 al robar.",
+ "consigna": "Ángulo, perfil y rápido.",
+ "variantes": {
+  "facil": "3 toques libres o 5v1 con 12 × 12 m.",
+  "dificil": "Un toque, o rondo 4v2 en 8 × 8 m."
+ },
+ "adaptacion": "8–9 años: 10 × 10 m con 3 toques. 12–13: 8 × 8 m con 1 toque.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "4v1 Activation Rondo",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 005"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching; medidas concretas, reparto de jugadores, rotaciones, puntuación, series y adaptación son (propuesta). Diagrama dibujado a partir del texto. Posible mismo ejercicio que WEB-0043: aún sin ficha, se mantiene el de Prime Group.",
+ "diagrama": {
+  "field": [
+   10,
+   10
+  ],
+  "extent": {
+   "xmin": -1.8,
+   "xmax": 11.8,
+   "ymin": -1.8,
+   "ymax": 11.8
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    0,
+    10
+   ],
+   [
+    10,
+    10
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 0,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 10,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 0,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5.5,
+    "y": 4.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     0
+    ],
+    "b": [
+     10,
+     5
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 5,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     5
+    ],
+    "b": [
+     5,
+     10
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 5,
+    "n": 2
+   },
+   {
+    "a": [
+     5.5,
+     4.5
+    ],
+    "b": [
+     8,
+     4.2
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "id": "PG-M01-021",
+ "bloque": "Rondos",
+ "titulo": "Rondo móvil",
+ "formato": "5v2",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "5–7 por zona",
+ "espacio": "14 × 14 m",
+ "duracion": "12 min",
+ "series": "4 bloques de 3 min; el defensor que roba o el que pierde el balón cambia el rol (propuesta).",
+ "objetivo": "Combinar la posesión con el movimiento constante alrededor de la zona. Cómo explicarlo: «tras pasar, cambia de lado para crear un nuevo ángulo». Errores típicos: quedarse en el mismo lado, pasar sin perfil y no comunicar. Qué observar: el apoyo en distintas líneas y el tiempo que tarda en abrir el nuevo ángulo.",
+ "montaje": "Cuadrado de 14 × 14 m con 4 conos. 5 atacantes (A) en el borde, que pueden moverse a otro lado; 2 defensas (D) dentro.",
+ "juego": "Los A mantienen la posesión. Tras pasar, el pasador corre a otro lado y se ofrece. Los D presionan; si roban, cambian con quien perdió.",
+ "punto": "8 pases sin error, 1 punto; con cambio de lado, 2. Robo de los D, 1.",
+ "consigna": "Pasa y cambia de lado.",
+ "variantes": {
+  "facil": "5v1 y 3 toques.",
+  "dificil": "Dos toques máx. y 12 × 12 m."
+ },
+ "adaptacion": "8–9 años: 14 × 14 m, 5v1 y 3 toques. 12–13: 12 × 12 m, 5v2 y 2 toques.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Mobile Rondo",
+  "ref": "Module_1 (500 Football Training Sessions) · sesión 021"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching; medidas concretas, reparto de jugadores, rotaciones, puntuación, series y adaptación son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   14,
+   14
+  ],
+  "extent": {
+   "xmin": -1.8,
+   "xmax": 15.8,
+   "ymin": -1.8,
+   "ymax": 15.8
+  },
+  "cones": [
+   [
+    0,
+    0
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    0,
+    14
+   ],
+   [
+    14,
+    14
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 0,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 0,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 14,
+    "f": -90
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 9,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     0,
+     4
+    ],
+    "b": [
+     5,
+     0
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 6,
+    "s1": 5,
+    "n": 1
+   },
+   {
+    "a": [
+     0.6,
+     5.4
+    ],
+    "b": [
+     0.6,
+     10.5
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 4,
+    "s1": 5,
+    "n": 2
+   }
+  ]
+ }
+}
