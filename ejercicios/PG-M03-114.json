@@ -1,0 +1,140 @@
+{
+ "id": "PG-M03-114",
+ "bloque": "Técnica y duelos",
+ "titulo": "Control y aceleración",
+ "formato": "Calle",
+ "edad": "8–13 años",
+ "nivel": "Normal",
+ "jugadores": "6–16 jug. (parejas)",
+ "espacio": "15 × 6 m",
+ "duracion": "12 min",
+ "series": "3 rondas de 8 pases por jugador; descanso 1 min (propuesta).",
+ "objetivo": "Convertir un primer toque positivo en una acción explosiva hacia delante. Cómo explicarlo: «el toque te lanza, no te frena». Errores típicos: tocar corto y quedarse parado, parar el balón con la planta, levantar el cuerpo y dar pasos largos al arrancar.",
+ "montaje": "Calle de 15 × 6 m: servidor S con balones, receptor R a 3 m, zona de control de 5 m tras R y puerta de 2 m al final. El resto espera en fila junto a S.",
+ "juego": "S pasa raso y fuerte. R controla empujando el balón más allá de la zona y acelera hasta cruzar la puerta. Luego rotan.",
+ "punto": "1 punto si el balón sale de la zona y cruza la puerta sin segundo toque; 0 si frena (propuesta).",
+ "consigna": "El toque te lanza: tres pasos explosivos.",
+ "variantes": {
+  "facil": "Pase más lento, zona de control de 3 m y puerta de 3 m.",
+  "dificil": "Pase en ángulo, pierna menos hábil o un perseguidor que sale al primer toque."
+ },
+ "adaptacion": "8–9 años: calle de 10 m y pase suave. 12–13 años: perseguidor y pase tenso con ángulo.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Control and Acceleration",
+  "ref": "Module_03 (500 Football Training Sessions) · sesión 114"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da el objetivo, el montaje básico, la mecánica, las variantes y los puntos de coaching. Medidas exactas, rotaciones, series, puntuación, tiempos y adaptación por edades son (propuesta). ",
+ "diagrama": {
+  "field": [
+   18,
+   6
+  ],
+  "extent": {
+   "xmin": -1,
+   "xmax": 19,
+   "ymin": -1,
+   "ymax": 7
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     5,
+     0,
+     10,
+     6
+    ]
+   }
+  ],
+  "cones": [
+   [
+    16,
+    2
+   ],
+   [
+    16,
+    4
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4.5,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 1.5,
+    "y": 5.2,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.3,
+     3
+    ],
+    "b": [
+     3.8,
+     3
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     5.2,
+     3
+    ],
+    "b": [
+     9.8,
+     3
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 2
+   },
+   {
+    "a": [
+     10.3,
+     3
+    ],
+    "b": [
+     15.5,
+     3
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    7.5,
+    0.9,
+    "ZONA DE CONTROL",
+    "middle"
+   ]
+  ],
+  "tag": "15 × 6 m"
+ }
+}

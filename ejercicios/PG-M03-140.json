@@ -1,0 +1,137 @@
+{
+ "id": "PG-M03-140",
+ "bloque": "Técnica y duelos",
+ "titulo": "Control y remate rápido",
+ "formato": "Remate",
+ "edad": "8–13 años",
+ "nivel": "Medio",
+ "jugadores": "8–18 jug.",
+ "espacio": "24 × 16 m",
+ "duracion": "18 min",
+ "series": "4 rondas por lado, 6 remates por jugador; rotan portero y servidores (propuesta).",
+ "objetivo": "Preparar el disparo con un primer toque eficaz. Cómo explicarlo: «el control es el primer paso del remate». Errores típicos: control pegado al cuerpo, mirar el balón en lugar de la portería y ajustar de más antes de tirar.",
+ "montaje": "Portería con portero. Servidores S1 y S2 con balones a 12–14 m, en ángulos opuestos. Zona de recepción de 5 × 3 m en el borde del área y rematador R.",
+ "juego": "S1 pasa a R. R controla con un toque hacia el lado de tiro y remata sin ajustar. Luego repite con un pase de S2 al otro lado",
+ "punto": "1 punto por disparo a puerta tras un solo control; 2 si es gol. Gana quien más suma en 6 remates (propuesta).",
+ "consigna": "Mira la portería, toca fuera del pie y dispara.",
+ "variantes": {
+  "facil": "Servicio raso, sin límite de toques y portería más ancha.",
+  "dificil": "Un toque directo, pierna menos hábil o un defensor que sale tras el primer toque."
+ },
+ "adaptacion": "8–9 años: portería de 4 m y distancia de 8 m. 12–13 años: defensor y servicio tenso.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Control and Quick Finish",
+  "ref": "Module_03 (500 Football Training Sessions) · sesión 140"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da el objetivo, el montaje básico, la mecánica, las variantes y los puntos de coaching. Medidas exactas, rotaciones, series, puntuación, tiempos y adaptación por edades son (propuesta). ",
+ "diagrama": {
+  "field": [
+   24,
+   16
+  ],
+  "extent": {
+   "xmin": -1,
+   "xmax": 25,
+   "ymin": -3,
+   "ymax": 17
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     9.5,
+     7,
+     14.5,
+     10
+    ]
+   }
+  ],
+  "porterias": [
+   {
+    "x": 12,
+    "y": 0,
+    "lado": "T",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 14.5,
+    "f": -40,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 14.5,
+    "f": -140
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 9,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 8.5,
+    "y": 12.4,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4.8,
+     13.8
+    ],
+    "b": [
+     11.2,
+     9.7
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 1
+   },
+   {
+    "a": [
+     12.4,
+     8.3
+    ],
+    "b": [
+     13.2,
+     7.2
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 6,
+    "s1": 6,
+    "n": 2
+   },
+   {
+    "a": [
+     13.4,
+     6.8
+    ],
+    "b": [
+     12.6,
+     1
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 12,
+    "s1": 12,
+    "n": 3
+   }
+  ],
+  "tag": "24 × 16 m"
+ }
+}
