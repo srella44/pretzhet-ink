@@ -1,0 +1,144 @@
+{
+ "id": "TLC-0656",
+ "bloque": "Finalización",
+ "titulo": "Klopp: tríos y remate",
+ "formato": "Tríos 3+3",
+ "edad": "12–15 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug. + portero",
+ "espacio": "30 × 30 m",
+ "duracion": "12 min",
+ "series": "3 series de 3 min con 1 min de pausa; el trío cambia de rol cada 6 jugadas (propuesta).",
+ "objetivo": "Combinar rápido en tres y rematar con buen perfil corporal. Cómo explicarlo: «paso, pared y disparo sin pensar dos veces». Errores típicos: pared demasiado lenta, rematar de frente sin perfilarse, esperar al otro sector. Qué observar: que no haya tiempos muertos entre sectores (propuesta).",
+ "montaje": "Frontal del área de 30 × 30 m con portería y portero. Un trío por sector (derecho e izquierdo), a 14 m de portería: pasador, asistente y finalizador.",
+ "juego": "El pasador toca al asistente, recibe pared y filtra al finalizador, que dispara. En cuanto sale el tiro, el otro trío repite. Se alternan sin parar y cada 6 jugadas rotan los roles.",
+ "punto": "Gol = 2; tiro a puerta = 1. Tiro en 6 s = +1.",
+ "consigna": "Pared, perfil y disparo.",
+ "variantes": {
+  "facil": "Sin portero real y tiro libre (propuesta).",
+  "dificil": "Defensor pasivo en cada sector y pared a un toque (propuesta)."
+ },
+ "adaptacion": "12–13 años: una pared y tiro con control. 14–15: pared, pase filtrado, tiro a un toque y defensor pasivo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (liverpool)",
+  "titulo_original": "KLOPP FINALIZACIÓN EN EL ÁREA",
+  "ref": "toplidercoach.com/klopp-finalizacion-en-el-area/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da la descripción general, los roles, los puntos clave y las variantes; los tríos por sector y la secuencia alterna vienen de la web; Edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   30
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -3,
+   "ymax": 33
+  },
+  "tag": "30 × 30 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 23,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 28,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 7,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 2,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 8,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "porterias": [
+   {
+    "x": 30,
+    "y": 15,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     23
+    ],
+    "b": [
+     10,
+     28
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     28
+    ],
+    "b": [
+     16,
+     23
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     17,
+     22
+    ],
+    "b": [
+     30,
+     15
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.6,
+    "n": 3
+   }
+  ]
+ }
+}

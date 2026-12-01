@@ -1,0 +1,138 @@
+{
+ "id": "TLC-0681",
+ "bloque": "Partidos y situaciones reales",
+ "titulo": "Hutter: 2×2 continuo",
+ "formato": "2v2 continuo",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12 jug. + 2 porteros",
+ "espacio": "40 × 28 m",
+ "duracion": "15 min",
+ "series": "6 series de 2 min con 1 min de pausa; cada serie el último atacante pasa a defender (propuesta).",
+ "objetivo": "Competir en duelos 2×2 continuos con conducción, pase de precisión, finalización y cambio de rol inmediato. Cómo explicarlo: «si acabo la jugada, me toca defender». Errores típicos: no entender la rotación, pase flojo antes del duelo, bajar ritmo. Qué observar: ritmo y orden en los cambios de rol (propuesta).",
+ "montaje": "Zona de 40 × 28 m con portería y portero en cada lado. Una puerta de 4 m con 2 conos a 8 m de cada portería. Las demás parejas esperan en fila.",
+ "juego": "Una pareja conduce, pasa por la puerta y entra al 2×2 contra 2 defensores. Al acabar la jugada, los defensores atacan la portería contraria y los atacantes defienden.",
+ "punto": "Gol = 1; gol tras pase por la puerta = 2.",
+ "consigna": "Paso la puerta y compito el 2×2.",
+ "variantes": {
+  "facil": "Sin conos y con 6 m de conducción (propuesta).",
+  "dificil": "Gol a un toque y 8 s para resolver (propuesta)."
+ },
+ "adaptacion": "12–13 años: 2×2 con 10 s y distancias cortas. 14–15: 8 s y finalización a un toque (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (as monaco)",
+  "titulo_original": "ADI HUTTER, FÍSICO TÉCNICO 2X2 CONTINUO",
+  "ref": "toplidercoach.com/fisico-tecnico-2x2-continuo/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da la descripción general, los roles, los puntos clave y las variantes; los 2×2 continuos, la puerta de conos y el cambio de rol vienen de la web; Edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   28
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -3,
+   "ymax": 31
+  },
+  "tag": "40 × 28 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 18,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 18,
+    "f": 180
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 14,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 40,
+    "y": 14,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    14,
+    12
+   ],
+   [
+    14,
+    16
+   ]
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     10
+    ],
+    "b": [
+     13,
+     12
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     14
+    ],
+    "b": [
+     22,
+     19
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    14,
+    9.5,
+    "PUERTA",
+    "middle"
+   ]
+  ]
+ }
+}

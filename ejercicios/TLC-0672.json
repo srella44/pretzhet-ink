@@ -1,0 +1,192 @@
+{
+ "id": "TLC-0672",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Pochettino: 3 partidillos 3×3",
+ "formato": "3 × (3v3)",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "18 jug. + 2 porteros",
+ "espacio": "3 zonas de 18 × 28 m",
+ "duracion": "16 min",
+ "series": "6 series de 45 s con 45 s de pausa activa; después cambian de zona (propuesta).",
+ "objetivo": "Repetir sprints cortos con aceleraciones y frenadas en espacios pequeños, con relaciones de posición reales. Cómo explicarlo: «ataco, robo, finalizo, ya». Errores típicos: posesiones largas, no frenar a tiempo, no cambiar de rol rápido. Qué observar: intensidad en el primer sprint y en el último (propuesta).",
+ "montaje": "3 zonas de 18 × 28 m. En cada una, un 3×3 por posición (defensas, medios, delanteros). Portería grande con portero en los extremos y minipuertas en el centro.",
+ "juego": "Los tres 3×3 juegan a la vez y buscan finalizar rápido, con sprints cortos. Tras 45 s hay pausa y los equipos giran de zona. Opcional: un comodín o un 4×4 en el centro.",
+ "punto": "Gol = 1; gol tras sprint de al menos 8 m = 2.",
+ "consigna": "Sprint, finalizo y cambio de rol.",
+ "variantes": {
+  "facil": "3×3 con zonas de 22 m y pausas de 60 s (propuesta).",
+  "dificil": "Comodín en el centro y toques limitados a 2 (propuesta)."
+ },
+ "adaptacion": "12–13 años: series de 30 s y pausas de 60 s. 14–15: series de 45 s y pausas de 45 s (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (chelsea)",
+  "titulo_original": "POCHETTINO PARTIDILLOS POSICIONALES 3X3",
+  "ref": "toplidercoach.com/partidillos-posicionales-3x3/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da la descripción general, los roles, los puntos clave y las variantes; los tres partidillos, las posiciones y la carga física vienen de la web; Edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   54,
+   28
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 57,
+   "ymin": -3,
+   "ymax": 31
+  },
+  "tag": "3 zonas de 18 × 28 m",
+  "lines": [
+   [
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     28
+    ],
+    "6 5"
+   ],
+   [
+    [
+     36,
+     0
+    ],
+    [
+     36,
+     28
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 23,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 26,
+    "y": 19,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 14,
+    "f": 180
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 14,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 54,
+    "y": 14,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     8
+    ],
+    "b": [
+     13,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     23,
+     7
+    ],
+    "b": [
+     30,
+     14
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   }
+  ]
+ }
+}

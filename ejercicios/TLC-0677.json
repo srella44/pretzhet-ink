@@ -1,0 +1,149 @@
+{
+ "id": "TLC-0677",
+ "bloque": "Técnica y duelos",
+ "titulo": "Mourinho: sprint y 1×1",
+ "formato": "Circuito + 1v1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. + portero",
+ "espacio": "35 × 25 m",
+ "duracion": "14 min",
+ "series": "3 series de 6 acciones por jugador con 1 min de pausa; rotación entre las 3 posiciones (propuesta).",
+ "objetivo": "Decidir y finalizar bien un 1×1 tras un esfuerzo físico previo. Cómo explicarlo: «llego cansado y decido con la cabeza fría». Errores típicos: precipitarse al tirar, mal primer control, no mirar al portero. Qué observar: el primer toque orientado y la precisión pese a la fatiga (propuesta).",
+ "montaje": "Zona de 35 × 25 m con portería y portero. 3 posiciones de salida a 18 m, cada una con una tarea física (sprint de 12 m, zigzag de conos o frenada). Un pasador con balones.",
+ "juego": "Hace su tarea física y recibe un pase al pie del pasador. Controla orientado y resuelve el 1×1 ante el portero en 5 s. Luego rota a la posición siguiente.",
+ "punto": "Gol = 2; tiro a puerta = 1; gol con pierna no dominante = 3.",
+ "consigna": "Corro, controlo y decido.",
+ "variantes": {
+  "facil": "Pasador sirve al pie y sin límite de tiempo (propuesta).",
+  "dificil": "Servicio dividido o aéreo, 3 s y oposición pasiva (propuesta)."
+ },
+ "adaptacion": "12–13 años: tarea de 8 m y 6 s. 14–15: sprint de 12 m, 5 s y pierna no dominante (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (roma)",
+  "titulo_original": "MOURINHO CIRCUITO FÍSICO TÉCNICO",
+  "ref": "toplidercoach.com/mourinho-circuito-fisico-tecnico/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da la descripción general, los roles, los puntos clave y las variantes; las tres posiciones, el esfuerzo previo y el 1×1 ante el portero vienen de la web; Edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   35,
+   25
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 38,
+   "ymin": -3,
+   "ymax": 28
+  },
+  "tag": "35 × 25 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 21,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": 17,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 8,
+    "f": 0
+   }
+  ],
+  "porterias": [
+   {
+    "x": 35,
+    "y": 12.5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    9,
+    4
+   ],
+   [
+    13,
+    4
+   ],
+   [
+    17,
+    4
+   ]
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     4
+    ],
+    "b": [
+     18,
+     5
+    ],
+    "k": "run",
+    "side": -1,
+    "s0": 6,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     22,
+     17
+    ],
+    "b": [
+     21,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     8
+    ],
+    "b": [
+     33,
+     12
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

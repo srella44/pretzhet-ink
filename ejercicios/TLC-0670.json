@@ -1,0 +1,159 @@
+{
+ "id": "TLC-0670",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Pochettino: 2×2 y contra",
+ "formato": "2v2 + contra 3v3",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug. + portero",
+ "espacio": "50 × 32 m",
+ "duracion": "15 min",
+ "series": "6 repeticiones por equipo con 1 min de pausa; luego se cambian los papeles (propuesta).",
+ "objetivo": "Pasar de un 2×2 a un contraataque 3×3 sin dudar: robar, conectar con el delantero y atacar. Cómo explicarlo: «robo, miro al delantero y voy». Errores típicos: asegurar demasiado, no ver si el balón es del entrenador, mala ocupación en el 3×3. Qué observar: rapidez en el cambio de rol (propuesta).",
+ "montaje": "Zona de 50 × 32 m. A un lado, 2×2 hacia 2 minipuertas. Delantero en el eje a 28 m. Portería grande con portero.",
+ "juego": "Se juega el 2×2 a minipuertas. Si los defensores roban, pasan al delantero y los 3 atacan la portería grande en 12 s. Si el balón sale, el entrenador da otro al delantero y se juega igual el 3×3.",
+ "punto": "Gol en minipuerta = 1; gol del 3×3 = 2; tras robo directo = 3.",
+ "consigna": "Robo, delantero y a la portería.",
+ "variantes": {
+  "facil": "Sin tiempo máximo y con ventaja 3×2 (propuesta).",
+  "dificil": "2×2 en 10 s y 3×3 con 8 s (propuesta)."
+ },
+ "adaptacion": "12–13 años: 3×2 y 15 s. 14–15: 3×3, 10 s y 2 toques en el 2×2 (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (chelsea)",
+  "titulo_original": "POCHETINO 2X2 Y CONTRAATAQUE",
+  "ref": "toplidercoach.com/contraataque-2x2-y-robo/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da la descripción general, los roles, los puntos clave y las variantes; el 2×2, el robo y el contraataque 3×3 vienen de la web; Edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   32
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 53,
+   "ymin": -3,
+   "ymax": 35
+  },
+  "tag": "50 × 32 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 21,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 30,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 32,
+    "y": 26,
+    "f": 0
+   }
+  ],
+  "porterias": [
+   {
+    "x": 50,
+    "y": 16,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "goals": [
+   [
+    0,
+    10,
+    "L"
+   ],
+   [
+    0,
+    22,
+    "L"
+   ]
+  ],
+  "arrows": [
+   {
+    "a": [
+     13,
+     12
+    ],
+    "b": [
+     28,
+     16
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     28,
+     16
+    ],
+    "b": [
+     46,
+     16
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     30,
+     8
+    ],
+    "b": [
+     38,
+     14
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 2,
+    "s1": 2,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

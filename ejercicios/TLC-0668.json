@@ -1,0 +1,148 @@
+{
+ "id": "TLC-0668",
+ "bloque": "Técnica y duelos",
+ "titulo": "Baraja: circuito y 2×2",
+ "formato": "Circuito + 2v2",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "6 jug. (+ relevos)",
+ "espacio": "30 × 24 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min con 1 min de pausa; se rota tras cada 2×2 (propuesta).",
+ "objetivo": "Enlazar control orientado, finalización, slalom y un duelo 2×2 sin pausa, con mucha intensidad. Cómo explicarlo: «cada tarea, a tope». Errores típicos: controlar sin orientar, parar entre tareas, salir tarde al duelo. Qué observar: cambio de chip rápido de la técnica al duelo (propuesta).",
+ "montaje": "Zona de 30 × 24 m con 2 minipuertas de 3 m al fondo. Dos filas de 2 jugadores, 2 «rivales» en el centro con una escalera de 4 m y 4 picas para el slalom.",
+ "juego": "A pasa a B, que controla orientado, gira y marca en una minipuerta. Hace el slalom de 4 picas y, con A, envía un balón a los dos rivales, que acaban su escalera. Juegan un 2×2 de 30 s y rotan.",
+ "punto": "Gol = 1; gol del 2×2 tras robo = 2.",
+ "consigna": "Control, gol, slalom y a competir.",
+ "variantes": {
+  "facil": "Sin rivales: 2×1 con un defensor pasivo (propuesta).",
+  "dificil": "2×2 limitado a 2 toques y gol a un toque (propuesta)."
+ },
+ "adaptacion": "12–13 años: 2 picas y duelo de 20 s. 14–15: 4 picas, duelo de 30 s y toques limitados (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (valencia cf)",
+  "titulo_original": "BARAJA CIRCUITO FÍSICO TÉCNICO",
+  "ref": "toplidercoach.com/circuito-fisico-tecnico/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da la descripción general, los roles, los puntos clave y las variantes; el circuito, el control orientado y el 2×2 final vienen de la web; Edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   24
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -3,
+   "ymax": 27
+  },
+  "tag": "30 × 24 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 16,
+    "f": 180
+   }
+  ],
+  "goals": [
+   [
+    30,
+    6,
+    "R"
+   ],
+   [
+    30,
+    16,
+    "R"
+   ]
+  ],
+  "cones": [
+   [
+    13,
+    17
+   ],
+   [
+    15,
+    20
+   ]
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     6
+    ],
+    "b": [
+     9,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     10
+    ],
+    "b": [
+     26,
+     7
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     9,
+     12
+    ],
+    "b": [
+     19,
+     20
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

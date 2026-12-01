@@ -1,0 +1,175 @@
+{
+ "id": "TLC-0675",
+ "bloque": "Técnica y duelos",
+ "titulo": "Emery: ataque 1-4-4-2",
+ "formato": "Ataque 8v2 + portero",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug. + portero",
+ "espacio": "45 × 36 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min, 2 por cada banda, con 1 min de pausa (propuesta).",
+ "objetivo": "Automatizar el ataque por banda y la llegada al área: centro, delanteros y llegada del interior débil. Cómo explicarlo: «centro desde fuera y llego del lado contrario». Errores típicos: centro sin mirar, llegar antes que el balón, delanteros en la misma línea. Qué observar: timing del interior débil (propuesta).",
+ "montaje": "Zona de 45 × 36 m con portería y portero. 8 atacantes: lateral, extremo, 2 mediocentros, interior débil y 2 delanteros. 2 centrales defienden.",
+ "juego": "El mediocentro abre al lateral, que progresa y combina con el extremo, y este centra. Llegan los 2 delanteros (primer palo y penalti) y el interior débil a segundo palo contra los 2 centrales.",
+ "punto": "Gol = 2; tiro a puerta = 1. Gol del interior débil = 3.",
+ "consigna": "Banda, centro y llega el lado débil.",
+ "variantes": {
+  "facil": "Centrales pasivos y sin límite de toques (propuesta).",
+  "dificil": "Centros a un toque y transición defensiva tras el tiro (propuesta)."
+ },
+ "adaptacion": "12–13 años: 6 atacantes y centro raso. 14–15: 8 atacantes, centro aéreo y transición (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (aston villa)",
+  "titulo_original": "UNAI EMERY,MECANISMOS DE ATAQUE 1-4-4-2",
+  "ref": "toplidercoach.com/unai-emerymecanismos-de-ataque-1-4-4-2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da la descripción general, los roles, los puntos clave y las variantes; el sistema 1-4-4-2, el centro y la llegada del interior débil vienen de la web; Edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   45,
+   36
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 48,
+   "ymin": -3,
+   "ymax": 39
+  },
+  "tag": "45 × 36 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 16,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 26,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 26,
+    "y": 31,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 33,
+    "y": 24,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 22,
+    "f": 180
+   }
+  ],
+  "porterias": [
+   {
+    "x": 45,
+    "y": 18,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     16
+    ],
+    "b": [
+     20,
+     5
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     5
+    ],
+    "b": [
+     29,
+     4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     29,
+     4
+    ],
+    "b": [
+     40,
+     18
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     26,
+     31
+    ],
+    "b": [
+     40,
+     26
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 2,
+    "s1": 2,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

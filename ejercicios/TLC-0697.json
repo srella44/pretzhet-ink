@@ -1,0 +1,163 @@
+{
+ "id": "TLC-0697",
+ "bloque": "Finalización",
+ "titulo": "Arrasate: pase profundo y 1×1",
+ "formato": "Pase + 1v1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug. + portero",
+ "espacio": "50 × 34 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min con 1 min de pausa; los grupos rotan cada serie (propuesta).",
+ "objetivo": "Circular rápido por fuera, mover a los interiores y acabar con un pase profundo que deje un 1×1 ante el portero. Cómo explicarlo: «paso rápido y la profundidad llega a tiempo». Errores típicos: pasar antes de que el compañero salga, recibir de frente, tiro precipitado. Qué observar: lectura del momento del pase profundo (propuesta).",
+ "montaje": "Zona de 50 × 34 m con portería y portero. 2 grupos de 3 en los sectores exteriores, 2 interiores en el eje y 1 jugador de segunda línea.",
+ "juego": "Los exteriores pasan a pocos toques y los interiores se ofrecen. Tras 3 pases, un interior da un pase profundo al jugador que llega lanzado y finaliza el 1×1 ante el portero. Luego se rota.",
+ "punto": "Gol = 2; tiro a puerta = 1.",
+ "consigna": "Pocos toques y profundidad a tiempo.",
+ "variantes": {
+  "facil": "Sin carrera y con pase al pie (propuesta).",
+  "dificil": "Defensor activo y 2 toques por jugador (propuesta)."
+ },
+ "adaptacion": "12–13 años: pase profundo a 12 m, sin defensor. 14–15: 20 m, defensor y 2 toques (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (atletico osasuna)",
+  "titulo_original": "JAGOBA ARRASATE FINALIZACIÓN SECTORES EXTERIORES",
+  "ref": "toplidercoach.com/jagoba-arrasate-finalizacion-sectores-exteriores/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da la descripción general, los roles, los puntos clave y las variantes; los sectores exteriores, la movilidad interior y el pase profundo al 1×1 vienen de la web; Edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   50,
+   34
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 53,
+   "ymin": -3,
+   "ymax": 37
+  },
+  "tag": "50 × 34 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 30,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 30,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 22,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 34,
+    "y": 28,
+    "f": 0
+   }
+  ],
+  "porterias": [
+   {
+    "x": 50,
+    "y": 17,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     4
+    ],
+    "b": [
+     16,
+     4
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     16,
+     4
+    ],
+    "b": [
+     24,
+     15
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     24,
+     15
+    ],
+    "b": [
+     36,
+     26
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.55,
+    "n": 3
+   },
+   {
+    "a": [
+     34,
+     28
+    ],
+    "b": [
+     47,
+     20
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 6,
+    "nt": 0.5,
+    "n": 4
+   }
+  ]
+ }
+}

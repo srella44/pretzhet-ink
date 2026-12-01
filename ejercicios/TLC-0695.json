@@ -1,0 +1,148 @@
+{
+ "id": "TLC-0695",
+ "bloque": "Técnica y duelos",
+ "titulo": "Kloop: 1×1 con servidores",
+ "formato": "1v1 continuo",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug. + 2 porteros",
+ "espacio": "30 × 26 m",
+ "duracion": "14 min",
+ "series": "6 series de 30 s con 30 s de pausa por pareja; rotan interior y exterior (propuesta).",
+ "objetivo": "Proteger, perfilar y finalizar rápido en 1×1 ante el portero con muchas repeticiones. Cómo explicarlo: «recibo, decido y finalizo». Errores típicos: control sin perfil, pensar demasiado, bajar la calidad al final. Qué observar: primer control orientado y gesto final con fatiga (propuesta).",
+ "montaje": "Zona de 30 × 26 m con portería y portero en cada lado. 8 servidores fuera, 4 por banda, cada uno con balón. 2 jugadores dentro finalizan.",
+ "juego": "Un servidor lanza a un interior, que controla, se perfila y finaliza en 1×1 contra el portero. A los 3 s sirve otro. Tras 30 s rota con un exterior.",
+ "punto": "Gol = 2; tiro a puerta = 1; gol tras regate = 3.",
+ "consigna": "Recibo, decido y finalizo.",
+ "variantes": {
+  "facil": "Servicio al pie y portero pasivo (propuesta).",
+  "dificil": "Defensor pasivo y 1 toque (propuesta)."
+ },
+ "adaptacion": "12–13 años: series de 20 s y servicio al pie. 14–15: series de 30 s, balones divididos y pierna no dominante (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (liverpool)",
+  "titulo_original": "KLOOP 1VS1 FÍSICO TÉCNICO",
+  "ref": "toplidercoach.com/kloop-1vs1-fisico-tecnico/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da la descripción general, los roles, los puntos clave y las variantes; los 8 servidores, los 2 finalizadores, las dos porterías y el 1×1 continuo vienen de la web; Edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   26
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -6,
+   "ymax": 32
+  },
+  "tag": "30 × 26 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 13,
+    "y": 13,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 6,
+    "y": -3,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 14,
+    "y": -3,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": -3,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 10,
+    "y": 29,
+    "f": -90
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 29,
+    "f": -90
+   }
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 13,
+    "lado": "L",
+    "ancho": 6,
+    "portero": true
+   },
+   {
+    "x": 30,
+    "y": 13,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     -3
+    ],
+    "b": [
+     12,
+     10
+    ],
+    "k": "pass",
+    "side": 1,
+    "s0": 6,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     13,
+     13
+    ],
+    "b": [
+     1,
+     13
+    ],
+    "k": "cond",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    15,
+    31.8,
+    "SERVIDORES",
+    "middle"
+   ]
+  ]
+ }
+}

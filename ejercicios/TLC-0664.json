@@ -1,0 +1,153 @@
+{
+ "id": "TLC-0664",
+ "bloque": "Técnica y duelos",
+ "titulo": "Terzic: circuito y centro",
+ "formato": "Circuito",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "10 jug. + 2 porteros",
+ "espacio": "55 × 36 m",
+ "duracion": "16 min",
+ "series": "4 vueltas por banda y jugador, con 30 s de recuperación entre salidas (propuesta).",
+ "objetivo": "Unir esfuerzo físico y técnica: conducir, centrar y rematar con la carga acumulada. Cómo explicarlo: «aprieto, pero el centro sale limpio». Errores típicos: bajar el ritmo antes de centrar, centrar sin mirar, olvidar los dos perfiles. Qué observar: calidad del centro al final del esfuerzo (propuesta).",
+ "montaje": "Zona de 55 × 36 m. Por banda: slalom de 4 conos y 10 m de sprint (propuesta). En el área, portería con portero y 2 rematadores.",
+ "juego": "El jugador hace el slalom con balón, acelera 10 m y centra al área. Los 2 rematadores atacan primer y segundo palo y rematan. Luego pasa a la fila contraria. Se alterna banda; rotan los rematadores cada 3 acciones.",
+ "punto": "Gol = 2; tiro a puerta = 1.",
+ "consigna": "Aprieto, centro limpio y remato.",
+ "variantes": {
+  "facil": "Un solo cono y 6 m de sprint (propuesta).",
+  "dificil": "Defensor pasivo en el área y centro a un toque (propuesta)."
+ },
+ "adaptacion": "12–13 años: sin sprint y 4 conos. 14–15: sprint de 12 m y 2 rematadores (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (borussia dortmund)",
+  "titulo_original": "EDIN TERZIC FÍSICO TÉCNICO CIRCUITO CAMPO ENTERO",
+  "ref": "toplidercoach.com/fisico-tecnico-circuito-campo-entero/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La web da la descripción general, los roles, los puntos clave y las variantes; el circuito, la conducción y el centro final con remate vienen de la web; Edad, medidas, puntuación, series, rotaciones, variantes y adaptación por edades son (propuesta). Fuente 16+/18+ adaptada a 12–15 años. Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   55,
+   36
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 58,
+   "ymin": -3,
+   "ymax": 39
+  },
+  "tag": "55 × 36 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 40,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 46,
+    "y": 25,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 41,
+    "y": 16,
+    "f": 180
+   }
+  ],
+  "porterias": [
+   {
+    "x": 55,
+    "y": 18,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    9,
+    5
+   ],
+   [
+    13,
+    5
+   ],
+   [
+    17,
+    5
+   ],
+   [
+    21,
+    5
+   ]
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     5
+    ],
+    "b": [
+     23,
+     5
+    ],
+    "k": "cond",
+    "side": 1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     40,
+     5
+    ],
+    "b": [
+     48,
+     16
+    ],
+    "k": "pass",
+    "side": -1,
+    "s0": 8,
+    "s1": 8,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     34,
+     30
+    ],
+    "b": [
+     46,
+     22
+    ],
+    "k": "run",
+    "side": 1,
+    "s0": 2,
+    "s1": 2,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}
