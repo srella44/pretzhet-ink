@@ -1,0 +1,195 @@
+{
+ "id": "TLC-0194",
+ "bloque": "Superioridades",
+ "titulo": "Posesión 6v2 y delantero",
+ "formato": "6v2 + finalización",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug.",
+ "espacio": "34 × 30 m",
+ "duracion": "14 min",
+ "series": "4 turnos de 3 min; 1 min de pausa. Cada turno cambian los 2 azules y el delantero (propuesta).",
+ "objetivo": "Buscar pases fáciles en un 6v2 para conectar con el delantero, que se desmarca sin caer en fuera de juego, y finalizar; presionar tras el error de pase. Cómo explicarlo: primero la posesión a 2 toques; luego el desmarque del 9. Errores típicos: pases largos sin ventaja y el 9 en fuera de juego. Qué observar: el delantero parte desde el hombro del central y no se queda quieto.",
+ "montaje": "Campo de 34 × 30 m con portería y portero a la derecha y 2 minis a la izquierda. 6 amarillos y un delantero contra 2 azules.",
+ "juego": "Los 6 amarillos juegan a 1–2 toques y conectan con el delantero (1, 2), que se desmarca y remata (3). Si pierden, pueden marcar en las minis y presionan 5 s.",
+ "punto": "Gol del delantero: 2. Otro gol amarillo: 1. Gol azul en mini: 2. Fuera de juego: −1.",
+ "consigna": "Pase fácil, desmarque y remate.",
+ "variantes": {
+  "facil": "El delantero puede participar en la posesión y sin línea de fuera de juego (propuesta).",
+  "dificil": "El delantero solo remata, a 1 toque, y 2 toques máximo al resto (propuesta)."
+ },
+ "adaptacion": "12–13 años: 5v2 en 28 × 24 m y fuera de juego sin vigilar. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (spain national team)",
+  "titulo_original": "LUIS DE LA FUENTE,POSESIÓN 6X2 +FINALIZACIÓN",
+  "ref": "toplidercoach.com/luis-de-la-fuenteposesion-6x2-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": " Fuente 16+/18+ adaptada a 12–15 años. La web da un 2+3+1 contra 2 medios centros, conexión con el delantero que se desmarca sin fuera de juego, transición a porterías pequeñas con press tras pérdida, a 1–2 contactos; medidas, puntos y series son (propuesta). Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   34,
+   20
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 37,
+   "ymin": -2.4,
+   "ymax": 22
+  },
+  "tag": "esquema 6v2 + delantero",
+  "goals": [
+   [
+    0,
+    5,
+    "L"
+   ],
+   [
+    0,
+    15,
+    "L"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 34,
+    "y": 10,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 4,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 18,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11.5,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11.5,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 9,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9,
+     16
+    ],
+    "b": [
+     14,
+     10
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     10
+    ],
+    "b": [
+     23,
+     9
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     24,
+     9
+    ],
+    "b": [
+     28,
+     11
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 5,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     28,
+     11
+    ],
+    "b": [
+     33.5,
+     10
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 3,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    17,
+    -0.9,
+    "6v2 + DELANTERO",
+    "middle"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "id": "TLC-0286",
+ "bloque": "Rondos",
+ "titulo": "Rondo hexagonal",
+ "formato": "6+1v2 hexágono",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "9 jug.",
+ "espacio": "Hexágono 9 m de lado",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; 45 s de pausa. Cada serie cambian los 2 defensores y el apoyo interior (propuesta).",
+ "objetivo": "Que el apoyo interior se ofrezca, gire o descargue de cara a pesar de estar en inferioridad, y que los defensores presionen orientando y tapando líneas. Cómo explicarlo: primero el rondo sin apoyo interior; después añadirlo. Errores típicos: el interior no se mueve, defensores que corren detrás del balón. Qué observar: cuerpo abierto del interior y cierre de la línea más cercana.",
+ "montaje": "Hexágono de 9 m de lado con 6 conos. 6 amarillos, uno en cada vértice. Dentro: 1 apoyo amarillo (C) y 2 defensores azules.",
+ "juego": "Los exteriores se pasan el balón (3). El apoyo se ofrece (1), recibe y descarga a otro exterior (2). Los 2 azules presionan juntos, cierran la línea más cercana y orientan.",
+ "punto": "Cada 6 pases: 1 punto. Pase por el interior: 1 extra. Si roban o tocan el balón, cambian con quien lo perdió.",
+ "consigna": "Interior abierto; exteriores, amplitud.",
+ "variantes": {
+  "facil": "Con 1 defensor y toques libres (propuesta).",
+  "dificil": "Con 3 defensores, 2 toques y el balón siempre por el interior cada 3 pases (propuesta)."
+ },
+ "adaptacion": "12–13 años: hexágono de 7 m de lado y 6v2. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (wolfsburgo)",
+  "titulo_original": "NIKO KOVAC, RONDO HEXAGONAL",
+  "ref": "toplidercoach.com/nio-kovac-rondo-hexagonal/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": " Fuente 16+/18+ adaptada a 12–15 años. La web da un hexágono de 10–15 m de lado con 5–6 exteriores, 1 interior de apoyo y 2 defensores, reglas de nº de pases, jugar con el interior cada cierto nº y toques máximos; aquí se ajusta el lado a 7 m y las medidas, puntos y series son (propuesta). Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   24,
+   20
+  ],
+  "extent": {
+   "xmin": -1,
+   "xmax": 25,
+   "ymin": -1.5,
+   "ymax": 21.5
+  },
+  "tag": "hexágono · 9 m de lado",
+  "dashed": true,
+  "lines": [
+   [
+    [
+     21.0,
+     10.0
+    ],
+    [
+     16.5,
+     17.79
+    ],
+    "6 5"
+   ],
+   [
+    [
+     16.5,
+     17.79
+    ],
+    [
+     7.5,
+     17.79
+    ],
+    "6 5"
+   ],
+   [
+    [
+     7.5,
+     17.79
+    ],
+    [
+     3.0,
+     10.0
+    ],
+    "6 5"
+   ],
+   [
+    [
+     3.0,
+     10.0
+    ],
+    [
+     7.5,
+     2.21
+    ],
+    "6 5"
+   ],
+   [
+    [
+     7.5,
+     2.21
+    ],
+    [
+     16.5,
+     2.21
+    ],
+    "6 5"
+   ],
+   [
+    [
+     16.5,
+     2.21
+    ],
+    [
+     21.0,
+     10.0
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 21.0,
+    "y": 10.0,
+    "f": 180,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16.5,
+    "y": 17.79,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 7.5,
+    "y": 17.79,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 3.0,
+    "y": 10.0,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 7.5,
+    "y": 2.21,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 16.5,
+    "y": 2.21,
+    "f": 90
+   },
+   {
+    "r": "C",
+    "x": 12,
+    "y": 12.8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9.5,
+    "y": 8.2,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14.5,
+    "y": 8.2,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     21.0,
+     10.0
+    ],
+    "b": [
+     12,
+     12.8
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     12.8
+    ],
+    "b": [
+     3.0,
+     10.0
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     3.0,
+     10.0
+    ],
+    "b": [
+     7.5,
+     2.21
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "id": "ABP-018",
+ "bloque": "Balón parado",
+ "titulo": "Córner con pantalla",
+ "formato": "Córner 6v4",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "10–11 jug.",
+ "espacio": "Esquina · 30 × 20 m",
+ "duracion": "15 min",
+ "series": "3 series de 6 saques (3 por cada esquina) con 1 min de pausa; tras cada serie, 2 atacantes pasan a defender y 2 defensores a atacar (propuesta). Pantalla móvil = agarrar o moverse antes del saque.",
+ "objetivo": "Jugada ensayada de córner con una pantalla legal: 2 atacantes quietos, sin agarrar, cortan el camino de los marcadores y liberan al rematador que llega lanzado. Cómo explicarlo: primero sin defensa, después con marcajes. Errores típicos: la pantalla se mueve o toca al rival (falta), el rematador llega pronto y el saque llega alto. Qué observar: la pantalla se coloca justo antes del saque y el rematador arranca con el golpeo. Material: 1 portería, 10 balones, conos y petos.",
+ "montaje": "Córner de 30 × 20 m con portería y portero. 6 amarillos: A1 saca; A2 y A3 quietos a 2 m del área pequeña (pantalla); A4 en el borde; A5 y A6 atrás. 4 azules.",
+ "juego": "A1 saca tenso al primer palo (1). A2 y A3 no se mueven. A4 rodea la pantalla (2) y remata (3). A5 llega al segundo palo (4) y A6 vigila el rechace.",
+ "punto": "Gol: 2. Remate a puerta: 1. Pantalla móvil: −1.",
+ "consigna": "Pantalla quieta, rematador lanzado.",
+ "variantes": {
+  "facil": "Con 2 defensores y pantalla parada desde antes (propuesta).",
+  "dificil": "Con 5 defensores y la pantalla solo se coloca con el golpeo del saque (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): balón del 4 y saque al primer palo. Infantil (12–13): balón del 5 y a la pantalla se suma un segundo rematador (propuesta).",
+ "fuente": {
+  "autor": "AFOPRO · 25 acciones a balón parado",
+  "titulo_original": "SAQUE DE ESQUINA 7",
+  "ref": "25-jugadas-ensayadas.pdf · p. 24"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente AFOPRO sin texto y página no visible en esta sesión: solo se aprovecha el título («SAQUE DE ESQUINA 7»); colocación, movimientos, puntuación, series, variantes y adaptación son (propuesta). Revisar con el dibujo de AFOPRO.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 31,
+   "ymin": -1,
+   "ymax": 21
+  },
+  "tag": "córner · 30 × 20 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 7.3,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     16.5,
+     0.85
+    ],
+    [
+     16.5,
+     19.15
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     0.85
+    ],
+    [
+     16.5,
+     0.85
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     19.15
+    ],
+    [
+     16.5,
+     19.15
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     4.5
+    ],
+    [
+     5.5,
+     4.5
+    ],
+    "6 5"
+   ],
+   [
+    [
+     5.5,
+     4.5
+    ],
+    [
+     5.5,
+     15.5
+    ],
+    "6 5"
+   ],
+   [
+    [
+     5.5,
+     15.5
+    ],
+    [
+     0,
+     15.5
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 0.4,
+    "y": 19.6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6.6,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 6.6,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 3.5,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7.5,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 13,
+    "y": 6,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     0.4,
+     19.6
+    ],
+    "b": [
+     3,
+     12.2
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     13,
+     10
+    ],
+    "b": [
+     5,
+     10.8
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     3,
+     12.2
+    ],
+    "b": [
+     0.5,
+     10
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     11,
+     3.5
+    ],
+    "b": [
+     5.5,
+     6
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    11.5,
+    17.8,
+    "PANTALLA QUIETA",
+    "start"
+   ]
+  ]
+ }
+}

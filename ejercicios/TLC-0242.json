@@ -1,0 +1,242 @@
+{
+ "id": "TLC-0242",
+ "bloque": "Rondos",
+ "titulo": "Rondo 4v2+1 y cambio",
+ "formato": "4v2+1",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "7 jug.",
+ "espacio": "2 cuadrados de 14 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; 45 s de pausa; los 2 azules cambian cada 3 recuperaciones o cada serie (propuesta).",
+ "objetivo": "Circular con intención en un rondo amplio y cambiar el sentido del juego para salir con limpieza hacia un comodín exterior. Cómo explicarlo: primero el rondo sin comodín; después el pase al segundo cuadrado. Errores típicos: forzar el pase al comodín sin ventaja y no moverse tras pasar. Qué observar: escaneo antes de recibir y el pase con la cara hacia el lado libre.",
+ "montaje": "2 cuadrados de 14 × 14 m a 2 m. A la izquierda, 4 amarillos contra 2 azules con 1 balón. A la derecha, el comodín (C) libre.",
+ "juego": "Los amarillos circulan y pasan al comodín (1) si hay ventaja. Un amarillo cambia de cuadrado (2), recibe del comodín (3) y el comodín entra al rondo. Los azules rotan cada 3 robos.",
+ "punto": "8 pases seguidos: 1 punto. Pase al comodín con ventaja: 1. Robo azul: 1 para ellos.",
+ "consigna": "Mira antes y cambia al lado libre.",
+ "variantes": {
+  "facil": "Con 5v2 y toque libre (propuesta).",
+  "dificil": "Con 3v2 y 2 toques máximo (propuesta)."
+ },
+ "adaptacion": "12–13 años: cuadrados de 12 × 12 m y 5v2. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (ajax amsterdam)",
+  "titulo_original": "FRANCESCO FARIOLI,RONDO 4X2+1",
+  "ref": "toplidercoach.com/francesco-fariolirondo-4x21/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": " Fuente 16+/18+ adaptada a 12–15 años. La web da un rondo 4×2 en un espacio amplio conectado con otro con comodín/portero, y un jugador atacante migra al otro cuadrante tras la conexión, con rotación de la pareja defensiva; medidas, puntos y series son (propuesta). Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   14
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -2,
+   "ymax": 16
+  },
+  "tag": "2 cuadrados de 14 × 14 m",
+  "lines": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    "6 5"
+   ],
+   [
+    [
+     14,
+     0
+    ],
+    [
+     14,
+     14
+    ],
+    "6 5"
+   ],
+   [
+    [
+     14,
+     14
+    ],
+    [
+     0,
+     14
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     14
+    ],
+    [
+     0,
+     0
+    ],
+    "6 5"
+   ],
+   [
+    [
+     16,
+     0
+    ],
+    [
+     30,
+     0
+    ],
+    "6 5"
+   ],
+   [
+    [
+     30,
+     0
+    ],
+    [
+     30,
+     14
+    ],
+    "6 5"
+   ],
+   [
+    [
+     30,
+     14
+    ],
+    [
+     16,
+     14
+    ],
+    "6 5"
+   ],
+   [
+    [
+     16,
+     14
+    ],
+    [
+     16,
+     0
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 2,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 23,
+    "y": 7,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     12
+    ],
+    "b": [
+     23,
+     7
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     2
+    ],
+    "b": [
+     19,
+     4
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     23,
+     7
+    ],
+    "b": [
+     12,
+     2
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    10,
+    -0.8,
+    "RONDO 4v2",
+    "middle"
+   ],
+   [
+    23,
+    -0.8,
+    "COMODÍN",
+    "middle"
+   ]
+  ]
+ }
+}

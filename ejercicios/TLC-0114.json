@@ -1,0 +1,220 @@
+{
+ "id": "TLC-0114",
+ "bloque": "Rondos",
+ "titulo": "Rondo 4v1 y ataque a puerta",
+ "formato": "4v1 → ataque",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "9–10 jug.",
+ "espacio": "30 × 20 m + rondo",
+ "duracion": "14 min",
+ "series": "4 turnos de 3 min; 1 min de pausa. Cada turno cambian el defensor del rondo y los equipos (propuesta). Gol azul tras 3 pases: 3 puntos.",
+ "objetivo": "Circular rápido en el rondo, aprovechar la ventaja momentánea hacia una de las dos porterías y, si el defensor roba, pasar a defender en inferioridad con orden. Cómo explicarlo: empezar con el rondo; la conexión con la portería se añade después. Errores típicos: forzar pases cortos, no ofrecer apoyo al roba-balones y olvidar volver al rondo. Qué observar: comunicación y velocidad de la primera transición.",
+ "montaje": "Campo de 30 × 20 m con portería y portero en cada lado corto. A la izquierda, rondo de 8 × 10 m con 4 amarillos y 1 azul. 2 amarillos y 2 azules esperan a la derecha.",
+ "juego": "Tras 6 pases del rondo, conectan con sus 2 compañeros (1, 2) y atacan 4v3 hacia la derecha (3). Si el azul roba y pasa a los suyos, atacan 5v4 hacia la izquierda.",
+ "punto": "Gol: 2; tiro a puerta: 1. Rondo de 6 pases: 1.",
+ "consigna": "Rápido para atacar, ordenado para defender.",
+ "variantes": {
+  "facil": "Con 5 pases para activar el ataque y sin límite de toques (propuesta).",
+  "dificil": "Con 8 pases y 2 toques; el azul del rondo no puede pisar el cuadrado de 4 × 4 central (propuesta)."
+ },
+ "adaptacion": "12–13 años: rondo de 6 × 8 m y 4 pases. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (germany national team)",
+  "titulo_original": "NAGELSMANN, RONDO DOBLE+TRANSICIÓN+FINALIZACIÓN",
+  "ref": "toplidercoach.com/nagelsmann-rondo-dobletransicionfinalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": " Fuente 16+/18+ adaptada a 12–15 años. La web da un rondo 4v1, ataque en superioridad tras unos 6 pases hacia una de dos porterías y, si el defensor roba, ataque 5v4 con mínimo de 3–4 pases; medidas, puntos y series son (propuesta). Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 34,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "tag": "30 × 20 m",
+  "lines": [
+   [
+    [
+     4,
+     4
+    ],
+    [
+     12,
+     4
+    ],
+    "4 4"
+   ],
+   [
+    [
+     12,
+     4
+    ],
+    [
+     12,
+     14
+    ],
+    "4 4"
+   ],
+   [
+    [
+     12,
+     14
+    ],
+    [
+     4,
+     14
+    ],
+    "4 4"
+   ],
+   [
+    [
+     4,
+     14
+    ],
+    [
+     4,
+     4
+    ],
+    "4 4"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 4,
+    "portero": true
+   },
+   {
+    "x": 30,
+    "y": 10,
+    "lado": "R",
+    "ancho": 4,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     4
+    ],
+    "b": [
+     12,
+     9
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     9
+    ],
+    "b": [
+     22,
+     6
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     6
+    ],
+    "b": [
+     29,
+     9
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 5,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    8,
+    2.2,
+    "RONDO 4v1",
+    "middle"
+   ]
+  ]
+ }
+}

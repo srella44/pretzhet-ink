@@ -1,0 +1,185 @@
+{
+ "id": "TLC-0125",
+ "bloque": "Superioridades",
+ "titulo": "Finalización 3v2 y contra",
+ "formato": "3v2+1 con contra",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "8 jug.",
+ "espacio": "40 × 33 m",
+ "duracion": "12 min",
+ "series": "6 series de 2 min; 1 min de pausa. Cada serie cambia quién empieza con el balón (propuesta).",
+ "objetivo": "Aprovechar un 3v2 para finalizar rápido y, sin pausa, cambiar de rol para contraatacar en otro 3v2 en sentido contrario. Cómo explicarlo: primero 3v2 hasta acabar; luego el contraataque con el jugador que entra. Errores típicos: pararse tras tirar, no ocupar carriles y no pasar al compañero libre. Qué observar: velocidad de la transición y llegada de un tercer jugador al rechace.",
+ "montaje": "Doble área de 40 × 33 m con portería y portero a cada lado. 3 amarillos y 2 azules. Un azul espera en la banda con balón.",
+ "juego": "Los 3 amarillos atacan el 3v2 hacia la derecha (1, 2) y finalizan (3). El azul de la banda entra con balón (4) y contraataca 3v2 hacia la izquierda con sus 2 compañeros.",
+ "punto": "Gol: 2; tiro entre palos: 1. Gol del contraataque en menos de 10 s: 3. Gana quien más puntos tenga en 6 series.",
+ "consigna": "Ataca rápido, sin esperar.",
+ "variantes": {
+  "facil": "Con el contraataque solo contra 1 defensor (propuesta).",
+  "dificil": "Con 8 s para finalizar y solo 2 toques en el contraataque (propuesta)."
+ },
+ "adaptacion": "12–13 años: 32 × 26 m y 2 toques libres. 14–15: medidas completas (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (tottenham)",
+  "titulo_original": "POSTECOGLOU,FINALIZACIÓN 3X2+1",
+  "ref": "toplidercoach.com/finalizacion-3x21/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": " Fuente 16+ adaptada a 12–15 años. La web da un partidillo 3v2 en doble área, y cuando finaliza el equipo en superioridad, un jugador del otro equipo entra desde banda con balón y lanza un contraataque 3v2 en sentido contrario, con roles alternos; medidas, puntos y series son (propuesta). Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   20
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 39,
+   "ymin": -3.6,
+   "ymax": 22
+  },
+  "tag": "doble área (esquema)",
+  "lines": [
+   [
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 5,
+    "portero": true
+   },
+   {
+    "x": 36,
+    "y": 10,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 4.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 15.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 6.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 21,
+    "y": 13.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 26,
+    "y": 0,
+    "f": 90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     4.5
+    ],
+    "b": [
+     12,
+     10
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     12,
+     10
+    ],
+    "b": [
+     26,
+     8
+    ],
+    "k": "cond",
+    "s0": 9,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     26,
+     8
+    ],
+    "b": [
+     35.5,
+     10
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 4,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     26,
+     0
+    ],
+    "b": [
+     14,
+     5
+    ],
+    "k": "cond",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    26,
+    -2.4,
+    "ENTRA CON BALÓN",
+    "middle"
+   ]
+  ]
+ }
+}

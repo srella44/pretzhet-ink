@@ -1,0 +1,289 @@
+{
+ "id": "ABP-012",
+ "bloque": "Balón parado",
+ "titulo": "Córner a la frontal y tiro",
+ "formato": "Córner 6v4",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "10–11 jug.",
+ "espacio": "Esquina · 30 × 20 m",
+ "duracion": "15 min",
+ "series": "3 series de 6 saques (3 por cada esquina) con 1 min de pausa; tras cada serie, 2 atacantes pasan a defender y 2 defensores a atacar (propuesta). Saque alto: −1.",
+ "objetivo": "Jugada ensayada de córner en la que no se busca la cabeza, sino un tiro de primeras desde el borde del área. Cómo explicarlo: primero andando y sin defensa, marcando con conos dónde sale cada uno; después a ritmo real. Errores típicos: el balón llega alto, el tirador se anticipa, y nadie sigue el rechace. Qué observar: pase raso y fuerte, salida del tirador justo al golpeo y golpeo con el interior al palo largo. Material: 1 portería, 10 balones, conos y petos de 2 colores.",
+ "montaje": "Córner de 30 × 20 m con portería y portero. 6 amarillos: A1 saca; A2 y A3 en el área pequeña; A4 y A5 al segundo palo; A6 a 18 m. 4 azules.",
+ "juego": "A1 saca raso al borde del área (1). A2 y A3 amagan al primer palo (2). A6 llega lanzado (3) y tira de primeras (4). A4 y A5 siguen el rechace (5).",
+ "punto": "Gol: 2. Tiro a puerta: 1. Rechace a tiro: 1 más.",
+ "consigna": "Raso, arranque y tiro de primeras.",
+ "variantes": {
+  "facil": "Sin defensores y con el tirador parado en el borde del área (propuesta).",
+  "dificil": "Con 5 defensores y saque a ras con solo 1 toque del tirador (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): balón del 4 y semicírculo a 14 m. Infantil (12–13): balón del 5 y a 18 m (propuesta).",
+ "fuente": {
+  "autor": "AFOPRO · 25 acciones a balón parado",
+  "titulo_original": "SAQUE DE ESQUINA 1",
+  "ref": "25-jugadas-ensayadas.pdf · p. 18"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "Fuente AFOPRO sin texto y página no visible en esta sesión: solo se aprovecha el título («SAQUE DE ESQUINA 1»); colocación, movimientos, puntuación, series, variantes y adaptación son (propuesta). Revisar con el dibujo de AFOPRO.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 31,
+   "ymin": -1,
+   "ymax": 21
+  },
+  "tag": "córner · 30 × 20 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 7.3,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     16.5,
+     0.85
+    ],
+    [
+     16.5,
+     19.15
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     0.85
+    ],
+    [
+     16.5,
+     0.85
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     19.15
+    ],
+    [
+     16.5,
+     19.15
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     4.5
+    ],
+    [
+     5.5,
+     4.5
+    ],
+    "6 5"
+   ],
+   [
+    [
+     5.5,
+     4.5
+    ],
+    [
+     5.5,
+     15.5
+    ],
+    "6 5"
+   ],
+   [
+    [
+     5.5,
+     15.5
+    ],
+    [
+     0,
+     15.5
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 0.4,
+    "y": 19.6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 6.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 4.2,
+    "y": 13.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 3.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 12.5,
+    "y": 6.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9.5,
+    "y": 13.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11.5,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 7,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     0.4,
+     19.6
+    ],
+    "b": [
+     15.5,
+     12.5
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     4,
+     6.5
+    ],
+    "b": [
+     1.5,
+     8.3
+    ],
+    "k": "run",
+    "s0": 6,
+    "s1": 5,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     4.2,
+     13.5
+    ],
+    "b": [
+     1.5,
+     11.7
+    ],
+    "k": "run",
+    "s0": 6,
+    "s1": 5,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     19,
+     12
+    ],
+    "b": [
+     16.5,
+     12.3
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 3,
+    "side": -1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     15.5,
+     12.5
+    ],
+    "b": [
+     0.5,
+     10
+    ],
+    "k": "pass",
+    "s0": 6,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 4
+   },
+   {
+    "a": [
+     9,
+     3.5
+    ],
+    "b": [
+     5,
+     6.5
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 5
+   }
+  ],
+  "labels": [
+   [
+    21,
+    17,
+    "BORDE DEL ÁREA",
+    "start"
+   ]
+  ]
+ }
+}

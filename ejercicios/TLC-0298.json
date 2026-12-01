@@ -1,0 +1,199 @@
+{
+ "id": "TLC-0298",
+ "bloque": "Rondos",
+ "titulo": "Rondo 5v2 y giro",
+ "formato": "5v2 + giro",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "12–15 jug.",
+ "espacio": "40 × 20 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min; 1 min de pausa. Cada serie cambian los pressers y el equipo en posesión (propuesta).",
+ "objetivo": "Conservar con paciencia bajo presión y girar el juego hacia el otro lado en el momento adecuado, con visión periférica y cambios de orientación. Cómo explicarlo: primero un solo lado; luego el giro. Errores típicos: girar sin ventaja, pase largo sin mirar. Qué observar: escaneo antes de recibir y los pressers que cierran el pasillo del pase largo.",
+ "montaje": "Campo de 40 × 20 m en 2 mitades, con portería y portero a cada lado. 5 amarillos con balón contra 2 azules; otros 3 azules esperan a la derecha.",
+ "juego": "Los 5 amarillos juegan 5v2 hasta 7 pases (1, 2) y giran el juego (3) a la otra mitad, donde juegan 5v3. Los 2 azules de la primera mitad descansan.",
+ "punto": "Giro con éxito: 2 puntos. Cada 7 pases: 1.",
+ "consigna": "Pasa con paciencia y gira el juego.",
+ "variantes": {
+  "facil": "Con 5v1 y el portero puede apoyar con los pies (propuesta).",
+  "dificil": "Con 5v3 desde el principio, 2 toques y 5 s para girar (propuesta)."
+ },
+ "adaptacion": "12–13 años: zonas de 16 × 16 m y 5v2 en las dos mitades. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (arsenal)",
+  "titulo_original": "ARTETA RONDO PRESIÓN DEFENSIVA",
+  "ref": "toplidercoach.com/arteta-rondo-presion-defensiva/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": " Fuente 18+ adaptada a 12–15 años. La web da un campo en dos mitades, superioridad 5c2 (posible 5c3), tras 6–8 pases se gira el juego a la otra mitad donde presionan 2–3 rivales, con porteros que pueden apoyar con los pies; aquí se concreta con 7 pases y las medidas, puntos y series son (propuesta). Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   20
+  ],
+  "extent": {
+   "xmin": -4,
+   "xmax": 44,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "tag": "2 zonas de 20 × 20 m",
+  "lines": [
+   [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 5,
+    "portero": true
+   },
+   {
+    "x": 40,
+    "y": 10,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 8,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 14,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     4
+    ],
+    "b": [
+     10,
+     10
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     10,
+     10
+    ],
+    "b": [
+     16,
+     17
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     16,
+     17
+    ],
+    "b": [
+     31,
+     15
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    10,
+    -0.9,
+    "5v2",
+    "middle"
+   ],
+   [
+    30,
+    -0.9,
+    "PRESIONAN 3",
+    "middle"
+   ]
+  ]
+ }
+}

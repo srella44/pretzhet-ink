@@ -1,0 +1,230 @@
+{
+ "id": "TLC-0183",
+ "bloque": "Rondos",
+ "titulo": "Rondo 3 franjas, 5v3",
+ "formato": "5v3 en franjas",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "15 jug.",
+ "espacio": "30 × 20 m, 3 franjas",
+ "duracion": "15 min",
+ "series": "6 turnos de 2 min con 30 s de pausa; cada equipo pasa 2 turnos por franja (propuesta). Cada 5 pases en la franja: 1 punto. Gana quien llegue a 8.",
+ "objetivo": "Salir bajo presión, progresar superando la franja central con pases diagonales y tercer hombre, y reaccionar rápido tras pérdida. Cómo explicarlo: jugar primero el 5v3 sin los 2 defensores medios; después sumarlos. Errores típicos: pases lentos a la franja central y no mover el apoyo. Qué observar: apoyos en amplitud y cierre de líneas de los 2 defensores.",
+ "montaje": "Campo de 30 × 20 m en 3 franjas. 3 equipos de 5: amarillos y azules en una franja lateral (5v3) y 2 azules en la central; los rojos esperan en la otra franja.",
+ "juego": "Los 5 amarillos hacen 5 pases (1) y superan la franja central (2) hasta los rojos, que repiten. Si roban los azules, pasan a sus 2 compañeros (3) y cambian de rol.",
+ "punto": "Pase a la otra franja: 1 punto. Si roban y conectan: 2.",
+ "consigna": "Mueve el apoyo y busca la diagonal.",
+ "variantes": {
+  "facil": "Con 4 pases para progresar y sin defensores centrales en la primera franja (propuesta).",
+  "dificil": "Con 2 toques y los 2 centrales pueden saltar a la franja de las rondas (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4v2 por franja en 24 × 16 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (benfica)",
+  "titulo_original": "MOURINHO RONDO 3 FRANJAS",
+  "ref": "toplidercoach.com/mourinho-rondo-3-franjas/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": " Fuente 16+/18+ adaptada a 12–15 años. La web da 3 franjas iguales, 3 equipos de 5, 5v3 en una franja lateral con 2 defensores en la central, progresión por pases a la otra franja y cambio de roles tras robo; medidas, puntos y series son (propuesta). Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   36,
+   20
+  ],
+  "extent": {
+   "xmin": -1,
+   "xmax": 38,
+   "ymin": -1.5,
+   "ymax": 23
+  },
+  "tag": "30 × 20 m · 3 franjas",
+  "lines": [
+   [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     20
+    ],
+    "6 5"
+   ],
+   [
+    [
+     24,
+     0
+    ],
+    [
+     24,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2.5,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9.5,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9.5,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 6.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 13.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 27,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 27,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 33,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 33,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 30,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.5,
+     3
+    ],
+    "b": [
+     5,
+     10
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     9.5,
+     3
+    ],
+    "b": [
+     27,
+     4
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     10
+    ],
+    "b": [
+     17,
+     7
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 8,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    6,
+    21.4,
+    "FRANJA 1 · 5v3",
+    "middle"
+   ],
+   [
+    18,
+    21.4,
+    "2 DEFENSORES",
+    "middle"
+   ],
+   [
+    30,
+    21.4,
+    "FRANJA 3",
+    "middle"
+   ]
+  ]
+ }
+}

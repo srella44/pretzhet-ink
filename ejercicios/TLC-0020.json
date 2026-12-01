@@ -1,0 +1,281 @@
+{
+ "id": "TLC-0020",
+ "bloque": "Oleadas y transiciones",
+ "titulo": "Rondo 4v4+1 y 2v1 a banda",
+ "formato": "4v4+1 → 2v1",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "14–15 jug.",
+ "espacio": "40 × 28 m",
+ "duracion": "15 min",
+ "series": "3 series de 4 min; 1 min de pausa. Se cambian los equipos y los de banda en cada serie (propuesta).",
+ "objetivo": "Mantener la posesión en el centro, leer cuándo abrir a la banda y acabar el ataque con un 2v1 rápido, un centro y un remate de un delantero que llega al área. Cómo explicarlo: primero el 4v4+1 de 5 pases, después el pase a banda; añadir el remate al final. Errores típicos: frenar el 2v1 esperando a un compañero, centrar sin mirar y que el delantero llegue tarde. Qué observar: ritmo alto en el centro y centro raso o tenso al punto de penalti.",
+ "montaje": "Cuadrado de 18 × 16 m: 4 amarillos + comodín contra 4 azules. Banda de 6 m con 2 amarillos y 1 azul. Delantero en el área; portería a 8 m.",
+ "juego": "Tras 5 pases seguidos, abren a la banda (1): 2v1 (2), conducción y centro (3). El delantero llega y remata de primeras (4). Se repone balón.",
+ "punto": "Gol a un toque: 3; otro gol: 2; remate a puerta: 1.",
+ "consigna": "Cinco pases, banda y remate.",
+ "variantes": {
+  "facil": "Con 3 pases para activar la banda y sin defensor en banda (2v0) (propuesta).",
+  "dificil": "Con 2 toques en el centro y 6 s para rematar desde que sale el pase a banda (propuesta)."
+ },
+ "adaptacion": "12–13 años: 3v3+1 en 14 × 14 m y centro raso. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (bayern munich)",
+  "titulo_original": "KOMPANY TRANSICIONES Y 2X1 EXTERIOR",
+  "ref": "toplidercoach.com/kompany-transiciones-y-2x1-exterior/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": " Fuente 16+/18+ adaptada a 12–15 años. La web da un 4v4 con comodín, transición a banda con 2v1, centro y remate de un delantero que llega desde el centro; nº de pases (4–5) viene de la web, el resto de medidas, puntos y series son (propuesta). Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   22
+  ],
+  "extent": {
+   "xmin": -1,
+   "xmax": 42,
+   "ymin": -2.5,
+   "ymax": 23.5
+  },
+  "tag": "centro + banda + área",
+  "lines": [
+   [
+    [
+     1,
+     3
+    ],
+    [
+     15,
+     3
+    ],
+    "6 5"
+   ],
+   [
+    [
+     15,
+     3
+    ],
+    [
+     15,
+     19
+    ],
+    "6 5"
+   ],
+   [
+    [
+     15,
+     19
+    ],
+    [
+     1,
+     19
+    ],
+    "6 5"
+   ],
+   [
+    [
+     1,
+     19
+    ],
+    [
+     1,
+     3
+    ],
+    "6 5"
+   ],
+   [
+    [
+     17,
+     0
+    ],
+    [
+     40,
+     0
+    ],
+    "6 5"
+   ],
+   [
+    [
+     17,
+     5
+    ],
+    [
+     40,
+     5
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 13,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 8,
+    "y": 11.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5.5,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10.5,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5.5,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10.5,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 33,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 35,
+    "y": 14,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     13,
+     5
+    ],
+    "b": [
+     21,
+     2.5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     21,
+     2.5
+    ],
+    "b": [
+     27,
+     2.5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     27,
+     2.5
+    ],
+    "b": [
+     36,
+     3.8
+    ],
+    "k": "cond",
+    "s0": 9,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     36,
+     3.8
+    ],
+    "b": [
+     35,
+     14
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    8,
+    1.6,
+    "4v4 + COMODÍN",
+    "middle"
+   ],
+   [
+    28,
+    7.3,
+    "2v1 EN BANDA",
+    "middle"
+   ]
+  ]
+ }
+}

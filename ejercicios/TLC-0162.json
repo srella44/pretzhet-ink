@@ -1,0 +1,199 @@
+{
+ "id": "TLC-0162",
+ "bloque": "Rondos",
+ "titulo": "Rondo 8v4 con minis",
+ "formato": "8v4 competitivo",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12–13 jug.",
+ "espacio": "30 × 20 m",
+ "duracion": "14 min",
+ "series": "4 turnos de 3 min; 1 min de pausa. Cada turno, los 4 defensores cambian con 4 atacantes (propuesta). Si el gol azul tarda más de 3 s, vale 1.",
+ "objetivo": "Posesión orientada hacia la portería, presión tras pérdida y transición al robar. Cómo explicarlo: primero 8v4 sin porterías; luego añadir las minis. Errores típicos: pasar sin intención y no cerrar la línea interior. Qué observar: que el atacante tire a la portería tras una secuencia y que los defensores salten a presionar a la vez.",
+ "montaje": "Rectángulo de 30 × 20 m en el borde del área, con una miniportería en cada esquina. 8 amarillos y 4 azules. Portería grande con portero al fondo.",
+ "juego": "Los 8 amarillos hacen 8 pases seguidos (1, 2) y tiran a la portería grande (3). Si roban los 4 azules, tiran a cualquiera de las 4 minis. Se rota cada turno.",
+ "punto": "Gol grande: 2. Gol azul en mini en menos de 3 s: 2.",
+ "consigna": "Pase con intención y reacción al perder.",
+ "variantes": {
+  "facil": "Con 6 pases y los azules sin poder tirar hasta pasar la mitad del campo (propuesta).",
+  "dificil": "Con 10 pases, 2 toques y tiros solo de primeras (propuesta)."
+ },
+ "adaptacion": "12–13 años: 6v3 en 26 × 18 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (atletico madrid)",
+  "titulo_original": "SIMEONE RONDO FINALIZACIÓN",
+  "ref": "toplidercoach.com/simeone-rondo-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": " Fuente 16+/18+ adaptada a 12–15 años. La web da un 8v4 de 30×20 m en el borde del área con 4 miniporterías, pases obligatorios antes de finalizar en la portería, finalización inmediata de los defensores en cualquier mini tras robar, y cambio de roles; nº de pases, puntos, series y variantes son (propuesta). Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 33,
+   "ymin": -2.4,
+   "ymax": 24
+  },
+  "tag": "30 × 20 m · borde del área",
+  "goals": [
+   [
+    0,
+    2,
+    "L"
+   ],
+   [
+    0,
+    18,
+    "L"
+   ],
+   [
+    30,
+    2,
+    "R"
+   ],
+   [
+    30,
+    18,
+    "R"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 15,
+    "y": 20,
+    "lado": "B",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 27,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 11.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8,
+     3
+    ],
+    "b": [
+     15,
+     3
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     15,
+     3
+    ],
+    "b": [
+     22,
+     16
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     16
+    ],
+    "b": [
+     16.2,
+     19.2
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 5,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ]
+ }
+}

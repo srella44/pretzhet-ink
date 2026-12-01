@@ -1,0 +1,223 @@
+{
+ "id": "TLC-0010",
+ "bloque": "Rondos",
+ "titulo": "Rondo 5v2 y ataque 3v2",
+ "formato": "5v2 + 3v2",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug.",
+ "espacio": "Rondo 12 m + 20 m",
+ "duracion": "14 min",
+ "series": "4 series de 3 min; 45 s de pausa. A la tercera serie, cambian de azules y de delantero (propuesta). Si roba un azul, cambia con quien perdió.",
+ "objetivo": "Conservar en superioridad con intención de progresar, conectar con el delantero y pasar sin pausa del rondo a un ataque 3v2 con finalización. Cómo explicarlo: primero el rondo solo, luego el pase al delantero y la salida; añadir el 3v2 al final. Errores típicos: pasar al delantero con prisa antes de 6 pases, devolverla atrás y sin dirección, y no presionar tras perder. Qué observar: pase de vuelta orientado hacia la portería y reacción en menos de 3 s tras pérdida.",
+ "montaje": "Cuadrado de 12 × 12 m: 5 amarillos fuera, 2 azules dentro. Delantero amarillo a 3 m del lado derecho. A 20 m, portería de 5 m con portero.",
+ "juego": "Con 6 pases seguidos, pasan al delantero (1), que devuelve orientada (3) a un compañero que corre (2). Salen 3v2 contra los azules y tiran (4). Si pierden, presionan 5 s.",
+ "punto": "Rondo: 1 punto cada 6 pases. Gol: 2; tiro a puerta: 1.",
+ "consigna": "Pasa, mira y sal rápido.",
+ "variantes": {
+  "facil": "Con solo 4 pases para activar al delantero y los 2 azules sin poder entrar al tiro hasta 3 s (propuesta).",
+  "dificil": "Con 2 toques máximo en el rondo y 8 pases para activar; el delantero juega a un toque (propuesta)."
+ },
+ "adaptacion": "12–13 años: rondo de 10 × 10 m, 6 pases y 4v2 en el ataque. 14–15: medidas completas y 2 toques (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (germany national team)",
+  "titulo_original": "NAGELSMANN, RONDO 5X2 Y ATAQUE 3X2",
+  "ref": "toplidercoach.com/nagelsmann-rondo-5x2-y-ataque-3x2/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": " Fuente 16+/18+ adaptada a 12–15 años. La web da un rondo 5v2 en el centro, secuencia mínima de pases, conexión con un delantero exterior que devuelve orientado, ataque 3v2 a portería y presión tras pérdida; medidas, pases mínimos, puntos y series son (propuesta). Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   34,
+   18
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 36,
+   "ymin": -2,
+   "ymax": 20
+  },
+  "tag": "rondo 12 × 12 m + 3v2",
+  "lines": [
+   [
+    [
+     2,
+     3
+    ],
+    [
+     14,
+     3
+    ],
+    "6 5"
+   ],
+   [
+    [
+     14,
+     3
+    ],
+    [
+     14,
+     15
+    ],
+    "6 5"
+   ],
+   [
+    [
+     14,
+     15
+    ],
+    [
+     2,
+     15
+    ],
+    "6 5"
+   ],
+   [
+    [
+     2,
+     15
+    ],
+    [
+     2,
+     3
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 34,
+    "y": 9,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 3,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 15,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 15,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     9
+    ],
+    "b": [
+     19,
+     5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     14,
+     9
+    ],
+    "b": [
+     25,
+     13
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     19,
+     5
+    ],
+    "b": [
+     25,
+     13
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     25,
+     13
+    ],
+    "b": [
+     33,
+     9
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 5,
+    "side": 1,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    19,
+    2.6,
+    "DELANTERO",
+    "middle"
+   ]
+  ]
+ }
+}

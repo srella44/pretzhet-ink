@@ -1,0 +1,273 @@
+{
+ "id": "LU-P180",
+ "bloque": "Balón parado",
+ "titulo": "Córner corto con señal",
+ "formato": "Córner 5v4",
+ "edad": "10–13 años",
+ "nivel": "Medio",
+ "jugadores": "9–11 jug.",
+ "espacio": "Esquina · 20 × 20 m",
+ "duracion": "15 min",
+ "series": "3 series de 6 saques (3 por esquina) con 1 min de pausa; tras cada serie se rotan los roles (propuesta). Pared mal hecha: 0 puntos y se repite.",
+ "objetivo": "Córner corto con una señal acordada: un jugador se ofrece en el lateral del área, recibe y devuelve la pared mientras los demás se desmarcan a los dos palos. Cómo explicarlo: dibujar con conos la posición de cada uno y hacerlo andando. Errores típicos: la señal no se ve, el receptor se ofrece tarde y los de los palos arrancan antes del toque. Qué observar: la señal clara, el pase seco y que los del segundo palo lleguen libres. Material: 1 portería, 10 balones, conos y petos.",
+ "montaje": "Córner de 20 × 20 m con portería y portero. 6 amarillos: A1 saca y da la señal (mano arriba); A2 en el lateral del área; A3 a A6 en el punto de penalti. 4 azules.",
+ "juego": "A1 levanta la mano y toca corto a A2 (1), que devuelve la pared (2). A3 y A4 corren al primer palo (3); A5 y A6, al segundo (4). A1 centra al espacio libre (5).",
+ "punto": "Gol: 2. Remate a puerta: 1. +1 si la señal sale bien.",
+ "consigna": "Señal, pared y centro al espacio libre.",
+ "variantes": {
+  "facil": "Sin defensores y con el receptor parado en el lateral (propuesta).",
+  "dificil": "Con 5 defensores y solo 4 s entre la señal y el centro (propuesta)."
+ },
+ "adaptacion": "Alevín (10–11): balón del 4 y campo de 20 × 20 m. Infantil (12–13): balón del 5 y centro con rosca (propuesta).",
+ "fuente": {
+  "autor": "Level Up Coach",
+  "titulo_original": "ABP OFENSIVA - SAQUE DE ESQUINA OFENSIVO 6",
+  "ref": "300-Ejercicios-base-de-datos-Level-Up-Coach.pdf · p. 180"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (Level Up Coach) da la secuencia: saque corto al lateral del área, pared al que saca, 1.º y 2.º del punto de penalti al primer palo, 3.º y 4.º al segundo palo, con una señal acordada; es muy parecida a LU-P181 (aquí el receptor se ofrece en el lateral del área). Medidas, puntos, series, variantes y adaptación son (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   30,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 31,
+   "ymin": -1,
+   "ymax": 21
+  },
+  "tag": "córner · 30 × 20 m",
+  "porterias": [
+   {
+    "x": 0,
+    "y": 10,
+    "lado": "L",
+    "ancho": 7.3,
+    "portero": true
+   }
+  ],
+  "lines": [
+   [
+    [
+     16.5,
+     0.85
+    ],
+    [
+     16.5,
+     19.15
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     0.85
+    ],
+    [
+     16.5,
+     0.85
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     19.15
+    ],
+    [
+     16.5,
+     19.15
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     4.5
+    ],
+    [
+     5.5,
+     4.5
+    ],
+    "6 5"
+   ],
+   [
+    [
+     5.5,
+     4.5
+    ],
+    [
+     5.5,
+     15.5
+    ],
+    "6 5"
+   ],
+   [
+    [
+     5.5,
+     15.5
+    ],
+    [
+     0,
+     15.5
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 0.4,
+    "y": 19.6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 17.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 14.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 5.5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10.5,
+    "y": 10.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     0.4,
+     19.6
+    ],
+    "b": [
+     9,
+     17.5
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     9,
+     17.5
+    ],
+    "b": [
+     3,
+     18.5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 8,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     10,
+     14.5
+    ],
+    "b": [
+     3.5,
+     13.5
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     10,
+     5.5
+    ],
+    "b": [
+     3.5,
+     6.5
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 6,
+    "side": -1,
+    "nt": 0.5,
+    "n": 4
+   },
+   {
+    "a": [
+     3,
+     18.5
+    ],
+    "b": [
+     6,
+     11.5
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 5
+   }
+  ],
+  "labels": [
+   [
+    19,
+    17,
+    "LATERAL DEL ÁREA",
+    "start"
+   ]
+  ]
+ }
+}

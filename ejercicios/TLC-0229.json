@@ -1,0 +1,260 @@
+{
+ "id": "TLC-0229",
+ "bloque": "Rondos",
+ "titulo": "Rondo doble 4v1",
+ "formato": "4v1 doble",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "10 jug.",
+ "espacio": "2 cuadrados de 10 m",
+ "duracion": "12 min",
+ "series": "4 series de 3 min; 45 s de pausa. Cada serie cambia quién presiona primero (propuesta). Pase fuera del cuadrado: −1. Gana quien más puntos tenga.",
+ "objetivo": "Presionar con intensidad máxima en esfuerzos cortos y circular con calidad, con cambios de rol continuos. Cómo explicarlo: primero un solo rondo; luego los dos con cambio de roles. Errores típicos: presionar sin cerrar la línea de pase, circular lento por cansancio y no avisar al cambiar de espacio. Qué observar: la velocidad del cambio de rondo y la voz de quien sale a presionar.",
+ "montaje": "2 cuadrados de 10 × 10 m separados 4 m. Rondo 1: 4 amarillos y 1 rojo presiona. Rondo 2: 4 rojos y 1 amarillo presiona. Un balón por cuadrado.",
+ "juego": "Cada rondo juega 4v1. Tras 10 pases (1), cambia el presionador. Si alguien toca o pierde el balón, pasa a presionar al otro rondo (2) y el presionador ocupa su sitio.",
+ "punto": "10 pases: 1 punto. Presionador que roba: 1.",
+ "consigna": "Presiona fuerte y circula limpio.",
+ "variantes": {
+  "facil": "Con 3 toques y 8 pases para cambiar (propuesta).",
+  "dificil": "Con 2 toques y cuadrados de 8 × 8 m (propuesta)."
+ },
+ "adaptacion": "12–13 años: 4v1 en 12 × 12 m y 8 pases. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (leipzig)",
+  "titulo_original": "MARCO ROSE, RONDO PRESIÓN",
+  "ref": "toplidercoach.com/marco-rose-rondo-presion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": " Fuente 16+/18+ adaptada a 12–15 años. La web da 2 equipos de 5 con dos rondos 5×1 simultáneos, rotación con 10 pases, cambio de rol si el presionador toca o se pierde, y sistema de puntos opcional; aquí se ajusta a 4v1 por ser 10 jugadores y el resto de medidas y puntuaciones son (propuesta). Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   26,
+   12
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 28,
+   "ymin": -2,
+   "ymax": 14
+  },
+  "tag": "2 rondos de 10 × 10 m",
+  "lines": [
+   [
+    [
+     1,
+     1
+    ],
+    [
+     11,
+     1
+    ],
+    "6 5"
+   ],
+   [
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     11
+    ],
+    "6 5"
+   ],
+   [
+    [
+     11,
+     11
+    ],
+    [
+     1,
+     11
+    ],
+    "6 5"
+   ],
+   [
+    [
+     1,
+     11
+    ],
+    [
+     1,
+     1
+    ],
+    "6 5"
+   ],
+   [
+    [
+     15,
+     1
+    ],
+    [
+     25,
+     1
+    ],
+    "6 5"
+   ],
+   [
+    [
+     25,
+     1
+    ],
+    [
+     25,
+     11
+    ],
+    "6 5"
+   ],
+   [
+    [
+     25,
+     11
+    ],
+    [
+     15,
+     11
+    ],
+    "6 5"
+   ],
+   [
+    [
+     15,
+     11
+    ],
+    [
+     15,
+     1
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 1,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 11,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 1,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 6,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 1,
+    "f": 90
+   },
+   {
+    "r": "B",
+    "x": 25,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 20,
+    "y": 11,
+    "f": -90
+   },
+   {
+    "r": "B",
+    "x": 15,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 6,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     6,
+     1
+    ],
+    "b": [
+     11,
+     6
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     6,
+     6
+    ],
+    "b": [
+     15,
+     7
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     20,
+     6
+    ],
+    "b": [
+     11,
+     5
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   }
+  ],
+  "labels": [
+   [
+    6,
+    -0.8,
+    "RONDO 1",
+    "middle"
+   ],
+   [
+    20,
+    -0.8,
+    "RONDO 2",
+    "middle"
+   ]
+  ]
+ }
+}

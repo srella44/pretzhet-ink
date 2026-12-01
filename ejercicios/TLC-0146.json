@@ -1,0 +1,226 @@
+{
+ "id": "TLC-0146",
+ "bloque": "Rondos",
+ "titulo": "Posición 8v8 a minis",
+ "formato": "8v8 con 4 minis",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "16 jug.",
+ "espacio": "40 × 28 m",
+ "duracion": "16 min",
+ "series": "4 turnos de 4 min; 1 min de pausa. Los equipos cambian de sentido en cada turno (propuesta). Tirador fuera del carril: el gol no vale.",
+ "objetivo": "Respetar las posiciones, progresar desde el centro con apoyos y desmarques y finalizar en los carriles laterales; defender bloque, basculando y vigilando las propias porterías. Cómo explicarlo: dibujar los dos sistemas y jugar primero a 3 toques. Errores típicos: perder la estructura al presionar y tirar sin entrar en el carril. Qué observar: distancias entre líneas y ayudas al lado débil.",
+ "montaje": "Campo de 40 × 28 m con carril lateral de 5 m en cada banda y 2 miniporterías por lado corto, dentro de los carriles. 8v8: rojo 4-3-1 y amarillo con mediocentro.",
+ "juego": "Cada equipo defiende las minis de su lado y ataca las del otro. Progresan por el centro (1, 2), un desmarque entra al carril (3) y se tira (4). El tirador debe estar en el carril.",
+ "punto": "Gol válido: 1. Gol tras robo en menos de 5 s: 2.",
+ "consigna": "Entra al carril solo para tirar.",
+ "variantes": {
+  "facil": "Con 3 toques y los defensores sin poder salir de la zona central (propuesta).",
+  "dificil": "Con 2 toques y 4 pases mínimos en el centro antes del tiro (propuesta)."
+ },
+ "adaptacion": "12–13 años: 7v7 en 32 × 24 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (borussia dortmund)",
+  "titulo_original": "NIKO KOVAC RONDO Y FINALIZACIÓN",
+  "ref": "toplidercoach.com/niko-kovac-rondo-y-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": " Fuente 16+/18+ adaptada a 12–15 años. La web da 8v8 con 3 zonas longitudinales, 4 miniporterías, sistemas 4-3-1 y otro con mediocentro y 4 centrocampistas, gol válido solo desde el carril lateral y reglas de 2 toques/pases mínimos; medidas, puntos y series son (propuesta). Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   20
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 43,
+   "ymin": -2.5,
+   "ymax": 21
+  },
+  "tag": "esquema 8v8 · 3 carriles",
+  "lines": [
+   [
+    [
+     0,
+     4
+    ],
+    [
+     40,
+     4
+    ],
+    "6 5"
+   ],
+   [
+    [
+     0,
+     16
+    ],
+    [
+     40,
+     16
+    ],
+    "6 5"
+   ]
+  ],
+  "goals": [
+   [
+    0,
+    2,
+    "L"
+   ],
+   [
+    0,
+    18,
+    "L"
+   ],
+   [
+    40,
+    2,
+    "R"
+   ],
+   [
+    40,
+    18,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 6,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 6.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 21,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 29,
+    "y": 7,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 10,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 13,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 32,
+    "y": 12,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     13,
+     6.5
+    ],
+    "b": [
+     21,
+     10
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     21,
+     10
+    ],
+    "b": [
+     29,
+     7
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     29,
+     7
+    ],
+    "b": [
+     34,
+     3
+    ],
+    "k": "run",
+    "s0": 8,
+    "s1": 5,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     34,
+     3
+    ],
+    "b": [
+     39.5,
+     2.2
+    ],
+    "k": "pass",
+    "s0": 8,
+    "s1": 3,
+    "side": -1,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    20,
+    -0.9,
+    "CARRIL DE FINALIZACIÓN",
+    "middle"
+   ]
+  ]
+ }
+}

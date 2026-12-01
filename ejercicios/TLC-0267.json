@@ -1,0 +1,235 @@
+{
+ "id": "TLC-0267",
+ "bloque": "Rondos",
+ "titulo": "Rondo 8v2 y ataque a puerta",
+ "formato": "8v2 + 3v2",
+ "edad": "12–15 años",
+ "nivel": "Medio",
+ "jugadores": "12 jug.",
+ "espacio": "20 × 20 m + 18 m",
+ "duracion": "14 min",
+ "series": "4 turnos de 3 min; 1 min de pausa. Cada turno cambian los 2 azules y el portero (propuesta).",
+ "objetivo": "Pasar de conservar a atacar con un cambio de chip tras una señal (pases completados o robo), con transición rápida de ambos equipos. Cómo explicarlo: primero el rondo con la regla de pases; después añadir el ataque. Errores típicos: no avisar del ataque, no vigilar tras perder y perder tiempo en el último pase. Qué observar: cambio de ritmo y vigilancia de los 5 que se quedan.",
+ "montaje": "Cuadrado de 20 × 20 m con 8 amarillos y 2 azules. Portería con portero a 18 m del lado derecho. 12 jugadores: 10 + portero + 1 que repone balones.",
+ "juego": "Con 6 pases seguidos (1), quien pasó y los 2 más cercanos salen al ataque (2) en 3v2 contra los azules y el portero (3). Si los azules roban antes, atacan una mini en 8 s.",
+ "punto": "Gol: 2; tiro entre palos: 1. Gol azul a mini: 2.",
+ "consigna": "Cambio de chip: de conservar a atacar.",
+ "variantes": {
+  "facil": "Con 5 pases y el ataque sin tiempo límite (propuesta).",
+  "dificil": "Con 8 pases, 2 toques y 6 s para tirar (propuesta)."
+ },
+ "adaptacion": "12–13 años: 6v2 en 16 × 16 m. 14–15: formato completo (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (real madrid)",
+  "titulo_original": "ANCELOTTI, RONDO 8X2 +FINALIZACIÓN",
+  "ref": "toplidercoach.com/ancelotti-rondo-8x2-finalizacion/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": " Fuente 16+/18+ adaptada a 12–15 años. La web da un rondo ampliado (ej. 6v3) con nº fijo de pases (ej. 6) para activar el ataque a portería, los defensores pasan a defender en igualdad o inferioridad, y si roban antes atacan rápido; el 8v2, las medidas, puntos y series son (propuesta). Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   40,
+   24
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -2,
+   "ymax": 26
+  },
+  "tag": "rondo 20 × 20 m + portería",
+  "lines": [
+   [
+    [
+     2,
+     2
+    ],
+    [
+     22,
+     2
+    ],
+    "6 5"
+   ],
+   [
+    [
+     22,
+     2
+    ],
+    [
+     22,
+     22
+    ],
+    "6 5"
+   ],
+   [
+    [
+     22,
+     22
+    ],
+    [
+     2,
+     22
+    ],
+    "6 5"
+   ],
+   [
+    [
+     2,
+     22
+    ],
+    [
+     2,
+     2
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 40,
+    "y": 12,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 2,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 2,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 2,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 9,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 16,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 22,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 22,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 14,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     2
+    ],
+    "b": [
+     12,
+     2
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     22,
+     9
+    ],
+    "b": [
+     28,
+     10
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     16
+    ],
+    "b": [
+     28,
+     15
+    ],
+    "k": "run",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     22,
+     9
+    ],
+    "b": [
+     34,
+     12
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 6,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   }
+  ],
+  "labels": [
+   [
+    12,
+    -0.8,
+    "8v2",
+    "middle"
+   ]
+  ]
+ }
+}

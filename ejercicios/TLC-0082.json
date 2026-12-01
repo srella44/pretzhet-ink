@@ -1,0 +1,243 @@
+{
+ "id": "TLC-0082",
+ "bloque": "Superioridades",
+ "titulo": "Tres zonas 4v2 y centro",
+ "formato": "4v2 en 3 zonas",
+ "edad": "12–15 años",
+ "nivel": "Alto",
+ "jugadores": "12–14 jug.",
+ "espacio": "54 × 30 m",
+ "duracion": "16 min",
+ "series": "4 turnos de 3 min; 1 min de pausa. Cada turno cambian los 2 azules de cada zona (propuesta). Si roba un azul: −1 y se reinicia en la zona 1.",
+ "objetivo": "Crear 4v2 en cada sector con la ayuda del pivote y los interiores y llegar por banda a un centro lateral para el delantero centro. Cómo explicarlo: primero cada zona sola, después la cadena completa. Errores típicos: jugar siempre por dentro, no abrir al lateral y llegar tarde al centro. Qué observar: el pivote ofrece línea de pase y el lateral recibe de cara a la banda.",
+ "montaje": "Campo de 54 × 30 m en 3 zonas de 18 m, 2 azules fijos en cada una. 6 amarillos: 4 de zona, pivote y delantero centro. Portería y portero al fondo.",
+ "juego": "Los amarillos juegan 4v2 y, tras 4 pases, pasan al pivote (1). Este abre a la banda (2) y el lateral centra (3). El delantero remata (4).",
+ "punto": "Pasar de zona: 1. Remate tras centro: 2. Gol: 3.",
+ "consigna": "Atrae por dentro y termina por fuera.",
+ "variantes": {
+  "facil": "Con 3 azules solo en la zona 3 y los 2 primeros sin presión (propuesta).",
+  "dificil": "Con 2 toques y 10 s para cruzar las 3 zonas (propuesta)."
+ },
+ "adaptacion": "12–13 años: 40 × 24 m y balón del 4. 14–15: medidas completas (propuesta).",
+ "fuente": {
+  "autor": "toplidercoach · Entrenadores Top (psg)",
+  "titulo_original": "LUIS ENRIQUE, JUEGO DE POSICIÓN + SUPERIORIDADES",
+  "ref": "toplidercoach.com/luis-enrique-juego-de-posicion-superioridades/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": " Fuente 16+/18+ adaptada a 12–15 años. La web da 3 zonas con superioridad 4v2 en cada una, creadas con el pivote, centrales y medias puntas, y progresión por banda hasta un centro lateral al delantero; nº de pases, medidas, puntos y series son (propuesta). Todo lo que no figura en la web (medidas, puntuación, series, rotaciones, variantes) es (propuesta). Diagrama dibujado de cero.",
+ "diagrama": {
+  "field": [
+   48,
+   20
+  ],
+  "extent": {
+   "xmin": -1,
+   "xmax": 51,
+   "ymin": -2.5,
+   "ymax": 21.5
+  },
+  "tag": "3 zonas de 16 m",
+  "lines": [
+   [
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     20
+    ],
+    "6 5"
+   ],
+   [
+    [
+     32,
+     0
+    ],
+    [
+     32,
+     20
+    ],
+    "6 5"
+   ]
+  ],
+  "porterias": [
+   {
+    "x": 48,
+    "y": 10,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 16,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 12,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 25,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 38,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 36,
+    "y": 2.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 43,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     12,
+     3
+    ],
+    "b": [
+     20,
+     10
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 1
+   },
+   {
+    "a": [
+     20,
+     10
+    ],
+    "b": [
+     36,
+     2.5
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": -1,
+    "nt": 0.5,
+    "n": 2
+   },
+   {
+    "a": [
+     36,
+     2.5
+    ],
+    "b": [
+     43,
+     10
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 9,
+    "side": 1,
+    "nt": 0.5,
+    "n": 3
+   },
+   {
+    "a": [
+     43,
+     10
+    ],
+    "b": [
+     47.5,
+     10
+    ],
+    "k": "pass",
+    "s0": 9,
+    "s1": 3,
+    "side": 1,
+    "nt": 0.5,
+    "n": 4
+   }
+  ],
+  "labels": [
+   [
+    8,
+    -0.9,
+    "ZONA 1 · 4v2",
+    "middle"
+   ],
+   [
+    24,
+    -0.9,
+    "ZONA 2 · 4v2",
+    "middle"
+   ],
+   [
+    40,
+    -0.9,
+    "ZONA 3 · 4v2",
+    "middle"
+   ]
+  ]
+ }
+}
