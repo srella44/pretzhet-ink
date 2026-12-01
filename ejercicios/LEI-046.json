@@ -1,0 +1,141 @@
+{
+ "id": "LEI-046",
+ "bloque": "Técnica y duelos",
+ "titulo": "1c1 tras un pase",
+ "formato": "Pase + 1c1",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "4–8 jug.",
+ "espacio": "30 × 25 m",
+ "duracion": "12 min",
+ "series": "2–3 series de 5–8 sprints; descanso de 1′ entre series y cambio de roles (propuesta).",
+ "objetivo": "Reaccionar rápido a la señal del pase, elegir la dirección de la carrera y rematar bajo presión. Cómo explicarlo: «sal cuando el pase salga de su pie, no antes». Errores típicos: salir antes de tiempo, correr sin mirar la trayectoria del balón y disparar sin orientar el cuerpo. Qué observar: reacción, duelo en carrera y calidad del remate.",
+ "montaje": "Zona de 30 × 25 m con portería y portero. A con balón a la izquierda; B a 6–8 m de cara; C y D en línea a 10 m de la portería, uno a cada lado.",
+ "juego": "A pasa a B (1). B juega el balón hacia la portería, a un espacio libre (2). Solo cuando B toca el balón salen C y D (3): el primero en llegar remata y el otro defiende. Luego se rotan los roles.",
+ "punto": "Gol = 1 punto para quien remata; si el defensor roba o el portero para, 1 para él.",
+ "consigna": "Sal cuando B toque el balón.",
+ "variantes": {
+  "facil": "Salida a la voz «ya» y sin portero.",
+  "dificil": "Pasadas desde ángulos distintos y un solo toque para rematar."
+ },
+ "adaptacion": "10–11 años: distancias de 8 m y portería reducida. 12–13 años: como se describe; después, salida con orden aleatorio.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "1 on 1 after Passing",
+  "ref": "LeicesterCity.pdf · p. 50"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés, texto parcial en la base; el PDF no está en el repositorio) da: contenido reacción, dirección de la carrera y remate bajo presión; 2–3 series de 5–8 sprints; A pasa a B, B juega hacia portería y C y D salen al tocar B. Son (propuesta): distancias, portero, rotación, puntuación y adaptación.",
+ "diagrama": {
+  "field": [
+   30,
+   25
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -3,
+   "ymax": 27
+  },
+  "tag": "30 × 25 m",
+  "porterias": [
+   {
+    "x": 15,
+    "y": 0,
+    "lado": "T",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 22,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "B",
+    "x": 12,
+    "y": 19.5,
+    "f": -60
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 12.5,
+    "f": -45
+   },
+   {
+    "r": "D",
+    "x": 24,
+    "y": 12.5,
+    "f": -135
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     22
+    ],
+    "b": [
+     11,
+     20
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 8
+   },
+   {
+    "a": [
+     12,
+     19.5
+    ],
+    "b": [
+     15,
+     10
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 6
+   },
+   {
+    "a": [
+     6,
+     12.5
+    ],
+    "b": [
+     14,
+     9.5
+    ],
+    "k": "run",
+    "n": 3,
+    "side": -1,
+    "s0": 12,
+    "s1": 6
+   },
+   {
+    "a": [
+     24,
+     12.5
+    ],
+    "b": [
+     16,
+     9.5
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "s0": 12,
+    "s1": 6
+   }
+  ]
+ }
+}

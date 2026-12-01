@@ -1,0 +1,180 @@
+{
+ "id": "IG-Df1cfZ_uue4",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Atraer y cruzar al lado débil",
+ "formato": "5c4",
+ "edad": "10–11 años",
+ "nivel": "Medio",
+ "jugadores": "9–10 jug.",
+ "espacio": "40 × 30 m",
+ "duracion": "15 min",
+ "series": "5 series de 2′ 30″ con 1′ de pausa; rotan los 4 defensores (propuesta).",
+ "objetivo": "Atraer la presión a un carril y cambiar de orientación antes de quedar encerrado para atacar por el lado débil. Cómo explicarlo: «llevad al rival a un lado y soltad el balón al otro». Errores típicos: jugar siempre por el mismo carril, los extremos no mantienen la amplitud y se tarda en cambiar. Qué observar: dos jugadores abiertos y momento del cambio.",
+ "montaje": "Campo de 40 × 30 m con tres carriles de 10 m y línea final. 5 atacantes contra 4 defensores: 3 atacantes en un carril y 2 abiertos en los otros.",
+ "juego": "Los 5 mantienen el balón y progresan. Tres atraen la presión a su carril; los dos alejados esperan abiertos el cambio. Si los defensores roban, atacan la línea contraria.",
+ "punto": "1 punto al cruzar la línea final conduciendo; 2 si es tras un cambio de orientación.",
+ "consigna": "Atrae a un lado y cruza al lado débil.",
+ "variantes": {
+  "facil": "5 contra 3 y los defensores no pueden cambiar de carril.",
+  "dificil": "5 contra 5 con un máximo de 3 toques por jugador."
+ },
+ "adaptacion": "10 años: 40 × 30 m con 5 contra 3. 11 años: como se describe; después, 6 contra 5 y 2 toques.",
+ "fuente": {
+  "autor": "@klube.ai (Instagram)",
+  "titulo_original": "Atraer en un carril y cruzar por el lado débil",
+  "ref": "https://www.instagram.com/klube.ai/reel/Df1cfZ_uue4/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (descripción pública) da: 40 × 30 m con tres carriles, equipo de cinco, punto al rebasar la línea final conduciendo, tres atraen la presión y dos alejados mantienen la amplitud, valorar cuándo cambiar de orientación. Son (propuesta): 4 defensores, puntuación doble, series, rotaciones y adaptación. No se ha visto el vídeo.",
+ "diagrama": {
+  "field": [
+   40,
+   30
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 42,
+   "ymin": -2,
+   "ymax": 32
+  },
+  "tag": "40 × 30 m",
+  "lines": [
+   [
+    [
+     0,
+     10
+    ],
+    [
+     40,
+     10
+    ]
+   ],
+   [
+    [
+     0,
+     20
+    ],
+    [
+     40,
+     20
+    ]
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     37,
+     0,
+     40,
+     30
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 12,
+    "y": 7.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 22,
+    "y": 25,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 27,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 14,
+    "y": 2.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 22,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 30,
+    "y": 22,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     3
+    ],
+    "b": [
+     12,
+     7.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 8
+   },
+   {
+    "a": [
+     12,
+     7.5
+    ],
+    "b": [
+     22,
+     25
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 8
+   },
+   {
+    "a": [
+     22,
+     25
+    ],
+    "b": [
+     38,
+     25
+    ],
+    "k": "cond",
+    "n": 3,
+    "side": -1,
+    "s0": 10,
+    "s1": 6
+   }
+  ]
+ }
+}

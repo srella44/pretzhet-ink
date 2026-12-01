@@ -1,0 +1,133 @@
+{
+ "id": "RONDO-AL-D07",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Pasa y muévete",
+ "formato": "4c4 + 1",
+ "edad": "10–11 años",
+ "nivel": "Normal",
+ "jugadores": "9–10 jug.",
+ "espacio": "25 × 20 m",
+ "duracion": "12 min",
+ "series": "4 bloques de 3′ con 30″ de pausa; el comodín cambia cada bloque (propuesta).",
+ "objetivo": "Crear el hábito de moverse tras cada pase para ofrecer una nueva línea de pase y mantener la posesión. Cómo explicarlo: «pasa y búscate otro sitio». Errores típicos: pasar y quedarse mirando, moverse hacia el rival o al mismo espacio que otro compañero. Qué observar: quién se mueve tras el pase y si el movimiento abre una línea nueva.",
+ "montaje": "Campo de 25 × 20 m. 4 amarillos contra 4 rojos y 1 comodín con peto distinto que juega con quien tiene el balón. Balones de repuesto fuera.",
+ "juego": "Posesión libre. Tras cada pase, quien pasa corre a un espacio nuevo y no puede quedarse donde estaba. Si el rival roba o el balón sale, se cambia de equipo y se sigue.",
+ "punto": "1 punto cada 6 pases seguidos con movimiento tras cada pase; si alguien se queda parado, se anula la serie.",
+ "consigna": "Pasa y muévete a un espacio nuevo.",
+ "variantes": {
+  "facil": "El comodín juega siempre con quien tiene el balón y no se puede interceptar.",
+  "dificil": "El pase debe volver a quien lo dio (pared) para valer doble."
+ },
+ "adaptacion": "10 años: 5 contra 3 + comodín en 25 × 20 m. 11 años: como se describe; después, a 2 toques y pared para valer doble.",
+ "fuente": {
+  "autor": "RONDO · Vol. 3 · Alevín (10–11 años)",
+  "titulo_original": "Pasa y muévete",
+  "ref": "RONDO Vol3 · págs. 12, 15, 26, 29, 43, 46"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente da: posesión libre, quien pasa corre a un espacio nuevo, punto cada 6 pases, comodín y variantes (comodín con el balón / pared doble). Son (propuesta): 4 contra 4 + comodín, 25 × 20 m, qué ocurre al robar o salir, anulación de la serie, bloques de 3′ y adaptación por edades.",
+ "diagrama": {
+  "field": [
+   25,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 27,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "tag": "25 × 20 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 5,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 15,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 20,
+    "y": 15,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 9,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 14,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 19,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 12,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 13,
+    "y": 17.5,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     5
+    ],
+    "b": [
+     15,
+     6
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     5,
+     5
+    ],
+    "b": [
+     4,
+     13
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 14,
+    "s1": 6,
+    "nt": 0.6
+   }
+  ]
+ }
+}

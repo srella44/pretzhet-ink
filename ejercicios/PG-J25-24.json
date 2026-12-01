@@ -1,0 +1,126 @@
+{
+ "id": "PG-J25-24",
+ "bloque": "Calentamiento",
+ "titulo": "Mini-torneo exprés",
+ "formato": "3c3 / 4c4",
+ "edad": "8–11 años",
+ "nivel": "Normal",
+ "jugadores": "12–24 jug.",
+ "espacio": "18 × 12 m (2–3 campos)",
+ "duracion": "12 min",
+ "series": "6–8 partidos de 90″ con 15″ de cambio entre ellos (propuesta).",
+ "objetivo": "Cerrar el inicio del entrenamiento con mucha intensidad y muchas decisiones. Cómo explicarlo: «juega rápido, el balón nunca para». Errores típicos: perder tiempo en los cambios o buscar el contacto. Qué observar: rapidez al reorganizarse y ocupación del campo pequeño. Material: balones de repuesto, petos, conos o miniporterías.",
+ "montaje": "2 o 3 campos de 18 × 12 m con dos miniporterías cada uno. Equipos de 3 o 4 con petos, dos por campo; balones de repuesto en las esquinas.",
+ "juego": "Partidos de 90″ a la señal. El ganador sube al campo siguiente y el perdedor baja; si empatan, se mueven los dos. Si el balón sale, entra otro al instante.",
+ "punto": "Cada gol vale 1 punto y se acumulan en todos los partidos; gana quien más tenga a los 12′.",
+ "consigna": "Cambia rápido y juega sin parar.",
+ "variantes": {
+  "facil": "Partidos de 2′ y 4 contra 4 con gol libre.",
+  "dificil": "Gol válido tras 3 pases, máximo 2 toques o bonus al robar en campo rival."
+ },
+ "adaptacion": "8–9 años: 3 contra 3 en 15 × 10 m y gol libre. 10–11 años: 4 contra 4, máximo 2 toques y gol tras 3 pases.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Express Mini-Tournament",
+  "ref": "25_Games_to_Start_Training.pdf · juego 24"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da objetivo, 2–3 campos de 18 × 12 m, equipos de 3–4, partidos de 90″, cambio de rival o campo y variantes. Son (propuesta): edad 8–11, regla de subir y bajar de campo, puntuación acumulada, series, variante fácil y adaptación. Se dibuja un solo campo.",
+ "diagrama": {
+  "field": [
+   18,
+   12
+  ],
+  "extent": {
+   "xmin": -2.5,
+   "xmax": 20.5,
+   "ymin": -2,
+   "ymax": 14
+  },
+  "tag": "18 × 12 m (×2–3)",
+  "goals": [
+   [
+    0,
+    6,
+    "L"
+   ],
+   [
+    18,
+    6,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 9,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 10,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 13,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 15.5,
+    "y": 3.5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     3
+    ],
+    "b": [
+     7,
+     9
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 8
+   },
+   {
+    "a": [
+     7,
+     9
+    ],
+    "b": [
+     11,
+     11
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 8
+   }
+  ]
+ }
+}

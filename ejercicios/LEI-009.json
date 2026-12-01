@@ -1,0 +1,114 @@
+{
+ "id": "LEI-009",
+ "bloque": "Técnica y duelos",
+ "titulo": "Primer toque y conducción",
+ "formato": "3 jug. por balón",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "3–6 jug.",
+ "espacio": "20 × 20 m",
+ "duracion": "10 min",
+ "series": "2 fases de 4′ con 1′ de pausa; rotan los roles cada 1′ (propuesta).",
+ "objetivo": "Enlazar el primer toque con la conducción a través de puertas y pasar a un compañero exterior. Cómo explicarlo: «controla hacia donde vas a salir y conduce con la cabeza arriba». Errores típicos: toque pesado, conducir sin mirar y pasar sin avisar. Qué observar: cuerpo orientado y velocidad del primer toque.",
+ "montaje": "Cuadrado de 20 × 20 m con dos puertas de conos (1,5 m) en el centro, a 5 m entre sí. Tríos con un balón: uno con él en el inicio y dos exteriores en esquinas.",
+ "juego": "Fase 1: conduce por las dos puertas, sale girando y pasa a un exterior, que repite. Fase 2: tras pasar, corre hacia el receptor, recto o a un lado, y este elige pared o conducir.",
+ "punto": "1 punto por vuelta completa sin tocar conos ni perder el balón; gana el trío con más puntos.",
+ "consigna": "Primer toque hacia donde saldrás.",
+ "variantes": {
+  "facil": "Puertas más anchas (3 m) y a 2 toques libres.",
+  "dificil": "Una puerta con la pierna mala y un defensor pasivo detrás."
+ },
+ "adaptacion": "10–11 años: puertas de 2 m y fase 1. 12–13 años: fase 2 con pase al primer toque y conducción rápida.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "first touch to Dribble.",
+  "ref": "LeicesterCity.pdf · p. 12"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés, texto parcial en la base; el PDF no está en el repositorio) da: un balón por cada 3 jugadores, conducir por dos puertas, girar y pasar a otro jugador exterior; fase 2: A conduce, pasa a B y corre recto o a un lado. Son (propuesta): medidas, esquinas, rotaciones, regla de pared o conducción, puntuación, series y adaptación.",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 22,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "tag": "20 × 20 m",
+  "cones": [
+   [
+    5,
+    8.5
+   ],
+   [
+    5,
+    11.5
+   ],
+   [
+    10,
+    8.5
+   ],
+   [
+    10,
+    11.5
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 17,
+    "y": 17,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     10
+    ],
+    "b": [
+     12,
+     10
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 6
+   },
+   {
+    "a": [
+     12,
+     10
+    ],
+    "b": [
+     16,
+     4
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 8,
+    "s1": 10
+   }
+  ]
+ }
+}

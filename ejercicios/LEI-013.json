@@ -1,0 +1,199 @@
+{
+ "id": "LEI-013",
+ "bloque": "Técnica y duelos",
+ "titulo": "Decidir con paredes",
+ "formato": "8 + 2 flotantes",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "10 jug.",
+ "espacio": "Círculo de 18 m",
+ "duracion": "12 min",
+ "series": "4 series de 3′ con 45″ de pausa; rotan los flotantes cada serie (propuesta).",
+ "objetivo": "Decidir rápido a qué jugador flotante pasar y combinar con una pared (uno-dos) antes de dar el pase hacia fuera. Cómo explicarlo: «toca, mira, pasa y vuelve a recibir». Errores típicos: pared sin movimiento, pase al flotante equivocado y cabeza baja. Qué observar: ritmo del uno-dos y mirada antes del toque.",
+ "montaje": "Círculo de 18 m de diámetro marcado con conos. 8 jugadores por el borde, uno con balón, y 2 flotantes dentro sin balón. Un balón en juego.",
+ "juego": "El jugador con balón da un toque hacia dentro y pasa a un flotante. Hace pared con él, recibe y pasa a otro del borde, que repite mientras un segundo jugador entra a completar la acción.",
+ "punto": "1 punto por cada pared completa sin error ni balón fuera; se cuentan por serie.",
+ "consigna": "Toca, mira y pared.",
+ "variantes": {
+  "facil": "Un solo flotante y pared a 2 toques.",
+  "dificil": "3 flotantes, pared al primer toque y pase con la pierna menos hábil."
+ },
+ "adaptacion": "10–11 años: círculo de 15 m, 1 flotante. 12–13 años: como se describe; después, pared a un toque.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "Decision Making (Playing 1-2's)",
+  "ref": "LeicesterCity.pdf · p. 16"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés, texto parcial en la base; el PDF no está en el repositorio) da: círculo de unos 20 yardas, 8 jugadores en el exterior, toque hacia dentro, pase a un flotante, pared (1-2), pase hacia fuera y otro jugador que se une. Son (propuesta): conversión a 18 m, 2 flotantes, puntuación, series y adaptación.",
+ "diagrama": {
+  "field": [
+   20,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 22,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "tag": "círculo de 18 m",
+  "nofield": false,
+  "cones": [
+   [
+    19,
+    10
+   ],
+   [
+    16.4,
+    16.4
+   ],
+   [
+    10,
+    19
+   ],
+   [
+    3.6,
+    16.4
+   ],
+   [
+    10,
+    1
+   ],
+   [
+    16.4,
+    3.6
+   ],
+   [
+    3.6,
+    3.6
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 19,
+    "y": 10,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 16.4,
+    "y": 16.4,
+    "f": 135
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 19,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 3.6,
+    "y": 16.4,
+    "f": 45
+   },
+   {
+    "r": "A",
+    "x": 3.6,
+    "y": 3.6,
+    "f": -45
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 1,
+    "f": 90
+   },
+   {
+    "r": "A",
+    "x": 16.4,
+    "y": 3.6,
+    "f": -135
+   },
+   {
+    "r": "C",
+    "x": 11,
+    "y": 13,
+    "f": 0
+   },
+   {
+    "r": "C",
+    "x": 14.5,
+    "y": 8,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1,
+     10
+    ],
+    "b": [
+     4.5,
+     10
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 4
+   },
+   {
+    "a": [
+     4.5,
+     10
+    ],
+    "b": [
+     10,
+     12.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 8
+   },
+   {
+    "a": [
+     11,
+     13
+    ],
+    "b": [
+     6.5,
+     10.8
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 10,
+    "s1": 8
+   },
+   {
+    "a": [
+     6,
+     10
+    ],
+    "b": [
+     15.5,
+     4.4
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": 1,
+    "s0": 10,
+    "s1": 8
+   }
+  ]
+ }
+}

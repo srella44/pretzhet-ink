@@ -1,0 +1,138 @@
+{
+ "id": "ATH-020",
+ "bloque": "Técnica y duelos",
+ "titulo": "Juego corto simple",
+ "formato": "4c4 / 5c5",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "8–10 jug.",
+ "espacio": "25 × 20 m",
+ "duracion": "12 min",
+ "series": "4 partidos de 3′ con 45″ de pausa; el perdedor cambia de equipo (propuesta).",
+ "objetivo": "Valorar en una situación de juego real en espacio reducido cuándo hacer una acción individual y cuándo una colectiva. Cómo explicarlo: «regatea si ganas el uno contra uno y pared si te cierran». Errores típicos: abusar del regate, jugar sin mirar el espacio y quedarse parado. Qué observar: cambios de orientación, regates y paredes.",
+ "montaje": "Campo de 25 × 20 m con una miniportería en cada fondo. 4 contra 4 con petos, cada equipo ataca una; con 10 jugadores, 5 contra 5 en 30 × 22 m. Balones de repuesto.",
+ "juego": "Partido sin porteros. Se puede regatear, hacer paredes y cambiar de orientación para llegar a gol. Si el balón sale, se saca con el pie. Tras gol, saca quien lo ha encajado.",
+ "punto": "Gol = 1 punto; vale 2 si antes hay una pared o un regate ganado (propuesta).",
+ "consigna": "Regatea, pared o cambia de lado.",
+ "variantes": {
+  "facil": "Campo de 30 × 22 m y toques libres.",
+  "dificil": "Máximo 2 toques y gol solo tras pared o cambio de orientación."
+ },
+ "adaptacion": "10–11 años: 3 contra 3 en 20 × 15 m. 12–13 años: como se describe; después, 2 toques y gol con pared previa.",
+ "fuente": {
+  "autor": "Athletic Club · Lezama",
+  "titulo_original": "JUEGO CORTO SIMPLE 4/4 5/5",
+  "ref": "Manual-de-ejercicios-athleticclub-futbol.pdf · p. 32"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (texto parcial en la base; el PDF no está en el repositorio) da: juego corto 4/4 y 5/5 en espacio reducido, alternativa entre acciones individuales y colectivas, cambios rápidos de orientación, regates y paredes. Son (propuesta): medidas, miniporterías, saques, puntuación doble, series y adaptación.",
+ "diagrama": {
+  "field": [
+   25,
+   20
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 27,
+   "ymin": -2,
+   "ymax": 22
+  },
+  "tag": "25 × 20 m",
+  "goals": [
+   [
+    0,
+    10,
+    "L"
+   ],
+   [
+    25,
+    10,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 10,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 3.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 16.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "B",
+    "x": 9.5,
+    "y": 9.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 15,
+    "y": 4.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 15,
+    "y": 15.5,
+    "f": 180
+   },
+   {
+    "r": "B",
+    "x": 21,
+    "y": 10,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     10
+    ],
+    "b": [
+     10,
+     3.5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 8
+   },
+   {
+    "a": [
+     10,
+     3.5
+    ],
+    "b": [
+     16,
+     10
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 8
+   }
+  ]
+ }
+}

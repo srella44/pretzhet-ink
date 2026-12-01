@@ -1,0 +1,114 @@
+{
+ "id": "LEI-093",
+ "bloque": "Finalización",
+ "titulo": "Remate con presión",
+ "formato": "1c1 + remate",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "4–8 jug.",
+ "espacio": "30 × 25 m",
+ "duracion": "12 min",
+ "series": "2–3 series de 5–8 sprints con 1′ de descanso; cambio de roles tras cada serie (propuesta).",
+ "objetivo": "Reaccionar a una salida sorpresa y rematar con un defensor pegado. Cómo explicarlo: «protege el balón con el cuerpo y dispara antes de que llegue». Errores típicos: dudar, conducir de lado y rematar sin mirar. Qué observar: rapidez de reacción, protección y remate bajo presión.",
+ "montaje": "Zona de 30 × 25 m con portería y portero. A con balón y B sin balón, uno detrás del otro a 20 m de la portería; los demás pares esperan en fila a un lado.",
+ "juego": "Sin aviso, A sale conduciendo hacia la portería (1). B reacciona y trata de impedir el remate (2). A debe disparar antes de entrar al área de 6 m. Salen los dos siguientes.",
+ "punto": "Gol = 1 punto para A; si B roba o bloquea, o el portero para, 1 punto para B.",
+ "consigna": "Protege, mira y dispara.",
+ "variantes": {
+  "facil": "Salida con aviso y B 2 m más atrás.",
+  "dificil": "B sale a la vez, o A parte espalda a la portería y gira."
+ },
+ "adaptacion": "10–11 años: 15 m a portería y B a ritmo medio. 12–13 años: como se describe; después, salida espalda a portería.",
+ "fuente": {
+  "autor": "Leicester City Academy",
+  "titulo_original": "Shot on goal under pressure",
+  "ref": "LeicesterCity.pdf · p. 105"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés, texto parcial en la base; el PDF no está en el repositorio) da: reacción, dirección de carrera y remate bajo presión; 2–3 series de 5–8 sprints; A y B uno detrás del otro, A sale conduciendo, B trata de impedir el remate, salen los dos siguientes y se cambia la posición básica. Son (propuesta): distancias, portero, puntuación, series y adaptación.",
+ "diagrama": {
+  "field": [
+   30,
+   25
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -3,
+   "ymax": 27
+  },
+  "tag": "30 × 25 m",
+  "porterias": [
+   {
+    "x": 15,
+    "y": 0,
+    "lado": "T",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 14,
+    "y": 19,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 18,
+    "y": 23.5,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 20,
+    "f": -90,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 4,
+    "y": 24,
+    "f": -90,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     14,
+     19
+    ],
+    "b": [
+     15,
+     8.5
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 6
+   },
+   {
+    "a": [
+     18,
+     23.5
+    ],
+    "b": [
+     16.5,
+     12
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 12,
+    "s1": 6,
+    "nt": 0.6
+   }
+  ]
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "id": "JL-0035",
+ "bloque": "Técnica y duelos",
+ "titulo": "Comodines y zona prohibida",
+ "formato": "2c2 + 2",
+ "edad": "10–13 años",
+ "nivel": "Normal",
+ "jugadores": "6 jug.",
+ "espacio": "26 × 14 m",
+ "duracion": "10 min",
+ "series": "4 series de 2′ 30″ con 30″ de pausa; rotan los comodines cada serie (propuesta).",
+ "objetivo": "Jugar con comodines y cambiar de zona con pase largo y preciso, sin poder jugar el balón en la zona central. Cómo explicarlo: «el centro es zona prohibida: el balón la cruza, no se juega». Errores típicos: controlar dentro del centro, pasar sin mirar y no moverse tras el pase. Qué observar: calidad del pase de cambio y apoyo de los comodines.",
+ "montaje": "Campo de 26 × 14 m en 3 zonas: dos laterales de 10 m y una central rayada de 6 m. 2 contra 2 más 2 comodines, uno en cada lateral, que juegan con quien tiene el balón.",
+ "juego": "El equipo con balón pasa de un lateral al otro sin jugar el balón en la zona central: lo cruza y nadie lo toca dentro. Si falla o el rival roba, cambian los roles y se saca rápido.",
+ "punto": "1 punto por cada pase que cruza la zona central y llega a un compañero.",
+ "consigna": "Cruza la zona sin tocarla.",
+ "variantes": {
+  "facil": "Zona central de 4 m y pase raso o aéreo libre.",
+  "dificil": "Pase al primer toque en la zona lateral y comodines a un toque."
+ },
+ "adaptacion": "10–11 años: zona central de 4 m. 12–13 años: como se describe; después, a 2 toques y sin que el balón bote en la zona central.",
+ "fuente": {
+  "autor": "Javier López López · 1.380 juegos",
+  "titulo_original": "Técnica: comodines dentro, 3 zonas",
+  "ref": "libro-futbol-1380-juegos-para-el-entrenamiento-de-la-tecnica.pdf · p. 23 · bloque 1"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (texto parcial en la base; el PDF no está en el repositorio) da: juego 2 contra 2 + 2 comodines, campo en 3 zonas (2 laterales y 1 central en cuyo interior no puede jugarse el balón). Son (propuesta): medidas, comodines uno por lateral, puntuación por cambio de zona, series, variantes y adaptación; el resto de reglas no se conoce. Posible variación del mismo juego (dup. D0070).",
+ "diagrama": {
+  "field": [
+   26,
+   14
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 28,
+   "ymin": -2,
+   "ymax": 16
+  },
+  "tag": "26 × 14 m",
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     10,
+     0,
+     16,
+     14
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     14
+    ],
+    "6 5"
+   ],
+   [
+    [
+     16,
+     0
+    ],
+    [
+     16,
+     14
+    ],
+    "6 5"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 3,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6.5,
+    "y": 6.5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 7,
+    "y": 12,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 21,
+    "y": 3,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 22,
+    "y": 11,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3,
+     3
+    ],
+    "b": [
+     20,
+     3
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     21,
+     3
+    ],
+    "b": [
+     5,
+     10.5
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 10,
+    "s1": 10
+   }
+  ]
+ }
+}

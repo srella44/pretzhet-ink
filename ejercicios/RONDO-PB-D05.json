@@ -1,0 +1,96 @@
+{
+ "id": "RONDO-PB-D05",
+ "bloque": "Posesiones y juego de posición",
+ "titulo": "Dos amigos y un duende",
+ "formato": "2c1",
+ "edad": "6–7 años",
+ "nivel": "Fácil",
+ "jugadores": "8–12 jug.",
+ "espacio": "15 × 15 m",
+ "duracion": "10 min",
+ "series": "5 rondas de 1′ 30″ por trío; 30″ de pausa y se cambia de duende (propuesta).",
+ "objetivo": "Pasar con seguridad bajo una presión suave, buscando el espacio libre para que el compañero reciba. Cómo explicarlo: «el duende quiere tocar vuestro balón: pasad rápido y moveos». Errores típicos: quedarse quietos, pasar a los pies del duende y mirar solo el balón. Qué observar: pase con la cara interna y apoyo del compañero. Frase: «¡Qué duende tan rápido!».",
+ "montaje": "Cuadrado de 15 × 15 m por trío (con 9, tres cuadrados). Dos amigos con un balón en lados opuestos; el duende, con peto y sin balón, en medio.",
+ "juego": "Los amigos se pasan el balón y se mueven para abrir pasillos. El duende intenta tocarlo; si lo toca, cambia con quien lo perdió y sigue sin parar. Si sale, saca quien lo mandó fuera.",
+ "punto": "Se cuentan los pases seguidos antes del toque del duende; cada trío intenta superar su mejor racha.",
+ "consigna": "Pasa rápido y muévete al hueco.",
+ "variantes": {
+  "facil": "El duende se queda en una línea del cuadrado y no puede entrar al centro.",
+  "dificil": "Tres amigos y un duende en 15 × 15 m, con un toque obligatorio."
+ },
+ "adaptacion": "6 años: 2 amigos y duende pegado a una línea. 7 años: duende libre; después 3 amigos y duende.",
+ "fuente": {
+  "autor": "RONDO · Vol. 1 · Prebenjamín (6–7 años)",
+  "titulo_original": "Dos amigos y un duende",
+  "ref": "RONDO Vol1 · págs. 8, 12, 16, 31, 54, 73"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente da: dos amigos con balón, un duende en medio que intenta tocarlo y cambia al tocarlo, puntuación por pases antes del toque, 15 × 15 m y variantes. Son (propuesta): reparto en tríos, rondas y pausas, saque al salir el balón, regla de racha y adaptación por edades.",
+ "diagrama": {
+  "field": [
+   15,
+   15
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 17,
+   "ymin": -2,
+   "ymax": 17
+  },
+  "tag": "15 × 15 m",
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 13,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 7.5,
+    "y": 9.5,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2,
+     5
+    ],
+    "b": [
+     13,
+     5
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 10
+   },
+   {
+    "a": [
+     7.5,
+     9.5
+    ],
+    "b": [
+     7.5,
+     6
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 12,
+    "s1": 6
+   }
+  ]
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "id": "IG-Df8ojk7BSZw",
+ "bloque": "Finalización",
+ "titulo": "Atacar los dos palos",
+ "formato": "2 rematadores + extremo",
+ "edad": "10–11 años",
+ "nivel": "Normal",
+ "jugadores": "6–8 jug.",
+ "espacio": "30 × 25 m",
+ "duracion": "12 min",
+ "series": "6 series de 6 ataques; se cambia de lado de envío cada 3 series (propuesta).",
+ "objetivo": "Atacar el primer palo y el segundo palo con llegadas escalonadas tras un centro. Cómo explicarlo: «uno entra rápido al primer palo y el otro espera y ataca el hueco del segundo». Errores típicos: llegar los dos al mismo palo y a la vez, entrar demasiado pronto y rematar sin mirar al portero. Qué observar: tiempo de salida de cada rematador.",
+ "montaje": "Zona de 30 × 25 m con portería y portero. Un extremo con balones en banda, a 15 m del fondo. Dos rematadores en el borde del área, listos para entrar.",
+ "juego": "El extremo conduce hasta la zona de centro. El primer rematador ataca el primer palo; el segundo retrasa su salida y ataca el segundo. El extremo centra entre ambos. Tras el remate, rotan los tres.",
+ "punto": "1 punto por gol; 2 si es en el segundo palo (propuesta).",
+ "consigna": "Primero al primer palo, luego al segundo.",
+ "variantes": {
+  "facil": "Un solo rematador y el centro lo decide el extremo con calma.",
+  "dificil": "Un defensor pasivo y el segundo rematador solo sale al centro."
+ },
+ "adaptacion": "10 años: centro raso y 1 rematador. 11 años: como se describe; después, con un defensor.",
+ "fuente": {
+  "autor": "@klube.ai (Instagram)",
+  "titulo_original": "Atacar los dos palos con llegadas escalonadas",
+  "ref": "https://www.instagram.com/klube.ai/reel/Df8ojk7BSZw/"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (descripción pública) da: 30 × 25 m, extremo que alcanza la zona de centro, primer rematador al primer palo, segundo que retrasa su entrada, rotar rematadores y alternar lado de envío. Son (propuesta): portero, distancias, puntuación, series, variantes y adaptación. No se ha visto el vídeo.",
+ "diagrama": {
+  "field": [
+   30,
+   25
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 32,
+   "ymin": -3,
+   "ymax": 27
+  },
+  "tag": "30 × 25 m",
+  "porterias": [
+   {
+    "x": 15,
+    "y": 0,
+    "lado": "T",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 27,
+    "y": 22,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 18,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 10,
+    "y": 20,
+    "f": -90
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 22,
+    "f": -90,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     27,
+     22
+    ],
+    "b": [
+     26,
+     10
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 10,
+    "s1": 6
+   },
+   {
+    "a": [
+     16,
+     18
+    ],
+    "b": [
+     17.5,
+     5
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 12,
+    "s1": 8
+   },
+   {
+    "a": [
+     10,
+     20
+    ],
+    "b": [
+     12,
+     5
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "s0": 12,
+    "s1": 8
+   },
+   {
+    "a": [
+     26,
+     10
+    ],
+    "b": [
+     14,
+     6
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 10,
+    "s1": 8
+   }
+  ]
+ }
+}
