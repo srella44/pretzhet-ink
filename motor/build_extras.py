@@ -3,6 +3,7 @@ Uso interno: lo llama build_book.py para montar el PDF completo."""
 import os, base64, math, json
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCRATCHPAD = os.environ.get('SCRATCHPAD', os.path.join(ROOT, '_tmp'))
 
 BLOCKS = [
  ('Calentamiento', 'F28C28'), ('Técnica y duelos', '1BA6A6'), ('Rondos', 'F5C518'),
@@ -28,6 +29,16 @@ KICK = {
 def _logo_b64():
     return base64.b64encode(open(os.path.join(ROOT, 'motor', 'logo.png'), 'rb').read()).decode()
 
+def _cover_b64():
+    """Devuelve base64 de la foto de portada (JPEG comprimido)."""
+    cover = os.path.join(ROOT, 'motor', 'cover_photo.jpg')
+    if not os.path.exists(cover):
+        # Buscar en scratchpad
+        cover = os.path.join(SCRATCHPAD, 'cover_photo.jpg')
+    if os.path.exists(cover):
+        return base64.b64encode(open(cover, 'rb').read()).decode()
+    return None
+
 def _base_style():
     return '''@page { size: A4; margin: 0 }
 * { box-sizing: border-box; margin: 0; padding: 0 }
@@ -35,6 +46,17 @@ html, body { width: 210mm; height: 297mm; font-family: Inter, sans-serif; -webki
 
 # ── PORTADA ──────────────────────────────────────────────────────────────
 def portada():
+    cover = _cover_b64()
+    if cover:
+        # Portada fotográfica: imagen a página completa
+        return f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
+{_base_style()}
+body {{ margin: 0; padding: 0; position: relative; overflow: hidden }}
+img.cover {{ display: block; width: 210mm; height: 297mm; object-fit: cover }}
+</style></head><body>
+<img class="cover" src="data:image/jpeg;base64,{cover}">
+</body></html>'''
+    # Fallback: portada tipográfica
     logo = _logo_b64()
     return f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
 {_base_style()}
@@ -46,14 +68,13 @@ body {{ background: #14213d; color: #fff; position: relative; overflow: hidden; 
 .bg .c3 {{ width: 180mm; height: 180mm; top: 50mm; right: -30mm; border-color: rgba(242,140,40,.08) }}
 .stripe {{ position: absolute; top: 0; left: 0; right: 0; height: 8mm; background: repeating-linear-gradient(90deg, #F28C28 0 9mm, transparent 9mm 12mm) }}
 .stripe-b {{ position: absolute; bottom: 0; left: 0; right: 0; height: 8mm; background: repeating-linear-gradient(90deg, #E2453C 0 9mm, transparent 9mm 12mm) }}
-.logo {{ width: 68mm; margin-bottom: 8mm; position: relative; z-index: 1 }}
+.logo {{ width: 68mm; margin-bottom: 8mm; position: relative; z-index: 1; filter: brightness(0) invert(1) }}
 .title {{ font-family: Anton; font-size: 56pt; letter-spacing: 1.5pt; text-align: center; line-height: 1; position: relative; z-index: 1 }}
 .sub {{ font-size: 16pt; font-weight: 700; letter-spacing: 5pt; text-transform: uppercase; margin-top: 6mm; color: #F5C518; text-align: center; position: relative; z-index: 1 }}
 .sub2 {{ font-size: 10pt; font-weight: 400; letter-spacing: 1.5pt; margin-top: 4mm; color: #c0c8d8; text-align: center; position: relative; z-index: 1 }}
 .num {{ font-family: Anton; font-size: 120pt; color: rgba(255,255,255,.06); position: absolute; bottom: 24mm; left: 50%; transform: translateX(-50%); line-height: 1 }}
 .badge {{ position: absolute; bottom: 42mm; background: linear-gradient(135deg,#F5C518,#F28C28); color: #14213d; font-weight: 800; font-size: 11pt; padding: 3mm 8mm; border-radius: 2mm; letter-spacing: .6pt; z-index: 1 }}
 .author {{ position: absolute; bottom: 18mm; font-size: 10pt; font-weight: 700; letter-spacing: 2pt; color: #8a93a6; z-index: 1 }}
-.field-lines {{ position: absolute; opacity: .04; bottom: 0; left: 50%; transform: translateX(-50%) }}
 </style></head><body>
 <div class="bg"><div class="circle c1"></div><div class="circle c2"></div><div class="circle c3"></div></div>
 <div class="stripe"></div>
@@ -65,7 +86,6 @@ body {{ background: #14213d; color: #fff; position: relative; overflow: hidden; 
 <div class="num">999</div>
 <div class="badge">11 BLOQUES · GUÍA TÁCTICA · DE PREBENJAMÍN A JUVENIL</div>
 <div class="author">SERGIO RELLA</div>
-<svg class="field-lines" width="300" height="200" viewBox="0 0 300 200"><rect x="10" y="10" width="280" height="180" fill="none" stroke="#fff" stroke-width="3"/><line x1="150" y1="10" x2="150" y2="190" stroke="#fff" stroke-width="3"/><circle cx="150" cy="100" r="40" fill="none" stroke="#fff" stroke-width="3"/></svg>
 </body></html>'''
 
 # ── TÍTULO ───────────────────────────────────────────────────────────────
@@ -325,7 +345,7 @@ def tactica_02b():
 <h2>CLAVES POR EDAD</h2>
 <p>El sistema y los contenidos tácticos se adaptan a la edad y la madurez del grupo. Esta tabla resume los puntos clave de cada etapa. Las fichas del libro incluyen la edad recomendada y una adaptación por categorías.</p>
 
-<div class="cols">
+<div class="cols" style="margin-bottom:4mm">
 <div class="col org">
 <h3>Prebenjamín (6–7 años)</h3>
 <p><b>Formato:</b> Fútbol 5</p>
@@ -468,113 +488,69 @@ def tactica_04():
 <p><b>Línea defensiva:</b> los defensas mantienen la misma altura. Si uno sale, los demás acompañan. No se dejan huecos entre centrales.</p>
 </div>
 
-<h2>TRANSICIÓN DEFENSIVA</h2>
-<p>Los primeros 5 segundos tras perder el balón son los más importantes:</p>
-<div class="cols">
-<div class="col red">
-<h3>Opción 1: Presión tras pérdida</h3>
-<p>Los jugadores más cercanos al balón presionan inmediatamente. Intentan recuperar antes de que el rival levante la cabeza.</p>
-<p><b>Consigna:</b> «3 segundos para recuperar o replegar.»</p>
-</div>
-<div class="col gry">
-<h3>Opción 2: Repliegue rápido</h3>
-<p>Si no se puede presionar (pérdida lejana o pocos jugadores), todos bajan rápido a posiciones defensivas.</p>
-<p><b>Consigna:</b> «Baja más rápido de lo que sube el balón.»</p>
-</div>
-</div>
-
 <div class="box">
 <h3>💡 En fútbol base</h3>
-<p>Los niños tienden a quedarse mirando cuando pierden el balón. Los ejercicios de <span class="highlight">oleadas y transiciones</span> están diseñados exactamente para corregir esto: obliga a cambiar de rol sin parar.</p>
+<p>Los niños tienden a quedarse quietos cuando pierden el balón. Los ejercicios de <span class="highlight">oleadas y transiciones</span> están diseñados exactamente para corregir esto: obligan a cambiar de rol sin parar. Consulta la página de transiciones (T06) para más detalle.</p>
 </div>
 ''')
 
 def tactica_05():
-    return _tac_base('Transiciones y contraataque', 6, '''
+    return _tac_base('Transiciones y oleadas', 6, '''
 <h2>LAS TRANSICIONES</h2>
-<p>El momento del cambio de posesión es el más decisivo del fútbol moderno. En fútbol base, entrenar las transiciones enseña a los jugadores a leer el juego y reaccionar sin que el entrenador tenga que decírselo.</p>
+<p>El cambio de posesión es el momento más decisivo. En fútbol base, entrenar las transiciones enseña a leer el juego y reaccionar sin que el entrenador lo diga.</p>
 
 <h3>Transición ofensiva (recupero → ataco)</h3>
 <div class="cols">
 <div class="col grn">
 <h3>Contraataque</h3>
 <p>Recuperación y salida rápida al espacio. Pocos pases, verticalidad. El rival está descolocado: hay que aprovechar antes de que se reorganice.</p>
-<ul>
-<li>Primer pase hacia delante, al espacio.</li>
-<li>Los de arriba arrancan antes de que llegue el balón.</li>
-<li>Decisión rápida: si hay tiro, tiro; si no, pase al mejor colocado.</li>
-</ul>
+<p><b>Clave:</b> primer pase hacia delante; los de arriba arrancan antes de que llegue el balón.</p>
 </div>
 <div class="col">
 <h3>Ataque rápido</h3>
-<p>No tan directo como el contraataque: el equipo progresa rápido pero con más jugadores. 4–5 pases como máximo.</p>
-<ul>
-<li>El que recupera tiene opciones cortas y largas.</li>
-<li>Los mediocampistas suben rápido para dar superioridad.</li>
-<li>Si el rival cierra, se juega posesión; si deja espacios, se sigue rápido.</li>
-</ul>
+<p>No tan directo como el contra: el equipo progresa rápido pero con más jugadores. 4–5 pases como máximo.</p>
+<p><b>Clave:</b> si el rival cierra, se juega posesión; si deja espacios, se sigue rápido.</p>
 </div>
 </div>
 
-''')
-
-def tactica_05b():
-    return _tac_base('Transición defensiva y oleadas', 7, '''
-<h2>TRANSICIÓN DEFENSIVA</h2>
-<p>Los ejercicios de oleadas y transiciones en este libro están diseñados para que el jugador que pierde o finaliza se convierta inmediatamente en defensor. <b>Ningún jugador se queda mirando.</b></p>
-
+<h3>Transición defensiva (pierdo → defiendo)</h3>
 <div class="cols">
 <div class="col red">
-<h3>Reacción inmediata</h3>
-<p>Los primeros 3–5 segundos tras perder el balón son los más decisivos. Si no se recupera, se organiza la defensa.</p>
+<h3>Presión tras pérdida</h3>
+<p>Los primeros 3–5 seg son los más decisivos. Los más cercanos presionan al instante.</p>
 <p><b>Consigna:</b> «Pierdes, presionas. No recuperas, repliegas.»</p>
 </div>
 <div class="col gry">
-<h3>Cambio de mentalidad</h3>
-<p>El jugador que ataca y el que defiende son el mismo. Las oleadas enseñan esa dualidad porque no dan tiempo a pensar.</p>
+<h3>Repliegue rápido</h3>
+<p>Si no se puede presionar, todos bajan a posiciones defensivas más rápido que el balón.</p>
 <p><b>Consigna:</b> «Acabas de tirar. Ahora eres el último defensor.»</p>
 </div>
 </div>
 
 <h2>OLEADAS: EL FORMATO ESTRELLA</h2>
-<p>Las oleadas son secuencias de ataques encadenados donde un grupo ataca, otro defiende y se van rotando sin parar. Son el mejor formato para entrenar la transición porque:</p>
+<p>Secuencias de ataques encadenados donde un grupo ataca, otro defiende y se rotan sin parar:</p>
 <ul>
 <li>Obligan a <b>cambiar de rol</b> (atacante → defensor) sin tiempo de pensar.</li>
 <li>El <b>ritmo es altísimo</b>: no hay pausas entre oleadas.</li>
-<li>Se entrenan <b>situaciones reales</b>: 1vP, 2v1, 3v2… las mismas que se dan en un partido.</li>
-<li>Los jugadores que esperan deben estar <b>preparados para entrar</b> en cuanto les toca.</li>
+<li>Se entrenan <b>situaciones reales</b>: 1vP, 2v1, 3v2… las mismas que en un partido.</li>
 </ul>
 
 <div class="cols">
 <div class="col org">
-<h3>Error típico 1</h3>
-<p>El que acaba de tirar no transita a defensor. Se queda celebrando o caminando.</p>
-<p><b>Corrección:</b> la oleada siguiente ya sale. Si no estás defendiendo, es gol fácil.</p>
-</div>
-<div class="col red">
-<h3>Error típico 2</h3>
-<p>Los que entran esperan la señal del entrenador.</p>
-<p><b>Corrección:</b> la señal es el gol o la pérdida. Se sale a la carrera, no al trote.</p>
-</div>
-</div>
-
-<h2>CÓMO ELEGIR EJERCICIOS DE TRANSICIÓN</h2>
-<div class="cols">
-<div class="col">
 <h3>Para trabajar la reacción</h3>
-<p>Oleadas rápidas (1vP → 2v1 → 3v2). Poco tiempo entre oleadas. El jugador que no reacciona deja en desventaja a su equipo.</p>
+<p>Oleadas rápidas (1vP → 2v1 → 3v2). Poco tiempo entre oleadas.</p>
 <p><b>Bloques:</b> Oleadas y transiciones, Finalización.</p>
 </div>
 <div class="col pur">
 <h3>Para trabajar la decisión</h3>
-<p>Partidos condicionados donde al perder el balón hay una regla especial (3 segundos para recuperar o punto para el rival).</p>
+<p>Partidos condicionados: al perder, 3 seg para recuperar o punto rival.</p>
 <p><b>Bloques:</b> Partidos y situaciones reales, Posesiones.</p>
 </div>
 </div>
 ''')
 
 def tactica_06():
-    return _tac_base('Planificación y sesión tipo', 8, '''
+    return _tac_base('Planificación y sesión tipo', 7, '''
 <h2>CÓMO MONTAR UNA SESIÓN</h2>
 <p>Una sesión típica de fútbol base dura 60–90 minutos. Este libro está organizado para que puedas elegir ejercicios de cada fase y montar la sesión directamente.</p>
 
@@ -618,7 +594,7 @@ def tactica_06():
 ''')
 
 def tactica_06b():
-    return _tac_base('Usar los bloques', 9, '''
+    return _tac_base('Usar los bloques', 8, '''
 <h2>USAR LOS BLOQUES</h2>
 <p>Los 11 bloques del libro cubren todo el entrenamiento de fútbol base. Aquí van combinaciones de sesión según lo que quieras trabajar:</p>
 
@@ -780,7 +756,7 @@ body {{ background: #14213d; color: #fff; position: relative; overflow: hidden; 
 .bg .c2 {{ width: 200mm; height: 200mm; top: -40mm; left: -50mm }}
 .stripe {{ position: absolute; bottom: 0; left: 0; right: 0; height: 6mm; background: repeating-linear-gradient(90deg, #F28C28 0 9mm, transparent 9mm 12mm) }}
 .wrap {{ position: relative; z-index: 1; max-width: 150mm; text-align: center }}
-.logo {{ width: 42mm; margin-bottom: 8mm }}
+.logo {{ width: 42mm; margin-bottom: 8mm; filter: brightness(0) invert(1) }}
 h1 {{ font-family: Anton; font-size: 28pt; letter-spacing: 1pt; margin-bottom: 2mm }}
 .tagline {{ font-size: 13pt; font-weight: 700; letter-spacing: 3pt; text-transform: uppercase; color: #F5C518; margin-bottom: 5mm }}
 .desc {{ font-size: 10.5pt; line-height: 1.65; color: #dfe5f0; margin-bottom: 8mm }}
@@ -800,7 +776,7 @@ h1 {{ font-family: Anton; font-size: 28pt; letter-spacing: 1pt; margin-bottom: 2
 <img class="logo" src="data:image/png;base64,{logo}">
 <h1>999 EJERCICIOS DE FÚTBOL BASE</h1>
 <p class="tagline">El banco completo del entrenador</p>
-<p class="desc">Más que un libro de ejercicios: un banco de recursos para todo el año. 999 fichas listas para el campo con diagrama, montaje, reglas y consigna. 6 páginas de táctica. 11 bloques de prebenjamín a juvenil. Y acceso a la app web con los 3.333 ejercicios del banco completo.</p>
+<p class="desc">Más que un libro de ejercicios: un banco de recursos para todo el año. 999 fichas listas para el campo con diagrama, montaje, reglas y consigna. 8 páginas de táctica. 11 bloques de prebenjamín a juvenil. Y acceso a la app web con los 3.333 ejercicios del banco completo.</p>
 <div class="pills">{pills}</div>
 <div class="stats">
 <div class="stat"><div class="n">999</div><div class="l">EJERCICIOS</div></div>
@@ -821,16 +797,15 @@ def all_extras(block_pages):
     """Devuelve lista de (nombre, html_string) en orden del libro."""
     return [
         ('portada', portada()),
-        ('como_usar', como_usar()),
         ('titulo', titulo()),
         ('indice', indice(block_pages)),
+        ('como_usar', como_usar()),
         ('tactica_01', tactica_01()),
         ('tactica_02', tactica_02()),
         ('tactica_02b', tactica_02b()),
         ('tactica_03', tactica_03()),
         ('tactica_04', tactica_04()),
         ('tactica_05', tactica_05()),
-        ('tactica_05b', tactica_05b()),
         ('tactica_06', tactica_06()),
         ('tactica_06b', tactica_06b()),
     ]
