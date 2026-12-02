@@ -103,11 +103,11 @@ h1 span {{ display: block; font-size: 22pt; color: #4B5563; letter-spacing: 3pt;
 .edit {{ position: absolute; bottom: 24mm; font-size: 9pt; color: #8a93a6; letter-spacing: 1.5pt }}
 </style></head><body>
 <img class="logo" src="data:image/png;base64,{logo}">
-<h1>999 EJERCICIOS<br>DE FÚTBOL BASE<span>EL BANCO COMPLETO DEL ENTRENADOR</span></h1>
+<h1>ESCÒLA<span>999 EJERCICIOS DE FÚTBOL BASE</span></h1>
 <div class="line"></div>
 <div class="sub">11 bloques temáticos · Guía táctica · Diagramas originales · Consignas de campo<br>Edad, nivel y espacio en cada ficha · De prebenjamín a juvenil</div>
 <div class="app-info">Incluye acceso gratuito a la <b>app web</b> con los <b>3.333 ejercicios</b><br>del banco completo, con filtros por bloque, edad, nivel y formato.</div>
-<div class="edit">PRÈTZHÈT INK · EDITORIAL</div>
+<div class="edit">PRÈTZHÈT INK</div>
 </body></html>'''
 
 # ── CRÉDITOS ─────────────────────────────────────────────────────────────
@@ -123,12 +123,12 @@ p {{ margin-bottom: 3mm; color: #4B5563 }}
 .bottom {{ position: absolute; bottom: 24mm; left: 24mm; right: 24mm; font-size: 8pt; color: #8a93a6; line-height: 1.6 }}
 </style></head><body>
 <img class="logo" src="data:image/png;base64,{logo}">
-<h2>999 Ejercicios de Fútbol Base</h2>
+<h2>Escòla · 999 Ejercicios de Fútbol Base</h2>
 <p><b>Editorial:</b> Prètzhèt Ink</p>
 <div class="sep"></div>
 <p>Los ejercicios de este libro proceden de fuentes públicas de entrenamiento de fútbol base, adaptados, redactados con palabras propias y con diagramas originales. Se citan autor y referencia en cada ficha.</p>
-<p>Los diagramas tácticos son creaciones originales de Prètzhèt Ink. Todos los derechos sobre la selección, organización, diseño, maquetación y diagramas de este libro pertenecen al autor.</p>
-<p>Este libro es de uso personal del autor y de sus compañeros entrenadores. No está destinado a la venta.</p>
+<p>Los diagramas tácticos son creaciones originales de Prètzhèt Ink. Todos los derechos sobre la selección, organización, diseño, maquetación y diagramas de este libro pertenecen a Prètzhèt Ink.</p>
+<p>Uso personal para entrenadores. No destinado a la venta.</p>
 <div class="sep"></div>
 <p><b>App web complementaria:</b> el código de acceso personal incluido en este libro da acceso gratuito a la app web con los 3.333 ejercicios del banco completo, con filtros por bloque, edad, nivel y formato.</p>
 <div class="bottom">
@@ -179,7 +179,7 @@ td {{ padding: 4.5mm 2mm; vertical-align: middle }}
 <tr><td class="dot" style="background:#14213d"></td><td class="bname">Guía táctica</td><td class="bdesc">Principios de juego, sistemas, ataque, defensa y transiciones.</td><td class="bcount"></td><td class="bpage">T01</td></tr>
 <tr><td class="dot" style="background:#F28C28"></td><td class="bname">Cómo usar este libro</td><td class="bdesc">Lectura de fichas, iconos y acceso a la app web.</td><td class="bcount"></td><td class="bpage">G01</td></tr>
 </table></div>
-<div class="foot"><span>PRÈTZHÈT INK · 999 EJERCICIOS DE FÚTBOL BASE</span></div>
+<div class="foot"><span>ESCÒLA · PRÈTZHÈT INK</span></div>
 </body></html>'''
 
 # ── TÁCTICA ──────────────────────────────────────────────────────────────
@@ -213,7 +213,7 @@ li {{ margin-bottom: 1mm }}
 </style></head><body>
 <div class="top"><h1>GUÍA TÁCTICA</h1><div class="tag">T{page_n:02d}</div></div>
 <div class="content">{content}</div>
-<div class="foot"><span>PRÈTZHÈT INK · GUÍA TÁCTICA</span><span class="pg">T{page_n:02d}</span></div>
+<div class="foot"><span>ESCÒLA · GUÍA TÁCTICA</span><span class="pg">T{page_n:02d}</span></div>
 </body></html>'''
 
 def tactica_01():
@@ -733,7 +733,7 @@ p {{ margin-bottom: 2.5mm }}
 <p style="font-size:7.5pt;margin-top:3mm;color:#8a93a6">Código personal e intransferible. Válido para un dispositivo. Si necesitas otro código, contacta con el autor.</p>
 </div>
 </div>
-<div class="foot"><span>PRÈTZHÈT INK · 999 EJERCICIOS DE FÚTBOL BASE</span><span class="pg">G01</span></div>
+<div class="foot"><span>ESCÒLA · PRÈTZHÈT INK</span><span class="pg">G01</span></div>
 </body></html>'''
 
 # ── CONTRAPORTADA ────────────────────────────────────────────────────────
@@ -771,14 +771,14 @@ h1 {{ font-family: Anton; font-size: 28pt; letter-spacing: 1pt; margin-bottom: 2
 <div class="stripe"></div>
 <div class="wrap">
 <img class="logo" src="data:image/png;base64,{logo}">
-<h1>999 EJERCICIOS DE FÚTBOL BASE</h1>
-<p class="tagline">El banco completo del entrenador</p>
+<h1>ESCÒLA</h1>
+<p class="tagline">999 ejercicios de fútbol base</p>
 <p class="desc">Más que un libro de ejercicios: un banco de recursos para todo el año. 999 fichas listas para el campo con diagrama, montaje, reglas y consigna. 8 páginas de táctica. 11 bloques de prebenjamín a juvenil. Y acceso a la app web con los 3.333 ejercicios del banco completo.</p>
 <div class="pills">{pills}</div>
 <div class="stats">
 <div class="stat"><div class="n">999</div><div class="l">EJERCICIOS</div></div>
 <div class="stat"><div class="n">11</div><div class="l">BLOQUES</div></div>
-<div class="stat"><div class="n">175</div><div class="l">PÁGINAS</div></div>
+<div class="stat"><div class="n">185</div><div class="l">PÁGINAS</div></div>
 </div>
 <p class="app">Incluye acceso gratuito a la <b>app web</b> con los 3.333 ejercicios del banco completo.</p>
 </div>
@@ -795,6 +795,7 @@ def all_extras(block_pages):
     return [
         ('portada', portada()),
         ('titulo', titulo()),
+        ('creditos', creditos()),
         ('indice', indice(block_pages)),
         ('como_usar', como_usar()),
         ('tactica_01', tactica_01()),
