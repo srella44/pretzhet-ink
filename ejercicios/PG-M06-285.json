@@ -1,0 +1,146 @@
+{
+ "id": "PG-M06-285",
+ "bloque": "Superioridades",
+ "titulo": "2v1 en transición rápida",
+ "formato": "2v1 en juego reducido",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "10–20 jug.",
+ "espacio": "20 × 14 m",
+ "duracion": "18 min",
+ "series": "4 rondas de 4 min con 1 min de pausa. Cada 2 min, intercambio de equipos y de roles en la transición. Rotación: los dos que rompen vuelven a la fila (propuesta).",
+ "objetivo": "Aprovechar una superioridad inmediatamente tras cambiar la posesión. Cómo explicarlo: «una buena transición empieza con la reacción de quien no tiene el balón». Errores típicos: mirar el robo parado, ir los dos por el mismo carril, tocar atrás en vez de adelante. Qué observar: primer gesto hacia delante, esprint en carriles separados y comunicación.",
+ "montaje": "Campo de 20 × 14 m con miniportería de 3 m en una banda corta. Juego 4v4 de posesión En cada equipo, 2 jugadores nombrados rompen al ataque.",
+ "juego": "4v4 de posesión. Con la señal «transición» o un robo, los 2 nombrados del equipo que roba atacan la portería contra el defensor rival más cercano. Máximo 8 s.",
+ "punto": "Gol en 8 s: 2 puntos. Parada o robo del defensor: 1 para el defensor. 8 pases seguidos: 1.",
+ "consigna": "Hacia delante y carriles separados.",
+ "variantes": {
+  "facil": "El defensor de recuperación sale 2 s después del robo.",
+  "dificil": "Segundo defensor de recuperación, 6 s y señal de transición cambiada al azar."
+ },
+ "adaptacion": "10–11 años: 10 s y defensor lento. 12–13: 8 s. 14–15: 6 s y segundo defensor.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "2v1 After a Fast Transition",
+  "ref": "Module_6 (500 Football Training Sessions) · sesión 285"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da objetivo, juego reducido en una zona, portería exterior, dos que rompen contra uno que recupera, variantes y puntos de coaching. Medidas del campo, 4v4 de base, puntos, tiempos, rotación y series son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   20,
+   14
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 23,
+   "ymin": -2,
+   "ymax": 16
+  },
+  "goals": [
+   [
+    20,
+    7,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 10.2,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12.5,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 4,
+    "y": 2.5,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 4,
+    "y": 11.5,
+    "f": 0,
+    "ghost": true
+   },
+   {
+    "r": "D",
+    "x": 13.5,
+    "y": 1.8,
+    "f": 0,
+    "ghost": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8.7,
+     4.2
+    ],
+    "b": [
+     14.5,
+     4.5
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     8.7,
+     10
+    ],
+    "b": [
+     16.5,
+     9.2
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     15,
+     4.8
+    ],
+    "b": [
+     19.5,
+     6.4
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ],
+  "labels": [
+   [
+    10,
+    15.2,
+    "TRANSICIÓN 2v1",
+    "middle"
+   ]
+  ]
+ }
+}

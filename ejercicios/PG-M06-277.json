@@ -1,0 +1,138 @@
+{
+ "id": "PG-M06-277",
+ "bloque": "Superioridades",
+ "titulo": "2v1 fijar al defensor",
+ "formato": "2v1",
+ "edad": "10–15 años",
+ "nivel": "Normal",
+ "jugadores": "8–18 jug.",
+ "espacio": "16 × 10 m",
+ "duracion": "15 min",
+ "series": "4 rondas de 3 min con 1 min de pausa; cada trío hace 5 ataques por ronda. Rotación: tras cada ataque el defensor pasa a atacante, uno de los atacantes sale y entra el siguiente de la fila (propuesta).",
+ "objetivo": "Mejorar el momento del pase tras atraer al defensor. Cómo explicarlo: «llévale el balón hasta que tenga que decidir; pasa cuando se comprometa». Errores típicos: pasar demasiado pronto, conducir en diagonal hacia el compañero, apoyo pegado al defensor. Qué observar: conducción en línea recta, distancia del apoyo y pase en el último instante útil.",
+ "montaje": "Pasillo de 16 × 10 m con miniportería de 3 m al fondo. D en el centro, a 8 m de la salida. A1 (con balón) y A2 salen lado a lado, a 3 m entre sí. Resto en fila.",
+ "juego": "A1 conduce recto hacia D. Si D sale a por él, pasa tarde a A2, que chuta. Si D se queda con A2, A1 sigue y chuta. Si D roba, contraataca. Máx. 10 s.",
+ "punto": "Gol: 1 punto; tras fijar a D con pase tardío: 2. Robo de D: 1. 5 ataques.",
+ "consigna": "Conduce recto y pasa tarde.",
+ "variantes": {
+  "facil": "El defensor no puede mover los pies hasta que A1 pasa la mitad del pasillo.",
+  "dificil": "Añadir un segundo defensor que sale a 4 m tras el primer toque, con remate a un toque."
+ },
+ "adaptacion": "10–11 años: defensor pasivo hasta la mitad. 12–13: defensor activo. 14–15: defensor de recuperación y remate a un toque.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "2v1 - Commit the Defender",
+  "ref": "Module_6 (500 Football Training Sessions) · sesión 277"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da objetivo, pasillo de 16 × 10 m, un defensor central, dos atacantes lado a lado, regla de fijar y pasar, variantes y puntos de coaching. Distancias, tiempo de ataque, puntos, rotación y series son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   16,
+   10
+  ],
+  "extent": {
+   "xmin": -2,
+   "xmax": 19,
+   "ymin": -1.6,
+   "ymax": 12
+  },
+  "goals": [
+   [
+    16,
+    5,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 3.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 2,
+    "y": 6.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": -0.5,
+    "y": 9.3,
+    "f": 0,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.7,
+     3.3
+    ],
+    "b": [
+     6.4,
+     4
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     2.7,
+     6.7
+    ],
+    "b": [
+     11,
+     7.4
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     6.8,
+     4.3
+    ],
+    "b": [
+     10.6,
+     7
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   }
+  ],
+  "labels": [
+   [
+    3,
+    11.2,
+    "SALIDA",
+    "middle"
+   ],
+   [
+    13,
+    11.2,
+    "PORTERÍA",
+    "middle"
+   ]
+  ]
+ }
+}

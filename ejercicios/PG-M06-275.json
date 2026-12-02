@@ -1,0 +1,143 @@
+{
+ "id": "PG-M06-275",
+ "bloque": "Técnica y duelos",
+ "titulo": "1v1 contra el reloj",
+ "formato": "1v1 + cronómetro",
+ "edad": "10–15 años",
+ "nivel": "Normal",
+ "jugadores": "8–18 jug.",
+ "espacio": "14 × 12 m",
+ "duracion": "14 min",
+ "series": "4 rondas de 3 min con 45 s de pausa. Cada jugador hace 3 duelos como atacante por ronda. Rotación: el atacante pasa a defensor, el defensor va a la fila y el pasador es el siguiente de la fila (propuesta).",
+ "objetivo": "Decidir rápido sin atropellar la técnica. Cómo explicarlo: «la prisa quita dudas, no quita cabeza». Errores típicos: mirar el balón en vez del defensor, tocar de más antes de chutar, chutar sin control por el miedo al tiempo. Qué observar: información tomada antes de recibir, primer toque dirigido y remate controlado.",
+ "montaje": "Zona de 14 × 12 m. Dos miniporterías de 2 m en el fondo, detrás del defensor D (a 9 m de la salida). Entrenador con cronómetro. Atacante A en el centro de la salida; el resto en fila.",
+ "juego": "El pasador da un pase a A y arranca el reloj. A tiene 6 s desde su primer toque para marcar en cualquiera de las dos porterías. Si D roba, contraataca.",
+ "punto": "Gol en 6 s: 1 punto; en 3 s o menos: 2. Robo y gol de D: 2. Pasados los 6 s o balón fuera: 0.",
+ "consigna": "Mira antes de recibir y ataca directo.",
+ "variantes": {
+  "facil": "Tiempo de 8 s y defensor que empieza parado hasta el primer toque.",
+  "dificil": "Tiempo de 5 s y segundo defensor que entra a los 4 s desde atrás de la portería, con bonus por marcar antes de que entre."
+ },
+ "adaptacion": "10–11 años: 8 s y defensor pasivo. 12–13: 6 s y defensor activo. 14–15: 5 s y segundo defensor tras 4 s.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Timed 1v1",
+  "ref": "Module_6 (500 Football Training Sessions) · sesión 275"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) da objetivo, dos miniporterías detrás del defensor en 14 × 12 m, 6 s desde el primer toque, contraataque tras robo, variantes y puntos de coaching. Puntos, rotación, series, distancias y la portería de salida del contraataque son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   14,
+   12
+  ],
+  "extent": {
+   "xmin": -3.5,
+   "xmax": 17.5,
+   "ymin": -2,
+   "ymax": 14.8
+  },
+  "goals": [
+   [
+    14,
+    4,
+    "R"
+   ],
+   [
+    14,
+    8,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": -2,
+    "y": 6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 3.5,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 9.5,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": -2,
+    "y": 9.5,
+    "f": 0,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     -1.2,
+     6
+    ],
+    "b": [
+     2.8,
+     6
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     4.2,
+     6
+    ],
+    "b": [
+     11,
+     8.4
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     11.4,
+     8.4
+    ],
+    "b": [
+     13.6,
+     8
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ],
+  "labels": [
+   [
+    3,
+    13.4,
+    "SALIDA",
+    "middle"
+   ],
+   [
+    9.5,
+    13.4,
+    "6 SEGUNDOS",
+    "middle"
+   ]
+  ]
+ }
+}
