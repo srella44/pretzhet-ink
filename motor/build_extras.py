@@ -79,13 +79,15 @@ h1 {{ font-family: Anton; font-size: 42pt; text-align: center; line-height: 1.08
 h1 span {{ display: block; font-size: 22pt; color: #4B5563; letter-spacing: 3pt; margin-top: 3mm }}
 .line {{ width: 40mm; height: 1mm; background: #F28C28; margin: 8mm 0 }}
 .sub {{ font-size: 11pt; color: #4B5563; font-weight: 500; text-align: center; line-height: 1.6 }}
+.app-info {{ font-size: 10pt; color: #14213d; font-weight: 500; text-align: center; line-height: 1.6; margin-top: 6mm; background: #fff; border-radius: 3mm; padding: 4mm 8mm; border-left: 1.2mm solid #F5C518; display: inline-block }}
 .author {{ position: absolute; bottom: 36mm; font-family: Anton; font-size: 16pt; letter-spacing: 2pt; color: #14213d }}
 .edit {{ position: absolute; bottom: 24mm; font-size: 9pt; color: #8a93a6; letter-spacing: 1.5pt }}
 </style></head><body>
 <img class="logo" src="data:image/png;base64,{logo}">
 <h1>1000 EJERCICIOS<br>DE FÚTBOL BASE<span>EL BANCO COMPLETO DEL ENTRENADOR</span></h1>
 <div class="line"></div>
-<div class="sub">11 bloques temáticos · Guía táctica · Diagramas originales · Consignas de campo<br>Edad, nivel y espacio en cada ficha · De prebenjamín a juvenil<br>Incluye acceso a la app web con los 3.333 ejercicios del banco completo</div>
+<div class="sub">11 bloques temáticos · Guía táctica · Diagramas originales · Consignas de campo<br>Edad, nivel y espacio en cada ficha · De prebenjamín a juvenil</div>
+<div class="app-info">Incluye acceso gratuito a la <b>app web</b> con los <b>3.333 ejercicios</b><br>del banco completo, con filtros por bloque, edad, nivel y formato.</div>
 <div class="author">SERGIO RELLA</div>
 <div class="edit">PRÈTZHÈT INK · EDITORIAL</div>
 </body></html>'''
@@ -316,29 +318,63 @@ def tactica_02():
 <p>Es que cada jugador entienda <span class="highlight">dónde estar en cada momento del juego</span>: cuándo abrirse, cuándo acercarse, cuándo presionar. Los ejercicios de posesiones, superioridades y partidos condicionados son los que más trabajan esta comprensión.</p>
 </div>
 
+''')
+
+def tactica_02b():
+    return _tac_base('Claves por edad', 3, '''
 <h2>CLAVES POR EDAD</h2>
+<p>El sistema y los contenidos tácticos se adaptan a la edad y la madurez del grupo. Esta tabla resume los puntos clave de cada etapa. Las fichas del libro incluyen la edad recomendada y una adaptación por categorías.</p>
+
 <div class="cols">
 <div class="col org">
-<h3>Prebenjamín (6–7)</h3>
-<p>Fútbol 5. Juego libre. Contacto con balón, regate, 1v1. No importa el sistema: que toquen y se diviertan.</p>
+<h3>Prebenjamín (6–7 años)</h3>
+<p><b>Formato:</b> Fútbol 5</p>
+<p>Juego libre. Contacto con balón, regate, 1v1. No importa el sistema: que toquen y se diviertan. Las reglas deben ser mínimas y el juego debe fluir.</p>
+<p><b>Prioridad:</b> que todos participen, que el balón esté siempre en juego, que se diviertan.</p>
 </div>
 <div class="col">
-<h3>Benjamín (8–9)</h3>
-<p>Fútbol 7. Se introducen conceptos: «no te quedes solo», «busca al compañero». Rondos y posesiones sencillas.</p>
+<h3>Benjamín (8–9 años)</h3>
+<p><b>Formato:</b> Fútbol 7</p>
+<p>Se introducen conceptos básicos: «no te quedes solo», «busca al compañero», «mira antes de recibir». Rondos y posesiones sencillas con superioridad clara.</p>
+<p><b>Prioridad:</b> técnica individual con oposición, juegos de cooperación, primeros rondos.</p>
 </div>
 <div class="col grn">
-<h3>Alevín (10–11)</h3>
-<p>Fútbol 7/9. Se entrena la posesión con sentido: ocupar espacios, tercer hombre, amplitud. Se empieza a presionar en bloque.</p>
+<h3>Alevín (10–11 años)</h3>
+<p><b>Formato:</b> Fútbol 7 / Fútbol 9</p>
+<p>Se entrena la posesión con sentido: ocupar espacios, tercer hombre, amplitud. Se empieza a presionar en bloque. Las superioridades (2v1, 3v2) son el mejor formato para esta edad.</p>
+<p><b>Prioridad:</b> posesión, superioridades, comprensión del juego, desmarque.</p>
 </div>
 <div class="col pur">
-<h3>Infantil – Cadete (12–15)</h3>
-<p>Fútbol 11. Se trabajan los cuatro momentos. Táctica de equipo: presión, basculación, salida de balón, transiciones.</p>
+<h3>Infantil (12–13 años)</h3>
+<p><b>Formato:</b> Fútbol 11</p>
+<p>Se trabajan los cuatro momentos del juego. Táctica de equipo: presión, basculación, salida de balón, transiciones. Es la edad ideal para los partidos condicionados.</p>
+<p><b>Prioridad:</b> juego de posición, transiciones, defensa en bloque, roles tácticos.</p>
 </div>
+</div>
+
+<div class="cols">
+<div class="col red">
+<h3>Cadete (14–15 años)</h3>
+<p><b>Formato:</b> Fútbol 11</p>
+<p>Automatización de conceptos: las transiciones deben ser rápidas y sin indicación del entrenador. Oleadas exigentes con límite de tiempo. Partidos con muchas condiciones.</p>
+<p><b>Prioridad:</b> intensidad, competitividad, automatismos, lectura del juego.</p>
+</div>
+<div class="col gry">
+<h3>Juvenil (16–18 años)</h3>
+<p><b>Formato:</b> Fútbol 11</p>
+<p>Se busca la transferencia directa al partido. Situaciones reales de juego con oposición total. Análisis de vídeo como complemento. Las tareas deben exigir decisión rápida bajo presión.</p>
+<p><b>Prioridad:</b> modelo de juego del equipo, situaciones reales, rendimiento.</p>
+</div>
+</div>
+
+<div class="box">
+<h3>💡 Las fichas se adaptan</h3>
+<p>Cada ficha incluye la edad recomendada. Las variantes «más fácil» y «más difícil» permiten subir o bajar la exigencia. La sección de <span class="highlight">adaptación</span> indica ajustes concretos para cada categoría (espacio, número de jugadores, reglas).</p>
 </div>
 ''')
 
 def tactica_03():
-    return _tac_base('Ataque y posesión', 3, '''
+    return _tac_base('Ataque y posesión', 4, '''
 <h2>ATACAR CON EL BALÓN</h2>
 <p>En fútbol base, el ataque se enseña por fases: primero conservar (rondos), después progresar (posesiones y superioridades) y finalmente finalizar. Cada bloque de este libro trabaja una fase.</p>
 
@@ -394,7 +430,7 @@ def tactica_03():
 ''')
 
 def tactica_04():
-    return _tac_base('Defensa y presión', 4, '''
+    return _tac_base('Defensa y presión', 5, '''
 <h2>DEFENDER EN EQUIPO</h2>
 <p>En fútbol base, la defensa no es solo marcar: es entender cuándo presionar, cuándo esperar y cómo moverse juntos. Los mejores equipos formativos defienden como bloque.</p>
 
@@ -454,7 +490,7 @@ def tactica_04():
 ''')
 
 def tactica_05():
-    return _tac_base('Transiciones y contraataque', 5, '''
+    return _tac_base('Transiciones y contraataque', 6, '''
 <h2>LAS TRANSICIONES</h2>
 <p>El momento del cambio de posesión es el más decisivo del fútbol moderno. En fútbol base, entrenar las transiciones enseña a los jugadores a leer el juego y reaccionar sin que el entrenador tenga que decírselo.</p>
 
@@ -480,9 +516,24 @@ def tactica_05():
 </div>
 </div>
 
-<h3>Transición defensiva (pierdo → defiendo)</h3>
-<div class="box">
+''')
+
+def tactica_05b():
+    return _tac_base('Transición defensiva y oleadas', 7, '''
+<h2>TRANSICIÓN DEFENSIVA</h2>
 <p>Los ejercicios de oleadas y transiciones en este libro están diseñados para que el jugador que pierde o finaliza se convierta inmediatamente en defensor. <b>Ningún jugador se queda mirando.</b></p>
+
+<div class="cols">
+<div class="col red">
+<h3>Reacción inmediata</h3>
+<p>Los primeros 3–5 segundos tras perder el balón son los más decisivos. Si no se recupera, se organiza la defensa.</p>
+<p><b>Consigna:</b> «Pierdes, presionas. No recuperas, repliegas.»</p>
+</div>
+<div class="col gry">
+<h3>Cambio de mentalidad</h3>
+<p>El jugador que ataca y el que defiende son el mismo. Las oleadas enseñan esa dualidad porque no dan tiempo a pensar.</p>
+<p><b>Consigna:</b> «Acabas de tirar. Ahora eres el último defensor.»</p>
+</div>
 </div>
 
 <h2>OLEADAS: EL FORMATO ESTRELLA</h2>
@@ -523,7 +574,7 @@ def tactica_05():
 ''')
 
 def tactica_06():
-    return _tac_base('Planificación y sesión tipo', 6, '''
+    return _tac_base('Planificación y sesión tipo', 8, '''
 <h2>CÓMO MONTAR UNA SESIÓN</h2>
 <p>Una sesión típica de fútbol base dura 60–90 minutos. Este libro está organizado para que puedas elegir ejercicios de cada fase y montar la sesión directamente.</p>
 
@@ -564,30 +615,64 @@ def tactica_06():
 <p>Cada ficha termina con una consigna: una frase corta que resume lo que el jugador debe recordar. Úsala al explicar el ejercicio y repítela durante la práctica. <span class="highlight">Una sola idea por ejercicio.</span></p>
 </div>
 
+''')
+
+def tactica_06b():
+    return _tac_base('Usar los bloques', 9, '''
 <h2>USAR LOS BLOQUES</h2>
-<p>Los 11 bloques del libro cubren todo el entrenamiento de fútbol base:</p>
+<p>Los 11 bloques del libro cubren todo el entrenamiento de fútbol base. Aquí van combinaciones de sesión según lo que quieras trabajar:</p>
+
 <div class="cols">
 <div class="col org">
-<h3>Para entrenar posesión</h3>
-<p>Rondos → Posesiones → Partido con regla de pases.</p>
+<h3>Sesión de posesión</h3>
+<p><b>Calentamiento:</b> Rondo sencillo (4v2, 5v2).</p>
+<p><b>Técnica:</b> Pase-control con oposición.</p>
+<p><b>Principal:</b> Posesión con comodines o juego de posición.</p>
+<p><b>Partido:</b> Partido con regla de pases mínimos.</p>
 </div>
 <div class="col red">
-<h3>Para entrenar defensa</h3>
-<p>Rondo defensivo → Defensa y presión → Partido con pressing.</p>
+<h3>Sesión de defensa</h3>
+<p><b>Calentamiento:</b> Rondo con transición defensiva.</p>
+<p><b>Técnica:</b> Duelos 1v1 defensivos.</p>
+<p><b>Principal:</b> Presión en bloque, basculación o línea.</p>
+<p><b>Partido:</b> Partido con pressing alto o medio.</p>
 </div>
 <div class="col grn">
-<h3>Para entrenar finalización</h3>
-<p>Oleadas simples → Finalización → Partido a dos porterías.</p>
+<h3>Sesión de finalización</h3>
+<p><b>Calentamiento:</b> Juego de activación con tiro.</p>
+<p><b>Técnica:</b> Remate variado con oposición.</p>
+<p><b>Principal:</b> Oleadas con finalización o centros y remates.</p>
+<p><b>Partido:</b> Partido a dos porterías con zonas de tiro.</p>
 </div>
 <div class="col pur">
-<h3>Para entrenar transiciones</h3>
-<p>Rondo con transición → Oleadas → Partido con transición.</p>
+<h3>Sesión de transiciones</h3>
+<p><b>Calentamiento:</b> Rondo con transición ofensiva.</p>
+<p><b>Técnica:</b> Conducción y cambio de ritmo.</p>
+<p><b>Principal:</b> Oleadas encadenadas (1vP → 2v1 → 3v2).</p>
+<p><b>Partido:</b> Partido con transición obligada.</p>
+</div>
+</div>
+
+<div class="cols">
+<div class="col">
+<h3>Sesión de superioridades</h3>
+<p><b>Calentamiento:</b> Juego de pases con ventaja.</p>
+<p><b>Técnica:</b> Pared y desmarque.</p>
+<p><b>Principal:</b> Superioridades progresivas (2v1 → 3v2 → 4v3).</p>
+<p><b>Partido:</b> Partido con comodines que dan superioridad.</p>
+</div>
+<div class="col gry">
+<h3>Sesión mixta (competitiva)</h3>
+<p><b>Calentamiento:</b> Juego de activación con puntuación.</p>
+<p><b>Técnica:</b> Duelos por puntos.</p>
+<p><b>Principal:</b> Partido condicionado con varias reglas.</p>
+<p><b>Partido:</b> Partido libre o torneo de equipos.</p>
 </div>
 </div>
 
 <div class="box">
-<h3>💡 App web complementaria</h3>
-<p>En la app web tienes acceso a los <b>3.333 ejercicios del banco completo</b>, con filtros por bloque, edad, nivel y formato, y todos los datos ampliados (objetivo completo, variantes, adaptaciones y fuente). El código de acceso está en la siguiente página.</p>
+<h3>💡 Combinaciones infinitas</h3>
+<p>Con 1.000 fichas en 11 bloques, puedes montar más de un año de sesiones sin repetir ejercicio. Usa la app web para filtrar por bloque, edad y formato y encontrar exactamente lo que necesitas para cada sesión.</p>
 </div>
 ''')
 
@@ -669,7 +754,7 @@ p {{ margin-bottom: 2.5mm }}
 
 <div class="code-box">
 <h2>🔑 TU CÓDIGO DE ACCESO</h2>
-<div class="code">PIK-2026-RELLA</div>
+<div class="code">PIK-DRAKO</div>
 <p>Introduce este código en la app web para desbloquear todos los ejercicios.</p>
 <div class="url">pretzhet-ink.app</div>
 <p style="font-size:7.5pt;margin-top:3mm;color:#8a93a6">Código personal e intransferible. Válido para un dispositivo. Si necesitas otro código, contacta con el autor.</p>
@@ -736,16 +821,18 @@ def all_extras(block_pages):
     """Devuelve lista de (nombre, html_string) en orden del libro."""
     return [
         ('portada', portada()),
+        ('como_usar', como_usar()),
         ('titulo', titulo()),
-        ('creditos', creditos()),
         ('indice', indice(block_pages)),
         ('tactica_01', tactica_01()),
         ('tactica_02', tactica_02()),
+        ('tactica_02b', tactica_02b()),
         ('tactica_03', tactica_03()),
         ('tactica_04', tactica_04()),
         ('tactica_05', tactica_05()),
+        ('tactica_05b', tactica_05b()),
         ('tactica_06', tactica_06()),
-        ('como_usar', como_usar()),
+        ('tactica_06b', tactica_06b()),
     ]
 
 def back_cover():
