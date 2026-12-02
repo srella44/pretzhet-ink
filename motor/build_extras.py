@@ -209,7 +209,7 @@ h1 {{ font-family: Anton; font-size: 32pt; letter-spacing: 2pt; color: #fff; mar
 <div class="stats">
   <div class="stat"><div class="n">999</div><div class="l">EJERCICIOS</div></div>
   <div class="stat"><div class="n">11</div><div class="l">BLOQUES</div></div>
-  <div class="stat"><div class="n">184</div><div class="l">PÁGINAS</div></div>
+  <div class="stat"><div class="n">185</div><div class="l">PÁGINAS</div></div>
 </div>
 <div class="foot"><span>ESCÒLA · PRÈTZHÈT INK</span></div>
 </body></html>'''
@@ -810,7 +810,7 @@ h1 {{ font-family: Anton; font-size: 28pt; letter-spacing: 1pt; margin-bottom: 2
 <div class="stats">
 <div class="stat"><div class="n">999</div><div class="l">EJERCICIOS</div></div>
 <div class="stat"><div class="n">11</div><div class="l">BLOQUES</div></div>
-<div class="stat"><div class="n">184</div><div class="l">PÁGINAS</div></div>
+<div class="stat"><div class="n">185</div><div class="l">PÁGINAS</div></div>
 </div>
 <p class="app">Incluye acceso gratuito a la <b>app web</b> con los 3.333 ejercicios del banco completo.</p>
 </div>
@@ -862,7 +862,7 @@ h1 {{ font-family: Anton, Impact, sans-serif; font-size: 36pt; letter-spacing: 2
 <div class="stats">
 <div class="stat"><div class="n">999</div><div class="l">EJERCICIOS</div></div>
 <div class="stat"><div class="n">11</div><div class="l">BLOQUES</div></div>
-<div class="stat"><div class="n">184</div><div class="l">PÁGINAS</div></div>
+<div class="stat"><div class="n">185</div><div class="l">PÁGINAS</div></div>
 </div>
 <p class="app">Incluye acceso a la <b>app web</b> con los 3.333 ejercicios del banco completo.<br><b>escola.efva.app</b></p>
 </div>
@@ -902,5 +902,5 @@ img {{ width: 210mm; height: 297mm; object-fit: cover }}
 </body></html>'''
 
 def back_cover():
-    """Devuelve lista de páginas traseras: imagen sello editorial."""
-    return [('contraportada', sello_editorial())]
+    """Devuelve lista de páginas traseras: recogida final + sello editorial."""
+    return [('contraportada', recogida_final()), ('sello', sello_editorial())]
