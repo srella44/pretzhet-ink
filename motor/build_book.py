@@ -1,8 +1,9 @@
 """Monta el libro con todas las fichas dibujadas (ejercicios/*.json) en el orden de datos/seleccion.json.
 Uso:  python3 motor/build_book.py            -> salida/libro/Pretzhet_Ink_libro.pdf + vista PNG de la última página tocada
       python3 motor/build_book.py --tanda ID1,ID2,...   -> además, PDF solo con las páginas donde están esas fichas
+      python3 motor/build_book.py --solo-extras         -> solo genera portada, interiores y contraportada (rápido)
 """
-import json, os, sys, subprocess, glob, shutil
+import json, os, sys, subprocess, glob, shutil, math
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'motor'))
 from ficha_engine import book_page, render_svg, web_page
@@ -21,6 +22,12 @@ KICK = {
  'Porteros': ('El primer atacante, el último defensor.', 'Tareas específicas y porteros integrados en el juego.'),
 }
 ORDER = list(KICK)
+BLOCKS_COLOR = {
+ 'Calentamiento': 'F28C28', 'Técnica y duelos': '1BA6A6', 'Rondos': 'F5C518',
+ 'Posesiones y juego de posición': '3B82F6', 'Superioridades': '7C4DCC',
+ 'Oleadas y transiciones': 'E2453C', 'Finalización': 'D6336C',
+ 'Defensa y presión': '4B5563', 'Partidos y situaciones reales': '2E9E5B',
+ 'Balón parado': 'B7791F', 'Porteros': '1F2937'}
 
 def chrome_pdf(html_path, pdf_path):
     subprocess.run(['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--no-pdf-header-footer',
@@ -48,13 +55,65 @@ def overflow_report(html_paths):
         b.close()
     return out
 
+def build_extras(tmp, sel, ex):
+    """Genera PDFs de portada, interiores (título, créditos, índice, táctica, cómo usar) y contraportada.
+    Devuelve (front_pdfs, back_pdfs) como listas de rutas."""
+    from build_extras import all_extras, back_cover
+
+    # Calcular páginas por bloque para el índice
+    block_pages = []
+    page = 1
+    for blk in ORDER:
+        n = sum(1 for p in sel if p['blk'] == blk and p['id'] in ex)
+        npages = math.ceil(n / 6) if n else 0
+        if n > 0:
+            block_pages.append((blk, BLOCKS_COLOR[blk], n, page, page + npages - 1))
+            page += npages
+
+    front_pdfs = []
+    for name, html in all_extras(block_pages):
+        hp = os.path.join(tmp, f'x_{name}.html')
+        pp = os.path.join(tmp, f'x_{name}.pdf')
+        open(hp, 'w').write(html)
+        chrome_pdf(hp, pp)
+        front_pdfs.append(pp)
+
+    name, html = back_cover()
+    hp = os.path.join(tmp, f'x_{name}.html')
+    pp = os.path.join(tmp, f'x_{name}.pdf')
+    open(hp, 'w').write(html)
+    chrome_pdf(hp, pp)
+    back_pdfs = [pp]
+
+    return front_pdfs, back_pdfs
+
 def main():
     sel = json.load(open(os.path.join(ROOT, 'datos', 'seleccion.json')))
     ex = {}
     for f in glob.glob(os.path.join(ROOT, 'ejercicios', '*.json')):
         e = json.load(open(f)); ex[e['id']] = e
     tanda = set(sys.argv[sys.argv.index('--tanda') + 1].split(',')) if '--tanda' in sys.argv else set()
+    solo_extras = '--solo-extras' in sys.argv
     tmp = os.path.join(ROOT, 'salida', 'tmp'); shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
+
+    # Generar páginas complementarias (portada, interiores, contraportada)
+    print('Generando portada, interiores y contraportada…')
+    front_pdfs, back_pdfs = build_extras(tmp, sel, ex)
+    print(f'  {len(front_pdfs)} páginas delanteras + {len(back_pdfs)} contraportada')
+
+    if solo_extras:
+        # Solo montar un PDF con las extras para revisión rápida
+        all_pdf = front_pdfs + back_pdfs
+        out = os.path.join(ROOT, 'salida', 'libro', 'Pretzhet_Ink_extras.pdf')
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        subprocess.run(['pdfunite'] + all_pdf + [out], check=True)
+        # Vista PNG de la portada
+        subprocess.run(['pdftoppm', '-r', '150', '-png', '-singlefile', front_pdfs[0],
+                        os.path.join(ROOT, 'salida', 'libro', 'portada_vista')])
+        shutil.rmtree(tmp, ignore_errors=True)
+        print(f'Extras: {len(all_pdf)} páginas · {out}')
+        return
+
     pages, tanda_pages, page_no, htmls = [], [], 0, []
     for blk in ORDER:
         ids = [p['id'] for p in sel if p['blk'] == blk and p['id'] in ex]
@@ -83,12 +142,18 @@ def main():
             tanda_pages.append(pp); htmls.append(hp)
     if not pages:
         print('sin fichas'); return
+
+    # Montar PDF completo: portada + interiores + ejercicios + contraportada
+    all_pages = front_pdfs + pages + back_pdfs
     out = os.path.join(ROOT, 'salida', 'libro', 'Pretzhet_Ink_libro.pdf')
-    subprocess.run(['pdfunite'] + pages + [out], check=True)
+    subprocess.run(['pdfunite'] + all_pages + [out], check=True)
     if tanda_pages:
         tp = os.path.join(ROOT, 'salida', 'libro', 'ultima_tanda.pdf')
         subprocess.run(['pdfunite'] + tanda_pages + [tp] if len(tanda_pages) > 1 else ['cp', tanda_pages[0], tp], check=True)
         subprocess.run(['pdftoppm', '-r', '110', '-png', '-singlefile', tanda_pages[-1], os.path.join(ROOT, 'salida', 'libro', 'ultima_tanda_vista')])
+    # Vista de la portada
+    subprocess.run(['pdftoppm', '-r', '150', '-png', '-singlefile', front_pdfs[0],
+                    os.path.join(ROOT, 'salida', 'libro', 'portada_vista')])
     # diagramas sueltos (web/app)
     os.makedirs(os.path.join(ROOT, 'salida', 'svg'), exist_ok=True)
     for k, e in ex.items():
@@ -98,7 +163,8 @@ def main():
         fh.write('\n'.join(' · '.join(x) for x in probs) or 'Sin problemas de espacio.')
     for x in probs: print('AVISO', *x)
     shutil.rmtree(tmp, ignore_errors=True)
-    print(f'{page_no} páginas · {len(ex)} fichas dibujadas · {out}')
+    n_extras = len(front_pdfs) + len(back_pdfs)
+    print(f'{page_no + n_extras} páginas ({n_extras} interiores + {page_no} ejercicios) · {len(ex)} fichas dibujadas · {out}')
 
 if __name__ == '__main__':
     main()
