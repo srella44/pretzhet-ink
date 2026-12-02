@@ -59,10 +59,10 @@ body {{ background: #14213d; color: #fff; position: relative; overflow: hidden; 
 <div class="stripe"></div>
 <div class="stripe-b"></div>
 <img class="logo" src="data:image/png;base64,{logo}">
-<div class="title">1000 EJERCICIOS<br>DE FÚTBOL BASE</div>
+<div class="title">999 EJERCICIOS<br>DE FÚTBOL BASE</div>
 <div class="sub">EL BANCO COMPLETO DEL ENTRENADOR</div>
 <div class="sub2">Táctica · Diagramas · Consignas de campo · App web con 3.333 ejercicios</div>
-<div class="num">1000</div>
+<div class="num">999</div>
 <div class="badge">11 BLOQUES · GUÍA TÁCTICA · DE PREBENJAMÍN A JUVENIL</div>
 <div class="author">SERGIO RELLA</div>
 <svg class="field-lines" width="300" height="200" viewBox="0 0 300 200"><rect x="10" y="10" width="280" height="180" fill="none" stroke="#fff" stroke-width="3"/><line x1="150" y1="10" x2="150" y2="190" stroke="#fff" stroke-width="3"/><circle cx="150" cy="100" r="40" fill="none" stroke="#fff" stroke-width="3"/></svg>
@@ -84,7 +84,7 @@ h1 span {{ display: block; font-size: 22pt; color: #4B5563; letter-spacing: 3pt;
 .edit {{ position: absolute; bottom: 24mm; font-size: 9pt; color: #8a93a6; letter-spacing: 1.5pt }}
 </style></head><body>
 <img class="logo" src="data:image/png;base64,{logo}">
-<h1>1000 EJERCICIOS<br>DE FÚTBOL BASE<span>EL BANCO COMPLETO DEL ENTRENADOR</span></h1>
+<h1>999 EJERCICIOS<br>DE FÚTBOL BASE<span>EL BANCO COMPLETO DEL ENTRENADOR</span></h1>
 <div class="line"></div>
 <div class="sub">11 bloques temáticos · Guía táctica · Diagramas originales · Consignas de campo<br>Edad, nivel y espacio en cada ficha · De prebenjamín a juvenil</div>
 <div class="app-info">Incluye acceso gratuito a la <b>app web</b> con los <b>3.333 ejercicios</b><br>del banco completo, con filtros por bloque, edad, nivel y formato.</div>
@@ -105,7 +105,7 @@ p {{ margin-bottom: 3mm; color: #4B5563 }}
 .bottom {{ position: absolute; bottom: 24mm; left: 24mm; right: 24mm; font-size: 8pt; color: #8a93a6; line-height: 1.6 }}
 </style></head><body>
 <img class="logo" src="data:image/png;base64,{logo}">
-<h2>1000 Ejercicios de Fútbol Base</h2>
+<h2>999 Ejercicios de Fútbol Base</h2>
 <p><b>Autor:</b> Sergio Rella</p>
 <p><b>Editorial:</b> Prètzhèt Ink</p>
 <div class="sep"></div>
@@ -156,13 +156,13 @@ td {{ padding: 4.5mm 2mm; vertical-align: middle }}
 .foot {{ position: absolute; left: 20mm; right: 20mm; bottom: 12mm; display: flex; justify-content: space-between; font-size: 7pt; font-weight: 700; letter-spacing: .8pt; color: #8a93a6 }}
 </style></head><body>
 <h1>ÍNDICE</h1>
-<p class="intro">1.000 ejercicios organizados en 11 bloques temáticos. Cada ficha incluye diagrama, montaje, reglas, puntuación y consigna de campo.</p>
+<p class="intro">999 ejercicios organizados en 11 bloques temáticos. Cada ficha incluye diagrama, montaje, reglas, puntuación y consigna de campo.</p>
 <table>{rows}</table>
 <div class="extra"><table>
 <tr><td class="dot" style="background:#14213d"></td><td class="bname">Guía táctica</td><td class="bdesc">Principios de juego, sistemas, ataque, defensa y transiciones.</td><td class="bcount"></td><td class="bpage">T01</td></tr>
 <tr><td class="dot" style="background:#F28C28"></td><td class="bname">Cómo usar este libro</td><td class="bdesc">Lectura de fichas, iconos y acceso a la app web.</td><td class="bcount"></td><td class="bpage">G01</td></tr>
 </table></div>
-<div class="foot"><span>PRÈTZHÈT INK · 1000 EJERCICIOS DE FÚTBOL BASE</span></div>
+<div class="foot"><span>PRÈTZHÈT INK · 999 EJERCICIOS DE FÚTBOL BASE</span></div>
 </body></html>'''
 
 # ── TÁCTICA ──────────────────────────────────────────────────────────────
@@ -672,7 +672,7 @@ def tactica_06b():
 
 <div class="box">
 <h3>💡 Combinaciones infinitas</h3>
-<p>Con 1.000 fichas en 11 bloques, puedes montar más de un año de sesiones sin repetir ejercicio. Usa la app web para filtrar por bloque, edad y formato y encontrar exactamente lo que necesitas para cada sesión.</p>
+<p>Con 999 fichas en 11 bloques, puedes montar más de un año de sesiones sin repetir ejercicio. Usa la app web para filtrar por bloque, edad y formato y encontrar exactamente lo que necesitas para cada sesión.</p>
 </div>
 ''')
 
@@ -760,7 +760,7 @@ p {{ margin-bottom: 2.5mm }}
 <p style="font-size:7.5pt;margin-top:3mm;color:#8a93a6">Código personal e intransferible. Válido para un dispositivo. Si necesitas otro código, contacta con el autor.</p>
 </div>
 </div>
-<div class="foot"><span>PRÈTZHÈT INK · 1000 EJERCICIOS DE FÚTBOL BASE</span><span class="pg">G01</span></div>
+<div class="foot"><span>PRÈTZHÈT INK · 999 EJERCICIOS DE FÚTBOL BASE</span><span class="pg">G01</span></div>
 </body></html>'''
 
 # ── CONTRAPORTADA ────────────────────────────────────────────────────────
@@ -798,12 +798,12 @@ h1 {{ font-family: Anton; font-size: 28pt; letter-spacing: 1pt; margin-bottom: 2
 <div class="stripe"></div>
 <div class="wrap">
 <img class="logo" src="data:image/png;base64,{logo}">
-<h1>1000 EJERCICIOS DE FÚTBOL BASE</h1>
+<h1>999 EJERCICIOS DE FÚTBOL BASE</h1>
 <p class="tagline">El banco completo del entrenador</p>
-<p class="desc">Más que un libro de ejercicios: un banco de recursos para todo el año. 1.000 fichas listas para el campo con diagrama, montaje, reglas y consigna. 6 páginas de táctica. 11 bloques de prebenjamín a juvenil. Y acceso a la app web con los 3.333 ejercicios del banco completo.</p>
+<p class="desc">Más que un libro de ejercicios: un banco de recursos para todo el año. 999 fichas listas para el campo con diagrama, montaje, reglas y consigna. 6 páginas de táctica. 11 bloques de prebenjamín a juvenil. Y acceso a la app web con los 3.333 ejercicios del banco completo.</p>
 <div class="pills">{pills}</div>
 <div class="stats">
-<div class="stat"><div class="n">1000</div><div class="l">EJERCICIOS</div></div>
+<div class="stat"><div class="n">999</div><div class="l">EJERCICIOS</div></div>
 <div class="stat"><div class="n">11</div><div class="l">BLOQUES</div></div>
 <div class="stat"><div class="n">175</div><div class="l">PÁGINAS</div></div>
 </div>
