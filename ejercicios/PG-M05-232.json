@@ -1,0 +1,119 @@
+{
+ "id": "PG-M05-232",
+ "bloque": "Finalización",
+ "titulo": "Pared al delantero",
+ "formato": "Giro + remate",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "22 × 16 m",
+ "duracion": "15 min",
+ "series": "3 rondas de 4 min; cambio de rol cada 4 intentos; 30 s de pausa. Rotación: rotan S, T y D (propuesta).",
+ "objetivo": "Recibir de espaldas, proteger el balón y crear un remate. Cómo explicarlo: «mira por encima del hombro antes de que llegue el balón». Errores típicos: recibir con el balón en el lado del defensor, girar sin información, quedarse pegado al rival. Qué observar: hombro mirado, balón en el lado seguro y giro por el lado ciego.",
+ "montaje": "Portería de 6 m con portero. Delantero T a 14 m de la portería, de espaldas. Defensor D a 1,5 m detrás de T. Servidor S a 8 m delante de T,.",
+ "juego": "S pasa al pie de T. T controla, nota a D y gira por el lado libre para chutar. D es pasivo en la ronda 1 y activo en la 2 y 3.",
+ "punto": "Gol: 2 puntos. Chut a puerta: 1. Pérdida o chut pasados 5 s: 0. 4 intentos.",
+ "consigna": "Mira, protege y gira por el lado libre.",
+ "variantes": {
+  "facil": "D pasivo y sin contacto; T puede dar un toque de preparación.",
+  "dificil": "D activo, dos toques tras el giro y tercer jugador como apoyo."
+ },
+ "adaptacion": "10–11 años: D pasivo. 12–13: D semiactivo. 14–15: D activo y límite de dos toques.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Back-to-Goal Finish",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 232"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Distancias de 8 y 14 m, puntos, rotación y series son (propuesta): la fuente da delantero, defensor, servidor y 14 m a portería. Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   22,
+   16
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 25,
+   "ymin": -2.2,
+   "ymax": 18.2
+  },
+  "porterias": [
+   {
+    "x": 22,
+    "y": 8,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 0,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 10.2,
+    "y": 8,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     0.8,
+     8
+    ],
+    "b": [
+     7.2,
+     8
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     8.3,
+     7.2
+    ],
+    "b": [
+     13,
+     3.8
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     13.4,
+     3.8
+    ],
+    "b": [
+     21.2,
+     6.6
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}

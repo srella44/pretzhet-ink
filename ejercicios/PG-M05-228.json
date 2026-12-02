@@ -1,0 +1,151 @@
+{
+ "id": "PG-M05-228",
+ "bloque": "Finalización",
+ "titulo": "Centro raso al área",
+ "formato": "Centro + remate",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "10–20 jug.",
+ "espacio": "26 × 22 m",
+ "duracion": "18 min",
+ "series": "3 rondas de 5 min por lado; cada 6 centros se cambia el centrador. Rotación: quien remata va al final; C cambia cada 6 centros (propuesta).",
+ "objetivo": "Atacar el espacio correcto y rematar un centro rápido y raso. Cómo explicarlo: «no entres hasta que el balón salga del pie». Errores típicos: salir demasiado pronto y dejar que el defensa se recupere, llegar parado, no ajustar la superficie del pie. Qué observar: momento de la salida, velocidad de llegada y superficie de contacto.",
+ "montaje": "Portería de 6 m con portero. Centrador C en banda, a 5 m del fondo, con balones. Tres atacantes en fila a 10 m: primer palo, punto de penalti y segundo palo.",
+ "juego": "C conduce 2 m y manda un pase raso cruzado. Los atacantes salen solo cuando el balón sale y rematan de primeras.",
+ "punto": "Gol: 2 puntos. Remate a puerta: 1. Salida antes del pase: el gol no vale. Gana el grupo con más puntos en 5 min.",
+ "consigna": "Espera el pase y llega con velocidad.",
+ "variantes": {
+  "facil": "Sin portero, sin defensor y el pase siempre al punto de penalti.",
+  "dificil": "Añadir un defensor que persigue y una opción de pase atrás para el remate."
+ },
+ "adaptacion": "10–11 años: pase al punto de penalti, 2 atacantes. 12–13: 3 atacantes. 14–15: defensor y centro al segundo palo.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Finish After a Low Cross",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 228"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Distancias, número de atacantes, puntuación, rotación y series son (propuesta): la fuente solo da un centrador y atacantes en tres posiciones. Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   26,
+   22
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 29,
+   "ymin": -2.2,
+   "ymax": 24.2
+  },
+  "porterias": [
+   {
+    "x": 26,
+    "y": 11,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     18,
+     6,
+     24,
+     16
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 21,
+    "y": 1.8,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 14,
+    "y": 16,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     21.4,
+     2.6
+    ],
+    "b": [
+     22.8,
+     15.4
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     14.8,
+     6
+    ],
+    "b": [
+     22.4,
+     8
+    ],
+    "k": "run",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 4
+   },
+   {
+    "a": [
+     14.8,
+     11
+    ],
+    "b": [
+     19.5,
+     11
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "s0": 6,
+    "s1": 4
+   },
+   {
+    "a": [
+     14.8,
+     16
+    ],
+    "b": [
+     22.4,
+     14.5
+    ],
+    "k": "run",
+    "n": 4,
+    "side": 1,
+    "s0": 6,
+    "s1": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "id": "PG-M05-242",
+ "bloque": "Finalización",
+ "titulo": "Robo alto y chut",
+ "formato": "4v3 + gol",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "10–20 jug.",
+ "espacio": "28 × 22 m",
+ "duracion": "18 min",
+ "series": "4 rondas de 4 min; 1 min de pausa; cada 2 rondas se cambian los equipos. Rotación: tras 6 jugadas se cambian los papeles (propuesta).",
+ "objetivo": "Rematar rápido tras robar cerca de la portería rival. Cómo explicarlo: «tras el robo, el rival está desordenado: no lo frenes». Errores típicos: pases de más, presionar sin cerrar líneas, no reaccionar a un mal toque. Qué observar: cierre de líneas de pase, reacción al control largo y primera acción tras el robo.",
+ "montaje": "Portería de 6 m con portero. Zona de salida de 12 × 18 m a 25 m de la portería con 3 defensores D con balón. 3 atacantes A presionan desde el medio.",
+ "juego": "D inician con un pase. A presionan y, al robar, tienen 6 s para chutar. Si D recuperan o sale fuera, nueva jugada.",
+ "punto": "Gol en 6 s: 3 puntos. Chut a puerta en 6 s: 1. Robo sin chut a tiempo: 0.",
+ "consigna": "Roba y chuta antes de 6 s.",
+ "variantes": {
+  "facil": "2 atacantes presionan a 3 defensores; 8 s para chutar y portería de 8 m.",
+  "dificil": "Tiempo de 5 s, jugador neutro para D y bonus doble si el primer pase tras el robo es vertical."
+ },
+ "adaptacion": "10–11 años: 3v2 y 8 s. 12–13: 3v3 y 6 s. 14–15: 4v3 y 5 s.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Shot After a High Regain",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 242"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Medidas de la zona, tiempo de 6 s, puntuación y series son (propuesta): la fuente da zona a 25 m, defensores con balón y 6 s para chutar. Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   28,
+   22
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 31,
+   "ymin": -2.2,
+   "ymax": 24.2
+  },
+  "porterias": [
+   {
+    "x": 28,
+    "y": 11,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     2,
+     12,
+     20
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "D",
+    "x": 2.5,
+    "y": 11,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 6,
+    "y": 17,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 11.5,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 11.5,
+    "y": 14,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 15,
+    "y": 11,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     11,
+     8.6
+    ],
+    "b": [
+     7,
+     5.8
+    ],
+    "k": "run",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 4
+   },
+   {
+    "a": [
+     11,
+     13.4
+    ],
+    "b": [
+     7,
+     16.2
+    ],
+    "k": "run",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 4
+   },
+   {
+    "a": [
+     14.4,
+     11
+    ],
+    "b": [
+     8.6,
+     11
+    ],
+    "k": "run",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 4
+   }
+  ],
+  "labels": [
+   [
+    6,
+    1.2,
+    "ZONA DE SALIDA",
+    "middle"
+   ]
+  ]
+ }
+}

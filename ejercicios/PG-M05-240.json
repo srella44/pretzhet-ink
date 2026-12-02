@@ -1,0 +1,149 @@
+{
+ "id": "PG-M05-240",
+ "bloque": "Finalización",
+ "titulo": "Pase, desmarque y gol",
+ "formato": "Combinación + gol",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–18 jug.",
+ "espacio": "28 × 18 m",
+ "duracion": "15 min",
+ "series": "4 min por lado, 1 min de pausa y cambio de lado; cada jugador pasa por A y B. Rotación: después A pasa a B, B a la fila y entra el siguiente (propuesta).",
+ "objetivo": "Coordinar pase, desmarque de ruptura y remate. Cómo explicarlo: «el pase dispara el desmarque». Errores típicos: admirar el pase, devolver el balón atrás, frenar para chutar. Qué observar: salida inmediata tras el pase, pase de B por delante de A y remate sin romper la carrera.",
+ "montaje": "Portería de 6 m con portero. Tres puestos en diagonal con conos: A con balón en la esquina inferior, B a 8 m en diagonal y la fila de espera junto a A.",
+ "juego": "A pasa a B y corre hacia la portería. B pasa de primeras al espacio por delante de A, que llega y chuta sin parar.",
+ "punto": "Gol: 2 puntos. Chut a puerta: 1. Pase atrás o chut tras detenerse: 0.",
+ "consigna": "Pasa y corre ya.",
+ "variantes": {
+  "facil": "B controla y pasa con dos toques; sin portero.",
+  "dificil": "Pase de primeras, un defensor que persigue a A y cambio de lado en cada serie."
+ },
+ "adaptacion": "10–11 años: dos toques. 12–13: de primeras. 14–15: defensor tras A.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Pass, Run and Shoot",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 240"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Posiciones exactas, puntuación, rotación y series son (propuesta): la fuente da tres puestos en diagonal y la secuencia pase-carrera-pase-remate. Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   28,
+   18
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 31,
+   "ymin": -2.2,
+   "ymax": 20.2
+  },
+  "porterias": [
+   {
+    "x": 28,
+    "y": 9,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    4,
+    16.8
+   ],
+   [
+    11,
+    10
+   ],
+   [
+    17,
+    14
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 14.5,
+    "f": -30,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 11.5,
+    "y": 7.5,
+    "f": 150
+   },
+   {
+    "r": "A",
+    "x": 0.5,
+    "y": 16.8,
+    "f": 0,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4.7,
+     14
+    ],
+    "b": [
+     10.6,
+     8.3
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     5.2,
+     15.1
+    ],
+    "b": [
+     15.8,
+     13.2
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 6,
+    "s1": 4
+   },
+   {
+    "a": [
+     12,
+     8.2
+    ],
+    "b": [
+     16.2,
+     12.4
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     17,
+     12.7
+    ],
+    "b": [
+     27.3,
+     9.6
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}

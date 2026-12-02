@@ -1,0 +1,119 @@
+{
+ "id": "PG-M05-234",
+ "bloque": "Finalización",
+ "titulo": "Abrir el ángulo",
+ "formato": "Regate corto + chut",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "24 × 16 m",
+ "duracion": "15 min",
+ "series": "3 rondas de 4 min por lado, 30 s de pausa; cada jugador hace 3 intentos por ronda. Rotación: A pasa de pasador y S a la fila (propuesta).",
+ "objetivo": "Crear una línea de chut con un toque lateral. Cómo explicarlo: «un toque pequeño cambia mucho lo que ves». Errores típicos: regatear de más, colocar el pie de apoyo lejos del balón, chutar con la línea ya cerrada. Qué observar: toque más allá de la línea del obstáculo, pie de apoyo reposicionado y chut antes de que se cierre.",
+ "montaje": "Portería de 6 m con portero. Muñeco o defensor pasivo D a 8 m del atacante, en el eje de la portería. Atacante A a 16 m de la portería. Pasador S a su lado con balones.",
+ "juego": "S pasa a A. A recibe, mueve el balón de lado fuera de la línea de D y chuta por el hueco nuevo, alternando izquierda y derecha.",
+ "punto": "Gol: 2 puntos. Chut a puerta: 1. Chut bloqueado o más de 3 toques: 0. 6 intentos.",
+ "consigna": "Mueve el balón un paso y chuta.",
+ "variantes": {
+  "facil": "D inmóvil y solo hacia el lado fuerte; sin portero.",
+  "dificil": "D activo con presión desde el pase y pase de primeras de un compañero."
+ },
+ "adaptacion": "10–11 años: D inmóvil y 12 m de portería. 12–13: 14 m. 14–15: D activo y 16 m.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Shot After Creating an Angle",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 234"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Distancias de 8 m y 16 m, puntuación y series son (propuesta): la fuente solo da el obstáculo a 16 m de la portería. Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   24,
+   16
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 27,
+   "ymin": -2.2,
+   "ymax": 18.2
+  },
+  "porterias": [
+   {
+    "x": 24,
+    "y": 8,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 2,
+    "y": 13,
+    "f": -20,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 9.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 15,
+    "y": 8,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.8,
+     12.5
+    ],
+    "b": [
+     7.2,
+     10.2
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     8.8,
+     9.2
+    ],
+    "b": [
+     11.5,
+     4.8
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     12,
+     4.8
+    ],
+    "b": [
+     23.2,
+     7
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}

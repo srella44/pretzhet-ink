@@ -1,0 +1,127 @@
+{
+ "id": "PG-M05-238",
+ "bloque": "Finalización",
+ "titulo": "Regate y gol en 8 s",
+ "formato": "1v1 + gol",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "22 × 14 m",
+ "duracion": "18 min",
+ "series": "6 duelos por jugador, 8 s cada uno; la pareja cambia de rol tras cada duelo (propuesta).",
+ "objetivo": "Superar al rival y rematar antes de que se recupere. Cómo explicarlo: «regate y chut son una sola acción». Errores típicos: regatear de más, tocar el balón largo tras el amago, chutar sin velocidad. Qué observar: toque de salida que prepara el chut, aceleración tras el amago y cabeza levantada.",
+ "montaje": "Portería de 6 m con portero a la derecha y miniportería de 3 m a la izquierda. A con balón a 18 m de la portería grande; D a 3 m delante de él. El resto, en fila.",
+ "juego": "A tiene 8 s para superar a D y chutar. Si D roba, contraataca a la miniportería izquierda. Luego A pasa a defensor y D a la fila.",
+ "punto": "Gol de A: 2 puntos. Chut a puerta: 1. Gol de D: 2. Sin chut en 8 s: 0. 6 duelos.",
+ "consigna": "Regate, acelera y chuta.",
+ "variantes": {
+  "facil": "D empieza a 4 m y no puede robar en los 2 primeros s; 10 s de tiempo.",
+  "dificil": "D empieza a 2 m; 6 s de tiempo y chut con un solo toque tras el regate."
+ },
+ "adaptacion": "10–11 años: 10 s y D pasivo. 12–13: 8 s. 14–15: 6 s y D activo.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Finish After a 1v1 Duel",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 238"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Tiempo de 8 s, distancia del defensor, rotación, puntuación y miniportería para el contraataque son (propuesta): la fuente da 18 m, ocho segundos y contraataque. Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   22,
+   14
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 25,
+   "ymin": -2.2,
+   "ymax": 16.2
+  },
+  "porterias": [
+   {
+    "x": 22,
+    "y": 7,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "goals": [
+   [
+    0,
+    7,
+    "L"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 4,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 7.5,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 2,
+    "y": 13,
+    "f": 0,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4.7,
+     6.6
+    ],
+    "b": [
+     11,
+     3.8
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     11.4,
+     3.8
+    ],
+    "b": [
+     21.3,
+     6
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     7.1,
+     7.9
+    ],
+    "b": [
+     1,
+     7.2
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "s0": 4,
+    "s1": 8
+   }
+  ]
+ }
+}

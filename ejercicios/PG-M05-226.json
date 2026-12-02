@@ -1,0 +1,168 @@
+{
+ "id": "PG-M05-226",
+ "bloque": "Finalización",
+ "titulo": "Chut en carrera",
+ "formato": "Pase + remate",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "28 × 20 m",
+ "duracion": "15 min",
+ "series": "Cada jugador: 4 remates por lado; 2 min de pausa para cambiar rol de pasador. Rotación: luego A va a la fila del pasador y el pasador a la calle (propuesta).",
+ "objetivo": "Rematar con precisión sin parar la carrera. Cómo explicarlo: «ajusta la zancada al balón, no estires la pierna». Errores típicos: frenar para colocar el balón, estirarse hacia el balón, mirar el balón en el golpeo. Qué observar: última zancada corta, pecho controlado y pie de apoyo junto al balón.",
+ "montaje": "Portería de 6 m con portero. Dos calles diagonales de conos que acaban a 14–18 m de la portería, una arriba y otra abajo. En cada calle, un pasador con balones a 6 m del atacante.",
+ "juego": "A sale por la calle; el pasador le da un pase al espacio. A acelera y chuta sin parar.",
+ "punto": "Gol: 2 puntos. Chut a puerta: 1. Si frena o toca dos veces: 0. Gana quien más sume en 8 remates.",
+ "consigna": "Corre al balón sin parar y chuta.",
+ "variantes": {
+  "facil": "Pase raso y lento al pie y un solo toque de control antes de chutar.",
+  "dificil": "Pase en vuelo bajo, chut de primeras y un defensor persigue desde atrás."
+ },
+ "adaptacion": "10–11 años: 14 m de la portería y balón raso. 12–13: 16 m. 14–15: 18 m, chut de primeras y persecución.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Shot on the Run",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 226"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Distancias de los pasadores, puntuación, rotación y series son (propuesta): la fuente da calles diagonales a 14–18 m y un pasador. Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   28,
+   20
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 31,
+   "ymin": -2.2,
+   "ymax": 22.2
+  },
+  "porterias": [
+   {
+    "x": 28,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    8,
+    0.5
+   ],
+   [
+    14,
+    5.5
+   ],
+   [
+    8,
+    19.5
+   ],
+   [
+    14,
+    14.5
+   ]
+  ],
+  "lines": [
+   [
+    [
+     8,
+     0.5
+    ],
+    [
+     14,
+     5.5
+    ],
+    "4 3"
+   ],
+   [
+    [
+     8,
+     19.5
+    ],
+    [
+     14,
+     14.5
+    ],
+    "4 3"
+   ]
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 3,
+    "y": 3.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 1.2,
+    "f": 35
+   },
+   {
+    "r": "C",
+    "x": 3,
+    "y": 16.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 18.8,
+    "f": -35
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     3.8,
+     3.9
+    ],
+    "b": [
+     10.8,
+     4.4
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     8.6,
+     1.9
+    ],
+    "b": [
+     12.6,
+     5.3
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 4,
+    "s1": 4
+   },
+   {
+    "a": [
+     13,
+     5.4
+    ],
+    "b": [
+     27.2,
+     9
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}

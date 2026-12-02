@@ -1,0 +1,156 @@
+{
+ "id": "PG-M05-250",
+ "bloque": "Finalización",
+ "titulo": "Partido con bonus de gol",
+ "formato": "4v4 con porteros",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "10–20 jug.",
+ "espacio": "35 × 25 m",
+ "duracion": "22 min",
+ "series": "3 partidos de 6 min con 1 min de pausa; rotación de equipos entre partidos (propuesta).",
+ "objetivo": "Llevar el remate al juego real. Cómo explicarlo: «ancho para atacar, llegada al área tras el pase». Errores típicos: no ir al segundo balón, atacar sin amplitud, no reaccionar tras el chut. Qué observar: amplitud, llegada al área y reacción al rechace.",
+ "montaje": "Campo de 35 × 25 m con portería de 5 m y portero en cada lado. Dos equipos de 4, amarillo y azul. Balones de reserva junto a cada portería.",
+ "juego": "Se juega 4v4 con porteros. Cada gol vale 1, con bonus: gol de primeras, de rechace, de pase atrás o tras robo suma 1 extra. Tras gol, saca el portero.",
+ "punto": "Gana el equipo con más puntos tras 3 partidos de 6 min.",
+ "consigna": "Ancho, llega al área y a por el rechace.",
+ "variantes": {
+  "facil": "Jugador comodín en banda, gol de primeras con bonus doble y sin portero real.",
+  "dificil": "Sin bonus de rechace, chut a puerta en 8 s y 2 toques máximos en la zona de remate."
+ },
+ "adaptacion": "10–11 años: 3v3 en 30 × 20 m. 12–13: 4v4. 14–15: 5v5 con comodines en banda.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Small-Sided Game with a",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 250"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Tamaño del campo, bonus, rotación y series son (propuesta): la fuente da 4v4 a 6v6 en 35 × 25 m y bonus en juego real. Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   35,
+   25
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 38,
+   "ymin": -2.2,
+   "ymax": 27.2
+  },
+  "porterias": [
+   {
+    "x": 35,
+    "y": 12.5,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   },
+   {
+    "x": 0,
+    "y": 12.5,
+    "lado": "L",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 10,
+    "y": 12.5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16,
+    "y": 20,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 24,
+    "y": 12.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 8,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 20,
+    "y": 17,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 6,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 28,
+    "y": 19,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     10.8,
+     12
+    ],
+    "b": [
+     15.4,
+     5.8
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     16.6,
+     5.4
+    ],
+    "b": [
+     22.5,
+     7
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 6,
+    "s1": 4
+   },
+   {
+    "a": [
+     24.8,
+     12.2
+    ],
+    "b": [
+     34.3,
+     12.5
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}

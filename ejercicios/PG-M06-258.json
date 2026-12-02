@@ -1,0 +1,127 @@
+{
+ "id": "PG-M06-258",
+ "bloque": "Técnica y duelos",
+ "titulo": "Proteger, girar y salir",
+ "formato": "1v1 en cuadrado",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–18 jug.",
+ "espacio": "10 × 10 m",
+ "duracion": "15 min",
+ "series": "4 rondas de 3 min, 4 duelos por jugador; 30 s de pausa (propuesta).",
+ "objetivo": "Proteger el balón bajo presión y girar hacia el espacio libre. Cómo explicarlo: «protege, mira y sal cuando el rival se descoloca». Errores típicos: piernas rectas, balón del lado del defensor, girar sin mirar. Qué observar: base ancha, escaneo y elección de la salida.",
+ "montaje": "Cuadrado de 10 × 10 m con una puerta de salida de 2 m en cada lado opuesto. A en el centro con balón, D justo detrás y un neutro C fuera, que pasa al principio.",
+ "juego": "C pasa a A. A protege 2 s, mira la puerta libre, gira y la cruza con balón. D intenta ganarlo y controlarlo. Duelo de 8 s. Rotan A, D y C.",
+ "punto": "A cruza con control: 2 puntos. D gana y controla el balón: 2. Balón fuera sin control: 0. 4 duelos.",
+ "consigna": "Protege 2 segundos y sal.",
+ "variantes": {
+  "facil": "Tiempo de protección de 1 s y D pasivo.",
+  "dificil": "Protección de 3 s, puerta cantada tarde y pase de rebote de C."
+ },
+ "adaptacion": "10–11 años: 1 s y D pasivo. 12–13: 2 s. 14–15: 3 s y puerta cantada.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Protect, Turn and Escape",
+  "ref": "Module_6 (500 Football Training Sessions) · sesión 258"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Tiempo de protección de 2 s, duración, puntuación y series son (propuesta): la fuente da un cuadrado de 10 × 10 m, puertas de salida y 2 s de protección. Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   10,
+   10
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 13,
+   "ymin": -3.5,
+   "ymax": 12.2
+  },
+  "cones": [
+   [
+    0,
+    4
+   ],
+   [
+    0,
+    6
+   ],
+   [
+    10,
+    4
+   ],
+   [
+    10,
+    6
+   ]
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 5,
+    "y": -1.8,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 5,
+    "y": 4.8,
+    "f": 90
+   },
+   {
+    "r": "D",
+    "x": 5,
+    "y": 7.2,
+    "f": -90
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     5,
+     -1
+    ],
+    "b": [
+     5,
+     4
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     4.4,
+     4.8
+    ],
+    "b": [
+     0.8,
+     5.4
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ],
+  "labels": [
+   [
+    -0.5,
+    3,
+    "SALIDA",
+    "end"
+   ],
+   [
+    10.5,
+    3,
+    "SALIDA",
+    "start"
+   ]
+  ]
+ }
+}

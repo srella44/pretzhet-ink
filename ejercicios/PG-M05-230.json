@@ -1,0 +1,168 @@
+{
+ "id": "PG-M05-230",
+ "bloque": "Finalización",
+ "titulo": "Doble movimiento",
+ "formato": "Desmarque + remate",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "22 × 16 m",
+ "duracion": "15 min",
+ "series": "4 vueltas por jugador por lado; 1 min de pausa entre lados. Rotación: luego A va a la fila de S, S a D y D a la fila de A (propuesta).",
+ "objetivo": "Perder al marcador con un amago de alejarse y volver antes de rematar. Cómo explicarlo: «el segundo movimiento es el bueno: explosivo». Errores típicos: volver despacio, no abrir línea de pase, recibir de frente a la portería. Qué observar: cambio de ritmo en el giro, cuerpo de lado y línea de pase clara.",
+ "montaje": "Portería de 6 m con portero. Servidor S a 18 m de la portería. Defensor pasivo D a 4 m de S. Atacante A 3 m detrás de D. Zona corta y zona profunda de 4 × 4 m.",
+ "juego": "A se aleja a la zona profunda, cambia de dirección y vuelve a la zona corta. S le pasa y A chuta.",
+ "punto": "Gol: 2 puntos. Chut a puerta: 1. D toca el balón o A recibe en la zona equivocada: 0. 4 intentos.",
+ "consigna": "Aléjate, frena y vuelve explosivo.",
+ "variantes": {
+  "facil": "D inmóvil como un poste y servicio sin prisa.",
+  "dificil": "D activo tras el primer movimiento y chut de primeras."
+ },
+ "adaptacion": "10–11 años: D inmóvil y pase raso. 12–13: D semipasivo. 14–15: D activo y orden invertido.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Double Movement and Finish",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 230"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Distancias, zonas, puntuación, rotación y series son (propuesta): la fuente solo da un poste o defensor pasivo y dos zonas de recepción. Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   22,
+   16
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 25,
+   "ymin": -2.2,
+   "ymax": 18.2
+  },
+  "porterias": [
+   {
+    "x": 22,
+    "y": 8,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     6.5,
+     4,
+     10.5,
+     8
+    ]
+   },
+   {
+    "t": "rect",
+    "r": [
+     12.5,
+     8,
+     16.5,
+     12
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 1,
+    "y": 8,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 5.5,
+    "y": 10.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 10.5,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     9.8,
+     11
+    ],
+    "b": [
+     14.2,
+     10.2
+    ],
+    "k": "run",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 4
+   },
+   {
+    "a": [
+     14,
+     9.6
+    ],
+    "b": [
+     9,
+     6
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 6,
+    "s1": 4
+   },
+   {
+    "a": [
+     1.8,
+     7.6
+    ],
+    "b": [
+     8.2,
+     6
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     9.5,
+     6
+    ],
+    "b": [
+     21.2,
+     7.4
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ],
+  "labels": [
+   [
+    8.5,
+    3.2,
+    "ZONA CORTA",
+    "middle"
+   ],
+   [
+    14.5,
+    12.9,
+    "ZONA PROFUNDA",
+    "middle"
+   ]
+  ]
+ }
+}

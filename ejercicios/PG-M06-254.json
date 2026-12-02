@@ -1,0 +1,133 @@
+{
+ "id": "PG-M06-254",
+ "bloque": "Técnica y duelos",
+ "titulo": "Delantero de espaldas",
+ "formato": "1v1 + gol",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "6–14 jug.",
+ "espacio": "20 × 14 m",
+ "duracion": "15 min",
+ "series": "3 rondas de 4 min; cada jugador hace 4 intentos por ronda; 30 s de pausa. Rotación: rotan A, D y S (propuesta).",
+ "objetivo": "Recibir de espaldas, proteger y elegir cómo girar. Cómo explicarlo: «el giro nace de la información, no de la esperanza». Errores típicos: no mirar antes del pase, recibir con el balón del lado del defensor, girar sin contacto con el cuerpo. Qué observar: hombro mirado y lado seguro.",
+ "montaje": "Portería de 6 m con portero. Atacante A a 14 m de la portería, de espaldas. Defensor D a 1,5 m detrás. Pasador S a 8 m delante con balones. Apoyo C a un lado.",
+ "juego": "S pasa a A. A protege y elige: girar, dejar pasar y salir, o pasar a C y girar. Luego chuta. D pasivo en la ronda 1, activo después.",
+ "punto": "Gol: 2 puntos. Chut a puerta: 1. Pérdida o giro en más de 5 s: 0.",
+ "consigna": "Mira, protege y elige tu giro.",
+ "variantes": {
+  "facil": "D pasivo y sin contacto; solo giro simple.",
+  "dificil": "D activo, límite de 5 s y apoyo C que devuelve de primeras."
+ },
+ "adaptacion": "10–11 años: D pasivo. 12–13: D semiactivo. 14–15: D activo y apoyo.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Attacker with Back to Goal",
+  "ref": "Module_6 (500 Football Training Sessions) · sesión 254"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Distancias, apoyo C, puntuación, rotación y series son (propuesta): la fuente da A a 14 m, D pegado detrás y S a 8 m. Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   20,
+   14
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 23,
+   "ymin": -2.2,
+   "ymax": 16.2
+  },
+  "porterias": [
+   {
+    "x": 20,
+    "y": 7,
+    "lado": "R",
+    "ancho": 5,
+    "portero": true
+   }
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 0.5,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 8.5,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "D",
+    "x": 11,
+    "y": 7,
+    "f": 180
+   },
+   {
+    "r": "C",
+    "x": 4.5,
+    "y": 12,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.3,
+     7
+    ],
+    "b": [
+     7.7,
+     7
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     8.7,
+     6.3
+    ],
+    "b": [
+     14,
+     3.3
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     14.4,
+     3.4
+    ],
+    "b": [
+     19.3,
+     6
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ],
+  "labels": [
+   [
+    4.5,
+    13.4,
+    "APOYO",
+    "middle"
+   ]
+  ]
+ }
+}

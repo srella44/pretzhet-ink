@@ -1,0 +1,158 @@
+{
+ "id": "PG-M05-246",
+ "bloque": "Finalización",
+ "titulo": "Zona de peligro",
+ "formato": "Centros + remate",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "10–20 jug.",
+ "espacio": "24 × 20 m",
+ "duracion": "18 min",
+ "series": "3 rondas de 5 min; los servidores cambian de banda cada 6 servicios. Rotación: luego atacante a servidor y servidor a fila (propuesta).",
+ "objetivo": "Llegar y rematar en la zona más valiosa. Cómo explicarlo: «llega entre defensas, ataca primero el balón y define simple». Errores típicos: esperar parado, llegar tarde, buscar el chut perfecto. Qué observar: salida explosiva, llegada entre defensas y remate de primeras.",
+ "montaje": "Portería de 6 m con portero. Zona de remate de 5 × 6 m entre el área pequeña y el punto de penalti. Servidores S en las bandas con balones; 3 atacantes A a 14 m.",
+ "juego": "S centra o pasa atrás. Los atacantes salen en el momento justo, entran en la zona y rematan; el siguiente ataca el rechace.",
+ "punto": "Gol desde la zona: 3 puntos. Gol desde fuera: 1. Remate sin llegar a la zona: 0. 6 servicios.",
+ "consigna": "Entra explosivo y remata simple.",
+ "variantes": {
+  "facil": "Un solo atacante, sin portero y servicio al punto de penalti.",
+  "dificil": "Dos defensores, un toque obligatorio y servicios alternos: centro, pase atrás y rechace."
+ },
+ "adaptacion": "10–11 años: 2 atacantes y servicio raso. 12–13: 3 atacantes. 14–15: defensores y tres tipos de servicio.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Finishing in the Danger Zone",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 246"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Tamaño de la zona, puntuación, rotación y series son (propuesta): la fuente da una zona central, servidores en banda y atacantes centrales. Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   24,
+   20
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 27,
+   "ymin": -2.2,
+   "ymax": 22.2
+  },
+  "porterias": [
+   {
+    "x": 24,
+    "y": 10,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     13,
+     7,
+     18.5,
+     13
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "C",
+    "x": 20,
+    "y": 1.5,
+    "f": 90,
+    "ball": true
+   },
+   {
+    "r": "C",
+    "x": 20,
+    "y": 18.5,
+    "f": -90,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 6,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 10,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 9,
+    "y": 14,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     20.5,
+     2.3
+    ],
+    "b": [
+     16.2,
+     8.4
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     9.8,
+     6
+    ],
+    "b": [
+     15.6,
+     8.5
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 6,
+    "s1": 4
+   },
+   {
+    "a": [
+     9.8,
+     10
+    ],
+    "b": [
+     15.6,
+     10.2
+    ],
+    "k": "run",
+    "n": 3,
+    "side": 1,
+    "s0": 6,
+    "s1": 4
+   },
+   {
+    "a": [
+     16.6,
+     10.6
+    ],
+    "b": [
+     23.3,
+     9.8
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}
