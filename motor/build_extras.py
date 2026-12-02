@@ -887,6 +887,20 @@ def all_extras(block_pages):
         ('tactica_06b', tactica_06b()),
     ]
 
+def sello_editorial():
+    """Página final: imagen del sello editorial a pantalla completa."""
+    img = _sello_b64()
+    if not img:
+        return '<html><body style="background:#14213d"></body></html>'
+    return f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
+@page {{ size: A4; margin: 0 }}
+body {{ margin: 0; padding: 0; width: 210mm; height: 297mm; background: #14213d;
+        display: flex; align-items: center; justify-content: center; overflow: hidden }}
+img {{ width: 210mm; height: 297mm; object-fit: cover }}
+</style></head><body>
+<img src="data:image/png;base64,{img}">
+</body></html>'''
+
 def back_cover():
-    """Devuelve lista de páginas traseras: recogida final sin logo."""
-    return [('contraportada', recogida_final())]
+    """Devuelve lista de páginas traseras: imagen sello editorial."""
+    return [('contraportada', sello_editorial())]
