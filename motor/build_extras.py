@@ -33,10 +33,16 @@ def _cover_b64():
     """Devuelve base64 de la foto de portada (JPEG comprimido)."""
     cover = os.path.join(ROOT, 'motor', 'cover_photo.jpg')
     if not os.path.exists(cover):
-        # Buscar en scratchpad
         cover = os.path.join(SCRATCHPAD, 'cover_photo.jpg')
     if os.path.exists(cover):
         return base64.b64encode(open(cover, 'rb').read()).decode()
+    return None
+
+def _sello_b64():
+    """Devuelve base64 del sello editorial (PNG)."""
+    sello = os.path.join(ROOT, 'motor', 'sello_editorial.png')
+    if os.path.exists(sello):
+        return base64.b64encode(open(sello, 'rb').read()).decode()
     return None
 
 def _base_style():
@@ -165,7 +171,7 @@ td {{ padding: 4.5mm 2mm; vertical-align: middle }}
 .bdesc {{ font-size: 8.2pt; color: #4B5563; padding-left: 4mm }}
 .bcount {{ font-weight: 800; font-size: 9pt; text-align: center; white-space: nowrap; color: #4B5563 }}
 .bpage {{ font-family: Anton; font-size: 14pt; text-align: right; letter-spacing: .5pt }}
-.extra {{ position: absolute; bottom: 28mm; left: 20mm; right: 20mm }}
+.extra {{ margin-top: 6mm; border-top: .5mm solid #14213d; padding-top: 3mm }}
 .extra table {{ font-size: 9pt }}
 .extra td {{ padding: 2.5mm 2mm; color: #4B5563 }}
 .extra .bname {{ font-family: Inter; font-size: 9.5pt; font-weight: 700 }}
@@ -176,8 +182,8 @@ td {{ padding: 4.5mm 2mm; vertical-align: middle }}
 <p class="intro">999 ejercicios organizados en 11 bloques temáticos. Cada ficha incluye diagrama, montaje, reglas, puntuación y consigna de campo.</p>
 <table>{rows}</table>
 <div class="extra"><table>
+<tr><td class="dot" style="background:#2E9E5B"></td><td class="bname">Cómo usar este libro</td><td class="bdesc">Lectura de fichas, iconos y acceso a la app web.</td><td class="bcount"></td><td class="bpage">G01</td></tr>
 <tr><td class="dot" style="background:#14213d"></td><td class="bname">Guía táctica</td><td class="bdesc">Principios de juego, sistemas, ataque, defensa y transiciones.</td><td class="bcount"></td><td class="bpage">T01</td></tr>
-<tr><td class="dot" style="background:#F28C28"></td><td class="bname">Cómo usar este libro</td><td class="bdesc">Lectura de fichas, iconos y acceso a la app web.</td><td class="bcount"></td><td class="bpage">G01</td></tr>
 </table></div>
 <div class="foot"><span>ESCÒLA · PRÈTZHÈT INK</span></div>
 </body></html>'''
@@ -626,7 +632,7 @@ def tactica_06b():
 </div>
 </div>
 
-<div class="cols">
+<div class="cols" style="margin-top:4mm">
 <div class="col">
 <h3>Sesión de superioridades</h3>
 <p><b>Calentamiento:</b> Juego de pases con ventaja.</p>
@@ -789,13 +795,26 @@ def _lum(hexc):
     r, g, b = int(hexc[:2], 16), int(hexc[2:4], 16), int(hexc[4:], 16)
     return 0.299*r + 0.587*g + 0.114*b
 
+def sello_editorial():
+    """Página final con el sello editorial a pantalla completa."""
+    img = _sello_b64()
+    if not img:
+        return '<html><body style="background:#14213d"></body></html>'
+    return f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
+@page {{ size: A4; margin: 0 }}
+body {{ margin: 0; padding: 0; width: 210mm; height: 297mm; background: #14213d;
+        display: flex; align-items: center; justify-content: center; overflow: hidden }}
+img {{ max-width: 160mm; max-height: 240mm; object-fit: contain }}
+</style></head><body>
+<img src="data:image/png;base64,{img}">
+</body></html>'''
+
 # ── API PÚBLICA ──────────────────────────────────────────────────────────
 def all_extras(block_pages):
     """Devuelve lista de (nombre, html_string) en orden del libro."""
     return [
         ('portada', portada()),
         ('titulo', titulo()),
-        ('creditos', creditos()),
         ('indice', indice(block_pages)),
         ('como_usar', como_usar()),
         ('tactica_01', tactica_01()),
@@ -809,4 +828,5 @@ def all_extras(block_pages):
     ]
 
 def back_cover():
-    return ('contraportada', contraportada())
+    """Devuelve lista de páginas traseras: contraportada + sello editorial."""
+    return [('contraportada', contraportada()), ('sello', sello_editorial())]

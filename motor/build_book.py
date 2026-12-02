@@ -78,12 +78,13 @@ def build_extras(tmp, sel, ex):
         chrome_pdf(hp, pp)
         front_pdfs.append(pp)
 
-    name, html = back_cover()
-    hp = os.path.join(tmp, f'x_{name}.html')
-    pp = os.path.join(tmp, f'x_{name}.pdf')
-    open(hp, 'w').write(html)
-    chrome_pdf(hp, pp)
-    back_pdfs = [pp]
+    back_pdfs = []
+    for name, html in back_cover():
+        hp = os.path.join(tmp, f'x_{name}.html')
+        pp = os.path.join(tmp, f'x_{name}.pdf')
+        open(hp, 'w').write(html)
+        chrome_pdf(hp, pp)
+        back_pdfs.append(pp)
 
     return front_pdfs, back_pdfs
 
