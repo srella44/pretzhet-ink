@@ -140,7 +140,7 @@ def source_cocl(a):
 
 recs = []
 for r in refs:
-    if r['dec'] not in ('Candidato', 'Revisar nivel'): continue
+    if r['ID'] not in drawn: continue          # solo fichas con JSON dibujado
     s = sections(r.get('Mecánica identificada / datos') or '')
     d = drawn.get(r['ID'])
     _co, _cl, _tl = source_cocl(r['Autor / proveedor'])
