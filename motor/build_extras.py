@@ -48,7 +48,8 @@ body {{ background: #14213d; color: #fff; position: relative; overflow: hidden; 
 .stripe-b {{ position: absolute; bottom: 0; left: 0; right: 0; height: 8mm; background: repeating-linear-gradient(90deg, #E2453C 0 9mm, transparent 9mm 12mm) }}
 .logo {{ width: 68mm; margin-bottom: 8mm; position: relative; z-index: 1 }}
 .title {{ font-family: Anton; font-size: 56pt; letter-spacing: 1.5pt; text-align: center; line-height: 1; position: relative; z-index: 1 }}
-.sub {{ font-size: 15pt; font-weight: 300; letter-spacing: 4pt; text-transform: uppercase; margin-top: 6mm; color: #dfe5f0; text-align: center; position: relative; z-index: 1 }}
+.sub {{ font-size: 16pt; font-weight: 700; letter-spacing: 5pt; text-transform: uppercase; margin-top: 6mm; color: #F5C518; text-align: center; position: relative; z-index: 1 }}
+.sub2 {{ font-size: 10pt; font-weight: 400; letter-spacing: 1.5pt; margin-top: 4mm; color: #c0c8d8; text-align: center; position: relative; z-index: 1 }}
 .num {{ font-family: Anton; font-size: 120pt; color: rgba(255,255,255,.06); position: absolute; bottom: 24mm; left: 50%; transform: translateX(-50%); line-height: 1 }}
 .badge {{ position: absolute; bottom: 42mm; background: linear-gradient(135deg,#F5C518,#F28C28); color: #14213d; font-weight: 800; font-size: 11pt; padding: 3mm 8mm; border-radius: 2mm; letter-spacing: .6pt; z-index: 1 }}
 .author {{ position: absolute; bottom: 18mm; font-size: 10pt; font-weight: 700; letter-spacing: 2pt; color: #8a93a6; z-index: 1 }}
@@ -59,9 +60,10 @@ body {{ background: #14213d; color: #fff; position: relative; overflow: hidden; 
 <div class="stripe-b"></div>
 <img class="logo" src="data:image/png;base64,{logo}">
 <div class="title">1000 EJERCICIOS<br>DE FÚTBOL BASE</div>
-<div class="sub">Banco personal de entrenamiento</div>
+<div class="sub">EL BANCO COMPLETO DEL ENTRENADOR</div>
+<div class="sub2">Táctica · Diagramas · Consignas de campo · App web con 3.333 ejercicios</div>
 <div class="num">1000</div>
-<div class="badge">11 BLOQUES · DIAGRAMAS · CONSIGNAS · APP WEB</div>
+<div class="badge">11 BLOQUES · GUÍA TÁCTICA · DE PREBENJAMÍN A JUVENIL</div>
 <div class="author">SERGIO RELLA</div>
 <svg class="field-lines" width="300" height="200" viewBox="0 0 300 200"><rect x="10" y="10" width="280" height="180" fill="none" stroke="#fff" stroke-width="3"/><line x1="150" y1="10" x2="150" y2="190" stroke="#fff" stroke-width="3"/><circle cx="150" cy="100" r="40" fill="none" stroke="#fff" stroke-width="3"/></svg>
 </body></html>'''
@@ -81,9 +83,9 @@ h1 span {{ display: block; font-size: 22pt; color: #4B5563; letter-spacing: 3pt;
 .edit {{ position: absolute; bottom: 24mm; font-size: 9pt; color: #8a93a6; letter-spacing: 1.5pt }}
 </style></head><body>
 <img class="logo" src="data:image/png;base64,{logo}">
-<h1>1000 EJERCICIOS<br>DE FÚTBOL BASE<span>BANCO PERSONAL DE ENTRENAMIENTO</span></h1>
+<h1>1000 EJERCICIOS<br>DE FÚTBOL BASE<span>EL BANCO COMPLETO DEL ENTRENADOR</span></h1>
 <div class="line"></div>
-<div class="sub">11 bloques · Diagramas tácticos · Consignas de campo<br>Edad, nivel y espacio para cada ejercicio<br>Acceso a la app web con los 3.333 ejercicios del banco completo</div>
+<div class="sub">11 bloques temáticos · Guía táctica · Diagramas originales · Consignas de campo<br>Edad, nivel y espacio en cada ficha · De prebenjamín a juvenil<br>Incluye acceso a la app web con los 3.333 ejercicios del banco completo</div>
 <div class="author">SERGIO RELLA</div>
 <div class="edit">PRÈTZHÈT INK · EDITORIAL</div>
 </body></html>'''
@@ -694,7 +696,8 @@ body {{ background: #14213d; color: #fff; position: relative; overflow: hidden; 
 .stripe {{ position: absolute; bottom: 0; left: 0; right: 0; height: 6mm; background: repeating-linear-gradient(90deg, #F28C28 0 9mm, transparent 9mm 12mm) }}
 .wrap {{ position: relative; z-index: 1; max-width: 150mm; text-align: center }}
 .logo {{ width: 42mm; margin-bottom: 8mm }}
-h1 {{ font-family: Anton; font-size: 28pt; letter-spacing: 1pt; margin-bottom: 4mm }}
+h1 {{ font-family: Anton; font-size: 28pt; letter-spacing: 1pt; margin-bottom: 2mm }}
+.tagline {{ font-size: 13pt; font-weight: 700; letter-spacing: 3pt; text-transform: uppercase; color: #F5C518; margin-bottom: 5mm }}
 .desc {{ font-size: 10.5pt; line-height: 1.65; color: #dfe5f0; margin-bottom: 8mm }}
 .pills {{ display: flex; flex-wrap: wrap; gap: 2mm; justify-content: center; margin-bottom: 10mm }}
 .pill {{ font-size: 7.5pt; font-weight: 800; padding: 1.5mm 3.5mm; border-radius: 1.2mm; white-space: nowrap; letter-spacing: .3pt }}
@@ -711,7 +714,8 @@ h1 {{ font-family: Anton; font-size: 28pt; letter-spacing: 1pt; margin-bottom: 4
 <div class="wrap">
 <img class="logo" src="data:image/png;base64,{logo}">
 <h1>1000 EJERCICIOS DE FÚTBOL BASE</h1>
-<p class="desc">Un banco completo de ejercicios de fútbol base organizado por bloques, con diagramas tácticos, reglas claras y consignas de campo. Cada ficha está pensada para sacarla en el entrenamiento y ponerla en práctica sin dudas.</p>
+<p class="tagline">El banco completo del entrenador</p>
+<p class="desc">Más que un libro de ejercicios: un banco de recursos para todo el año. 1.000 fichas listas para el campo con diagrama, montaje, reglas y consigna. 6 páginas de táctica. 11 bloques de prebenjamín a juvenil. Y acceso a la app web con los 3.333 ejercicios del banco completo.</p>
 <div class="pills">{pills}</div>
 <div class="stats">
 <div class="stat"><div class="n">1000</div><div class="l">EJERCICIOS</div></div>
