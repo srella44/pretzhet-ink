@@ -85,7 +85,6 @@ body {{ background: #14213d; color: #fff; position: relative; overflow: hidden; 
 <div class="sub2">Táctica · Diagramas · Consignas de campo · App web con 3.333 ejercicios</div>
 <div class="num">999</div>
 <div class="badge">11 BLOQUES · GUÍA TÁCTICA · DE PREBENJAMÍN A JUVENIL</div>
-<div class="author">SERGIO RELLA</div>
 </body></html>'''
 
 # ── TÍTULO ───────────────────────────────────────────────────────────────
@@ -108,7 +107,6 @@ h1 span {{ display: block; font-size: 22pt; color: #4B5563; letter-spacing: 3pt;
 <div class="line"></div>
 <div class="sub">11 bloques temáticos · Guía táctica · Diagramas originales · Consignas de campo<br>Edad, nivel y espacio en cada ficha · De prebenjamín a juvenil</div>
 <div class="app-info">Incluye acceso gratuito a la <b>app web</b> con los <b>3.333 ejercicios</b><br>del banco completo, con filtros por bloque, edad, nivel y formato.</div>
-<div class="author">SERGIO RELLA</div>
 <div class="edit">PRÈTZHÈT INK · EDITORIAL</div>
 </body></html>'''
 
@@ -126,7 +124,6 @@ p {{ margin-bottom: 3mm; color: #4B5563 }}
 </style></head><body>
 <img class="logo" src="data:image/png;base64,{logo}">
 <h2>999 Ejercicios de Fútbol Base</h2>
-<p><b>Autor:</b> Sergio Rella</p>
 <p><b>Editorial:</b> Prètzhèt Ink</p>
 <div class="sep"></div>
 <p>Los ejercicios de este libro proceden de fuentes públicas de entrenamiento de fútbol base, adaptados, redactados con palabras propias y con diagramas originales. Se citan autor y referencia en cada ficha.</p>
@@ -135,7 +132,7 @@ p {{ margin-bottom: 3mm; color: #4B5563 }}
 <div class="sep"></div>
 <p><b>App web complementaria:</b> el código de acceso personal incluido en este libro da acceso gratuito a la app web con los 3.333 ejercicios del banco completo, con filtros por bloque, edad, nivel y formato.</p>
 <div class="bottom">
-<p>© 2026 Sergio Rella · Prètzhèt Ink</p>
+<p>© 2026 Prètzhèt Ink</p>
 <p>Maquetación y motor de diagramas generados con ayuda de inteligencia artificial (Claude, Anthropic).</p>
 </div>
 </body></html>'''
@@ -785,7 +782,7 @@ h1 {{ font-family: Anton; font-size: 28pt; letter-spacing: 1pt; margin-bottom: 2
 </div>
 <p class="app">Incluye acceso gratuito a la <b>app web</b> con los 3.333 ejercicios del banco completo.</p>
 </div>
-<div class="author">PRÈTZHÈT INK · SERGIO RELLA</div>
+<div class="author">PRÈTZHÈT INK</div>
 </body></html>'''
 
 def _lum(hexc):
