@@ -756,7 +756,7 @@ p {{ margin-bottom: 2.5mm }}
 <h2>🔑 TU CÓDIGO DE ACCESO</h2>
 <div class="code">PIK-DRAKO</div>
 <p>Introduce este código en la app web para desbloquear todos los ejercicios.</p>
-<div class="url">pretzhet-ink.app</div>
+<div class="url">escola.efva.app</div>
 <p style="font-size:7.5pt;margin-top:3mm;color:#8a93a6">Código personal e intransferible. Válido para un dispositivo. Si necesitas otro código, contacta con el autor.</p>
 </div>
 </div>
