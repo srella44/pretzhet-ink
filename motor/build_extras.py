@@ -149,42 +149,68 @@ def indice(block_pages):
     rows = ''
     for name, color, n, p0, p1 in block_pages:
         desc = KICK.get(name, '')
-        rows += f'''<tr>
-<td class="dot" style="background:#{color}"></td>
-<td class="bname">{name}</td>
-<td class="bdesc">{desc}</td>
-<td class="bcount">{n}</td>
-<td class="bpage">{p0:03d}</td>
-</tr>'''
+        rango = f'{p0:03d}–{p1:03d}' if p1 > p0 else f'{p0:03d}'
+        rows += f'''<div class="row">
+<div class="color-bar" style="background:#{color}"></div>
+<div class="info">
+  <div class="bname">{name}</div>
+  <div class="bdesc">{desc}</div>
+</div>
+<div class="nums">
+  <div class="bcount">{n}</div>
+  <div class="bpage">{p0:03d}</div>
+</div>
+</div>'''
 
     return f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
 {_base_style()}
-body {{ background: #f6f2ea; color: #14213d; padding: 28mm 20mm 20mm; position: relative }}
-h1 {{ font-family: Anton; font-size: 36pt; letter-spacing: 1pt; margin-bottom: 2mm }}
-h1::after {{ content: ""; display: block; width: 24mm; height: 1.2mm; background: #F28C28; margin-top: 2mm }}
-.intro {{ font-size: 9.5pt; color: #4B5563; margin-bottom: 10mm; line-height: 1.5 }}
-table {{ width: 100%; border-collapse: collapse }}
-tr {{ border-bottom: .3mm solid #e2dacb }}
-td {{ padding: 4.5mm 2mm; vertical-align: middle }}
-.dot {{ width: 5mm; border-radius: 50%; height: 0; padding-bottom: 5mm; flex: none }}
-.bname {{ font-family: Anton; font-size: 13pt; letter-spacing: .3pt; white-space: nowrap }}
-.bdesc {{ font-size: 8.2pt; color: #4B5563; padding-left: 4mm }}
-.bcount {{ font-weight: 800; font-size: 9pt; text-align: center; white-space: nowrap; color: #4B5563 }}
-.bpage {{ font-family: Anton; font-size: 14pt; text-align: right; letter-spacing: .5pt }}
-.extra {{ margin-top: 6mm; border-top: .5mm solid #14213d; padding-top: 3mm }}
-.extra table {{ font-size: 9pt }}
-.extra td {{ padding: 2.5mm 2mm; color: #4B5563 }}
-.extra .bname {{ font-family: Inter; font-size: 9.5pt; font-weight: 700 }}
-.extra .bpage {{ font-size: 11pt }}
-.foot {{ position: absolute; left: 20mm; right: 20mm; bottom: 12mm; display: flex; justify-content: space-between; font-size: 7pt; font-weight: 700; letter-spacing: .8pt; color: #8a93a6 }}
+body {{ background: #14213d; color: #fff; margin: 0; padding: 0; width: 210mm; height: 297mm; position: relative; overflow: hidden }}
+.header {{ padding: 10mm 18mm 0; }}
+h1 {{ font-family: Anton; font-size: 32pt; letter-spacing: 2pt; color: #fff; margin: 0 }}
+.sub {{ font-size: 8pt; color: rgba(255,255,255,.5); margin-top: 1mm; letter-spacing: .5pt }}
+.grid {{ padding: 5mm 14mm 0; }}
+.row {{ display: flex; align-items: center; background: rgba(255,255,255,.06); border-radius: 2mm; margin-bottom: 1.5mm; overflow: hidden; height: 16mm }}
+.color-bar {{ width: 3.5mm; align-self: stretch; flex-shrink: 0 }}
+.info {{ flex: 1; padding: 0 4mm }}
+.bname {{ font-family: Anton; font-size: 12pt; letter-spacing: .4pt; color: #fff }}
+.bdesc {{ font-size: 7pt; color: rgba(255,255,255,.4); line-height: 1.2 }}
+.nums {{ display: flex; align-items: center; gap: 4mm; padding-right: 5mm }}
+.bcount {{ font-size: 7.5pt; font-weight: 700; color: rgba(255,255,255,.4); min-width: 7mm; text-align: center }}
+.bpage {{ font-family: Anton; font-size: 15pt; color: #F5C518; letter-spacing: .5pt; min-width: 12mm; text-align: right }}
+.extras {{ padding: 2.5mm 14mm 0; display: flex; gap: 3mm }}
+.ext {{ flex: 1; display: flex; align-items: center; background: rgba(246,242,234,.1); border-radius: 2mm; padding: 2.5mm 4mm; gap: 2.5mm }}
+.ext .icon {{ width: 5.5mm; height: 5.5mm; border-radius: 1.5mm; display: flex; align-items: center; justify-content: center; font-size: 8pt; flex-shrink: 0 }}
+.ext .ename {{ font-size: 8pt; font-weight: 700; color: #fff; flex: 1 }}
+.ext .edesc {{ font-size: 6pt; color: rgba(255,255,255,.4) }}
+.ext .epage {{ font-family: Anton; font-size: 11pt; color: #F5C518 }}
+.stats {{ position: absolute; bottom: 12mm; left: 0; right: 0; display: flex; justify-content: center; gap: 14mm }}
+.stat {{ text-align: center }}
+.stat .n {{ font-family: Anton; font-size: 22pt; color: #F5C518 }}
+.stat .l {{ font-size: 6pt; font-weight: 700; letter-spacing: 1.5pt; color: rgba(255,255,255,.35); margin-top: -1mm }}
+.foot {{ position: absolute; left: 14mm; right: 14mm; bottom: 5mm; display: flex; justify-content: space-between; font-size: 6pt; font-weight: 700; letter-spacing: .9pt; color: rgba(255,255,255,.2) }}
 </style></head><body>
-<h1>ÍNDICE</h1>
-<p class="intro">999 ejercicios organizados en 11 bloques temáticos. Cada ficha incluye diagrama, montaje, reglas, puntuación y consigna de campo.</p>
-<table>{rows}</table>
-<div class="extra"><table>
-<tr><td class="dot" style="background:#2E9E5B"></td><td class="bname">Cómo usar este libro</td><td class="bdesc">Lectura de fichas, iconos y acceso a la app web.</td><td class="bcount"></td><td class="bpage">G01</td></tr>
-<tr><td class="dot" style="background:#14213d"></td><td class="bname">Guía táctica</td><td class="bdesc">Principios de juego, sistemas, ataque, defensa y transiciones.</td><td class="bcount"></td><td class="bpage">T01</td></tr>
-</table></div>
+<div class="header">
+  <h1>ÍNDICE</h1>
+  <div class="sub">999 ejercicios · 11 bloques · de prebenjamín a juvenil</div>
+</div>
+<div class="extras">
+  <div class="ext">
+    <div class="icon" style="background:#2E9E5B">📖</div>
+    <div style="flex:1"><div class="ename">Cómo usar este libro</div><div class="edesc">Fichas, iconos y app web</div></div>
+    <div class="epage">G01</div>
+  </div>
+  <div class="ext">
+    <div class="icon" style="background:#F28C28">⚽</div>
+    <div style="flex:1"><div class="ename">Guía táctica</div><div class="edesc">Principios, sistemas y transiciones</div></div>
+    <div class="epage">T01</div>
+  </div>
+</div>
+<div class="grid">{rows}</div>
+<div class="stats">
+  <div class="stat"><div class="n">999</div><div class="l">EJERCICIOS</div></div>
+  <div class="stat"><div class="n">11</div><div class="l">BLOQUES</div></div>
+  <div class="stat"><div class="n">184</div><div class="l">PÁGINAS</div></div>
+</div>
 <div class="foot"><span>ESCÒLA · PRÈTZHÈT INK</span></div>
 </body></html>'''
 
@@ -784,7 +810,7 @@ h1 {{ font-family: Anton; font-size: 28pt; letter-spacing: 1pt; margin-bottom: 2
 <div class="stats">
 <div class="stat"><div class="n">999</div><div class="l">EJERCICIOS</div></div>
 <div class="stat"><div class="n">11</div><div class="l">BLOQUES</div></div>
-<div class="stat"><div class="n">185</div><div class="l">PÁGINAS</div></div>
+<div class="stat"><div class="n">184</div><div class="l">PÁGINAS</div></div>
 </div>
 <p class="app">Incluye acceso gratuito a la <b>app web</b> con los 3.333 ejercicios del banco completo.</p>
 </div>
@@ -795,18 +821,52 @@ def _lum(hexc):
     r, g, b = int(hexc[:2], 16), int(hexc[2:4], 16), int(hexc[4:], 16)
     return 0.299*r + 0.587*g + 0.114*b
 
-def sello_editorial():
-    """Página final con el sello editorial a pantalla completa."""
-    img = _sello_b64()
-    if not img:
-        return '<html><body style="background:#14213d"></body></html>'
+def recogida_final():
+    """Página de cierre: resumen visual de los 11 bloques sin logo."""
+    pills = ''
+    for name, color in BLOCKS:
+        pills += f'<span class="pill" style="background:#{color};color:{"#14213d" if _lum(color) > 150 else "#fff"}">{name}</span>'
+
     return f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
 @page {{ size: A4; margin: 0 }}
-body {{ margin: 0; padding: 0; width: 210mm; height: 297mm; background: #14213d;
-        display: flex; align-items: center; justify-content: center; overflow: hidden }}
-img {{ max-width: 160mm; max-height: 240mm; object-fit: contain }}
+* {{ box-sizing: border-box; margin: 0; padding: 0 }}
+body {{ margin: 0; padding: 0; width: 210mm; height: 297mm; background: #14213d; color: #fff;
+        font-family: Inter, Arial, sans-serif; position: relative; overflow: hidden;
+        display: flex; flex-direction: column; align-items: center; justify-content: center }}
+.bg {{ position: absolute; inset: 0 }}
+.bg .circle {{ position: absolute; border-radius: 50%; border: 2mm solid rgba(255,255,255,.03) }}
+.bg .c1 {{ width: 280mm; height: 280mm; bottom: -80mm; right: -80mm }}
+.bg .c2 {{ width: 200mm; height: 200mm; top: -40mm; left: -50mm }}
+.stripe {{ position: absolute; bottom: 0; left: 0; right: 0; height: 5mm; background: repeating-linear-gradient(90deg, #F28C28 0 9mm, transparent 9mm 12mm) }}
+.wrap {{ position: relative; z-index: 1; max-width: 150mm; text-align: center }}
+h1 {{ font-family: Anton, Impact, sans-serif; font-size: 36pt; letter-spacing: 2pt; margin-bottom: 3mm }}
+.tagline {{ font-size: 13pt; font-weight: 700; letter-spacing: 3pt; text-transform: uppercase; color: #F5C518; margin-bottom: 6mm }}
+.desc {{ font-size: 10pt; line-height: 1.65; color: #dfe5f0; margin-bottom: 8mm }}
+.pills {{ display: flex; flex-wrap: wrap; gap: 2.5mm; justify-content: center; margin-bottom: 10mm }}
+.pill {{ font-size: 7.5pt; font-weight: 800; padding: 1.8mm 4mm; border-radius: 1.2mm; white-space: nowrap; letter-spacing: .3pt }}
+.stats {{ display: flex; gap: 12mm; justify-content: center; margin-bottom: 8mm }}
+.stat {{ text-align: center }}
+.stat .n {{ font-family: Anton, Impact, sans-serif; font-size: 34pt; color: #F5C518; line-height: 1 }}
+.stat .l {{ font-size: 7pt; color: #8a93a6; letter-spacing: 1.2pt; font-weight: 700; margin-top: 1mm }}
+.app {{ font-size: 9pt; color: #8a93a6; margin-top: 2mm; line-height: 1.5 }}
+.app b {{ color: #F5C518 }}
+.author {{ position: absolute; bottom: 14mm; font-size: 8pt; color: rgba(255,255,255,.25); letter-spacing: 2pt; font-weight: 700; z-index: 1 }}
 </style></head><body>
-<img src="data:image/png;base64,{img}">
+<div class="bg"><div class="circle c1"></div><div class="circle c2"></div></div>
+<div class="stripe"></div>
+<div class="wrap">
+<h1>ESCÒLA</h1>
+<p class="tagline">999 ejercicios de fútbol base</p>
+<p class="desc">Más que un libro de ejercicios: un banco de recursos para todo el año. 999 fichas listas para el campo con diagrama, montaje, reglas y consigna. 8 páginas de táctica. 11 bloques de prebenjamín a juvenil.</p>
+<div class="pills">{pills}</div>
+<div class="stats">
+<div class="stat"><div class="n">999</div><div class="l">EJERCICIOS</div></div>
+<div class="stat"><div class="n">11</div><div class="l">BLOQUES</div></div>
+<div class="stat"><div class="n">184</div><div class="l">PÁGINAS</div></div>
+</div>
+<p class="app">Incluye acceso a la <b>app web</b> con los 3.333 ejercicios del banco completo.<br><b>escola.efva.app</b></p>
+</div>
+<div class="author">PRÈTZHÈT INK</div>
 </body></html>'''
 
 # ── API PÚBLICA ──────────────────────────────────────────────────────────
@@ -828,5 +888,5 @@ def all_extras(block_pages):
     ]
 
 def back_cover():
-    """Devuelve lista de páginas traseras: contraportada + sello editorial."""
-    return [('contraportada', contraportada()), ('sello', sello_editorial())]
+    """Devuelve lista de páginas traseras: recogida final sin logo."""
+    return [('contraportada', recogida_final())]
