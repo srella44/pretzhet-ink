@@ -1,0 +1,133 @@
+{
+ "id": "PG-M04-194",
+ "bloque": "Técnica y duelos",
+ "titulo": "Regate en banda",
+ "formato": "Pasillo 4 m",
+ "edad": "8–13 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "20 × 8 m",
+ "duracion": "15 min",
+ "series": "4 rondas de 3 min; cada jugador hace 6 duelos y cambia de rol; se cambia de banda (propuesta).",
+ "objetivo": "Usar la banda como referencia para proteger el balón de la presión interior. Cómo explicarlo: «la línea cubre un lado, pero te quita salidas». Errores típicos: pisar la línea, conducir con el pie interior, cortar tarde. Qué observar: pie exterior, brazo de equilibrio y momento de cortar dentro.",
+ "montaje": "Pasillo de 20 × 4 m junto a la banda (zona rayada). Atacante con balón y defensor en el lado interior. Puerta bonus de 2 m en el borde interior, a 13 m.",
+ "juego": "El atacante conduce protegiendo el balón con el cuerpo y corta dentro por la puerta bonus si ve espacio. El defensor presiona desde dentro sin entrar al pasillo.",
+ "punto": "1 punto por llegar al final con balón; 2 por la puerta bonus.",
+ "consigna": "Balón al pie exterior.",
+ "variantes": {
+  "facil": "Defensor pasivo, que solo acompaña.",
+  "dificil": "Defensor activo, centro al final y puerta bonus más estrecha."
+ },
+ "adaptacion": "8–9 años: defensor pasivo. 10–11: activo. 12+: centro final y puerta de 1,5 m.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Dribbling Along the Touchline",
+  "ref": "Module_4 (500 Football Training Sessions) · sesión 194"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Medidas, puerta bonus, puntuación y series son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   20,
+   8
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 23,
+   "ymin": -2.5,
+   "ymax": 10.5
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     0,
+     0,
+     20,
+     4
+    ]
+   }
+  ],
+  "cones": [
+   [
+    12,
+    4
+   ],
+   [
+    14,
+    4
+   ]
+  ],
+  "labels": [
+   [
+    10,
+    -0.9,
+    "BANDA",
+    "middle"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 1.6,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 5.5,
+    "y": 3.8,
+    "f": 0
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.8,
+     1.6
+    ],
+    "b": [
+     10,
+     1.6
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     10.5,
+     1.8
+    ],
+    "b": [
+     13,
+     4.6
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     13.4,
+     5
+    ],
+    "b": [
+     17,
+     6.5
+    ],
+    "k": "cond",
+    "n": 3,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}

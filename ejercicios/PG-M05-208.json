@@ -1,0 +1,143 @@
+{
+ "id": "PG-M05-208",
+ "bloque": "Finalización",
+ "titulo": "Acelera y dispara",
+ "formato": "Conducción+tiro",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–18 jug.",
+ "espacio": "26 × 12 m",
+ "duracion": "15 min",
+ "series": "4 series de 3 min; 1 min de pausa; cada jugador hace 6 tiros (propuesta).",
+ "objetivo": "Crear espacio de tiro con un cambio de velocidad claro. Cómo explicarlo: «medio ritmo, señal, explosión». Errores típicos: ritmo igual toda la carrera, toque largo al final, tirar tarde. Qué observar: cambio visible de velocidad y toque corto antes del tiro.",
+ "montaje": "Recorrido de 20 m hasta una portería con portero. Zona de control de 12 m y zona de aceleración de 6 m, marcadas con conos. Fila de jugadores con balón en la salida.",
+ "juego": "Conduce a medio ritmo por la zona de control. Al llegar al cono de cambio acelera con toque largo, acorta pasos y dispara. Cada jugador hace 6 tiros.",
+ "punto": "1 punto por tiro a puerta, 2 por gol y 1 extra si el cambio de ritmo es claro.",
+ "consigna": "Medio ritmo, cambio y tiro.",
+ "variantes": {
+  "facil": "Sin señal: acelera libre en la zona.",
+  "dificil": "Perseguidor que sale con 2 m de desventaja y pie débil."
+ },
+ "adaptacion": "10–11 años: 15 m. 12–13: 20 m. 14+: con perseguidor.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Shot After a Change of Pace",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 208"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Medidas, reparto, rotaciones, puntuación, series y adaptación son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   26,
+   10
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 29,
+   "ymin": -2,
+   "ymax": 12
+  },
+  "porterias": [
+   {
+    "x": 26,
+    "y": 5,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     12,
+     1.5,
+     18,
+     8.5
+    ]
+   }
+  ],
+  "cones": [
+   [
+    12,
+    1.5
+   ],
+   [
+    12,
+    8.5
+   ]
+  ],
+  "labels": [
+   [
+    15,
+    -0.9,
+    "ZONA DE ACELERACIÓN",
+    "middle"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 2,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": -1.5,
+    "y": 7.5,
+    "f": 0,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.8,
+     5
+    ],
+    "b": [
+     11.4,
+     5
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     12.4,
+     5
+    ],
+    "b": [
+     19.4,
+     5
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     20.2,
+     5
+    ],
+    "b": [
+     25.3,
+     5.8
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}

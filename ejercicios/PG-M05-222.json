@@ -1,0 +1,143 @@
+{
+ "id": "PG-M05-222",
+ "bloque": "Finalización",
+ "titulo": "Remate en el área",
+ "formato": "Caja central",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "10–20 jug.",
+ "espacio": "22 × 18 m",
+ "duracion": "18 min",
+ "series": "4 series de 3 min; rotan servidores, atacantes y defensor cada serie (propuesta).",
+ "objetivo": "Reaccionar rápido y rematar de formas distintas en zonas llenas. Cómo explicarlo: «aquí manda la rapidez, no la preparación». Errores típicos: esperar el balón, buscar el balón sin moverse, tirar con mucha preparación. Qué observar: segunda jugada, desmarques cortos y remate con poco recorrido.",
+ "montaje": "Portería con portero. Caja de 8 × 8 m en el área (rayada). Dos servidores con balones a 14 m, dos atacantes y un defensor pasivo dentro.",
+ "juego": "Los servidores lanzan balones distintos (raso, bote, aéreo), uno cada 8 s, 6 por serie. Los atacantes reaccionan, combinan si hace falta y rematan rápido. Se juegan los rechaces.",
+ "punto": "1 punto por tiro a puerta, 2 por gol y 1 por rechace rematado.",
+ "consigna": "Reacciona rápido y remata sin preparar.",
+ "variantes": {
+  "facil": "Sin defensor y servicios fáciles.",
+  "dificil": "Defensor activo, límite de dos toques y gol de rebote doble."
+ },
+ "adaptacion": "10–11 años: balones rasos. 12–13: con bote. 14+: aéreos y con defensor activo.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Finishing Inside the Penalty Area",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 222"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Medidas, reparto, rotaciones, puntuación, series y adaptación son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   22,
+   14
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 25,
+   "ymin": -2,
+   "ymax": 16
+  },
+  "porterias": [
+   {
+    "x": 22,
+    "y": 7,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     14,
+     3,
+     22,
+     11
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 7,
+    "y": 2,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 7,
+    "y": 12,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 16.5,
+    "y": 5.5,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 16.5,
+    "y": 8.5,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 19,
+    "y": 7,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     7.8,
+     2.4
+    ],
+    "b": [
+     15.8,
+     5.2
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     7.8,
+     11.6
+    ],
+    "b": [
+     15.8,
+     8.8
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     17.2,
+     9
+    ],
+    "b": [
+     21.3,
+     8.6
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}

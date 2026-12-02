@@ -1,0 +1,144 @@
+{
+ "id": "PG-M05-204",
+ "bloque": "Finalización",
+ "titulo": "Carreras cruzadas",
+ "formato": "2 delanteros",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "5–10 jug.",
+ "espacio": "24 × 20 m",
+ "duracion": "18 min",
+ "series": "5 series de 2 min; se cambian lados y rol del servidor (propuesta).",
+ "objetivo": "Coordinar carreras cruzadas para rematar sin chocar. Cómo explicarlo: «habla antes de cruzar, uno la lleva y otro engaña». Errores típicos: salir en fuera de juego, cruzar al mismo tiempo, tocar de más. Qué observar: comunicación, tiempo de salida y remate sin control extra.",
+ "montaje": "Portería con portero. Dos conos de salida a los lados del área, a 14 m de la portería, y un delantero en cada uno. Servidor con balón en el centro, a 20 m.",
+ "juego": "Los delanteros salen en cruz. El servidor pasa al paso de uno, que remata de primeras; el otro sigue por el rechace. El servidor rota con los delanteros.",
+ "punto": "1 punto por tiro a puerta, 2 por gol; −1 por fuera de juego o choque.",
+ "consigna": "Habla, cruza y remata sin tocar de más.",
+ "variantes": {
+  "facil": "Un solo delantero que remata.",
+  "dificil": "Pasivo de defensa y pase aéreo o raso a elegir."
+ },
+ "adaptacion": "10–11 años: sin defensa. 12–13: pase raso o aéreo. 14+: con defensa pasiva.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Crossed Run and Finish",
+  "ref": "Module_5 (500 Football Training Sessions) · sesión 204"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Medidas, reparto, rotaciones, puntuación, series y adaptación son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   24,
+   14
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 27,
+   "ymin": -2,
+   "ymax": 16
+  },
+  "porterias": [
+   {
+    "x": 24,
+    "y": 7,
+    "lado": "R",
+    "ancho": 6,
+    "portero": true
+   }
+  ],
+  "cones": [
+   [
+    9.5,
+    3
+   ],
+   [
+    9.5,
+    11
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 8,
+    "y": 3,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 8,
+    "y": 11,
+    "f": 0
+   },
+   {
+    "r": "A",
+    "x": 3,
+    "y": 7,
+    "f": 0,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     8.8,
+     3.4
+    ],
+    "b": [
+     18,
+     9
+    ],
+    "k": "run",
+    "n": 1,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     8.8,
+     10.6
+    ],
+    "b": [
+     18,
+     5
+    ],
+    "k": "run",
+    "n": 2,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     3.8,
+     7
+    ],
+    "b": [
+     16.6,
+     5.6
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     18.8,
+     5.4
+    ],
+    "b": [
+     23.3,
+     6.6
+    ],
+    "k": "pass",
+    "n": 4,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}

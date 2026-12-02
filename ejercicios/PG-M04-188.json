@@ -1,0 +1,117 @@
+{
+ "id": "PG-M04-188",
+ "bloque": "Técnica y duelos",
+ "titulo": "Atraer y pasar",
+ "formato": "2v1 minimeta",
+ "edad": "8–13 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "20 × 10 m",
+ "duracion": "15 min",
+ "series": "5 rondas de 2 min; rotan atacante, apoyo y defensor cada intento (propuesta).",
+ "objetivo": "Atraer al defensor para soltar al compañero libre en el último momento. Cómo explicarlo: «el regate sirve a veces para liberar al compañero». Errores típicos: pasar demasiado pronto, apoyo que se mete en el carril del balón, regatear al defensor. Qué observar: conducción directa, apoyo abierto y pase en el momento justo.",
+ "montaje": "Pasillo de 20 × 10 m con una minimeta al fondo. Portador en el centro con balón, apoyo en la banda 3 m por delante y defensor a 8 m.",
+ "juego": "El portador conduce recto al defensor. Cuando se acerca, pasa al apoyo, que corre abierto y remata. Si el defensor no sale, el portador finaliza. Intento de 10 s.",
+ "punto": "1 punto por gol; 2 si pasa cuando el defensor está a 2 m.",
+ "consigna": "Atrae al defensor y suelta el pase.",
+ "variantes": {
+  "facil": "Defensor pasivo, que solo se mueve hacia el balón.",
+  "dificil": "Defensor activo, apoyo que parte 2 m más atrasado y tiempo máximo de 6 s."
+ },
+ "adaptacion": "8–9 años: defensor pasivo y 2 m de ventaja. 10–11: defensor activo. 12+: sin ventaja y con límite de tiempo.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Commit Then Play the Final Pass",
+  "ref": "Module_4 (500 Football Training Sessions) · sesión 188"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Medidas, número de rondas, puntuación y rotación son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   20,
+   10
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 23,
+   "ymin": -2.5,
+   "ymax": 12.5
+  },
+  "goals": [
+   [
+    20,
+    5,
+    "R"
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 3,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 6,
+    "y": 1.8,
+    "f": 0
+   },
+   {
+    "r": "D",
+    "x": 12,
+    "y": 5,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     4,
+     5
+    ],
+    "b": [
+     9.4,
+     5
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     7,
+     1.8
+    ],
+    "b": [
+     14.5,
+     1.8
+    ],
+    "k": "run",
+    "n": 2,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     10,
+     4.7
+    ],
+    "b": [
+     14.5,
+     2.2
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}

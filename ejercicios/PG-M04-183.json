@@ -1,0 +1,174 @@
+{
+ "id": "PG-M04-183",
+ "bloque": "Técnica y duelos",
+ "titulo": "Conducción diagonal",
+ "formato": "2 carriles",
+ "edad": "8–13 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "16 × 16 m",
+ "duracion": "12 min",
+ "series": "4 rondas de 3 min; alternan carriles cada ronda (propuesta).",
+ "objetivo": "Conducir en diagonal para ganar metros y abrir ángulos de pase. Cómo explicarlo: «protege con la pierna interior y mira al centro». Errores típicos: chocar en el centro, conducir con el mismo pie siempre, no mirar. Qué observar: perfil abierto y cruce coordinado.",
+ "montaje": "Cuadrado de 16 × 16 m con zona central de 6 × 6 m. Salida en la esquina superior izquierda y llegada en la inferior derecha; el 2.º carril, de la superior derecha a la inferior izquierda.",
+ "juego": "Salen dos jugadores a la vez, uno por carril. Conducen en diagonal, se coordinan al cruzar el centro y aceleran por la puerta. Vuelven por fuera.",
+ "punto": "1 punto por llegar con balón controlado; 1 extra por cruzar el centro sin chocar.",
+ "consigna": "Diagonal, cabeza arriba, acelera al salir.",
+ "variantes": {
+  "facil": "Un solo carril; un jugador cada vez.",
+  "dificil": "Pie débil, pase antes de salir y defensor pasivo en el centro."
+ },
+ "adaptacion": "8–9 años: un carril. 10–11: dos carriles con salidas alternas. 12+: dos a la vez y pie débil.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Diagonal Ball Carrying",
+  "ref": "Module_4 (500 Football Training Sessions) · sesión 183"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching. Medidas, salidas alternas, puntuación y series son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   16,
+   16
+  ],
+  "extent": {
+   "xmin": -3,
+   "xmax": 19,
+   "ymin": -2.5,
+   "ymax": 18.5
+  },
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     5,
+     5,
+     11,
+     11
+    ]
+   }
+  ],
+  "lines": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     16
+    ],
+    "5 4"
+   ],
+   [
+    [
+     16,
+     0
+    ],
+    [
+     0,
+     16
+    ],
+    "5 4"
+   ]
+  ],
+  "cones": [
+   [
+    0,
+    2.5
+   ],
+   [
+    2.5,
+    0
+   ],
+   [
+    16,
+    13.5
+   ],
+   [
+    13.5,
+    16
+   ],
+   [
+    13.5,
+    0
+   ],
+   [
+    16,
+    2.5
+   ],
+   [
+    0,
+    13.5
+   ],
+   [
+    2.5,
+    16
+   ]
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1.2,
+    "y": 1.2,
+    "f": 45,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 14.8,
+    "y": 1.2,
+    "f": 135,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     2.3,
+     2.3
+    ],
+    "b": [
+     5.2,
+     5.2
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     13.7,
+     2.3
+    ],
+    "b": [
+     10.8,
+     5.2
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     11.5,
+     11.5
+    ],
+    "b": [
+     14.3,
+     14.3
+    ],
+    "k": "run",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}
