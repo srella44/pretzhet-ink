@@ -391,7 +391,8 @@ const DATA = /*DATA*/null;
 const SB_URL = 'https://cfqcwfgvgwjoimckhcgu.supabase.co';
 const SB_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNmcWN3Zmd2Z3dqb2ltY2toY2d1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU1MjExMDcsImV4cCI6MjExMTA5NzEwN30._zCVnXpeft1r8f1Z0nXDW64s4kvb0TdVr6AyZelpA70';
 const SB = window.supabase ? window.supabase.createClient(SB_URL, SB_KEY, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } }) : null;
-const B = DATA.blocks, R = DATA.recs, SVG = DATA.svg;
+const B = DATA.blocks, R = DATA.recs, SVG = DATA.svg || {};
+async function loadSvg(id) { if (SVG[id]) return SVG[id]; try { const r = await fetch('svg/' + id + '.svg'); if (r.ok) { SVG[id] = await r.text(); return SVG[id]; } } catch(e) {} return ''; }
 const AGES = [['Prebenjamín',6,7],['Benjamín',8,9],['Alevín',10,11],['Infantil',12,13],['Cadete',14,15],['Juvenil',16,18],['Sin indicar']];
 const LV = ['Fácil','Normal','Medio','Alto'];
 const SHORT = ['Calentar','Técnica','Rondo','Posesión','Superior.','Oleada','Finalizar','Defensa','Partido','ABP','Portero'];
@@ -483,7 +484,7 @@ function renderHome() {
 let fl = [];
 function feat(on) {
   $('#feat').hidden = !on; if (!on) return;
-  fl = R.filter(r => r.tp && SVG[r.i]).sort(SORT.sc).slice(0, 3);
+  fl = R.filter(r => r.tp && (SVG[r.i] || r.dg)).sort(SORT.sc).slice(0, 3);
   $('#feat').innerHTML = `<h3>★ Destacados<a id="fall">Ver todos →</a></h3><div class="g">${fl.map((r, j) => card(r, j)).join('')}</div>`;
   $('#fall').onclick = () => { st.est = 'tp'; apply(); };
   $('#feat .g').onclick = e => { const k = e.target.closest('.card'); if (k) { list = fl; open(+k.dataset.k); } };
@@ -511,7 +512,7 @@ function plTxt(r) { return r.p ? (r.p[0] === r.p[1] ? r.p[0] + ' jug.' : `${r.p[
 let UQ = 0;
 function sv(i) { const n = ++UQ; return SVG[i].replace(/id="([^"]+)"/g, 'id="$1_' + n + '"').replace(/url\(#([^)]+)\)/g, 'url(#$1_' + n + ')'); }
 function thumb(r) {
-  return SVG[r.i] ? sv(r.i) : `<div class="ph"><div class="bk"></div><div class="fx">${esc(r.f || SHORT[r.b])}</div><small>Diagrama pendiente</small></div>`;
+  return SVG[r.i] ? sv(r.i) : r.dg ? `<div class="ph svg-lazy" data-id="${r.i}"><div class="bk"></div><div class="fx">${esc(r.f || SHORT[r.b])}</div><small>Cargando…</small></div>` : `<div class="ph"><div class="bk"></div><div class="fx">${esc(r.f || SHORT[r.b])}</div><small>Diagrama pendiente</small></div>`;
 }
 function who(r) {
   if (!(r.co || r.cl)) return r.tl ? `<i class="tl" title="toplidercoach"></i>` : '';
@@ -529,6 +530,7 @@ function more() {
   const next = list.slice(shown, shown + 60);
   $('#grid').insertAdjacentHTML('beforeend', next.map((r, j) => card(r, shown + j)).join(''));
   shown += next.length; $('#more').hidden = shown >= list.length; $('#more').textContent = `Ver más (${(list.length - shown).toLocaleString('es-ES')} restantes)`;
+  document.querySelectorAll('.svg-lazy').forEach(el => { const id = el.dataset.id; if (id && !SVG[id]) loadSvg(id).then(s => { if (s && el.isConnected) el.outerHTML = sv(id); }); });
 }
 $('#more').onclick = more;
 $('#logo').onclick = () => goHome();
@@ -546,7 +548,7 @@ function full(r) {
   return `<article class="f" style="--c:${b.c};--k:${b.k}">
   <header class="fh"><span class="bl">${esc(b.n)}</span><h2>${esc(r.t)}</h2>${r.f?`<span class="fmt">${esc(r.f)}</span>`:''}</header>
   <div class="acts" id="acts"></div>
-  <div class="fdia">${SVG[r.i] ? sv(r.i) : `<div class="ph" style="height:100%"><div class="bk"></div><div class="fx">${esc(r.f || SHORT[r.b])}</div><small>Diagrama pendiente</small></div>`}${who(r)}<span class="code">${esc(r.i)}</span></div>
+  <div class="fdia" id="fdia-slot">${SVG[r.i] ? sv(r.i) : `<div class="ph" style="height:100%"><div class="bk"></div><div class="fx">${esc(r.f || SHORT[r.b])}</div><small>${r.dg?'Cargando…':'Diagrama pendiente'}</small></div>`}${who(r)}<span class="code">${esc(r.i)}</span></div>
   <div class="strip"><span>${IC.clock}${ageTxt(r)}</span><span>${pips(r.n)}${esc(r.n)}</span><span>${IC.user}${plTxt(r)}</span><span>${IC.area}${esc(x.sp || '—')}</span></div>
   <div class="fb">
    <div class="badges">${r.tp?`<span class="badge tp">★ TOP</span>`:''}${r.pr?`<span class="badge pr">✓ Probado en campo</span>`:''}${r.lb?`<span class="badge book">En el libro · nº ${r.lb} del bloque</span>`:''}${r.ar?`<span class="badge">${esc(r.ar)}</span>`:''}${(r.co||r.cl)?`<span class="badge src">${esc([r.co,r.cl].filter(Boolean).join(' · '))}</span>`:''}</div>
@@ -560,7 +562,7 @@ function full(r) {
    ${sec('Duración', x.dur)}${sec('Series', x.ser)}${sec('Por edades', x.adapt)}${sec('Notas', x.notes)}
   </div></article>`;
 }
-function open(k) { if (!list.length) return; cur = (k + list.length) % list.length; $('#slot').innerHTML = full(list[cur]); wireActs(list[cur]); $('#m').classList.add('open'); $('#m').scrollTop = 0; }
+function open(k) { if (!list.length) return; cur = (k + list.length) % list.length; const r = list[cur]; $('#slot').innerHTML = full(r); wireActs(r); $('#m').classList.add('open'); $('#m').scrollTop = 0; if (r.dg && !SVG[r.i]) loadSvg(r.i).then(s => { if (s) { const slot = document.getElementById('fdia-slot'); if (slot) slot.innerHTML = sv(r.i) + who(r) + `<span class="code">${esc(r.i)}</span>`; } }); }
 function close() { $('#m').classList.remove('open'); }
 $('#x').onclick = close; $('#m').addEventListener('click', e => { if (e.target === $('#m')) close(); });
 $('#prev').onclick = () => open(cur - 1); $('#next').onclick = () => open(cur + 1);
@@ -781,7 +783,7 @@ function fitsAge(r) { return ageGap(r) <= 4; }
 function fitsPl(r) { return !r.p || r.p[0] <= gs.n + gs.gk; }
 function needsGk(r) { return /\bPT\b|portero/i.test((r.f || '') + ' ' + (r.x && r.x.mont || '') + ' ' + r.t); }
 function gscore(r, blocks, words, idx) {
-  let s = (r.sc || 0) + (r.tp ? 40 : 0) + (r.lb ? 15 : 0) + (r.pr ? 20 : 0) + (SVG[r.i] ? 25 : 0) + (r.x && r.x.how ? 5 : 0);
+  let s = (r.sc || 0) + (r.tp ? 40 : 0) + (r.lb ? 15 : 0) + (r.pr ? 20 : 0) + (r.dg ? 25 : 0) + (r.x && r.x.how ? 5 : 0);
   if (blocks && blocks.length && !blocks.includes(r.b)) s -= 1000;
   if (words.length) { const t = r._t + ' ' + r._m + ' ' + r._d; let hit = 0; words.forEach(w => { if (t.includes(w)) hit++; }); s += hit * 18; }
   if (r.p && gs.n > r.p[1] * 2.2) s -= 15;
