@@ -1,0 +1,152 @@
+{
+ "id": "PG-M03-147",
+ "bloque": "Técnica y duelos",
+ "titulo": "Dominio y duelo",
+ "formato": "Ruta técnica + 1 contra 1",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–16 jug.",
+ "espacio": "22 × 10 m",
+ "duracion": "18 min",
+ "series": "4 rondas de 4 min con 1 min de pausa; ruta de dominio distinta en cada ronda (propuesta).",
+ "objetivo": "Llevar el dominio técnico a una acción real de 1 contra 1. Cómo explicarlo: «la ruta te prepara para el duelo, no te cansa». Errores típicos: llegar sin equilibrio, tocar hacia atrás, vacilar ante el defensor. Qué observar: primer toque hacia el espacio y ataque decidido.",
+ "montaje": "Ruta de 4 conos en zigzag a 1,5 m en los primeros 8 m. Luego, zona de duelo de 12 × 10 m con dos miniporterías de 2 m en el fondo, y un defensor D pasivo inicial a 5 m. Servidor S al lado.",
+ "juego": "A hace la ruta con el balón, S le pasa al llegar a la zona y A ataca a D para marcar. D se activa tras el pase. A tiene 6 s. Después A pasa a defender y D a la fila.",
+ "punto": "1 punto por gol en menos de 6 s; si D roba, 1 para D.",
+ "consigna": "Ataca con el primer toque.",
+ "variantes": {
+  "facil": "Sin defensor activo y una sola miniportería.",
+  "dificil": "Defensor que empieza de espaldas y 4 s para marcar."
+ },
+ "adaptacion": "10–11 años: ruta de 2 conos y D pasivo. 12–15 años: ruta completa, D activo y 4 s para marcar.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Ball Mastery Before a Duel",
+  "ref": "Module_3 (500 Football Training Sessions) · sesión 147"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching; medidas concretas, reparto de jugadores, rotaciones, puntuación, series y adaptación por edades son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   22,
+   10
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 24,
+   "ymin": -1.5,
+   "ymax": 11.5
+  },
+  "cones": [
+   [
+    3,
+    4
+   ],
+   [
+    4.5,
+    6
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    7.5,
+    6
+   ]
+  ],
+  "goals": [
+   [
+    22,
+    2.5,
+    "R"
+   ],
+   [
+    22,
+    7.5,
+    "R"
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     10,
+     0,
+     22,
+     10
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 1,
+    "y": 5,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "D",
+    "x": 17,
+    "y": 5,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 11,
+    "y": 9.2,
+    "f": -90,
+    "ball": true
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.8,
+     5
+    ],
+    "b": [
+     8.2,
+     5
+    ],
+    "k": "cond",
+    "n": 1,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     10.8,
+     8.4
+    ],
+    "b": [
+     9.2,
+     5.8
+    ],
+    "k": "pass",
+    "n": 2,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     9.6,
+     4.6
+    ],
+    "b": [
+     15.6,
+     3.4
+    ],
+    "k": "cond",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "id": "PG-M03-149",
+ "bloque": "Técnica y duelos",
+ "titulo": "Control, regate, pase",
+ "formato": "Circuito de tres tramos",
+ "edad": "10–15 años",
+ "nivel": "Medio",
+ "jugadores": "8–20 jug.",
+ "espacio": "24 × 8 m",
+ "duracion": "18 min",
+ "series": "4 rondas de 4 min con 1 min de pausa; todos pasan por los tres puestos (propuesta).",
+ "objetivo": "Enlazar primer toque, conducción y un pase final preciso. Cómo explicarlo: «controla hacia la ruta, levanta la cabeza y pasa con el peso justo». Errores típicos: controlar hacia atrás, conducir mirando el balón, pasar flojo o fuerte. Qué observar: cabeza arriba antes del pase y peso del pase.",
+ "montaje": "Tres tramos en línea: puerta de recepción con servidor S, zona de conducción de 9 m con 2 conos de slalom y puerta final de 2 m a 20 m con T detrás.",
+ "juego": "S pasa a A, que controla en la puerta. Conduce por la zona sorteando los conos y pasa raso a T por la puerta final. Rotan S, A y T.",
+ "punto": "1 punto por control limpio, 1 por llegar con balón y 1 por pase por la puerta final.",
+ "consigna": "Cabeza arriba antes del pase.",
+ "variantes": {
+  "facil": "Distancia de pase de 5 m y sin conos en la zona.",
+  "dificil": "Defensor pasivo en la zona, pase con el pie débil y distancia de 12 m."
+ },
+ "adaptacion": "10–11 años: pase corto y sin defensor. 12–15 años: defensor pasivo, pase largo y pie débil.",
+ "fuente": {
+  "autor": "Prime Group",
+  "titulo_original": "Control, Dribble and Final Pass",
+  "ref": "Module_3 (500 Football Training Sessions) · sesión 149"
+ },
+ "top": "",
+ "probado": false,
+ "completado": "La fuente (en inglés) solo da objetivo, montaje básico, mecánica, variantes y puntos de coaching; medidas concretas, reparto de jugadores, rotaciones, puntuación, series y adaptación por edades son (propuesta). Diagrama dibujado a partir del texto.",
+ "diagrama": {
+  "field": [
+   24,
+   8
+  ],
+  "extent": {
+   "xmin": -1.5,
+   "xmax": 25.5,
+   "ymin": -1.5,
+   "ymax": 9.5
+  },
+  "cones": [
+   [
+    6,
+    3
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    10,
+    3.2
+   ],
+   [
+    12,
+    4.8
+   ],
+   [
+    19,
+    3
+   ],
+   [
+    19,
+    5
+   ]
+  ],
+  "zones": [
+   {
+    "t": "rect",
+    "r": [
+     7,
+     1.5,
+     17,
+     6.5
+    ]
+   }
+  ],
+  "players": [
+   {
+    "r": "A",
+    "x": 0.6,
+    "y": 4,
+    "f": 0,
+    "ball": true
+   },
+   {
+    "r": "A",
+    "x": 4.4,
+    "y": 4,
+    "f": 180
+   },
+   {
+    "r": "A",
+    "x": 22.8,
+    "y": 4,
+    "f": 180
+   }
+  ],
+  "arrows": [
+   {
+    "a": [
+     1.4,
+     4
+    ],
+    "b": [
+     3.6,
+     4
+    ],
+    "k": "pass",
+    "n": 1,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     5,
+     4
+    ],
+    "b": [
+     15.6,
+     4
+    ],
+    "k": "cond",
+    "n": 2,
+    "side": 1,
+    "s0": 6,
+    "s1": 6
+   },
+   {
+    "a": [
+     16.4,
+     3.7
+    ],
+    "b": [
+     22,
+     3.7
+    ],
+    "k": "pass",
+    "n": 3,
+    "side": -1,
+    "s0": 6,
+    "s1": 6
+   }
+  ]
+ }
+}
