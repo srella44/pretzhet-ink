@@ -400,7 +400,7 @@ mark { background: linear-gradient(transparent 60%, rgba(240,83,63,.28) 60%); co
     window.addEventListener('appinstalled', () => guide.hidden = true);
   }
 
-  const current = 'd8b73faf5338fefe';
+  const current = 'a77abbbe13dd27d2';
   const dialog = document.getElementById('upgrade');
   dialog.oncancel = event => event.preventDefault();
   let checking = false;
@@ -555,7 +555,8 @@ function qscore(r, words) {
 }
 let store = {}; try { store = JSON.parse(localStorage.getItem('pi-filtros2') || '{}') || {}; } catch(e) {}
 const ORG = {}; R.forEach(r => { [r.co, r.cl].forEach(n => { if (n) ORG[n] = (ORG[n]||0) + 1; }); });
-const ORGS = Object.keys(ORG).map(n => ({ n, k: fold(n), c: ORG[n] })).sort((a,b) => b.c - a.c);
+const orgLabel = name => name === 'FCStage Camps' ? 'FCS' : name;
+const ORGS = Object.keys(ORG).map(n => ({ n, k: fold(orgLabel(n)), c: ORG[n] })).sort((a,b) => b.c - a.c);
 
 const mobileLayout = matchMedia('(max-width:920px)');
 mobileLayout.addEventListener('change', () => { sheet(false); apply(); });
@@ -605,7 +606,7 @@ function tags() {
   st.a.forEach(i => t.push([AGES[i][0], () => st.a.delete(i)]));
   st.l.forEach(i => t.push(['Nivel ' + LV[i].toLowerCase(), () => st.l.delete(i)]));
   st.p.forEach(i => t.push([PL[i][0] + ' jug.', () => st.p.delete(i)]));
-  if (st.org) t.push([st.org, () => st.org = '']);
+  if (st.org) t.push([orgLabel(st.org), () => st.org = '']);
   if (st.est) t.push([EST.find(e => e[1] === st.est)[0], () => st.est = '']);
   if (st.q) t.push(['«' + st.q + '»', () => { st.q = ''; $('#q').value = ''; }]);
   $('#act').innerHTML = t.map((x, i) => `<span class="tag">${esc(x[0])}<button data-i="${i}" aria-label="Quitar">×</button></span>`).join('') + (t.length > 1 ? '<button class="clear" id="clr">Quitar todo</button>' : '');
@@ -1069,7 +1070,7 @@ function sugs() {
   const k = fold(oi.value.trim());
   if (!k) { sug.hidden = true; return; }
   cur2 = ORGS.filter(o => o.k.includes(k)).sort((a,b) => (b.k.startsWith(k)) - (a.k.startsWith(k)) || b.c - a.c).slice(0, 8); hi = cur2.length ? 0 : -1;
-  sug.innerHTML = cur2.length ? cur2.map((o, i) => `<button data-i="${i}" class="${i===hi?'hi':''}">${esc(o.n)}<small>${o.c}</small></button>`).join('') : '<div class="none">Sin resultados</div>';
+  sug.innerHTML = cur2.length ? cur2.map((o, i) => `<button data-i="${i}" class="${i===hi?'hi':''}">${esc(orgLabel(o.n))}<small>${o.c}</small></button>`).join('') : '<div class="none">Sin resultados</div>';
   sug.hidden = false;
   sug.querySelectorAll('button').forEach(el => el.onmousedown = e => { e.preventDefault(); pick(+el.dataset.i); });
 }
