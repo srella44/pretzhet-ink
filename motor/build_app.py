@@ -1,6 +1,6 @@
 """Prètzhèt Ink · app completa (un solo HTML) a partir de datos/*.json y ejercicios/*.json.
 Uso: python3 motor/build_app.py  ->  salida/app/Pretzhet_Ink_app.html"""
-import json, re, glob, sys, os, unicodedata
+import hashlib, json, re, glob, sys, os, unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'motor'))
 from ficha_engine import render_svg, BLOCKS, ink
@@ -197,6 +197,11 @@ for sid, svgtext in svgs.items():
 DATA = json.dumps({'blocks': blocks, 'recs': recs, 'svg': svg_inline}, ensure_ascii=False, separators=(',', ':'))
 tpl = open(os.path.join(ROOT, 'motor', 'app_template.html')).read()
 out = tpl.replace('/*DATA*/null', DATA)
+version = hashlib.sha256(out.encode()).hexdigest()[:16]
+out = out.replace('__BUILD_ID__', version)
+with open(os.path.join(web_dir, 'version.json'), 'w') as fp:
+    json.dump({'version': version}, fp)
+    fp.write('\n')
 open(os.path.join(ROOT, 'salida', 'app', 'Pretzhet_Ink_app.html'), 'w').write(out)
 # Sincronizar automáticamente web/index.html
 os.makedirs(web_dir, exist_ok=True)
