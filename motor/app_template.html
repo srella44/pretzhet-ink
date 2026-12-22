@@ -555,7 +555,7 @@ function qscore(r, words) {
 }
 let store = {}; try { store = JSON.parse(localStorage.getItem('pi-filtros2') || '{}') || {}; } catch(e) {}
 const ORG = {}; R.forEach(r => { [r.co, r.cl].forEach(n => { if (n) ORG[n] = (ORG[n]||0) + 1; }); });
-const orgLabel = name => name === 'FCStage Camps' ? 'FCS' : name;
+const orgLabel = name => name === 'FCStage Camps' ? 'Básicos' : name;
 const ORGS = Object.keys(ORG).map(n => ({ n, k: fold(orgLabel(n)), c: ORG[n] })).sort((a,b) => b.c - a.c);
 
 const mobileLayout = matchMedia('(max-width:920px)');
